@@ -1,0 +1,13 @@
+# Secrets - never commit tokens or API keys
+.env
+*.token
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Local run scratch (committed artifacts live under casting/runs/<id>/manifests only)
+runs/
+.DS_Store
