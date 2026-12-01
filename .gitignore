@@ -8,6 +8,8 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 
-# Local run scratch (committed artifacts live under casting/runs/<id>/manifests only)
-runs/
+# Local run scratch (committed artifacts live under casting/runs/<id>/: manifest + contact sheet only;
+# raw PNGs stay local - the open leg is reproducible from seed + pinned model revision)
+/runs/
+casting/runs/**/*.png
 .DS_Store
