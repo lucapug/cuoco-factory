@@ -1,7 +1,7 @@
 # Stage 0 — The casting
 
 Before the factory runs, we cast the chef. One casting brief, **two legs over
-the exact same 10 candidate prompts** ([`candidates.json`](candidates.json)):
+the exact same candidate prompts** ([`candidates.json`](candidates.json)):
 
 | Leg | Script | Generator | Cost model |
 |---|---|---|---|
@@ -12,6 +12,46 @@ This A/B is the project thesis: **which anchor survives 100 downstream
 reference-based generations better?** The winner of each leg is carried into
 the pipeline as the reference sheet; the Module 4 judge + human golden set
 measure how much identity degrades downstream for each.
+
+## Methodology: design loop vs experiment
+
+Two distinct activities, kept separate so the comparison stays clean:
+
+1. **Design loop (iterative, open leg only).** Casting rounds explore the
+   character space and converge the brief. Round 1 (10 archetypes, run in the
+   course fork as Homework 1) found the direction; round 2 (c11–c16) applies
+   the human director's feedback to the *prompts* — the models learn nothing
+   between calls; the information lives in the brief. Each round costs ~$0.13
+   on the Endpoint. The loop ends when a winner emerges and the brief is
+   **frozen**.
+2. **Experiment (one shot per leg, identical brief).** The frozen brief runs
+   on both legs — same prompts, same settings, same selection criteria. Each
+   leg yields one human-picked anchor. Symmetry rule: if the brief ever
+   changes again (v3), *both* legs re-run on it.
+
+### Round 1 → round 2 was prompt engineering driven by human evaluation
+
+The casting director evaluated round 1 in natural language ("too realistic",
+"cropped waist-up", "a Nordic grandmother", "not goofy enough"); the engineer
+mapped each note to token-level changes in the brief. The models are frozen
+and learn nothing between calls — only the tokens condition (Module 1's
+"niente sta nella memoria del modello, tutto sta nelle frecce"). The same
+loop, automated, is what the pipeline's Planner LLM will do per recipe.
+
+| Director's feedback (round 1) | Prompt-engineering change (brief v2) |
+|---|---|
+| bandana-beard: too photorealistic, not funny | style prefix strengthened: `2d storybook illustration`, `flat illustrated look, not photographic` |
+| handlebar-laugh cropped at the waist; older-mustache too small in frame | new `framing` clause in every prompt: `medium full shot, the character fills the frame, head to shoes visible` |
+| nonna concept loved, but rendered Nordic | identity traits made explicit and countable: `dark silver-streaked hair in a low bun, warm olive skin, kind wrinkles, red floral apron` |
+| freckles likable but "the handsome cook", not goofy | generic pose replaced by a characterful action: `singing into a wooden spoon like a microphone, huge goofy grin` |
+| neckerchief-dance: face ambiguous (nose unreadable) | candidate dropped; new selection criterion: `faces must be unambiguous` |
+| clips must show silly pirouettes and a theatrical dish-presenting bow | motion spec recorded in the brief note; candidate c11 renders the bow as a pose test |
+
+What the A/B measures is **downstream identity survival**, not sheet
+prettiness: both anchors drive the same per-recipe reference generations on a
+sample, and the judge (validated on the human golden set) counts how much
+identity survives. If one leg yields no usable candidate at all, that is
+recorded as a result, not a failure of procedure.
 
 ## Run the open leg (Nebius)
 

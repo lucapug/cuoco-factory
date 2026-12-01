@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "leg": "open",
+  "run_id": "20261130T155009Z",
+  "candidates_source": "candidates.json",
+  "spec": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+    "variant": "fp16",
+    "gpu": "L40S"
+  },
+  "settings": {
+    "size": "1024x1024",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "seed": 7
+  },
+  "timing": {
+    "ready_s": null,
+    "median_gen_s": 2.683,
+    "total_gen_s": 19.94
+  },
+  "cost": {
+    "price_per_hour": 1.5484,
+    "rate_per_s": 0.0004301,
+    "marginal_usd": 0.00115,
+    "fixed_usd": null,
+    "projected_usd_per_asset": {
+      "n1": 0.0012,
+      "n10": 0.0012,
+      "n100": 0.0012,
+      "n1000": 0.0012
+    },
+    "run_gpu_usd": 0.0086
+  },
+  "candidates": [
+    {
+      "id": "c12",
+      "slug": "handlebar-laugh-fullbody",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a robust italian chef with a handlebar moustache, thick eyebrows and no hat, standing and laughing with eyes closed, both arms open wide in a welcoming gesture, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "handlebar-laugh-fullbody.png",
+      "bytes": 1843793,
+      "sha256": "6316d6e49809d9b5a095523cad46596ca7100743cf0bae3d5b4fdbc3019045e3",
+      "latency_s": 6.528
+    },
+    {
+      "id": "c11",
+      "slug": "handlebar-bow",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a robust italian chef with a handlebar moustache, thick eyebrows and no hat, taking a deep theatrical bow, one arm folded across the waist, the other extended, one leg forward, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "handlebar-bow.png",
+      "bytes": 1745711,
+      "sha256": "759734cc7a1e80ba71a5d6a8250845e04d4452478b0ad7eb1df10f948b221174",
+      "latency_s": 2.676
+    },
+    {
+      "id": "c13",
+      "slug": "nonnetto-close",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a small cheerful older italian chef with a thick gray moustache, white toque and red neckerchief, stirring a steaming pot on the stove, smiling up at the camera, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "nonnetto-close.png",
+      "bytes": 1818301,
+      "sha256": "692a9031aa0ebe0a5b9dd30c1337e212fe0ab5ee9be600d0af3f33684320301f",
+      "latency_s": 2.68
+    },
+    {
+      "id": "c14",
+      "slug": "nonna-italiana",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, an italian grandmother chef with dark silver-streaked hair in a low bun, warm olive skin, kind wrinkles and a red floral apron over white chef whites, waving hello with one hand, holding a wooden spoon in the other, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "nonna-italiana.png",
+      "bytes": 1879610,
+      "sha256": "115f283b5b5029e702bb52e9600074d690aaa73044618a8929c2baac4236039d",
+      "latency_s": 2.692
+    },
+    {
+      "id": "c15",
+      "slug": "freckles-goofy",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a young italian chef with short curly hair, freckles and an oversized apron, singing into a wooden spoon like a microphone, huge goofy grin, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "freckles-goofy.png",
+      "bytes": 1838211,
+      "sha256": "864602f9783605ad89ed2da60b2b4865c992485642e555efad332faf312662e8",
+      "latency_s": 2.676
+    },
+    {
+      "id": "c16",
+      "slug": "maestro-comico",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a tall thin italian chef with a comically tall drooping toque and a pencil moustache, standing proud with arms crossed and chin raised, one eyebrow raised, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "maestro-comico.png",
+      "bytes": 1787109,
+      "sha256": "f89244cf9e2974cac37d2eaad915ef4c371ade94e733deecf73e8ae44b529f22",
+      "latency_s": 2.685
+    }
+  ]
+}
