@@ -44,8 +44,12 @@ def load_dotenv(path: Path) -> dict[str, str]:
     return values
 
 
-def build_prompt(candidate: dict, style: str, scene: str) -> str:
-    return f"{style}, full body portrait of {candidate['chef']}, {candidate['pose']}, {scene}"
+def build_prompt(candidate: dict, brief: dict) -> str:
+    framing = brief.get("framing", "full body portrait")
+    return (
+        f"{brief['style_prefix']}, {framing}, {candidate['chef']}, "
+        f"{candidate['pose']}, {brief['scene_suffix']}"
+    )
 
 
 def post_with_retry(body: dict, api_key: str, attempts: int = 3) -> dict:
@@ -89,7 +93,7 @@ def main() -> int:
     records = []
     latencies: list[float] = []
     for candidate in brief["candidates"]:
-        prompt = build_prompt(candidate, brief["style_prefix"], brief["scene_suffix"])
+        prompt = build_prompt(candidate, brief)
         body = {
             "model": GPT_IMAGE_MODEL,
             "prompt": prompt,

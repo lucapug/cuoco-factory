@@ -1,6 +1,8 @@
 {
-  "style_prefix": "warm hand-painted storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette",
+  "note": "Brief v2 (2026-11-30, casting round 2) = prompt engineering driven by the director's human evaluation of round 1 (see casting/README.md for the feedback-to-change table). Ids bumped from v1 per the brief rule; style/scene/settings kept identical for visual continuity with round 1 (frozen as-run in the course fork hw1/candidates.json). v1 feedback: handlebar-laugh = perfect funny male but waist-up; older-mustache-toque = charming grandpa but too small in frame; nonna concept loved but rendered Nordic; freckles likable but not goofy enough; bandana too photorealistic; neckerchief face unclear. Motion spec from the user: clips should show silly pirouettes and a theatrical bow presenting the dish.",
+  "style_prefix": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic",
   "scene_suffix": "in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+  "framing": "medium full shot, the character fills the frame, head to shoes visible",
   "settings": {
     "size": "1024x1024",
     "num_inference_steps": 20,
@@ -9,71 +11,47 @@
   },
   "selection_criteria": [
     "identity legibility: a distinct, memorable face that survives reference-based scene changes",
-    "full body visible: the anchor must carry pose and costume into dance clips",
-    "expressiveness: reads as warm and theatrical, so the balletto feels in character",
-    "style fit: the illustration style must sit well next to the dish illustrations",
-    "clean render: no readable text, no watermarks, no anatomy artifacts"
+    "full body visible head to shoes: the anchor pins trousers, apron and shoes for dance clips",
+    "expressiveness: reads as warm and goofy, so the pirouettes and the presentation bow feel in character",
+    "style fit: illustrated (never photographic), consistent with the dish illustrations",
+    "clean render: no readable text, no watermarks, no anatomy artifacts (faces must be unambiguous)"
   ],
   "candidates": [
     {
-      "id": "c01",
-      "slug": "older-mustache-toque",
-      "chef": "a cheerful older italian chef with a thick gray moustache, white toque and red neckerchief",
-      "pose": "holding a wooden spoon up like a conductor baton, mid gesture"
+      "id": "c12",
+      "slug": "handlebar-laugh-fullbody",
+      "chef": "a robust italian chef with a handlebar moustache, thick eyebrows and no hat",
+      "pose": "standing and laughing with eyes closed, both arms open wide in a welcoming gesture"
     },
     {
-      "id": "c02",
-      "slug": "bandana-beard",
-      "chef": "a confident middle-aged italian chef with a black bandana and a trimmed beard",
-      "pose": "arms crossed, smiling at the camera"
+      "id": "c11",
+      "slug": "handlebar-bow",
+      "chef": "a robust italian chef with a handlebar moustache, thick eyebrows and no hat",
+      "pose": "taking a deep theatrical bow, one arm folded across the waist, the other extended, one leg forward"
     },
     {
-      "id": "c03",
-      "slug": "nonna-rolling-pin",
-      "chef": "a warm smiling italian grandmother chef with silver hair in a bun, floral apron over white chef whites",
-      "pose": "waving hello with one hand, holding a rolling pin in the other"
+      "id": "c13",
+      "slug": "nonnetto-close",
+      "chef": "a small cheerful older italian chef with a thick gray moustache, white toque and red neckerchief",
+      "pose": "stirring a steaming pot on the stove, smiling up at the camera"
     },
     {
-      "id": "c04",
-      "slug": "young-bun-pizza",
-      "chef": "a young italian chef with dark hair tied in a bun and a striped apron",
-      "pose": "tossing a disc of pizza dough high in the air"
+      "id": "c14",
+      "slug": "nonna-italiana",
+      "chef": "an italian grandmother chef with dark silver-streaked hair in a low bun, warm olive skin, kind wrinkles and a red floral apron over white chef whites",
+      "pose": "waving hello with one hand, holding a wooden spoon in the other"
     },
     {
-      "id": "c05",
-      "slug": "handlebar-laugh",
-      "chef": "a robust italian chef with a handlebar moustache and thick eyebrows, no hat",
-      "pose": "laughing with eyes closed, both hands resting on his belly"
+      "id": "c15",
+      "slug": "freckles-goofy",
+      "chef": "a young italian chef with short curly hair, freckles and an oversized apron",
+      "pose": "singing into a wooden spoon like a microphone, huge goofy grin"
     },
     {
-      "id": "c06",
-      "slug": "tall-toque-elegant",
-      "chef": "a tall thin italian chef with a long white toque and a pencil moustache",
-      "pose": "leaning on a wooden counter with one elbow, poised and elegant"
-    },
-    {
-      "id": "c07",
-      "slug": "freckles-tasting",
-      "chef": "a freckled italian chef with short curly hair and a linen apron",
-      "pose": "tasting from a wooden spoon, eyes wide with delight"
-    },
-    {
-      "id": "c08",
-      "slug": "neckerchief-dance",
-      "chef": "a middle-aged italian chef with a red neckerchief, rolled sleeves and hair under a small white cap",
-      "pose": "mid dance step, one arm up, snapping fingers"
-    },
-    {
-      "id": "c09",
-      "slug": "silver-presenting",
-      "chef": "a stately italian chef with combed back silver hair and a pressed white jacket",
-      "pose": "presenting an empty serving platter with both hands"
-    },
-    {
-      "id": "c10",
-      "slug": "wiry-bowtie-pointing",
-      "chef": "a wiry italian chef with a waxed moustache and a bow tie under his open collar",
-      "pose": "pointing upward with a wooden spoon, one eyebrow raised"
+      "id": "c16",
+      "slug": "maestro-comico",
+      "chef": "a tall thin italian chef with a comically tall drooping toque and a pencil moustache",
+      "pose": "standing proud with arms crossed and chin raised, one eyebrow raised"
     }
   ]
 }
