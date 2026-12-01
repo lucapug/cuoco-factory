@@ -1,6 +1,6 @@
 {
-  "note": "Brief v2 (2026-11-30, casting round 2) = prompt engineering driven by the director's human evaluation of round 1 (see casting/README.md for the feedback-to-change table). Ids bumped from v1 per the brief rule; style/scene/settings kept identical for visual continuity with round 1 (frozen as-run in the course fork hw1/candidates.json). v1 feedback: handlebar-laugh = perfect funny male but waist-up; older-mustache-toque = charming grandpa but too small in frame; nonna concept loved but rendered Nordic; freckles likable but not goofy enough; bandana too photorealistic; neckerchief face unclear. Motion spec from the user: clips should show silly pirouettes and a theatrical bow presenting the dish.",
-  "style_prefix": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic",
+  "note": "Brief v3 (2026-12-01, casting round 3) = prompt engineering driven by the director's evaluation of the FROZEN v2 frontier sheet: gpt-image-2.6-sunburst rendered the v2 brief on-brief but off-brand (male candidates heavier than intended, nonna semi-realistic and 'per niente buffa'). Root cause: the brand (cartoon, comic) was never an instruction - Sana's cartoonish look was small-model bias, so v3 makes it explicit tokens. Ids bumped c21-c26 per the brief rule. Per the symmetry rule, BOTH legs re-run on v3; the v2 runs stay as recorded history (open: 20261130T155009Z-open, anchor-open.png; frontier: 20261201T131613Z-frontier, sheet rejected by the director - a recorded result, not a procedure failure).",
+  "style_prefix": "warm 2d cartoon illustration, hand-painted gouache texture, friendly caricature proportions, expressive comic faces, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic",
   "scene_suffix": "in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
   "framing": "medium full shot, the character fills the frame, head to shoes visible",
   "settings": {
@@ -13,42 +13,42 @@
     "identity legibility: a distinct, memorable face that survives reference-based scene changes",
     "full body visible head to shoes: the anchor pins trousers, apron and shoes for dance clips",
     "expressiveness: reads as warm and goofy, so the pirouettes and the presentation bow feel in character",
-    "style fit: illustrated (never photographic), consistent with the dish illustrations",
+    "style fit: cartoon illustration with caricature proportions (never photographic, never realistically rendered), consistent with the dish illustrations",
     "clean render: no readable text, no watermarks, no anatomy artifacts (faces must be unambiguous)"
   ],
   "candidates": [
     {
-      "id": "c12",
+      "id": "c22",
       "slug": "handlebar-laugh-fullbody",
-      "chef": "a robust italian chef with a handlebar moustache, thick eyebrows and no hat",
+      "chef": "an average sturdy build italian chef with a handlebar moustache, thick eyebrows and no hat",
       "pose": "standing and laughing with eyes closed, both arms open wide in a welcoming gesture"
     },
     {
-      "id": "c11",
+      "id": "c21",
       "slug": "handlebar-bow",
-      "chef": "a robust italian chef with a handlebar moustache, thick eyebrows and no hat",
+      "chef": "an average sturdy build italian chef with a handlebar moustache, thick eyebrows and no hat",
       "pose": "taking a deep theatrical bow, one arm folded across the waist, the other extended, one leg forward"
     },
     {
-      "id": "c13",
+      "id": "c23",
       "slug": "nonnetto-close",
-      "chef": "a small cheerful older italian chef with a thick gray moustache, white toque and red neckerchief",
+      "chef": "a small slim cheerful older italian chef with a thick gray moustache, white toque and red neckerchief",
       "pose": "stirring a steaming pot on the stove, smiling up at the camera"
     },
     {
-      "id": "c14",
+      "id": "c24",
       "slug": "nonna-italiana",
-      "chef": "an italian grandmother chef with dark silver-streaked hair in a low bun, warm olive skin, kind wrinkles and a red floral apron over white chef whites",
+      "chef": "a cheerful cartoon italian grandmother chef with dark silver-streaked hair in a low bun, warm olive skin, a soft rounded friendly face with kind wrinkles, an exaggerated warm smile, and a red floral apron over white chef whites",
       "pose": "waving hello with one hand, holding a wooden spoon in the other"
     },
     {
-      "id": "c15",
+      "id": "c25",
       "slug": "freckles-goofy",
       "chef": "a young italian chef with short curly hair, freckles and an oversized apron",
       "pose": "singing into a wooden spoon like a microphone, huge goofy grin"
     },
     {
-      "id": "c16",
+      "id": "c26",
       "slug": "maestro-comico",
       "chef": "a tall thin italian chef with a comically tall drooping toque and a pencil moustache",
       "pose": "standing proud with arms crossed and chin raised, one eyebrow raised"

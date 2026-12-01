@@ -6,7 +6,7 @@ the exact same candidate prompts** ([`candidates.json`](candidates.json)):
 | Leg | Script | Generator | Cost model |
 |---|---|---|---|
 | open | [`casting_open.py`](casting_open.py) | Sana `1600M` on a Nebius Serverless AI Endpoint | GPU-seconds: fixed F + marginal `c = rate × t_gen` |
-| frontier | [`casting_frontier.py`](casting_frontier.py) | `gpt-image-1` via the OpenAI images API | per-image API price |
+| frontier | [`casting_frontier.py`](casting_frontier.py) | `gpt-image-2.6-sunburst` via the OpenAI images API (`--model` knob; `gpt-image-1` was retired from the API on 2026-12-01) | per-image API price (token-based; final figure from Billing) |
 
 This A/B is the project thesis: **which anchor survives 100 downstream
 reference-based generations better?** The winner of each leg is carried into
@@ -53,6 +53,24 @@ sample, and the judge (validated on the human golden set) counts how much
 identity survives. If one leg yields no usable candidate at all, that is
 recorded as a result, not a failure of procedure.
 
+### Round 2 → round 3: the frozen brief met a second generator, and the gap showed
+
+The v2 experiment ran as designed (frozen brief, one shot per leg). The
+frontier sheet came back **on-brief but off-brand**: heavier builds
+("robust" taken literally), a semi-realistic nonna ("poco fumettistica e
+per niente buffa"). Diagnosis: the brand — cartoon, comic — was never an
+instruction. Sana's cartoonish softness was small-model *bias*; a stronger
+generator reads "storybook gouache" painterly-literally and fills gaps with
+its cultural priors (the "small" nonnetto came back stocky). Recorded as a
+result, and per the symmetry rule the brief moved to **v3** with both legs
+re-run (ids c21–c26):
+
+| Director's feedback (frontier v2 sheet) | Prompt-engineering change (brief v3) |
+|---|---|
+| all male candidates render overweight | `robust` → `average sturdy build`; the nonnetto gains explicit `slim` |
+| nonna realistic, not cartoonish, not funny | style prefix now says CARTOON: `2d cartoon illustration, friendly caricature proportions, expressive comic faces`; the nonna gains `soft rounded friendly face, exaggerated warm smile` |
+| (discovery) Sana's cartoon look was never an instruction | the brand becomes explicit tokens — portable across generators, which is exactly what the per-recipe Planner needs |
+
 ## Run the open leg (Nebius)
 
 1. Create the Sana Endpoint in the Nebius console (Module 1, lesson 02 recipe;
@@ -70,10 +88,14 @@ N=1000 projection (the Homework 1 numbers).
 1. `OPENAI_API_KEY=sk-...` in `.env`.
 2. `python casting/casting_frontier.py --quality medium`
 
-Same 10 prompts, same manifest schema. `gpt-image-1` takes no seed, so the
-frontier leg is pinned by model + quality + prompt only — the manifest records
-that. Manual requests in the ChatGPT app are fine for play, but they are not
-reproducible: the project path is the API.
+Same candidate prompts, same manifest schema. The images API exposes no seed,
+so the frontier leg is pinned by model + quality + prompt only — the manifest
+records that (plus the API-reported usage tokens per call). The model is a
+`--model` knob: image models retire (gpt-image-1 did), and
+`GET /v1/models` filtered on "image" lists what a key can actually reach —
+prefer a dated snapshot id when one exists. Manual requests in the ChatGPT
+app are fine for play, but they are not reproducible: the project path is
+the API.
 
 ## Selecting the anchor
 
@@ -84,8 +106,8 @@ render). Then freeze the winner:
 
 ```bash
 mkdir -p casting/anchor
-cp casting/runs/<run_id>/open/c06-*.png casting/anchor/anchor-open.png
-cp casting/runs/<run_id>/frontier/c01-*.png casting/anchor/anchor-frontier.png
+cp casting/runs/<run_id>-open/<winner-slug>.png casting/anchor/anchor-open.png
+cp casting/runs/<run_id>-frontier/<winner-slug>.png casting/anchor/anchor-frontier.png
 ```
 
 Record the choice (and why) in `casting/anchor/SELECTION.md`. The anchor PNGs
