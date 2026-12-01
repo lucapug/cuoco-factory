@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "leg": "open",
+  "run_id": "20261201T135656Z",
+  "candidates_source": "candidates.json",
+  "spec": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+    "variant": "fp16",
+    "gpu": "L40S"
+  },
+  "settings": {
+    "size": "1024x1024",
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5,
+    "seed": 7
+  },
+  "timing": {
+    "ready_s": null,
+    "median_gen_s": 2.761,
+    "total_gen_s": 21.01
+  },
+  "cost": {
+    "price_per_hour": 1.5484,
+    "rate_per_s": 0.0004301,
+    "marginal_usd": 0.00119,
+    "fixed_usd": null,
+    "projected_usd_per_asset": {
+      "n1": 0.0012,
+      "n10": 0.0012,
+      "n100": 0.0012,
+      "n1000": 0.0012
+    },
+    "run_gpu_usd": 0.009
+  },
+  "candidates": [
+    {
+      "id": "c22",
+      "slug": "handlebar-laugh-fullbody",
+      "prompt": "warm 2d cartoon illustration, hand-painted gouache texture, friendly caricature proportions, expressive comic faces, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, an average sturdy build italian chef with a handlebar moustache, thick eyebrows and no hat, standing and laughing with eyes closed, both arms open wide in a welcoming gesture, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "handlebar-laugh-fullbody.png",
+      "bytes": 1746475,
+      "sha256": "f8094767668d7effc36eb56be532a31a2d49c4fc782445d33d9e58d72704f3b2",
+      "latency_s": 6.579
+    },
+    {
+      "id": "c21",
+      "slug": "handlebar-bow",
+      "prompt": "warm 2d cartoon illustration, hand-painted gouache texture, friendly caricature proportions, expressive comic faces, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, an average sturdy build italian chef with a handlebar moustache, thick eyebrows and no hat, taking a deep theatrical bow, one arm folded across the waist, the other extended, one leg forward, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "handlebar-bow.png",
+      "bytes": 1674817,
+      "sha256": "c9c50f8b6234a8591100aa67b7856f84917cf70973639e2a20c66d56a5c1cd56",
+      "latency_s": 2.762
+    },
+    {
+      "id": "c23",
+      "slug": "nonnetto-close",
+      "prompt": "warm 2d cartoon illustration, hand-painted gouache texture, friendly caricature proportions, expressive comic faces, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a small slim cheerful older italian chef with a thick gray moustache, white toque and red neckerchief, stirring a steaming pot on the stove, smiling up at the camera, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "nonnetto-close.png",
+      "bytes": 1723701,
+      "sha256": "b8a1a9f31a4497cda7e024a8068d5ad00aa5cd7d69c39639428b8d63a63faaa9",
+      "latency_s": 2.669
+    },
+    {
+      "id": "c24",
+      "slug": "nonna-italiana",
+      "prompt": "warm 2d cartoon illustration, hand-painted gouache texture, friendly caricature proportions, expressive comic faces, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a cheerful cartoon italian grandmother chef with dark silver-streaked hair in a low bun, warm olive skin, a soft rounded friendly face with kind wrinkles, an exaggerated warm smile, and a red floral apron over white chef whites, waving hello with one hand, holding a wooden spoon in the other, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "nonna-italiana.png",
+      "bytes": 1774946,
+      "sha256": "87f112d0a0c0ba0f782ef08397d9f4c03c3864007d4d0549aff0916e5dc69ba9",
+      "latency_s": 2.759
+    },
+    {
+      "id": "c25",
+      "slug": "freckles-goofy",
+      "prompt": "warm 2d cartoon illustration, hand-painted gouache texture, friendly caricature proportions, expressive comic faces, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a young italian chef with short curly hair, freckles and an oversized apron, singing into a wooden spoon like a microphone, huge goofy grin, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "freckles-goofy.png",
+      "bytes": 1820501,
+      "sha256": "001bc0a1250ddb3778f5699194cdf8b9c49c8fba7792e9fb1d4f0c0c39dd8dc8",
+      "latency_s": 3.564
+    },
+    {
+      "id": "c26",
+      "slug": "maestro-comico",
+      "prompt": "warm 2d cartoon illustration, hand-painted gouache texture, friendly caricature proportions, expressive comic faces, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, medium full shot, the character fills the frame, head to shoes visible, a tall thin italian chef with a comically tall drooping toque and a pencil moustache, standing proud with arms crossed and chin raised, one eyebrow raised, in a cozy italian trattoria kitchen with copper pans on the wall, warm morning light, clean uncluttered background, no text, no letters, no watermark",
+      "seed": 7,
+      "file": "maestro-comico.png",
+      "bytes": 1802034,
+      "sha256": "a4d75b916e35b0430dfc000ea5c0e6a3e548471d1d74eb996d0e786628ec9f75",
+      "latency_s": 2.681
+    }
+  ]
+}
