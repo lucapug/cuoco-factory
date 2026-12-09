@@ -1,0 +1,16 @@
+Submitted job aijob-e00yrnv0wn8s0nd6ee cast-chatterbox-20261209-175025
+aijob-e00yrnv0wn8s0nd6ee PROVISIONING · 0.1s
+aijob-e00yrnv0wn8s0nd6ee STARTING · 61.1s
+aijob-e00yrnv0wn8s0nd6ee IMAGE_PULLING · 101.8s
+aijob-e00yrnv0wn8s0nd6ee RUNNING · 152.6s
+✗ aijob-e00yrnv0wn8s0nd6ee FAILED · 305s
+  ContainerFailed: The job container exited with code 1. Check the job logs for details.
+  Reload it with jobs.get(id). Do not send a second create.
+voice casting, run_id 20261209T165025Z: one line, three candidates
+'La nonna non sbaglia mai!'
+
+--- chatterbox ---
+no unfinished Job
+chatterbox: FAILED
+
+listen to the WAVs in:

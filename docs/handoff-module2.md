@@ -48,23 +48,39 @@ per gli esercizi). Run live eseguite: 2 run complete (~0.28 USD ciascuna,
   preemption-aware start (poll CLI ogni 20 s: preempted → nuovo endpoint,
   max 2 tentativi), Job voce COMPLETED (Kokoro `im_nicola` lang `i` nel
   santa-worker, WAV 2.5 s @ 24 kHz).
-- **APERTO — dish fidelity su 041**: il giudice ha fatto RETRY su tutti e 4
-  i dish delle 2 run (2+2), e la verifica visiva conferma che aveva SEMPRE
-  ragione: batch 1 = mix verde/marrone di frutta secca + superficie letta
-  come glassa; batch 2 = mandorle con buccia invece di pinoli avorio;
-  girata 4 = glassa bianca spessa / zucchero assente, superficie lucida.
-  Sana legge "pine nuts" → ha disegnato RAMI DI PINO (negative_prompt ora
-  include rami/mandorle/pistacchi). Prossimo passo: ingegneria del prompt
-  offline (seed fissi, ~centesimi a render) prima di un'altra run agente.
+- **APERTO — dish fidelity su 041** (aggiornato 9 dic sera): 9 RETRY su 10
+  render totali, giudice sempre confermato a vista (7 verifiche, 0 errori).
+  Ingegneria del prompt FATTA (`pipeline/tune_dish_041.py`): 4 varianti a
+  seed fisso su endpoint caldo (0.19 USD) → **vinto il prompt BREVE** (v4
+  PASS; i lunghi finivano in glassa o perdevano i pinoli) → regola di
+  brevità 2-4 frasi + prompt-passante come target shape nel planner.
+  Loop agente con **endpoint caldo durante il retry** (3 batch in una
+  sessione = 0.16 USD; max_batches 3). Ma i render variano anche a seed
+  uguale (inferenza server non deterministica) e il pass rate resta ~1/10.
+  **PROSSIMA MOSSA (quella giusta): campionare SEED a prompt fisso** —
+  N opzioni per lo stesso prompt (pattern "options" del corso 2.3, già in
+  job_gen) e far scegliere al giudice; NON continuare a mutare il prompt.
+  La voce è l'ultimo pezzo mai visto in-loop (Job plumbing ok in test
+  dedicato: WAV 2.5 s im_nicola).
 - **NOTA MOTION (utente, 9 dic)**: la motion spec di casting ("pirouette +
   inchino teatrale") va ripensata — un inchino profondo non è adatto alla
   nonna; e la vincitrice è volutamente un personaggio 2d-flat, quindi al
   momento del clip va pensata una dinamica da animazione 2D (non corpo 3D).
   Nota anche in `pipeline/planner.py` (docstring) e nella memoria.
-- Gotha della giornata: stdout di `tee` è block-buffered — i TOOL CALL
-  compaiono nel log solo a fine run; il 503-at-load (~40 s su nodo caldo)
-  è normale; lo spot pubblico oggi elenca solo H100 (1.91) e H200 — L40S
-  spot senza capacity (endpoint auto-STOPPED in STARTING).
+- **REQUISITO UTENTE (9 dic, sera) — captions**: le voice line pronunciate in
+  italiano devono avere CAPTIONS/sottotitoli nel prodotto. Il testo lo abbiamo
+  già (è la `voice_line` del CSV): la caption è quasi gratis — da decidere
+  burn-in sull'asset o file sidecar (SRT/VTT) nella per-record trace.
+- **VOCE — casting A/B in sospeso**: Kokoro 3 varianti OK e ascoltabili in
+  `pipeline/runs/20261209T162258Z/`; Chatterbox fallito 5 volte per una catena
+  di cause tutte trovate e fixate localmente (venv senza pip → --without-pip +
+  get-pip; classe multilingue in `chatterbox.mtl_tts` PyPI 0.1.7, non
+  `chatterbox.tts`; path file passato come dir; **setuptools ≥81 ha rimosso
+  pkg_resources** che perth richiede → pin `setuptools<81`; ultimo: manca il
+  `mkdir` della dir di output — torchaudio.save non crea directory). XTTS-v2
+  DROPPATO: Coqui TTS richiede Python <3.11 e licenza CPML. **FIX APPICATO MA
+  NON RIESeguito** (fermo per fine giornata): un solo rerun
+  `voice_casting --only chatterbox` a domani.
 
 ## Progetto: "Il Cuoco" — Italian Recipe Media Factory
 

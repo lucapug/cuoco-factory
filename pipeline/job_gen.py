@@ -77,24 +77,14 @@ def save_wav(audio, path: Path, sample_rate: int = 24000) -> None:
         f.writeframes(pcm.tobytes())
 
 
-def make_speech(
-    text: str, out: Path, lang_code: str, voice: str
-) -> tuple[float, list[float]]:
-    """Load Kokoro once, then voice the line. Returns the load time and each chunk's time."""
-    from kokoro import KPipeline
-
+def make_speech(pipeline, text: str, out: Path, voice: str, speed: float, index: int) -> float:
+    """Voice one line with a loaded Kokoro pipeline. Returns the generation time."""
     start = time.monotonic()
-    pipeline = KPipeline(lang_code=lang_code, repo_id="hexgrad/Kokoro-82M")
-    load_s = time.monotonic() - start
-    log(f"voice model loaded in {load_s:.1f} s")
-
-    gen_s = []
-    for i, result in enumerate(pipeline(text, voice=voice)):
-        start = time.monotonic()
-        save_wav(result.audio, out / f"voice-{i}.wav")
-        gen_s.append(time.monotonic() - start)
-        log(f"voice-{i}.wav in {gen_s[-1]:.1f} s")
-    return load_s, gen_s
+    for i, result in enumerate(pipeline(text, voice=voice, speed=speed)):
+        save_wav(result.audio, out / f"voice-{index}-{i}.wav")
+    gen_s = time.monotonic() - start
+    log(f"voice-{index}-*.wav in {gen_s:.1f} s")
+    return gen_s
 
 
 def main(request_path: str) -> None:
@@ -107,11 +97,28 @@ def main(request_path: str) -> None:
     if kind == "images":
         log(f"images: {str(request['prompts'])[:80]}")
         load_s, gen_s = make_images(request["prompts"], out, request["width"], request["height"])
+        gen_s = [sum(gen_s)]
     elif kind == "speech":
-        log(f"speech: {request['text'][:80]}")
-        load_s, gen_s = make_speech(
-            request["text"], out, request["lang_code"], request["voice"]
-        )
+        # Kokoro loads once, then voices every variant: [{"text": ..., "speed": ...}]
+        variants = request.get("variants") or [{"text": request["text"], "speed": 1.0}]
+        log(f"speech: {str(variants)[:100]}")
+        start = time.monotonic()
+        from kokoro import KPipeline
+
+        pipeline = KPipeline(lang_code=request["lang_code"], repo_id="hexgrad/Kokoro-82M")
+        load_s = time.monotonic() - start
+        log(f"voice model loaded in {load_s:.1f} s")
+        gen_s = [
+            make_speech(
+                pipeline,
+                variant["text"],
+                out,
+                request["voice"],
+                variant.get("speed", 1.0),
+                index=i,
+            )
+            for i, variant in enumerate(variants)
+        ]
     else:
         raise ValueError(f"unknown kind: {kind}")
     log(f"generated in {sum(gen_s):.1f} s")
