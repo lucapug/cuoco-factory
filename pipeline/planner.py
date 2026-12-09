@@ -34,15 +34,21 @@ voice line (the voice line is not yours to change).
 Write three prompts:
 
 - dish_prompt: for a text-to-image model. It describes the finished dish, ready
-  to eat, composed the way the record's plating says. Keep it in one paragraph.
-  Use the style language below VERBATIM as the opening, then describe the dish,
-  its ingredients and its plating. Every sentence stays positive: the factory
-  passes negations in a separate negative_prompt, so never write "no X" or
-  "without X" in the prompt — not even at the end.
-  Be concrete about the ingredients' look: name their exact shape and colour
-  (for example pine nuts are small, slim and pale ivory — describe them so the
-  model doesn't draw almonds or evergreen branches), and describe baked
-  surfaces as golden-brown baked pastry, not as exposed filling.
+  to eat, composed the way the record's plating says.
+  KEEP IT SHORT: the tuned comparison of 2026-12-09 (pipeline/runs/
+  20261209T154426Z-tune/) showed Sana follows a 2-4 sentence prompt far better
+  than a long descriptive paragraph — the short variant got the judge's PASS,
+  the long ones drifted into icing or lost the nuts. So: the style language
+  below VERBATIM as the opening, then 2-4 tight sentences naming the dish, its
+  defining ingredients with one concrete look detail each, and the plating.
+  Every sentence stays positive: the factory passes negations in a separate
+  negative_prompt, so never write "no X" or "without X" in the prompt — not
+  even at the end.
+  Target shape (the passing prompt of 041):
+  "{{style}}, a wedge of torta della nonna on a cream plate: golden-brown baked
+  pastry lid, a light dusting of white icing sugar as dry powder, slim ivory
+  pine nuts on the crust, golden custard layer in the cut side. Rustic wooden
+  table, warm light."
 
 - motion_prompt: for an image-to-video model that will animate the dish image
   into a 5-second clip. Describe what moves: a slow camera drift, steam or

@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "run_id": "20261209T155327Z",
+  "record": {
+    "id": "041",
+    "recipe": "torta della nonna",
+    "region": "toscana",
+    "course": "dolce",
+    "key_ingredients": "custard tart; pine nuts; powdered sugar",
+    "plating": "wedge slice on a plate; visible custard layer; pine nuts on golden top",
+    "hot": "cold",
+    "voice_line": "La nonna non sbaglia mai!"
+  },
+  "plan": {
+    "dish_prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, a chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white icing sugar as dry powder, slim ivory pine nuts on the crust, golden custard layer in the cut side. Rustic wooden table, warm light.",
+    "motion_prompt": "Five-second clip, flat 2d storybook animation: the camera drifts slowly and gently toward the wedge as a fine snowfall of powdered sugar drifts down and settles over the golden pastry lid, the last grains coming softly to rest. Subtle gouache texture shimmer, warm light stays steady, outlines and shapes hold their hand-drawn look.",
+    "negative_prompt": "pine branches, fir branches, evergreen branches, pine cones, chocolate chips, fruit topping, whipped cream, lattice crust"
+  },
+  "dishes": [
+    {
+      "path": "dish_20261209-165751_lt2.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, a chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white icing sugar as dry powder, slim ivory pine nuts on the crust, golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": "RETRY",
+      "problems": [
+        "Missing pine nuts: the golden top shows only powdered sugar; no pine nuts (pinoli) are scattered on the surface, which is a defining feature of torta della nonna and required by the brief.",
+        "Custard layer is not clearly recognizable: the filling in the cross-section is deep orange (resembling pumpkin pie) rather than the pale creamy yellow custard of torta della nonna.",
+        "Filling appears to spill/drape over the front edge with no visible bottom pastry crust, making it read as a loose custard rather than a slice of tart."
+      ],
+      "fix": "Regenerate the illustration with the pine nuts clearly shown: add a generous scattering of small oval pine nuts (pinoli) across the golden top crust, kept visible around/beneath the dusting of powdered sugar. Also make the custard layer a pale creamy yellow (classic crema pasticcera) instead of the orange pumpkin-like tone, and keep the filling contained inside a visible bottom pastry crust rather than dripping over the plate edge. Keep everything else: wedge slice on a plate, powdered sugar dusting, and no text or logos."
+    },
+    {
+      "path": "dish_20261209-170232_dad.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, a chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid dusted with a light layer of white icing sugar as dry powder, a generous scattering of small oval ivory pine nuts (pinoli) across the golden top crust, clearly visible around and beneath the sugar dusting, pale creamy yellow custard layer like classic crema pasticcera in the cut side, the filling neatly contained inside a visible golden-brown bottom pastry crust matching the lid. Rustic wooden table, warm light.",
+      "verdict": "RETRY",
+      "problems": [
+        "The slice on the plate is cut as a square/rectangular slab, not a wedge (triangular) slice as the brief requires",
+        "The dessert reads more like a cheesecake/custard bar than torta della nonna: the custard layer is disproportionately thick and the pastry top is a thin golden lid, whereas a torta della nonna slice should show shortcrust pastry base and top enclosing a moderate custard layer",
+        "Pine nuts and powdered sugar are present, but they sit on what looks like a soft domed cheesecake surface rather than the golden baked pastry top of a torta della nonna"
+      ],
+      "fix": "Regenerate with a prompt describing a triangular wedge slice of torta della nonna on a plate, seen from a slight angle so the cross-section is visible: bottom layer of golden shortcrust pastry, a moderate layer of creamy yellow pastry cream (custard), and a golden baked pastry top lid, with toasted pine nuts scattered over the pastry top and a dusting of powdered sugar. Avoid cheesecake-like proportions and avoid any square/rectangular cut. Keep no text, logos or brand names."
+    }
+  ],
+  "voice": null,
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "agent_output": "I've completed the media asset workflow for recipe 041 (torta della nonna), but unfortunately **no dish passed the review**, so **no voice line was generated** (the voice gate requires a PASS dish).\n\nHere's the summary:\n\n**Batch 1** \u2014 `/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T155327Z/media/dish_20261209-165751_lt2.png`\n- **Verdict: RETRY**\n- Judge's problems: pine nuts missing (only powdered sugar on top); custard layer deep orange like pumpkin pie instead of pale creamy yellow; filling spilled over the front edge with no visible bottom crust, reading as loose custard rather than a tart slice.\n\n**Batch 2 (retry with fix)** \u2014 `/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T155327Z/media/dish_20261209-170232_dad.png`\n- **Verdict: RETRY**\n- Judge's problems: slice cut as a square/rectangular slab instead of a wedge; proportions read like a cheesecake/custard bar (custard too thick, pastry top a thin lid) rather than shortcrust base and top around a moderate custard layer; pine nuts and sugar sat on a soft domed surface rather than a golden baked pastry top.\n\n**No voice:** `generate_voice` only runs after a dish receives PASS. Both dish batches (the maximum of two) came back RETRY, so the voice line for recipe 041 was not produced this run.",
+  "usage": {
+    "total_tokens": 20466,
+    "requests": 10
+  },
+  "gpu_costs": [
+    {
+      "item": "sana endpoint [gpu-h100-sxm]",
+      "seconds": 281.6,
+      "usd": 0.1494
+    },
+    {
+      "item": "sana endpoint [gpu-h100-sxm]",
+      "seconds": 259.0,
+      "usd": 0.1374
+    }
+  ],
+  "gpu_total_usd": 0.2868,
+  "gpu_events": [
+    {
+      "event": "gpu_fallback",
+      "requested": "l40s",
+      "actual": "gpu-h100-sxm",
+      "reason": "l40s spot unavailable (capacity)",
+      "at": "2026-12-09T15:57:44.089642+00:00"
+    },
+    {
+      "event": "gpu_fallback",
+      "requested": "l40s",
+      "actual": "gpu-h100-sxm",
+      "reason": "l40s spot unavailable (capacity)",
+      "at": "2026-12-09T16:02:25.993438+00:00"
+    }
+  ],
+  "dish_gpu_requested": "l40s"
+}

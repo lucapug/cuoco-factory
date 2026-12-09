@@ -1,0 +1,56 @@
+{
+  "run_id": "20261209T154426Z-tune",
+  "seed": 7,
+  "negative_prompt": "text, letters, watermark, logo, people, photographic, pine branches, fir branches, evergreen needles, pine cones, almonds, sliced almonds, lattice pie crust, whipped cream, white frosting, glaze, glossy icing",
+  "endpoint_platform": "gpu-h100-sxm",
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "variants": [
+    {
+      "variant": "v1_planner",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A single wedge slice of torta della nonna rests centered on a small cream ceramic plate, cut face toward the viewer: a crisp golden-brown baked pastry base and pale golden-brown baked pastry sides frame a thick, smooth layer of pale-butter-yellow vanilla custard, chilled and neatly set, showing clean between the pastry bottom and the golden-brown baked pastry lid above. The wedge's gently domed top is golden-brown baked pastry, lightly crackled and generously dusted with fine white powdered sugar, and scattered across it sit small slim pale-ivory pine nut kernels, each a tiny slender teardrop with a lightly toasted golden tip peeking through the sugar dust. The plate sits on a warm terracotta tablecloth in a cozy Tuscan kitchen, a soft olive-toned wall behind and a faint ring of spilled powdered sugar on the tabletop beside a small silver fork.",
+      "path": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T154426Z-tune/media/v1_planner_20261209-164834_mbj.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Missing pine nuts: the golden top only shows powdered sugar, with no pine nuts visible, but the brief requires pine nuts on the golden top.",
+        "The wedge reads as a plain cheesecake/flan rather than torta della nonna: the cross-section shows a uniform yellow filling with no distinct shortcrust pastry layer at the bottom to identify it as a custard tart.",
+        "Custard layer is not clearly delineated as a layer \u2014 the filling looks like one solid block, so the required visible custard layer is weak."
+      ],
+      "fix": "Regenerate the illustration so the wedge clearly reads as torta della nonna: scatter small golden-brown toasted pine nuts across the golden top surface (under and around the powdered sugar dusting), and make the cross-section show the layered structure \u2014 a thin golden shortcrust pastry base and edge beneath a smooth yellow vanilla custard layer \u2014 instead of a uniform cheesecake-like body. Keep the powdered sugar, the wedge on a plate, and the warm illustrated style.",
+      "gen_s": 13.3
+    },
+    {
+      "variant": "v2_baked_top",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A single wedge slice of torta della nonna on a round cream ceramic plate, cut side facing the viewer. An evenly browned, matte, biscuit-like baked shortcrust pastry lid covers the entire top of the slice; over the golden crust lies a thin dry veil of white icing sugar, sifted like flour, so the golden pastry colour shows through everywhere. Small, slim, pale-ivory pine nuts are studded into the browned crust, a dozen of them, tips lightly toasted. The cut face reveals a thick pale-golden vanilla custard layer over a firm baked pastry base. Warm morning light, clean uncluttered background, a rustic wooden table.",
+      "path": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T154426Z-tune/media/v2_baked_top_20261209-164844_r43.png",
+      "verdict": "RETRY",
+      "problems": [
+        "The top surface of the slice is rendered almost entirely white/cream (reads like frosting or a fully sugared top), so the required \"golden top\" of the torta is not clearly visible \u2014 the golden/orange baked-pastry color appears only as a thin rim at the back of the slice.",
+        "The pine nuts are sitting on that pale/white surface instead of on a golden pastry top, so the key feature \"pine nuts on golden top\" is not clearly shown.",
+        "The pine nuts themselves are very small, round dots that could be mistaken for sprinkles/candy rather than toasted pine nuts.",
+        "The powdered sugar is barely distinguishable because it blends into the already-white top, weakening that required element too."
+      ],
+      "fix": "Regenerate the image so the wedge slice reads clearly as torta della nonna: cut face showing a thick smooth yellow custard (crema) layer above a golden-brown pastry base; the TOP surface of the slice should be golden-brown baked pastry with toasted pine nuts scattered visibly on it, and only a LIGHT dusting of powdered sugar (white speckles over the golden top and a little on the plate) so the golden color and pine nuts remain clearly visible. Keep it as a wedge slice on a plate, clean illustration style, no text, letters or logos.",
+      "gen_s": 62.7
+    },
+    {
+      "variant": "v3_powdery",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A wedge slice of torta della nonna, the Italian grandmother's custard tart, on a cream ceramic plate. Its domed lid is golden-brown baked shortcrust pastry, dry and biscuity, and a snowfall of fine white icing-sugar powder rests on it as a light matte dusting, like flour sifted through a sieve: the sugar lies as dry white powder, some of it drifted onto the plate. Slim ivory pine nuts, each like a tiny elongated grain, peek out of the powdery crust. The cross-section shows silky golden custard between two layers of baked pastry. Gentle Tuscan afternoon light, rustic wooden table, storybook still life.",
+      "path": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T154426Z-tune/media/v3_powdery_20261209-164946_b41.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Pine nuts are not visible: the golden top is a smooth, plain surface with only powdered sugar, whereas the brief requires pine nuts on the golden top (a defining feature of torta della nonna)."
+      ],
+      "fix": "Add scattered small pale-golden pine nuts (pignoli) across the golden top surface of the wedge, clearly visible around and under the powdered sugar dusting, so the top reads as torta della nonna rather than a plain cheesecake slice.",
+      "gen_s": 8.5
+    },
+    {
+      "variant": "v4_short",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, flat illustrated look. A wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white icing sugar as dry powder, slim ivory pine nuts on the crust, golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "path": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T154426Z-tune/media/v4_short_20261209-165000_7c5.png",
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "The image shows a wedge slice of torta della nonna on a plate with a clearly visible yellow custard layer between golden pastry, a golden brown top sprinkled with pine nuts and dusted with powdered sugar. No readable text, letters, or logos appear. All required elements are present.",
+      "gen_s": 27.2
+    }
+  ]
+}

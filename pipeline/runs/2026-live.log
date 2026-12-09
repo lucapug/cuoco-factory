@@ -1,91 +1,73 @@
-Submitted endpoint aiendpoint-e00j7qdw6zxhns7qmg agent-sana-20261209-161254
-Token generated for aiendpoint-e00j7qdw6zxhns7qmg. It is in endpoint.token; reveal_token() fetches it again. Use token_secret= to manage it in MysteryBox.
-I1209 16:13:02.645891  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:13:22.999849  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:13:43.363664  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:14:03.699896  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:14:24.064010  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:14:44.430330  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:15:04.808184  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:15:25.217920  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:15:45.571472  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-✓ aiendpoint-e00j7qdw6zxhns7qmg RUNNING · 0.1s
-  https://port8000-x8gmmsgcwew5znx.tunnel.applications.eu-north1.nebius.cloud
-aiendpoint-e00j7qdw6zxhns7qmg app not answering yet at /v1/models: 503
-Stop accepted for aiendpoint-e00j7qdw6zxhns7qmg
-aiendpoint-e00j7qdw6zxhns7qmg STOPPING · 0.1s
-aiendpoint-e00j7qdw6zxhns7qmg STOPPED · 46.4s
-Start accepted for aiendpoint-e00j7qdw6zxhns7qmg
-I1209 16:17:45.733545  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:18:06.076522  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:18:26.434306  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:18:46.779634  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:19:07.124235  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:19:27.492322  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:19:47.841642  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:20:08.168728  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:20:28.607333  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:20:48.990517  269131 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-✓ aiendpoint-e00j7qdw6zxhns7qmg RUNNING · 0.3s
-  https://port8000-x8gmmsgcwew5znx.tunnel.applications.eu-north1.nebius.cloud
-aiendpoint-e00j7qdw6zxhns7qmg app not answering yet at /v1/models: 503
-Stop accepted for aiendpoint-e00j7qdw6zxhns7qmg
-aiendpoint-e00j7qdw6zxhns7qmg STOPPING · 0.1s
-aiendpoint-e00j7qdw6zxhns7qmg STOPPED · 41.3s
-I1209 16:22:20.252803  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:22:20.630135  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:22:36.009477  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:22:51.377927  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:23:06.730354  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:23:22.103096  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:23:22.433909  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:23:23.507085  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
-I1209 16:23:24.877549  269099 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+Submitted endpoint aiendpoint-e00h3rsnnvqwh4r8y8 agent-sana-20261209-170559
+Token generated for aiendpoint-e00h3rsnnvqwh4r8y8. It is in endpoint.token; reveal_token() fetches it again. Use token_secret= to manage it in MysteryBox.
+I1209 17:06:07.104924  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:06:27.595469  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:06:47.993935  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:07:08.364532  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:07:28.675969  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:07:49.204075  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:08:09.559159  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:08:29.925626  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:08:50.285438  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+✓ aiendpoint-e00h3rsnnvqwh4r8y8 RUNNING · 0.1s
+  https://port8000-xxzg0pmd79brn1g.tunnel.applications.eu-north1.nebius.cloud
+aiendpoint-e00h3rsnnvqwh4r8y8 app not answering yet at /v1/models: 503
+I1209 17:09:27.947252  312692 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+Stop accepted for aiendpoint-e00h3rsnnvqwh4r8y8
+aiendpoint-e00h3rsnnvqwh4r8y8 STOPPING · 0.1s
+aiendpoint-e00h3rsnnvqwh4r8y8 STOPPED · 41.5s
+I1209 17:11:10.663459  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:11:11.040231  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:11:26.447954  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:11:41.847952  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:11:57.242813  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:12:12.613570  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:12:12.964539  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:12:13.774520  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:12:15.388776  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
+I1209 17:12:38.820326  312612 fork_posix.cc:71] Other threads are currently calling into gRPC, skipping fork() handlers
 record 041: torta della nonna (toscana, dolce)
 voice line: La nonna non sbaglia mai!
-run_id: 20261209T151237Z
+run_id: 20261209T160532Z
 
 TOOL CALL (media_agent): plan_recipe({})
 TOOL CALL (media_agent): start_dish_endpoint({})
-Created agent-sana-20261209-161254: aiendpoint-e00j7qdw6zxhns7qmg
-TOOL CALL (media_agent): generate_dish({"prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A single generous wedge slice of torta della nonna rests at the centre of a round cream ceramic plate, cut cleanly so the side view reveals its layers: a firm golden-brown baked pastry base, a thick, smooth, pale golden custard layer with a gentle silky sheen, and a domed golden-brown baked pastry lid covering the whole top. The golden pastry surface is studded with small, slim, pale-ivory pine nuts shaped like tiny elongated rice grains, their tips kissed a light toasted amber, and a fine dusting of white powdered sugar settles over the top like fresh snow, with a few sugar specks drifted onto the plate around the slice. Soft warm light falls on the dessert, the muted terracotta and cream background keeps the storybook mood calm and inviting, and a small dessert fork rests beside the plate, the whole slice ready to be enjoyed."})
+Created agent-sana-20261209-170559: aiendpoint-e00h3rsnnvqwh4r8y8
+TOOL CALL (media_agent): generate_dish({"prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, slim ivory pine nuts scattered over the golden top, a light dusting of white icing sugar as dry powder. The cut side reveals a smooth golden custard layer. Rustic wooden table, warm light."})
+TOOL CALL (media_agent): review_dish({"image": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T160532Z/media/dish_20261209-170935_pf6.png"})
+TOOL CALL (media_agent): generate_dish({"prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A triangular wedge slice of torta della nonna custard tart on a cream plate: the cross-section clearly shows one single thick, smooth pale-yellow vanilla custard layer between two layers of golden shortcrust pastry, a bottom crust and a golden pastry lid on top. Matte golden baked pastry lid with whole ivory pine nuts baked into it, lightly dusted with white icing sugar as dry powder. Rustic wooden table, warm light."})
+TOOL CALL (media_agent): review_dish({"image": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T160532Z/media/dish_20261209-170953_2v6.png"})
+TOOL CALL (media_agent): generate_dish({"prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A triangular wedge slice of torta della nonna on a cream plate: the top of the slice is a thin golden-brown baked shortcrust pastry lid, evenly covered with many small elongated cream-colored pine nuts, with a clearly visible dusting of white icing sugar as dry powder over the whole golden top. The cut side reveals a single thick, smooth pale-yellow vanilla custard layer between the bottom shortcrust crust and the golden pastry lid. Rustic wooden table, warm light."})
+TOOL CALL (media_agent): review_dish({"image": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T160532Z/media/dish_20261209-171011_i1d.png"})
 TOOL CALL (media_agent): stop_dish_endpoint({})
-TOOL CALL (media_agent): review_dish({"image": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T151237Z/media/dish_20261209-161635_fpu.png"})
-TOOL CALL (media_agent): start_dish_endpoint({})
-TOOL CALL (media_agent): generate_dish({"prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look. A single generous wedge slice of torta della nonna (Italian baked custard tart) rests at the centre of a round cream ceramic plate, cut cleanly so the side view clearly reveals its three layers: a firm golden-brown baked shortcrust pastry base, a thick smooth pale golden vanilla custard layer with a gentle silky sheen, and a domed golden-brown baked shortcrust pastry lid covering the whole top. The entire top surface is matte golden-brown baked pastry crust, biscuity and evenly browned like shortcrust, and a light veil of fine white powdered sugar is sifted thinly over it so the golden pastry colour still shows through everywhere; slim pale-ivory pine nuts shaped like tiny elongated rice grains, their tips kissed a light toasted amber, are studded across the golden crust, sitting clearly on the browned pastry. A few stray sugar specks drifted onto the plate around the slice. Soft warm light falls on the dessert, the muted terracotta and cream background keeps the storybook mood calm and inviting, and a small dessert fork rests beside the plate, the whole slice ready to be enjoyed."})
-TOOL CALL (media_agent): stop_dish_endpoint({})
-TOOL CALL (media_agent): review_dish({"image": "/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T151237Z/media/dish_20261209-162131_2tr.png"})
 no unfinished Job
-deleting agent-sana-20261209-161254
-waiting: agent-sana-20261209-161254 STOPPED
-waiting: agent-sana-20261209-161254 DELETING
+deleting agent-sana-20261209-170559
+waiting: agent-sana-20261209-170559 STOPPED
+waiting: agent-sana-20261209-170559 DELETING
 no agent-... Endpoint left
 
-Took 645 s
+Took 400 s
 The agent's answer:
- Both dish batches have been used up (two is the maximum), and neither passed review — so I have to stop here.
+ Done — here's the final status for recipe 041 (torta della nonna):
 
-## Summary for recipe 041 — torta della nonna
+**No dish received a PASS**, so **no voice line was generated** (the voice gate only lets audio through after a dish PASS, and all three dish batches are exhausted).
 
-**Plan** — Dish and motion prompts were written and saved successfully (storybook gouache style, wedge slice on a cream plate with custard layers, pine-nut-studded golden pastry top dusted with powdered sugar).
+**What the judge said across the three batches:**
 
-**Batch 1:** `/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T151237Z/media/dish_20261209-161635_fpu.png`
-- Judge verdict: **RETRY**
-- Problems: the top came out as thick white icing/frosting instead of a golden baked pastry top; pine nuts sat on the icing rather than a golden crust; the "powdered sugar" read as a glaze, with no real dusting visible.
+1. `dish_20261209-170935_pf6.png` — **RETRY**: the cross-section showed many thin, wavy layered sheets (like a mille-feuille/crepe cake) instead of one thick, smooth pale-yellow crema pasticcera layer, and the top read as a glossy caramelized custard-flan (crème brûlée) rather than a golden shortcrust lid with baked-in pine nuts.
+2. `dish_20261209-170953_2v6.png` — **RETRY**: no powdered-sugar dusting visible; pine nuts were too large (like peeled almonds) and only sat along the back crust rim; the top was a bare yellow custard face, reading as a lemon/custard pie with no golden pastry lid.
+3. `dish_20261209-171011_i1d.png` — **RETRY**: the slice, golden top with pine nuts, and visible pale custard layer were all fine, but there was no visible white sugar dust, plus a small signature-like mark in the bottom-right corner and faint text-like scratch marks on the wooden table.
 
-**Batch 2** (regenerated with the review's fix): `/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T151237Z/media/dish_20261209-162131_2tr.png`
-- Judge verdict: **RETRY**
-- Problems: powdered sugar missing entirely — the top is glossy and glazed with no white sugar dusting; pine nuts too sparse and indistinct (only a few tiny specks, should be generously studded); a minor stray squiggle on the top could read as a text-like mark.
+**Voice path:** none — no PASS, so `generate_voice` was not called.
 
-**Voice:** Not generated. The voice gate only lets a line through after a dish gets PASS, and no dish passed after the two allowed batches — the torta della nonna still isn't rendering its signature golden pastry top with pine nuts and a visible powdered-sugar dusting (it keeps coming out glossy/glazed).
-trace and assets uploaded to s3://cuoco-factory-bucket/cuoco/runs/20261209T151237Z/
-GPU use                 running, s  start + load, s  generation, s      USD
-sana endpoint                  261                -              -    0.139
-sana endpoint                  271                -              -    0.144
-total                                                                 0.283
+The dish endpoint has been stopped. The motion prompt from the plan is saved and ready for whenever the record is revisited.
+trace and assets uploaded to s3://cuoco-factory-bucket/cuoco/runs/20261209T160532Z/
+GPU use                       running, s  start + load, s  generation, s      USD
+sana endpoint [gpu-h100-sxm]         300                -              -    0.159
+total                                                                       0.159
 
 start + load: VM start, image pull and model load, paid once per GPU start.
 generation: making the images. An Endpoint only knows its total time.
 USD is an estimate: GPU time x the price you set, GPU only. A Job that didn't complete
 isn't in this table, but it was billed for the time it ran.
-trace: /Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T151237Z/media/trace.json
+trace: /Users/lucapug/coding/cuoco-factory/pipeline/runs/20261209T160532Z/trace.json

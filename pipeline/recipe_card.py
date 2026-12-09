@@ -18,7 +18,7 @@ from pipeline.planner import PlannerPlan
 class Card:
     record: dict  # one row of data/recipes_100.csv
     run_id: str
-    max_dish_batches: int = 2  # new dish batches per run
+    max_dish_batches: int = 3  # new dish batches per run (course: max_image_attempts=3)
     media_dir: Path = Path("out")  # where this run's assets land, locally
     plan: PlannerPlan | None = None
     dishes: list[tuple[str, str]] = field(default_factory=list)  # (path, prompt)

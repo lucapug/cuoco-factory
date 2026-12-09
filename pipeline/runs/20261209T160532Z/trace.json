@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "run_id": "20261209T160532Z",
+  "record": {
+    "id": "041",
+    "recipe": "torta della nonna",
+    "region": "toscana",
+    "course": "dolce",
+    "key_ingredients": "custard tart; pine nuts; powdered sugar",
+    "plating": "wedge slice on a plate; visible custard layer; pine nuts on golden top",
+    "hot": "cold",
+    "voice_line": "La nonna non sbaglia mai!"
+  },
+  "plan": {
+    "dish_prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, slim ivory pine nuts scattered over the golden top, a light dusting of white icing sugar as dry powder. The cut side reveals a smooth golden custard layer. Rustic wooden table, warm light.",
+    "motion_prompt": "Five-second flat 2d storybook animation: the camera drifts in a slow gentle arc toward the wedge while a fine dusting of powdered sugar sifts down and settles softly over the golden pastry top, pine nuts and plate holding steady, all movement flat and hand-drawn with a calm, gouache-soft feel.",
+    "negative_prompt": "pine branches, fir branches, evergreen branches, pine cones, fresh berries, fruit topping, chocolate drizzle, steam"
+  },
+  "dishes": [
+    {
+      "path": "dish_20261209-170935_pf6.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, slim ivory pine nuts scattered over the golden top, a light dusting of white icing sugar as dry powder. The cut side reveals a smooth golden custard layer. Rustic wooden table, warm light.",
+      "verdict": "RETRY",
+      "problems": [
+        "The cross-section of the slice shows many thin, wavy layered sheets (like a mille-feuille/napoleon or crepe cake) instead of torta della nonna's single thick, smooth pale-yellow custard (crema pasticcera) layer between two layers of shortcrust pastry \u2014 so a 'visible custard layer' is not clearly shown.",
+        "The top surface reads as a glossy, caramelized custard-flan top (like cr\u00e8me br\u00fbl\u00e9e/flan) with pine nuts merely scattered on it, rather than torta della nonna's golden shortcrust pastry lid with pine nuts baked into it."
+      ],
+      "fix": "Regenerate the slice as a true torta della nonna: triangular wedge on the plate with a cross-section clearly showing ONE thick, smooth, pale-yellow vanilla custard (crema pasticcera) layer between two layers of golden shortcrust pastry (bottom crust and a golden pastry lid on top). The top should be matte golden baked pastry with whole pine nuts pressed/baked into it, lightly dusted with powdered sugar. Avoid wording that suggests puff pastry, mille-feuille, crepe cake or custard flan; e.g. prompt: \"illustration of a wedge slice of torta della nonna custard tart on a white plate, cross-section showing a single thick smooth creamy custard layer between two layers of golden shortcrust pastry, golden pastry top with baked pine nuts and a dusting of powdered sugar, rustic wooden table, no text\"."
+    },
+    {
+      "path": "dish_20261209-170953_2v6.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A triangular wedge slice of torta della nonna custard tart on a cream plate: the cross-section clearly shows one single thick, smooth pale-yellow vanilla custard layer between two layers of golden shortcrust pastry, a bottom crust and a golden pastry lid on top. Matte golden baked pastry lid with whole ivory pine nuts baked into it, lightly dusted with white icing sugar as dry powder. Rustic wooden table, warm light.",
+      "verdict": "RETRY",
+      "problems": [
+        "Missing powdered sugar: no white dusting is visible on the cake anywhere, even though the brief requires it",
+        "Pine nuts are wrong: the white ovals sit only along the back crust rim and are far too large, resembling peeled almonds; real pine nuts are small, elongated, and should be scattered across the top of the slice",
+        "No golden pastry top: the slice's top surface is a smooth bare yellow custard face, so it reads as a lemon/custard pie rather than torta della nonna, which has a thin golden pastry lid with pine nuts and powdered sugar on top"
+      ],
+      "fix": "Regenerate the illustration showing a true torta della nonna wedge: keep the wedge-on-plate composition, but make the slice's top a thin golden pastry lid (not bare yellow custard), sprinkle many small elongated cream-colored pine nuts evenly across that golden top, and add a visible dusting of white powdered sugar over it. Keep the cross-section showing the thick smooth yellow crema custard layer between the bottom and top crust. Add \"illustration, no text, no letters, no logos\" to the prompt."
+    },
+    {
+      "path": "dish_20261209-171011_i1d.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A triangular wedge slice of torta della nonna on a cream plate: the top of the slice is a thin golden-brown baked shortcrust pastry lid, evenly covered with many small elongated cream-colored pine nuts, with a clearly visible dusting of white icing sugar as dry powder over the whole golden top. The cut side reveals a single thick, smooth pale-yellow vanilla custard layer between the bottom shortcrust crust and the golden pastry lid. Rustic wooden table, warm light.",
+      "verdict": "RETRY",
+      "problems": [
+        "Missing powdered sugar: the brief requires a dusting of powdered sugar on top, but the tart's surface is glossy golden with no visible white sugar dust anywhere.",
+        "Possible readable text/letters: there is a small scribbled signature-like mark in the bottom-right corner that resembles letters, and faint text-like scratch marks on the wooden table in the background.",
+        "The slice, golden top with pine nuts, and visible pale custard layer on a plate are all clearly shown \u2014 those elements are fine."
+      ],
+      "fix": "Regenerate the image with the prompt: \"Illustration of a wedge slice of torta della nonna (Italian custard tart) on a white plate, thick creamy custard layer clearly visible in cross-section, golden pastry top generously covered with pine nuts and a dusting of white powdered sugar, rustic wooden table background, no text, no letters, no signatures, no watermarks, no logos.\" Ensure the powdered sugar is clearly visible as a white dusting on the top surface, and keep the entire image free of any writing or signature marks."
+    }
+  ],
+  "voice": null,
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "agent_output": "Done \u2014 here's the final status for recipe 041 (torta della nonna):\n\n**No dish received a PASS**, so **no voice line was generated** (the voice gate only lets audio through after a dish PASS, and all three dish batches are exhausted).\n\n**What the judge said across the three batches:**\n\n1. `dish_20261209-170935_pf6.png` \u2014 **RETRY**: the cross-section showed many thin, wavy layered sheets (like a mille-feuille/crepe cake) instead of one thick, smooth pale-yellow crema pasticcera layer, and the top read as a glossy caramelized custard-flan (cr\u00e8me br\u00fbl\u00e9e) rather than a golden shortcrust lid with baked-in pine nuts.\n2. `dish_20261209-170953_2v6.png` \u2014 **RETRY**: no powdered-sugar dusting visible; pine nuts were too large (like peeled almonds) and only sat along the back crust rim; the top was a bare yellow custard face, reading as a lemon/custard pie with no golden pastry lid.\n3. `dish_20261209-171011_i1d.png` \u2014 **RETRY**: the slice, golden top with pine nuts, and visible pale custard layer were all fine, but there was no visible white sugar dust, plus a small signature-like mark in the bottom-right corner and faint text-like scratch marks on the wooden table.\n\n**Voice path:** none \u2014 no PASS, so `generate_voice` was not called.\n\nThe dish endpoint has been stopped. The motion prompt from the plan is saved and ready for whenever the record is revisited.",
+  "usage": {
+    "total_tokens": 33846,
+    "requests": 13
+  },
+  "gpu_costs": [
+    {
+      "item": "sana endpoint [gpu-h100-sxm]",
+      "seconds": 299.8,
+      "usd": 0.1591
+    }
+  ],
+  "gpu_total_usd": 0.1591,
+  "gpu_events": [
+    {
+      "event": "gpu_fallback",
+      "requested": "l40s",
+      "actual": "gpu-h100-sxm",
+      "reason": "l40s spot unavailable (capacity)",
+      "at": "2026-12-09T16:09:28.297388+00:00"
+    }
+  ],
+  "dish_gpu_requested": "l40s"
+}

@@ -76,19 +76,18 @@ MEDIA_INSTRUCTIONS = """
 You make the media assets for one recipe record, from the record in deps.
 
 1. Call plan_recipe once: it writes the dish and motion prompts and saves them.
-2. Start the dish endpoint (start_dish_endpoint), generate the dish with
-   generate_dish and the plan's dish_prompt, then stop the endpoint
-   (stop_dish_endpoint) as soon as you have the image. The endpoint costs
-   money while it runs.
-3. Check the dish with review_dish.
-4. If the review says RETRY, make the dish once more: start the endpoint again,
-   generate with the prompt changed by the review's fix, stop the endpoint, and
-   check the new dish. At most two dish batches in total.
-5. If a dish got PASS, call generate_voice with the record's voice line
+2. Start the dish endpoint (start_dish_endpoint) and generate the dish with
+   generate_dish and the plan's dish_prompt.
+3. Check the dish with review_dish. KEEP THE ENDPOINT RUNNING while you review:
+   a retry batch on a warm endpoint costs seconds, a cold start costs minutes.
+4. If the review says RETRY, generate once more with the prompt changed by the
+   review's fix, and check the new dish. At most three dish batches in total.
+5. When a dish gets PASS — or when no batch is left — call stop_dish_endpoint.
+6. If a dish got PASS, call generate_voice with the record's voice line
    (the `voice_line` field of the record, verbatim — never rewrite it).
    Never add negations like "no text" to a dish prompt: the factory's
    negative_prompt already handles them.
-6. Answer with: the dish path that got PASS, what the judge said, and the
+7. Answer with: the dish path that got PASS, what the judge said, and the
    voice path. If no dish got PASS, say why there is no voice.
 """.strip()
 
