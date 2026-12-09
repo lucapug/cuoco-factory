@@ -41,6 +41,19 @@ async def plan_recipe(ctx: RunContext[Card]) -> dict:
         f"voice line (not yours to change): {card.record['voice_line']}"
     )
     card.plan = (await planner.run(record_text)).output
+    # Safety: the planner's negative_prompt must not contain an ingredient the
+    # dish itself has — that would push the model away from the dish. Strip it
+    # by full ingredient phrase: a first-word match would kill neighbours too
+    # ("pine nuts" would strip "pine branches").
+    for ingredient in card.record["key_ingredients"].split(";"):
+        phrase = ingredient.strip().lower()
+        if phrase and phrase in card.plan.negative_prompt.lower():
+            card.plan.negative_prompt = ", ".join(
+                part
+                for part in (s.strip() for s in card.plan.negative_prompt.split(","))
+                if phrase not in part.lower()
+            )
+            print(f"stripped '{phrase}' from the recipe negatives: the dish contains it")
     return card.plan.model_dump()
 
 

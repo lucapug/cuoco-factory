@@ -29,10 +29,12 @@ DISH_GUIDANCE = 4.5
 DISH_SEED = 7  # the casting pin: same seed family as the anchor
 # Rule 1 of the factory: negations are ignored in the prompt, they live in
 # negative_prompt. The brief and the prompts stay positive.
-DISH_NEGATIVE_PROMPT = (
-    "text, letters, watermark, logo, people, photographic, "
-    "pine branches, fir branches, evergreen branches, almonds, pistachios"
-)
+# TWO LAYERS: this global list carries only the series rules that hold for
+# every recipe. Recipe-specific negatives (e.g. "pine branches" for the
+# pinoli of 041 — Sana drew pine boughs) are the PLANNER's job, because only
+# the record knows the dish: a global "almonds" would contradict the recipes
+# that contain almonds. The two layers are joined in gpu_tools.generate_dish.
+DISH_NEGATIVE_PROMPT = "text, letters, watermark, logo, people, photographic"
 
 # --- Kokoro, the voice (Italian preset, docs/proposal.md section 3) ------------
 KOKORO_MODEL = "hexgrad/Kokoro-82M"

@@ -22,6 +22,7 @@ from pipeline.agent_utils import lesson_model
 class PlannerPlan(BaseModel):
     dish_prompt: str
     motion_prompt: str
+    negative_prompt: str  # recipe-specific negatives only; may be empty
 
 
 PLANNER_INSTRUCTIONS = f"""
@@ -30,7 +31,7 @@ factory. The record gives the recipe name, its region and course, its key
 ingredients, how it is plated, whether it is hot or cold, and a short Italian
 voice line (the voice line is not yours to change).
 
-Write two prompts:
+Write three prompts:
 
 - dish_prompt: for a text-to-image model. It describes the finished dish, ready
   to eat, composed the way the record's plating says. Keep it in one paragraph.
@@ -48,6 +49,17 @@ Write two prompts:
   powdered sugar settling, a garnish falling into place. The image is a flat,
   2d storybook illustration: write motion that suits 2d animation, not a solid
   3d world. Five seconds, one simple action.
+
+- negative_prompt: RECIPE-SPECIFIC things the model may confuse for this dish.
+  Think of what a text-to-image model could wrongly draw from this recipe's
+  words (for a tart with pine nuts, Sana drew pine-tree branches, so
+  "pine branches, fir branches, evergreen branches"). Rules:
+  (1) NEVER list an ingredient the dish actually contains — you would push the
+  model away from the dish itself; list only what it must NOT substitute.
+  (2) Keep it short: a comma-separated list, or an empty string if this dish
+  has no likely confusion.
+  (3) The factory's global negatives (text, logos, people, photographic) are
+  already handled elsewhere — don't repeat them.
 
 Style language for dish_prompt (keep verbatim):
 {settings.STYLE_PREFIX}

@@ -16,7 +16,9 @@ def test_gates() -> None:
     assert refusal and "plan_recipe" in refusal, "no plan yet"
 
     # with a plan but no dish, still refused
-    card.plan = PlannerPlan(dish_prompt="a tart", motion_prompt="steam rises")
+    card.plan = PlannerPlan(
+        dish_prompt="a tart", motion_prompt="steam rises", negative_prompt=""
+    )
     refusal = gate_speech(card)
     assert refusal and "no dish got PASS" in refusal, "no dish yet"
 

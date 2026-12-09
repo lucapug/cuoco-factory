@@ -196,12 +196,19 @@ def generate_dish(ctx: RunContext[Card], prompt: str) -> str:
     the prompt, negations go to the factory's negative prompt.
     """
     card = ctx.deps
+    if card.plan is None:
+        return "Stop: the prompts aren't written yet. Call plan_recipe first."
     if len(card.dishes) >= card.max_dish_batches:
         return (
             f"Stop: no dish batches left (max {card.max_dish_batches}). Work with "
             "what you have, or tell the user no dish passed."
         )
     endpoint = running_endpoint("sana")
+    # Two negative layers: the series rules (settings, global) + this dish's
+    # confusions (the planner's, per record — never the dish's own ingredients).
+    negative_prompt = settings.DISH_NEGATIVE_PROMPT
+    if card.plan.negative_prompt.strip():
+        negative_prompt += ", " + card.plan.negative_prompt.strip()
     generator = ImageGenerator(
         endpoint.url,
         settings.SANA_MODEL,
@@ -210,7 +217,7 @@ def generate_dish(ctx: RunContext[Card], prompt: str) -> str:
         seed=settings.DISH_SEED,
         steps=settings.DISH_STEPS,
         guidance=settings.DISH_GUIDANCE,
-        negative_prompt=settings.DISH_NEGATIVE_PROMPT,
+        negative_prompt=negative_prompt,
         out_dir=card.media_dir,
     )
     path = generator.generate_image_tool(prompt, prefix="dish")
