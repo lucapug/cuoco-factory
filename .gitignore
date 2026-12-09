@@ -13,3 +13,6 @@ __pycache__/
 /runs/
 casting/runs/**/*.png
 .DS_Store
+
+# pipeline: trace.json is committed, raw media stays local (and goes to the bucket)
+pipeline/runs/**/media/

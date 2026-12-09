@@ -1,0 +1,260 @@
+# Handoff — avvio Module 2 e walking skeleton (2026-12-02)
+
+> File di ripresa per chat fresca. Lettura: prima questo, poi eventualmente il
+> memory (`dtc-production-ai-agents-course.md` + snapshot indice in fondo).
+> Utente: Luca — corso DataTalksClub "Production AI Agents for Generative
+> Media", capstone privato in parallelo. Chat in italiano, artefatti pubblici
+> e prompt in inglese.
+
+## HW2: CHIUSO (9 dic) — post pubblicato + form sottomesso dall'utente
+
+6 MCQ risposte con run live (`hw2/runs/` su fork, commit `a1718be` + `9e4bca7`):
+**Q1=3 · Q2=4 · Q3=$0.03 (0.0319 misurato, Job freddo 222 s) · Q4=2 ·
+Q5=15/15 · Q6=2, `card.clips=None`**. Evidenza in `hw2/ANSWERS.md`.
+Metodo: driver headless cella-per-cella (`hw2/runs/q*.py`) + port marimo con
+le modifiche HW committate; gate `marimo check` verde. Token Factory OK
+(GLM-5.3-Flash giudice perfetto su Q5: 15/15). GPU spesa ≈ 0.43 USD
+(endpoint 304 s + 2 Job 222 s ciascuno, a 2.07 USD/h). Cleanup OK: endpoint
+della run ELIMINATO, tutti i Job COMPLETED, nulla RUNNING.
+**Learning in Public fatto lato asset** (`hw2/runs/lip_nonna.py`): idea nonna,
+Job 4 opzioni, giudice col brief nonna = **0/4 PASS** — ha beccato la firma
+nell'angolo (image-1) e la ciotola di uova mancante/sparsa (image-2: uova sul
+tavolo ma non IN ciotola → falso rifiuto da letteralismo, verificato a vista).
+⚠️ NOTA CAPSTONE (9 dic): le 4 nonne di questa sessione sono materiale SOLO
+per il post HW2 — NON entrano nel capstone. Il casting è già CHIUSO con la
+sua vincitrice (`casting/anchor/anchor-open.png`, nonna v2, Sana seed 7, run
+`20261130T155009Z-open`), che nessuna delle 4 replica. Il passo capstone
+dopo l'HW2 resta lo **skeleton per-ricetta su ricetta 041 (torta della
+nonna)**, dove si introducono i pattern del Module 2 (agente su GPU
+endpoint/Job, giudice separato nel loop, Card come ledger per-run).
+**Da fare (utente)**: 1) post LinkedIn con 4 asset `hw2/runs/lip-assets/` +
+bozza pronta (in chat 9 dic), tag @DataTalksClub @Nebius; 2) submit form
+datatalks con Q1-Q6 + link `github.com/lucapug/dtc-media-agents/tree/personal/hw2`.
+Deadline: 14 dic 23:59 UTC (15 dic 00:59 CET).
+**CHIUSO 9 dic**: post pubblicato + form sottomesso (utente).
+
+## Skeleton 041 (9 dic) — la prima recita verticale del capstone
+
+Costruito `pipeline/` in cuoco-factory (commit, vedi `pipeline/README.md`):
+agente PydanticAI con tool GPU (Endpoint Sana + Job voce), giudice separato
+nel loop (`zai-org/GLM-5.3-Flash` pinned), Card per-run con gate in codice
+piano, planner sub-agent, trace per-record su `s3://cuoco-factory-bucket/cuoco/runs/<run_id>/`.
+Bucket capstone DEDICATO `cuoco-factory-bucket` (plum-gull-bucket-1 resta
+per gli esercizi). Run live eseguite: 2 run complete (~0.28 USD ciascuna,
+2 batch l'una) + test voce dedicato (~0.09) + 2 partenze fallite
+(preemption/fallimenti) ≈ **1.0 USD** la giornata.
+- **Pipeline validata meccanicamente end-to-end**: gate voce rispettato
+  (niente voce senza dish PASS), trace su bucket, cleanup pulito,
+  preemption-aware start (poll CLI ogni 20 s: preempted → nuovo endpoint,
+  max 2 tentativi), Job voce COMPLETED (Kokoro `im_nicola` lang `i` nel
+  santa-worker, WAV 2.5 s @ 24 kHz).
+- **APERTO — dish fidelity su 041**: il giudice ha fatto RETRY su tutti e 4
+  i dish delle 2 run (2+2), e la verifica visiva conferma che aveva SEMPRE
+  ragione: batch 1 = mix verde/marrone di frutta secca + superficie letta
+  come glassa; batch 2 = mandorle con buccia invece di pinoli avorio;
+  girata 4 = glassa bianca spessa / zucchero assente, superficie lucida.
+  Sana legge "pine nuts" → ha disegnato RAMI DI PINO (negative_prompt ora
+  include rami/mandorle/pistacchi). Prossimo passo: ingegneria del prompt
+  offline (seed fissi, ~centesimi a render) prima di un'altra run agente.
+- **NOTA MOTION (utente, 9 dic)**: la motion spec di casting ("pirouette +
+  inchino teatrale") va ripensata — un inchino profondo non è adatto alla
+  nonna; e la vincitrice è volutamente un personaggio 2d-flat, quindi al
+  momento del clip va pensata una dinamica da animazione 2D (non corpo 3D).
+  Nota anche in `pipeline/planner.py` (docstring) e nella memoria.
+- Gotha della giornata: stdout di `tee` è block-buffered — i TOOL CALL
+  compaiono nel log solo a fine run; il 503-at-load (~40 s su nodo caldo)
+  è normale; lo spot pubblico oggi elenca solo H100 (1.91) e H200 — L40S
+  spot senza capacity (endpoint auto-STOPPED in STARTING).
+
+## Progetto: "Il Cuoco" — Italian Recipe Media Factory
+
+Per 100 ricette italiane, la pipeline per-ricetta è:
+
+**Planner LLM → Sana disegna il piatto → judge dish-fidelity → Qwen-Edit
+keyframe con DUE reference (anchor + piatto) → Kokoro `im_nicola` voce →
+Wan2.2 clip (giravolte buffe + inchino di presentazione)**
+
+Repos:
+- `~/coding/cuoco-factory` — capstone, **private**, MIT, flip public prima
+  della submission (**16 gen 2027, 00:59 CET**). Main **ahead 6** — push GUI
+  ancora da fare.
+- `~/coding/dtc/production-ai-agents-for-media-generation` — corso; fork
+  `lucapug/dtc-media-agents` (branch `personal`, **public**), upstream sync
+  fatto il 2 dic (+20 commit: Module 2 rilasciato intero).
+
+## Dove siamo
+
+- **Casting CHIUSO**: anchor-open.png = nonna **v2** (Sana, seed 7, run
+  `20261130T155009Z-open`) — confermata dopo che la v3-open è stata
+  rigettata (artifact occhi + design generico). anchor-frontier.png = nonna
+  **v3 sorridente** (gpt-image-2.6-sunburst, run `20261201T133926Z-frontier`)
+  — accettata per l'A/B. Storia completa: `casting/anchor/SELECTION.md`.
+- **A/B armato** (ma la misura identity-survival è settimana 22–28 dic).
+- **`data/recipes_100.csv` pronto**: schema v2
+  `id/recipe/region/course/key_ingredients/plating/hot/voice_line`; la coda
+  del prompt T2I è `"{recipe}, {key_ingredients}, {plating}"`. Ricetta #1
+  dello skeleton: **041 torta della nonna** ("La nonna non sbaglia mai!").
+- **HW1 CHIUSO** (sottomesso 1 dic, 7 giorni d'anticipo): post LinkedIn
+  pubblicato, fork pubblico. Il vincitore del casting È il pezzo HW1.
+
+## Provider / crediti (nessun segreto qui — le chiavi sono nei .env)
+
+| Ruolo | Provider | Note |
+|---|---|---|
+| Dish/keyframe/voice/clip GPU | Nebius Serverless AI | L40S preemptible ≈ **0.65 USD/h** effettivi (misurati 1 dic, −58% vs regular) |
+| Anchor frontier | OpenAI images API | **gpt-image-2.6-sunburst** (gpt-image-1 RITIRATO; `--model` knob nello script); key in `cuoco-factory/.env` (last4 CrHZ) |
+| Agente LLM (HW2) | **Nebius Token Factory** — PydanticAI | credito **30 USD** (verificare scadenza in billing) |
+| Judge VLM capstone | 2 candidati: Token Factory VLM vs Claude (credito 7.57 USD su platform.claude.com) | golden set 30 record decide (≥80% accordo) — A/B dei giudici |
+| Coding | OpenCode GO (solo testo, NON usarlo come credito pipeline) | |
+
+## Regole durabili (perché costano soldi/errori una volta)
+
+1. **Negazioni ignorate da Sana** → usa `negative_prompt`; nel brief v3 solo
+   frasi positive
+2. **Le posa complesse non seguono in T2I** → vivono nei motion prompt
+   (giravolte + inchino)
+3. **Il brand è token espliciti**: il look cartoon di Sana era bias; brief v3
+   dice "2d cartoon, caricature proportions, comic faces" (style_prefix)
+4. **Stop endpoint SUBITO dopo la generazione**, prima dell'analisi
+   (incidente 1 dic: ~1 h idle ≈ 0.70 USD)
+5. **Spot API prima di ogni run batch** — H100 NVL eu-north1: 0.85 USD/h il
+   30 nov, 1.20 il 2 dic, ≈0.91 il 3 dic (fluttua ogni giorno: check sempre)
+6. **Quota: running O stopped consuma** — Job bloccati = cancel
+7. Curriculum canon: le voice line sono in italiano (4–8 parole,
+   Kokoro-safe); canone culinario = autorità dell'utente; mai citazioni
+   culturali non verificate
+8. Formattazione chat: MAI simboli `$` nudi (il renderer li fa diventare
+   math: corsivo+spazi mangiate) → suffisso "USD" o backticks; niente `**`
+   a inizio cella di tabella
+
+## Il compito ora: Module 2 + walking skeleton = HW2
+
+File (repo corso, `02-multi-agent-media-workflows/`):
+- `01-environment-preparation.md` (74 r) — Sana + Wan2.2 Endpoints, `gen.py`
+- `02-agent.md` (209 r) — agente PydanticAI (Nebius **Token Factory**),
+  `NamedCallback` per ogni tool call
+- `03-gpu-tools.md` (192 r) — l'agente avvia/ferma l'Endpoint, cleanup su
+  break, keyframe options in un Job
+- `04-judge-loop.md` (175 r) — judge validato su immagini a verdetto noto,
+  judge come tool, solo l'approvato diventa video
+
+**Stato 2.1–2.2: CHIUSE (3 dic)** — studio con protocollo lesson-summary +
+notebook marimo `02-multi-agent-media-workflows/code/02-media-agent.py`
+(guard `run_live`, import da `gen.py`/`agent_utils.py`) + run live completata
+(endpoint stoppati subito). Costo reale ≈ **0.50 USD** la giornata: H100
+Wan2.2 0.35 h = 0.32 · L40S Sana 0.21 h = 0.13 (+cpu/ram 0.02) · disco 0.03.
+Token LLM agente esclusi (Token Factory, fuori da questo billing). Nota costi:
+0.35 h H100 = start+load+3 clip ⇒ su endpoint caldo una clip costa pochi
+minuti; la voce dominante resta il carico freddo (start+load).
+
+**Stato 2.3: CHIUSA (studio 4 dic + live run COMPLETA 7 dic)** — port marimo
+`code/03-gpu-tools-marimo.py` gate-verde (guard `run_live` + `cleanup_live`
+INDIPENDENTE per il Clean up; env guard certificati SDK; pre-flight .env
+4 righe incl. `HF_TOKEN`). Live 7 dic: sezione 1 OK (endpoint H100 creato
+dall'agente, RUNNING in 165 s, keyframe generato 200 OK, stop pulito;
+222 s ≈ 0.056 USD) + sezione 2 OK (UN Job spot, COMPLETED, 4 keyframe
+options; metrics.json: load 51.9 s, generazione 5.9+0.6×3 s; 62 s ≈
+0.016 USD — load 4× più veloce del riferimento lezione). Sessione intera
+GPU ≈ **0.07 USD** + token LLM. Artefatti in `code/out/` (quickstart +
+jobs/images-20261207-134018 + metrics.json). Fix infra del 4 dic validi:
+cert symlink SDK nebius, `HF_TOKEN` via `env=` di `ns.Endpoint` (warning
+HF sparito; 3 GB autenticati in ~1 min — il token ha fatto la differenza),
+doppio interlock. Lezioni live-ops: il 503-at-load si aspetta (protocollo
+Mikhail: wait, non inviare); il log "app not answering" stampa solo a
+CAMBIAMENTO di codice HTTP (silenzio ≠ freeze). Fix del 7 dic applicati e
+su fork (**commit `592ac48`** su `personal`): pre-flight CLI spostata sotto
+lo switch (testo ⏸️ coerente) + `HF_TOKEN` anche nell'`env=` del `ns.Job`.
+La cache `code/__marimo__/session/03-gpu-tools-marimo.py.json` resta LOCALE
+(non committata): se alla riapertura compaiono output vecchi, cancellarla
+e riaprire. Gotcha marimo in memoria (snapshot, edit-war,
+cascata pigra, celle scratch con `_`).
+
+**Stato 2.4: CHIUSA (7 dic)** — riassunto verificato (giudice separato PINNED
+senza fallback, `Review` tipata `Literal` + `model_validator`, brief
+must-show/must-not-show, false acceptance > false rejection, regole in
+CODICE via ModelRetry, Card/deps = lavagnetta per-run spiegata); port marimo
+`code/04-judge-loop-marimo.py` completo, gate-verde, pushed (**`17f08a6`** —
+primo col pattern mo-in-cella-isolata; il gate test sezione 3 gira offline).
+Mini-corso `notes/pydantic-ai-mini-course.md` aggiornato con 6 pattern
+2.4 (**`bb41df3`**). Esecuzione live 2.4 opzionale e rimandata (~20
+chiamate LLM, centesimi).
+
+**HW2 — SPEC REALE (repo ufficiale allineato 9 dic: `cohorts/2026/homework/
+02-multi-agent-media-workflows/homework.md` + `homework.yaml`)** — non è
+uno skeleton da costruire: sono **6 MCQ da rispondere ESEGUENDO i notebook
+ufficiali** `03-gpu-tools.ipynb` e `04-judge-loop.ipynb` nella project
+folder di 2.3/2.4 (per Luca: **cartella `hw2/` alla radice repo corso** —
+creata il 9 dic, commit `569a9ac`: scripts + notebook ufficiali + port
+marimo + judge-fixtures + `.env` copiato e gitignored; impostazioni
+INVARIATE —
+H100 spot, Sana, 832×480, seed). Soggetto domande: **Leo, 9, bici rossa**
+(IDEA sostitutiva data dall'homework). La nonna NON va nelle risposte.
+- Q1 (2.3 §1, idea Leo): quante tool call? · Q2: `job_instructions` chiede
+  6 prompt → ModelRetry → `len(options)`? · Q3: costo/immagine con formula
+  DATA `seconds/3600 × 2.07 / 4` (usa 2.07 fisso, NON il 0.91 della cella
+  Prices) · Q4 (2.4): brief ridotto senza "text/logos" dal Must-not-show,
+  giudice = `MODEL_NAME`, 3 fixture → quanti PASS · Q5: brief completo,
+  giudice ×5 per fixture (15 chiamate) → quanti matchano il reference ·
+  Q6: `Card(max_batches=1)` → quante reviews in `card.reviews` + `card.clips`
+- **Learning in Public (parte del submission)**: usare la PROPRIA idea
+  dell'HW1 = **la nonna** — giudice col proprio brief, post con asset +
+  una cosa colta/mancata dal giudice, tag @DataTalksClub @Nebius, link
+  del post col form. IL TRASFERIMENTO CAPSTONE È PRESCRITTO QUI.
+- Submission: risposte nel form + link al codice (i notebook con le run —
+  i port marimo sul fork qualificano).
+- **Deadline autorevole**: `2026-12-14T23:59:59Z` = **15 dic 00:59 CET**.
+  Stima costo GPU: Q1 endpoint ~0.15 + Q2/Q3 Job ~0.12 + LiP a scelta.
+
+**Protocollo di studio**: l'utente legge 2.1→2.4, porta il SUO riassunto →
+l'assistente verifica punto per punto, completa ciò che manca, poi mermaid +
+flash card (mnemonica in ordine di processo; analogie cucina/ristorante
+funzionano).
+
+**Dopo lo studio**: HW2 = 6 MCQ eseguendo i notebook 2.3/2.4 con soggetto
+Leo+bici (spec reale, vedi blocco HW2 sopra) + Learning in Public con la
+PROPRIA idea (nonna/capstone — prescritto dall'homework). Sviluppo a costo
+zero con gli **offline fakes** del repo. Nuove deps:
+`uv sync` in radice repo corso (pydantic-ai-slim 2.71, mcp, openai 3.x) +
+`marimo` 0.26 nella extra `notebooks`.
+
+**Deadline**: HW2 → 15 dic · HW3 (batch 200 kids, 10 Job spot, kill+resume)
+→ 22 dic · HW4 (eval) → 28 dic · capstone → 16 gen 00:59 CET.
+
+## Pending piccoli (utente)
+
+1. Push dei 6 commit su `cuoco-factory` (GUI) + mini-push README hw1
+2. **Quote CHIUSE (4 dic)**: `compute.instance.count` 8→10 ✅ approvata
+   (+3 vpc allocations); `compute.instance.gpu.l40s` (regular VMs without
+   reservations) ❌ DECLINED — resta 8. Impatto: zero fino all'HW3. Per
+   l'HW3: verificare con un workload attivo QUALE riga quota consumano i
+   Serverless (spot/preemptible vs regular), ripresentare richiesta con
+   motivazione scritta (uso AI spot educativo, picco dicembre) oppure
+   progettare il batch entro 8 GPU concorrenti (chunking — coerente col
+   tema kill+resume della 3.x). Dischi già ok a 10. **HW3 yaml pubblicato
+   (9 dic): deadline 21 dic 23:59 UTC (22 dic 00:59 CET); il README di
+   Module 3 chiede ≥10 preemptible VMs + 10 dischi per 10 Job paralleli**
+3. Billing OpenAI: 2 run frontier ≈ 0.60 USD attesi (conferma la tariffa
+   reale del 2.6-sunburst, token-based)
+4. Verificare scadenza credito Token Factory + presenza di un VLM nel
+   catalogo (decide il judge candidate #1)
+5. Ripetizioni in sospeso (SOLO se l'utente le chiede): lesson-04 #2–4,
+   lesson-05 a–d
+6. Notion sync del mini-corso: progetto pronto (memoria
+   `pydantic-ai-minicourse.md`), in attesa che l'utente crei l'integrazione
+   Notion e fornisca `NOTION_TOKEN` + pagina genitore. Nulla esiste ancora
+   su Notion
+
+## Struttura capstone (per i percorsi)
+
+```
+~/coding/cuoco-factory/
+├── casting/anchor/        anchor-open.png · anchor-frontier.png · SELECTION.md
+├── casting/candidates.json   brief v3 (c21–c26, cartoon-forward)
+├── casting/runs/          manifest + sheet committati; PNG locali
+├── data/recipes_100.csv   schema v2, curato, commit-ready→committato
+├── docs/                  proposal.md · project-rubric.md · questo handoff
+└── .env                   OPENAI_API_KEY + SANA_BASE_URL/TOKEN (600)
+```
+
+HW1 (fork corso, `hw1/`): 7 risposte chiuse (median 2.67 s, ~0.0012 USD a
+N=1000) — sottomesso.

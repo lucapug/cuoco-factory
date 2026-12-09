@@ -1,0 +1,76 @@
+"""Configuration and pins for the Il Cuoco pipeline.
+
+Everything that must stay reproducible lives here as a pin: model ids and
+revisions, image sizes, steps, seeds, the judge model. The numbers follow
+docs/proposal.md (section 3) and the casting pins (casting/anchor/SELECTION.md).
+
+`.env` at the repo root provides NEBIUS_API_KEY (Token Factory + the nebius
+CLI profile), BUCKET (the capstone Object Storage bucket, name only) and the
+optional HF_TOKEN (authenticated Hugging Face downloads: faster Job cold
+starts). The nebius CLI profile and the AWS CLI are set up as in the course
+Module 1.
+"""
+
+import os
+import sys
+from pathlib import Path
+
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env", override=True)
+
+# --- Sana, the dish illustrator (docs/proposal.md section 3) -------------------
+SANA_MODEL = "Efficient-Large-Model/Sana_1600M_1024px_diffusers"
+SANA_REVISION = "ac0da2ff55fbe434795be0dce883042e4d49e2fc"
+DISH_SIZE = "1024x1024"
+DISH_STEPS = 20
+DISH_GUIDANCE = 4.5
+DISH_SEED = 7  # the casting pin: same seed family as the anchor
+# Rule 1 of the factory: negations are ignored in the prompt, they live in
+# negative_prompt. The brief and the prompts stay positive.
+DISH_NEGATIVE_PROMPT = (
+    "text, letters, watermark, logo, people, photographic, "
+    "pine branches, fir branches, evergreen branches, almonds, pistachios"
+)
+
+# --- Kokoro, the voice (Italian preset, docs/proposal.md section 3) ------------
+KOKORO_MODEL = "hexgrad/Kokoro-82M"
+KOKORO_VOICE = "im_nicola"
+KOKORO_LANG_CODE = "i"
+
+# --- the judge (the 2.2 model, pinned: no fallback) ----------------------------
+JUDGE_MODEL = "zai-org/GLM-5.3-Flash"
+
+# --- GPU images (course Module 1/2) --------------------------------------------
+SANA_ENDPOINT_IMAGE = "cr.eu-north1.nebius.cloud/e00gw2b7v3pxetvpy7/sana-serve:d315ae1"
+WORKER_IMAGE = "docker.io/mnrozhkov/santa-worker:v0.1.0"  # Sana + Wan2.2 + Kokoro + ffmpeg
+
+# --- the cast anchor's style language (casting/runs/20261130T155009Z-open) ------
+# Every dish prompt keeps this language, so the batch looks like one series.
+STYLE_PREFIX = (
+    "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark "
+    "outlines, muted terracotta olive and cream palette, flat illustrated look, "
+    "not photographic"
+)
+SCENE_SUFFIX = (
+    "warm morning light, clean uncluttered background, a rustic wooden table"
+)
+
+# --- environment ---------------------------------------------------------------
+BUCKET = os.environ.get("BUCKET")
+HF_TOKEN = os.environ.get("HF_TOKEN")
+NEBIUS_API_KEY = os.environ.get("NEBIUS_API_KEY")
+
+
+def require_env(*names: str) -> None:
+    """Stop if an environment variable is missing, saying what it is for."""
+    what = {
+        "NEBIUS_API_KEY": "Token Factory (planner, judge) — live mode",
+        "BUCKET": "Object Storage bucket for Job volumes and traces",
+        "HF_TOKEN": "optional: authenticated HF downloads (faster cold starts)",
+    }
+    missing = [n for n in names if not os.environ.get(n)]
+    if missing:
+        details = ", ".join(f"{n} ({what.get(n, 'see .env.example')})" for n in missing)
+        sys.exit(f"Missing environment variables: {details}")

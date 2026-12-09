@@ -1,0 +1,14 @@
+[project]
+name = "cuoco-factory"
+version = "0.1.0"
+description = "Il Cuoco — an Italian recipe media factory on Nebius Serverless AI"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { file = "LICENSE" }
+dependencies = [
+    "pydantic-ai-slim[openai]>=2.70,<3",
+    "nebius-serverless>=0.2.1,<0.3",
+    "requests>=2.31",
+    "pillow>=10",
+    "python-dotenv>=1",
+]
