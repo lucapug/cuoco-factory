@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 
 from pipeline import settings
+from pipeline.gpu_tools import GPU_EVENTS
 from pipeline.gpu_utils import costs, s3
 
 
@@ -41,6 +42,9 @@ def build_trace(card, run_id: str, usage=None, agent_output=None) -> dict:
             for c in costs
         ],
         "gpu_total_usd": round(sum(c["usd"] for c in costs), 4),
+        # why this GPU: planned vs actual, preemptions and fallbacks
+        "gpu_events": GPU_EVENTS,
+        "dish_gpu_requested": settings.DISH_GPU_REQUESTED,
     }
 
 

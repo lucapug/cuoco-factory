@@ -10,7 +10,7 @@ into the bucket and stops by itself, and we copy the result back.
 import json
 import os
 import time
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import nebius_serverless as ns
@@ -31,7 +31,39 @@ JOB_PRICE = 1.91  # H100 spot, spot API 2026-12-09
 
 endpoints = {}  # model -> ns.Endpoint, every Endpoint this run created
 running_since = {}  # model -> when it last started, for its cost
+platforms = {}  # model -> the platform its Endpoint actually landed on
 jobs = []  # every Job this run created
+
+# Every deviation from the planned GPU setup, for the trace: in production a
+# silent fallback is a hidden variable. Format: {event, requested, actual,
+# reason, at}.
+GPU_EVENTS = []
+
+
+def gpu_event(event: str, requested: str, actual: str, reason: str) -> None:
+    GPU_EVENTS.append(
+        {
+            "event": event,
+            "requested": requested,
+            "actual": actual,
+            "reason": reason,
+            "at": datetime.now(timezone.utc).isoformat(),
+        }
+    )
+
+
+def gpu_platform(kind: str, resource_id: str) -> str:
+    """The platform a running Endpoint or Job actually landed on, via the CLI."""
+    from pipeline.gpu_utils import nebius
+
+    if kind == "endpoint":
+        info = nebius("ai", "endpoint", "get", "--id", resource_id)
+    else:
+        info = nebius("ai", "job", "get", "--id", resource_id)
+    platform = info.get("spec", {}).get("platform", "?")
+    if isinstance(platform, dict):  # some API shapes nest the instance id
+        platform = platform.get("computeInstanceId", "?")
+    return platform or "?"
 
 
 # --- the dish endpoint --------------------------------------------------------
@@ -97,9 +129,23 @@ def start_dish_endpoint() -> str:
             # The container is up. Ready when it answers on /v1/models
             endpoint.wait("30m", probe="/v1/models")
             if endpoint.status == "RUNNING":
+                platforms["sana"] = gpu_platform("endpoint", endpoint.id)
+                if settings.DISH_GPU != settings.DISH_GPU_REQUESTED:
+                    gpu_event(  # the substitution is traced, never silent
+                        "gpu_fallback",
+                        requested=settings.DISH_GPU_REQUESTED,
+                        actual=platforms["sana"],
+                        reason=f"{settings.DISH_GPU_REQUESTED} spot unavailable (capacity)",
+                    )
                 return "The dish endpoint is ready"
 
         # Preempted or failed: bill the time it ran, then start a fresh one.
+        gpu_event(
+            "preempted_or_failed",
+            requested=settings.DISH_GPU,
+            actual=state,
+            reason="the spot Endpoint stopped by itself (platform preemption)",
+        )
         record_cost("sana")
         print(
             f"The dish endpoint went {endpoint_state(endpoint.id)} "
@@ -112,7 +158,8 @@ def start_dish_endpoint() -> str:
 def record_cost(model: str) -> None:
     started = running_since.pop(model, None)
     if started is not None:
-        add_cost(f"{model} endpoint", time.monotonic() - started, ENDPOINT_PRICE)
+        platform = platforms.get(model, "?")
+        add_cost(f"{model} endpoint [{platform}]", time.monotonic() - started, ENDPOINT_PRICE)
 
 
 def stop_dish_endpoint() -> str:
@@ -230,7 +277,12 @@ def run_voice_job(text: str, run_id: str, media_dir: Path) -> str:
     local_metrics = media_dir / f"{name}-metrics.json"
     s3("cp", f"s3://{settings.BUCKET}/{remote}/metrics.json", str(local_metrics))
     metrics = json.loads(local_metrics.read_text())
-    add_cost(f"voice job {job.id[-6:]}", seconds, JOB_PRICE, gen_s=sum(metrics["latency_s"]))
+    add_cost(
+        f"voice job {job.id[-6:]} [{gpu_platform('job', job.id)}]",
+        seconds,
+        JOB_PRICE,
+        gen_s=sum(metrics["latency_s"]),
+    )
     return str(local)
 
 

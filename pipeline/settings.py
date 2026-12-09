@@ -46,6 +46,14 @@ JUDGE_MODEL = "zai-org/GLM-5.3-Flash"
 SANA_ENDPOINT_IMAGE = "cr.eu-north1.nebius.cloud/e00gw2b7v3pxetvpy7/sana-serve:d315ae1"
 WORKER_IMAGE = "docker.io/mnrozhkov/santa-worker:v0.1.0"  # Sana + Wan2.2 + Kokoro + ffmpeg
 
+# --- the planned vs actual GPU (traced, never silent) --------------------------
+# The proposal targets L40S (gpu-l40s-a) for dish and voice. On 2026-12-09 L40S
+# spot had no capacity in eu-north1, so the pipeline fell back to H100 spot;
+# the substitution is recorded in the run's GPU events (gpu_tools.GPU_EVENTS),
+# because a silent fallback is a hidden variable for reproducibility.
+DISH_GPU_REQUESTED = "l40s"
+DISH_GPU = "h100"
+
 # --- the cast anchor's style language (casting/runs/20261130T155009Z-open) ------
 # Every dish prompt keeps this language, so the batch looks like one series.
 STYLE_PREFIX = (
