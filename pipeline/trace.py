@@ -1,8 +1,9 @@
 """The per-record trace: why this cost, why this long (the Observability seed).
 
-One trace per run: the record, the plan, every asset with its pins and judge
-verdicts, the token usage and the GPU cost report. Saved locally next to the
-media and uploaded to the capstone bucket under cuoco/runs/<run_id>/.
+One trace per run: the record, the plan, every dish option with its seed and
+judge verdict, the voice line and its captions, the token usage and the GPU
+cost report. Saved locally next to the media and uploaded to the capstone
+bucket under cuoco/runs/<run_id>/.
 """
 
 import json
@@ -16,21 +17,27 @@ from pipeline.gpu_utils import costs, s3
 def build_trace(card, run_id: str, usage=None, agent_output=None) -> dict:
     """The trace dict for one run (card is a recipe_card.Card)."""
     return {
-        "schema_version": 1,
+        # 2: dishes became the options of a batch (batch, seed); captions added
+        "schema_version": 2,
         "run_id": run_id,
         "record": card.record,
         "plan": card.plan.model_dump() if card.plan else None,
         "dishes": [
             {
-                "path": Path(path).name,
-                "prompt": prompt,
-                "verdict": (card.reviews[path].verdict if path in card.reviews else None),
-                "problems": (card.reviews[path].problems if path in card.reviews else None),
-                "fix": (card.reviews[path].fix if path in card.reviews else None),
+                "batch": dish.batch,
+                "seed": dish.seed,
+                "path": Path(dish.path).name,
+                "prompt": dish.prompt,
+                "verdict": (card.reviews[dish.path].verdict if dish.path in card.reviews else None),
+                "problems": (
+                    card.reviews[dish.path].problems if dish.path in card.reviews else None
+                ),
+                "fix": (card.reviews[dish.path].fix if dish.path in card.reviews else None),
             }
-            for path, prompt in card.dishes
+            for dish in card.dishes
         ],
         "voice": Path(card.voice).name if card.voice else None,
+        "captions": card.captions(),
         "judge_model": settings.JUDGE_MODEL,
         "agent_output": agent_output,
         "usage": {

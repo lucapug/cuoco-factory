@@ -3,8 +3,9 @@
 Adapted from the course repo (02-multi-agent-media-workflows/code/gen.py, MIT,
 DataTalksClub "Production AI Agents for Generative Media"): the ImageGenerator
 gains explicit seed / steps / guidance / negative_prompt (factory rule 1: Sana
-ignores negations in the prompt, so they live in negative_prompt), and every
-asset is written into a per-run media folder. The VideoGenerator is kept as in
+ignores negations in the prompt, so they live in negative_prompt), a seed per
+call for the options of a batch, and every asset is written into a per-run
+media folder. The VideoGenerator is kept as in
 the course for the future clip step.
 """
 
@@ -67,12 +68,12 @@ class ImageGenerator:
         self.negative_prompt = negative_prompt
         self.out_dir = out_dir
 
-    def generate_image(self, prompt: str) -> Image.Image:
+    def generate_image(self, prompt: str, seed: int | None = None) -> Image.Image:
         request_data = {
             "model": self.model,
             "prompt": prompt,
             "size": self.size,
-            "seed": self.seed,
+            "seed": self.seed if seed is None else seed,
             "response_format": "b64_json",
             "num_inference_steps": self.steps,
         }
@@ -92,9 +93,12 @@ class ImageGenerator:
         b64 = response_json["data"][0]["b64_json"]
         return base64_decode(b64)
 
-    def generate_image_tool(self, prompt: str, prefix: str = "sana") -> str:
-        """Generate an illustration and save it, return the path."""
-        png = self.generate_image(prompt)
+    def generate_image_tool(self, prompt: str, prefix: str = "sana", seed: int | None = None) -> str:
+        """Generate an illustration and save it, return the path.
+
+        seed is this image's own seed; without it, the generator's is used.
+        """
+        png = self.generate_image(prompt, seed=seed)
         filename = generate_filename(self.out_dir, prefix=prefix)
         return save_image(png, filename)
 

@@ -4,6 +4,8 @@ The prompts live in the pipeline, not in the data (docs/proposal.md section 2):
 the CSV row carries the recipe facts, the planner writes the prompts. The
 voice line stays the record's own `voice_line`, verbatim — the culinary canon
 is the user's authority (factory rule 7: Italian, 4-8 words, Kokoro-safe).
+Its captions: the Italian one is that same line, the English one is the
+planner's (`caption_en`), because the assets are shared in English.
 
 FUTURE REFINEMENT — motion_prompt (annotated 2026-12-09, user):
 the casting motion spec ("silly pirouette + theatrical dish-presenting bow")
@@ -13,7 +15,7 @@ clip step comes the motion must be written in a 2d-animation language (flat
 moves, paper-cutout energy), not in a 3d-body language.
 """
 
-from pydantic import BaseModel
+from pydantic import BaseModel, field_validator
 
 from pipeline import settings
 from pipeline.agent_utils import lesson_model
@@ -23,6 +25,16 @@ class PlannerPlan(BaseModel):
     dish_prompt: str
     motion_prompt: str
     negative_prompt: str  # recipe-specific negatives only; may be empty
+    caption_en: str  # the voice line's English subtitle
+
+    @field_validator("caption_en")
+    @classmethod
+    def caption_is_one_line(cls, value: str) -> str:
+        """A subtitle, not a paragraph: one line, with something to read."""
+        value = value.strip()
+        if not value or "\n" in value:
+            raise ValueError("caption_en must be one non-empty line.")
+        return value
 
 
 PLANNER_INSTRUCTIONS = f"""
@@ -31,7 +43,7 @@ factory. The record gives the recipe name, its region and course, its key
 ingredients, how it is plated, whether it is hot or cold, and a short Italian
 voice line (the voice line is not yours to change).
 
-Write three prompts:
+Write three prompts, and the English caption of the voice line:
 
 - dish_prompt: for a text-to-image model. It describes the finished dish, ready
   to eat, composed the way the record's plating says.
@@ -66,6 +78,11 @@ Write three prompts:
   has no likely confusion.
   (3) The factory's global negatives (text, logos, people, photographic) are
   already handled elsewhere — don't repeat them.
+
+- caption_en: the English subtitle of the record's voice line. The line is
+  spoken in Italian; the viewer reads what it means in English while it plays.
+  Translate it faithfully and naturally, in the character's own voice, and as
+  short as the line itself. Just the words: no quotes, no stage directions.
 
 Style language for dish_prompt (keep verbatim):
 {settings.STYLE_PREFIX}

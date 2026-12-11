@@ -1,9 +1,10 @@
 """Skeleton 041: one recipe, vertical, from the CSV to dish + voice.
 
 The first per-recipe run of the Il Cuoco factory, on recipe 041 (torta della
-nonna): the agent plans the prompts, starts its own Sana endpoint, generates
-the dish, has it judged, and only after a PASS does it voice the record's
-line as a spot Job — the Module 2 patterns on the capstone's data.
+nonna): the agent plans the prompts, starts its own Sana endpoint, renders the
+dish as options (one prompt, several seeds), has them judged, and only after
+a PASS does it voice the record's line as a spot Job — the Module 2 patterns
+on the capstone's data.
 
     .venv/bin/python -m pipeline.run_041           # dry: prompts and plan, no cost
     .venv/bin/python -m pipeline.run_041 --live    # real GPUs (a few cents)
@@ -49,8 +50,9 @@ async def main(live: bool) -> None:
 
     if not live:
         print("Dry run: nothing started, no cost.")
-        print("Live would do: plan_recipe -> start_dish_endpoint -> generate_dish ->")
-        print("review_dish -> (one retry batch) -> generate_voice -> trace to bucket.")
+        print("Live would do: plan_recipe -> start_dish_endpoint -> generate_dish (a batch")
+        print("of options) -> review_dish -> (up to two retry batches) -> generate_voice")
+        print("-> trace to bucket.")
         return
 
     require_env("NEBIUS_API_KEY", "BUCKET")

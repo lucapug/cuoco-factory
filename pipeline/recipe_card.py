@@ -1,17 +1,28 @@
 """The Card: one run's ledger, passed to every tool as `ctx.deps`.
 
 Adapted from the course lesson 2.4 (02-multi-agent-media-workflows, MIT): the
-Card stores the recipe record, the planner's prompts, every dish the run made,
-its saved judge reviews, and the voice line. It lives in memory: a new Card()
-resets it. The gates are plain code, so they can be tested without the agent
-or any LLM call (test_gates.py).
+Card stores the recipe record, the planner's prompts, every dish option the
+run made, its saved judge reviews, and the voice line. It lives in memory: a
+new Card() resets it. The gates are plain code, so they can be tested without
+the agent or any LLM call (test_gates.py, test_dish_options.py).
 """
 
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from pipeline import settings
+from pipeline.captions import srt, wav_seconds
 from pipeline.judge import Review
 from pipeline.planner import PlannerPlan
+
+
+@dataclass
+class Dish:
+    """One rendered option of a dish batch."""
+    path: str
+    prompt: str
+    seed: int
+    batch: int  # the dish batch of the run that rendered it, from 1
 
 
 @dataclass
@@ -21,17 +32,53 @@ class Card:
     max_dish_batches: int = 3  # new dish batches per run (course: max_image_attempts=3)
     media_dir: Path = Path("out")  # where this run's assets land, locally
     plan: PlannerPlan | None = None
-    dishes: list[tuple[str, str]] = field(default_factory=list)  # (path, prompt)
+    dishes: list[Dish] = field(default_factory=list)  # every rendered option, in order
     reviews: dict[str, Review] = field(default_factory=dict)  # path -> saved Review
     voice: str | None = None  # the voice line, once generate_voice made it
 
+    @property
+    def dish_batches(self) -> int:
+        """Dish batches made so far."""
+        return self.dishes[-1].batch if self.dishes else 0
+
+    def next_seeds(self, count: int) -> list[int]:
+        """The seeds of the next dish batch: DISH_SEED plus the option's index
+        in the run, so a retry batch samples new seeds instead of repeating
+        the ones the last batch already tried.
+        """
+        first = len(self.dishes)
+        return [settings.DISH_SEED + first + i for i in range(count)]
+
+    def seed_of(self, path: str) -> int | None:
+        """The seed a dish option was rendered with."""
+        return next((dish.seed for dish in self.dishes if dish.path == path), None)
+
     def passed_dish(self) -> str | None:
         """The first dish that got PASS, or None."""
-        for path, _ in self.dishes:
-            review = self.reviews.get(path)
+        for dish in self.dishes:
+            review = self.reviews.get(dish.path)
             if review is not None and review.verdict == "PASS":
-                return path
+                return dish.path
         return None
+
+    def captions(self) -> dict | None:
+        """The captions of the spoken line, or None before the plan is written.
+
+        The line in Italian (the record's own voice line, verbatim) and in
+        English (the planner's translation). English is the default. Their
+        timing exists once the voice was made: one cue, as long as the WAV.
+        """
+        if self.plan is None:
+            return None
+        block = {"default": "en", "it": self.record["voice_line"], "en": self.plan.caption_en}
+        if self.voice:
+            seconds = wav_seconds(self.voice)
+            block.update(
+                duration_s=seconds,
+                srt_it=srt(block["it"], seconds),
+                srt_en=srt(block["en"], seconds),
+            )
+        return block
 
 
 def gate_speech(card: Card) -> str | None:

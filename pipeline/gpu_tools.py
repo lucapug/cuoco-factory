@@ -1,7 +1,9 @@
 """The GPU tools the media agent calls: a Sana Endpoint for the dish, a Job for the voice.
 
 The agent decides WHEN to start and stop the Endpoint (the 2.3 pattern); our
-code decides everything else — image, GPU, disk, token. The voice line runs as
+code decides everything else — image, GPU, disk, token, and the seeds of a
+dish batch (the course's options pattern: several candidates, the judge
+picks). The voice line runs as
 a spot Job on the Module 1 worker image (it has Kokoro and espeak-ng), the
 2.3 Job pattern: our code injects job_gen.py + a request.json, the Job writes
 into the bucket and stops by itself, and we copy the result back.
@@ -19,15 +21,15 @@ from pydantic_ai import ModelRetry, RunContext
 from pipeline import settings
 from pipeline.gpu_utils import add_cost, s3
 from pipeline.media import ImageGenerator
-from pipeline.recipe_card import Card, gate_speech
+from pipeline.recipe_card import Card, Dish, gate_speech
 
 # USD per hour, GPU only. Set to today's spot price before a live run
 # (factory rule 5: the spot price fluctuates every day). The public spot API
 # (curl https://api.nebius.cloud/billing/v1alpha1/spot-price) is the source.
 # 2026-12-09: L40S spot has no capacity in eu-north1 (an Endpoint went
-# STARTING -> STOPPED twice), so the skeleton runs on H100 spot at 1.91.
-ENDPOINT_PRICE = 1.91  # H100 spot, spot API 2026-12-09
-JOB_PRICE = 1.91  # H100 spot, spot API 2026-12-09
+# STARTING -> STOPPED twice), so the skeleton runs on H100 spot.
+ENDPOINT_PRICE = 2.189  # H100 spot, spot API 2026-12-11 (eu-north1)
+JOB_PRICE = 2.189  # H100 spot, spot API 2026-12-11 (eu-north1)
 
 endpoints = {}  # model -> ns.Endpoint, every Endpoint this run created
 running_since = {}  # model -> when it last started, for its cost
@@ -189,16 +191,18 @@ def running_endpoint(model: str) -> ns.Endpoint:
     return endpoints[model]
 
 
-def generate_dish(ctx: RunContext[Card], prompt: str) -> str:
+def generate_dish(ctx: RunContext[Card], prompt: str) -> list[str] | str:
     """
-    Generate the dish illustration with the dish prompt and return the image path.
-    Start the dish endpoint first. One call makes one dish: the whole prompt is
-    the prompt, negations go to the factory's negative prompt.
+    Generate one batch of dish options with the dish prompt and return their
+    paths: the same prompt rendered once per seed, DISH_OPTIONS times, each
+    seed sent to the server explicitly. Then check the batch with review_dish.
+    Start the dish endpoint first. The whole prompt is the prompt: negations
+    go to the factory's negative prompt.
     """
     card = ctx.deps
     if card.plan is None:
         return "Stop: the prompts aren't written yet. Call plan_recipe first."
-    if len(card.dishes) >= card.max_dish_batches:
+    if card.dish_batches >= card.max_dish_batches:
         return (
             f"Stop: no dish batches left (max {card.max_dish_batches}). Work with "
             "what you have, or tell the user no dish passed."
@@ -214,15 +218,18 @@ def generate_dish(ctx: RunContext[Card], prompt: str) -> str:
         settings.SANA_MODEL,
         token=endpoint.token,
         size=settings.DISH_SIZE,
-        seed=settings.DISH_SEED,
         steps=settings.DISH_STEPS,
         guidance=settings.DISH_GUIDANCE,
         negative_prompt=negative_prompt,
         out_dir=card.media_dir,
     )
-    path = generator.generate_image_tool(prompt, prefix="dish")
-    card.dishes.append((path, prompt))
-    return path
+    batch = card.dish_batches + 1
+    paths = []
+    for seed in card.next_seeds(settings.DISH_OPTIONS):
+        path = generator.generate_image_tool(prompt, prefix=f"dish_seed{seed}", seed=seed)
+        card.dishes.append(Dish(path=path, prompt=prompt, seed=seed, batch=batch))
+        paths.append(path)
+    return paths
 
 
 # --- the voice Job ------------------------------------------------------------
@@ -329,16 +336,18 @@ def run_voice_job(text: str, run_id: str, media_dir: Path) -> str:
     return str(local)
 
 
-def generate_voice(ctx: RunContext[Card], text: str) -> str:
+def generate_voice(ctx: RunContext[Card]) -> str:
     """
-    Voice the record's line with the cast voice (chatterbox cloned from the
-    committed synthetic reference), as one spot Job, and return the WAV path.
+    Voice the record's own line, in Italian, with the cast voice (chatterbox
+    cloned from the committed synthetic reference), as one spot Job, and
+    return the WAV path. Nothing to pass: the line is the record's
+    `voice_line`, verbatim.
     The gate lets it through only after a dish got PASS.
     """
     card = ctx.deps
     refusal = gate_speech(card)
     if refusal:
         return refusal  # a Stop, not a ModelRetry: retrying can't make a dish pass
-    path = run_voice_job(text, card.run_id, card.media_dir)
+    path = run_voice_job(card.record["voice_line"], card.run_id, card.media_dir)
     card.voice = path
     return path

@@ -27,6 +27,11 @@ DISH_SIZE = "1024x1024"
 DISH_STEPS = 20
 DISH_GUIDANCE = 4.5
 DISH_SEED = 7  # the casting pin: same seed family as the anchor
+# Options per dish batch: the same prompt rendered once per seed, DISH_SEED
+# plus the option's index. A batch is a sample, not a single try — the same
+# prompt and seed still render differently from one call to the next, so the
+# choice among seeds is what raises the odds of a dish that passes.
+DISH_OPTIONS = 8
 # Rule 1 of the factory: negations are ignored in the prompt, they live in
 # negative_prompt. The brief and the prompts stay positive.
 # TWO LAYERS: this global list carries only the series rules that hold for
