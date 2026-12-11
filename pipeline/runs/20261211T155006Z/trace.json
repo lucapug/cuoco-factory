@@ -1,0 +1,140 @@
+{
+  "schema_version": 2,
+  "run_id": "20261211T155006Z",
+  "record": {
+    "id": "041",
+    "recipe": "torta della nonna",
+    "region": "toscana",
+    "course": "dolce",
+    "key_ingredients": "custard tart; pine nuts; powdered sugar",
+    "plating": "wedge slice on a plate; visible custard layer; pine nuts on golden top",
+    "hot": "cold",
+    "voice_line": "La nonna non sbaglia mai!"
+  },
+  "plan": {
+    "dish_prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+    "motion_prompt": "Slow, gentle camera drift toward the wedge. A fine dusting of white powdered sugar falls softly and settles on the golden pine-nut top in smooth 2d storybook motion; the background stays flat and still. Five seconds, one simple action.",
+    "negative_prompt": "pine branches, fir branches, evergreen sprigs, pine cones",
+    "caption_en": "Grandma is never wrong!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "dish_seed7_20261211-165353_fle.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": "RETRY",
+      "problems": [
+        "Wrong dessert: the image shows a mille-feuille / Napoleon-style pastry (stacked puff pastry with thin cream layers), not a torta della nonna custard tart",
+        "Slice shape is a square/rectangular slab instead of the required wedge slice",
+        "Torta della nonna should have one thick custard layer between a pastry base and thin pastry lid; here the cream appears as multiple thin alternating layers of puff pastry",
+        "Top crust is dark caramelized brown rather than the light golden top of a torta della nonna, and the pine nuts are sparse and greenish, reading more like pistachios than pine nuts"
+      ],
+      "fix": "Regenerate the illustration as an authentic wedge slice of torta della nonna: prompt it as \"wedge slice of torta della nonna custard tart on a plate, shortcrust pastry base and thin pastry lid, one thick smooth pale-yellow custard (crema) filling layer visible in cross-section, light golden-brown pastry top generously studded with whole pine nuts and dusted with powdered sugar, served cold, illustrated recipe-card style\". Avoid words like \"puff pastry\", \"layered pastry\", \"mille-feuille\" or \"Napoleon\", and specify a triangular wedge cut from a round tart rather than a rectangular slab."
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "dish_seed8_20261211-165355_ljj.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": "RETRY",
+      "problems": [
+        "Pine nuts are required on the golden top of the tart, but in this image the only pine nuts are scattered on the plate beside the slice; the golden top shows only powdered sugar.",
+        "The golden top therefore does not clearly display the required pine-nut topping, weakening the identification of the dish as torta della nonna."
+      ],
+      "fix": "Regenerate the illustration with the pine nuts placed ON TOP of the tart's golden surface \u2014 scattered across the golden pastry top together with the dusting of powdered sugar \u2014 instead of resting on the plate. Keep everything else: the wedge slice on the plate, the thick visible yellow custard layer in the cut face, the powdered sugar, and the warm illustrated style. No text, letters, logos, or brand names."
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "dish_seed9_20261211-165357_x36.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": "PASS",
+      "problems": [],
+      "fix": ""
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "dish_seed10_20261211-165359_qvw.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": null,
+      "problems": null,
+      "fix": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "dish_seed11_20261211-165401_07f.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": null,
+      "problems": null,
+      "fix": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "dish_seed12_20261211-165403_i2d.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": null,
+      "problems": null,
+      "fix": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "dish_seed13_20261211-165405_uvz.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": null,
+      "problems": null,
+      "fix": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "dish_seed14_20261211-165407_rjz.png",
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. A chilled wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white powdered sugar as dry powder, slim ivory pine nuts scattered on the golden top, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+      "verdict": null,
+      "problems": null,
+      "fix": null
+    }
+  ],
+  "voice": "voice-20261211-165439.wav",
+  "captions": {
+    "default": "en",
+    "it": "La nonna non sbaglia mai!",
+    "en": "Grandma is never wrong!",
+    "duration_s": 1.5,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,500\nLa nonna non sbaglia mai!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,500\nGrandma is never wrong!\n"
+  },
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "agent_output": "Media assets for recipe 041 (torta della nonna) are done:\n\n**Dish \u2014 PASS on the first batch**\n- **Path:** `/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261211T155006Z/media/dish_seed9_20261211-165357_x36.png`\n- **Seed:** 9\n\n**Judge verdict (review stopped at the first PASS):**\n- Seed 7 \u2014 RETRY: looked like a mille-feuille/Napoleon (stacked puff pastry with thin cream layers) instead of a custard tart; square slab instead of a wedge; dark caramelized top; greenish nuts reading as pistachios.\n- Seed 8 \u2014 RETRY: pine nuts were scattered on the plate rather than on the golden top, so the topping didn't read as torta della nonna.\n- Seed 9 \u2014 **PASS**, no problems: authentic wedge with pastry base, thick golden custard layer, pine-nut-studded powdered top in the storybook gouache style.\n\n**Voice line (Italian, cast voice):**\n- **Path:** `/Users/lucapug/coding/cuoco-factory/pipeline/runs/20261211T155006Z/media/voice-20261211-165439.wav`\n- English caption: *\"Grandma is never wrong!\"*\n\nThe GPU endpoint was stopped as soon as the PASS landed, so nothing was left running. No retries were needed \u2014 one batch sufficed.",
+  "usage": {
+    "total_tokens": 18886,
+    "requests": 8
+  },
+  "gpu_costs": [
+    {
+      "item": "sana endpoint [gpu-h100-sxm]",
+      "seconds": 310.0,
+      "usd": 0.1885
+    },
+    {
+      "item": "voice job hq8vej [gpu-h100-sxm]",
+      "seconds": 323.5,
+      "usd": 0.1967
+    }
+  ],
+  "gpu_total_usd": 0.3852,
+  "gpu_events": [
+    {
+      "event": "gpu_fallback",
+      "requested": "l40s",
+      "actual": "gpu-h100-sxm",
+      "reason": "l40s spot unavailable (capacity)",
+      "at": "2026-12-11T15:53:47.250776+00:00"
+    }
+  ],
+  "dish_gpu_requested": "l40s"
+}

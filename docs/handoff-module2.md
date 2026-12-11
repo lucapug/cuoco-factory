@@ -6,23 +6,68 @@
 > Media", capstone privato in parallelo. Chat in italiano, artefatti pubblici
 > e prompt in inglese.
 
-## PROSSIMA SESSIONE (11 dic) — piano approvato, da eseguire
+## PROSSIMA SESSIONE — capstone in pausa fino allo streaming di mercoledì 16 dic
 
-Stato: media-agent + giudice del capstone ESISTONO e funzionano (6 run live;
-gate voce rispettato in tutte). Allineamento M1-M2 ok. **Tre passi per chiudere
-l'allineamento (in quest'ordine, ~0.3-0.4 USD totali):**
-1. **Dish come N opzioni a seed variato** (pattern options 2.3): stesso prompt
-   campionato su 6-8 seed su endpoint caldo, il giudice sceglie la prima PASS;
-   se nessuna passa, retry col fix come oggi. Motivo: 9 RETRY/10 render e seed
-   NON deterministica tra run — mutare il prompt non è la leva giusta.
-2. **Run completa su 041 → primo record verticale completo**: dish PASS → voce
-   castata (gate aperto) → caption EN → trace su bucket.
-3. **`caption_en` nel planner** (design deciso: audio IT + caption default EN
-   burn-in; caption_it verbatim nel sidecar; timing SRT dalla durata del WAV).
+**Piano dell'11 dic ESEGUITO** (dettagli in «Record 041 completo (11 dic)»):
+l'allineamento M1-M2 è chiuso — dish a opzioni a seed variato, primo record
+verticale completo con voce castata, `caption_en` nel planner.
 **VINCOLO UTENTE: NON correre avanti su M3/M4** — mercoledì 16 dic pomeriggio
 streaming con criteri capstone aggiornati; batch su 100 record e golden set
- aspettano quelle info. Clip Wan2.2 parcheggiata (nota motion nel docstring
+aspettano quelle info. Clip Wan2.2 parcheggiata (nota motion nel docstring
 di planner.py: niente inchino per la nonna, dinamica 2D-flat).
+**Da fare (utente)**: 1) commit del piano — NON committato: `pipeline/`
+(settings, media, recipe_card, planner, gpu_tools, agent, trace, run_041,
+test_gates, README + nuovi captions.py, test_dish_options.py,
+test_captions.py) + `pipeline/runs/20261211T155006Z/trace.json` + log
+`2026-live-options.log` (i media restano locali per convenzione .gitignore);
+2) ascolto finale del take in-loop
+`pipeline/runs/20261211T155006Z/media/voice-20261211-165439.wav`; 3) decide
+se la PASS del seed 9 va bene come dish del record (vedi sotto). Prossimo
+impegno del corso: HW3 (scadenza 21 dic 23:59 UTC).
+
+## Record 041 completo (11 dic) — il piano eseguito: in codice 1→3→2, sul campo 1→2
+
+**Esito: primo record verticale completo, run `20261211T155006Z`** — dish PASS
+→ voce castata in-loop (prima volta) → caption it/en con SRT → trace schema 2
+su bucket (11 oggetti). GPU ≈ **0.39 USD** (stima della pipeline,
+conservativa: endpoint 310 s = 0.19 · Job voce 323 s wall = 0.20; H100 spot a
+2.189, L40S spot ancora senza capacity). LLM: 8 richieste, 18.9k token.
+Run totale 651 s; cleanup pulito (endpoint eliminato, Job COMPLETED).
+- **Dish = opzioni a seed variato** (pattern options 2.3): un batch = 8 render
+  dello stesso prompt, seed espliciti `DISH_SEED + i` (7–14), una request
+  ciascuno — l'endpoint accetta `n` 1–4 ma il suo codice non è nel repo; con
+  seed espliciti ogni opzione è tracciata in trace. `review_dish()` senza
+  argomenti: il giudice recensisce in ordine e si FERMA alla prima PASS (le
+  successive restano senza verdetto; si possono recensire una a una passando
+  il path). Retry = batch con seed nuovi (15–22, poi 23–30), max 3 batch.
+  Sul campo: 8 render in 14 s su endpoint caldo (~2 s l'uno); seed 7 e 8
+  RETRY, **seed 9 PASS** → 3 chiamate al giudice, nessun retry necessario.
+- **Verifica a vista (PENDE all'utente)**: i due RETRY sono confermati (7 =
+  slab a strati tipo millefoglie; 8 = pinoli sul piatto, non sul top). Il
+  seed 9 è la torta INTERA con una fetta tagliata, taglio con spesso strato
+  di crema, pinoli e zucchero a velo sul top: identità del piatto chiara, ma
+  la PASS è clemente su un punto del brief («wedge slice on a plate»). A
+  vista, nessuno dei 5 seed non recensiti (10–14) supererebbe i criteri con
+  cui il giudice ha respinto 7 e 8.
+- **Bug latente trovato e fixato** (prova generale con GPU e giudice finti,
+  solo token LLM): le istruzioni dicevano di passare a
+  `generate_voice(text)` il `voice_line` del record, ma il record sta in
+  `deps`, che il modello NON vede → l'agente passava la caption inglese. Fix:
+  `generate_voice()` senza argomenti, il codice legge `voice_line` verbatim.
+  Regola: i valori di proprietà del record li legge il codice, l'agente non
+  li ritipa. Mai emerso prima perché la voce non era mai entrata in-loop.
+- **Caption**: `caption_en` quarto campo del PlannerPlan (validatore: una
+  riga non vuota); sidecar `captions` nella trace = {default: en, it
+  verbatim dal CSV, en, duration_s, srt_it, srt_en}; timing = un cue lungo
+  quanto il WAV (1.5 s, letto dall'header). Take in-loop: 1.5 s, picco 0.35
+  (il take del test era 1.4 s: Chatterbox non è deterministico — è il WAV su
+  bucket a fissare il take, non un seed).
+- **Test offline nuovi** (no LLM, no GPU): `test_dish_options` (seed, batch,
+  arresto alla prima PASS), `test_captions` (SRT, sidecar, trace JSON),
+  `test_gates` esteso (la voce parla la riga del record). Prova generale
+  dell'agente vero con finti, scenari passa/retry/mai: tutti corretti (script
+  `rehearse.py` + `sheet.py` per la tavola di contatto, fuori repo nello
+  workspace ZCode della sessione).
 
 ## VOCE CASTATA (11 dic) — produzione attiva
 
@@ -84,7 +129,9 @@ per gli esercizi). Run live eseguite: 2 run complete (~0.28 USD ciascuna,
   preemption-aware start (poll CLI ogni 20 s: preempted → nuovo endpoint,
   max 2 tentativi), Job voce COMPLETED (Kokoro `im_nicola` lang `i` nel
   santa-worker, WAV 2.5 s @ 24 kHz).
-- **APERTO — dish fidelity su 041** (aggiornato 9 dic sera): 9 RETRY su 10
+- **CHIUSO 11 dic — dish fidelity su 041** (risolta dalle opzioni a seed
+  variato, vedi «Record 041 completo»; qui la storia del 9 dic sera): 9 RETRY
+  su 10
   render totali, giudice sempre confermato a vista (7 verifiche, 0 errori).
   Ingegneria del prompt FATTA (`pipeline/tune_dish_041.py`): 4 varianti a
   seed fisso su endpoint caldo (0.19 USD) → **vinto il prompt BREVE** (v4
