@@ -6,6 +6,42 @@
 > Media", capstone privato in parallelo. Chat in italiano, artefatti pubblici
 > e prompt in inglese.
 
+## PROSSIMA SESSIONE (11 dic) — piano approvato, da eseguire
+
+Stato: media-agent + giudice del capstone ESISTONO e funzionano (6 run live;
+gate voce rispettato in tutte). Allineamento M1-M2 ok. **Tre passi per chiudere
+l'allineamento (in quest'ordine, ~0.3-0.4 USD totali):**
+1. **Dish come N opzioni a seed variato** (pattern options 2.3): stesso prompt
+   campionato su 6-8 seed su endpoint caldo, il giudice sceglie la prima PASS;
+   se nessuna passa, retry col fix come oggi. Motivo: 9 RETRY/10 render e seed
+   NON deterministica tra run — mutare il prompt non è la leva giusta.
+2. **Run completa su 041 → primo record verticale completo**: dish PASS → voce
+   castata (gate aperto) → caption EN → trace su bucket.
+3. **`caption_en` nel planner** (design deciso: audio IT + caption default EN
+   burn-in; caption_it verbatim nel sidecar; timing SRT dalla durata del WAV).
+**VINCOLO UTENTE: NON correre avanti su M3/M4** — mercoledì 16 dic pomeriggio
+streaming con criteri capstone aggiornati; batch su 100 record e golden set
+ aspettano quelle info. Clip Wan2.2 parcheggiata (nota motion nel docstring
+di planner.py: niente inchino per la nonna, dinamica 2D-flat).
+
+## VOCE CASTATA (11 dic) — produzione attiva
+
+**Chatterbox Multilingual** (MIT, `chatterbox.mtl_tts` PyPI 0.1.7), clone dalla
+reference sintetica `pipeline/voice/references/nonna-ref.wav` (af_bella che
+legge una riga EN — mai voci di persone reali), `exaggeration=0.8`, coda
+tagliata col gate di energia (il vocoder continua oltre il testo). Decisione +
+3 round documentati in `pipeline/voice/VOICE-SELECTION.md`. Take di produzione
+verificato live (1.4 s): `pipeline/runs/20261211T145025Z-voicetest/media/`.
+`run_voice_job` instrada da settings (`VOICE_MODEL=chatterbox`), fallback
+Kokoro `im_nicola` (maschile — solo plumbing test). Round 2 nel bucket:
+`pipeline/runs/20261211T135316Z/chatterbox-f/` (if_sara esiste: voce IT
+femminile ma giovane; il direttore ha scelto il timbro af_bella ex0.8-trim).
+Gotha nuovi: **inject_files cap 64 KiB/file** (la reference viaggia nel
+bucket, montato su /data); **scala int16** — read_samples non normalizzato +
+save_wav = file saturo a muro (fix: normalizzare a [-1,1] alla lettura).
+Job freddo ~0.17 USD/riga; per il batch cuocere chatterbox+pesi in un'immagine
+worker dedicata (mossa HW3).
+
 ## HW2: CHIUSO (9 dic) — post pubblicato + form sottomesso dall'utente
 
 6 MCQ risposte con run live (`hw2/runs/` su fork, commit `a1718be` + `9e4bca7`):
