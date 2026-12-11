@@ -60,7 +60,10 @@ def run_python(python: str, code: str, timeout_s: int = 1200) -> None:
 
 
 def save_wav(audio, path: Path, sample_rate: int = 24000) -> None:
+    if hasattr(audio, "detach"):  # torch tensor, maybe on CUDA
+        audio = audio.detach().cpu()
     samples = audio.numpy() if hasattr(audio, "numpy") else np.asarray(audio)
+    samples = np.nan_to_num(samples, nan=0.0)
     samples = np.clip(samples, -1.0, 1.0)
     pcm = (samples * 32767.0).astype(np.int16)
     with wave.open(str(path), "wb") as f:
@@ -84,7 +87,7 @@ def generate_chatterbox(text: str, out: Path) -> None:
     # setuptools<81: chatterbox's watermarker (perth) imports pkg_resources,
     # which setuptools >=81 removed — the import then silently becomes None
     # and chatterbox crashes calling it. (Verified locally on 2026-12-09.)
-    py = fresh_venv("cb", ["setuptools<81", "chatterbox-tts", "torchaudio"])
+    py = fresh_venv("cb", ["setuptools<81", "chatterbox-tts"])
     # The multilingual class lives in chatterbox.mtl_tts (PyPI 0.1.7); the
     # default voice (no audio_prompt_path) keeps the cast synthetic. Two
     # takes: the default, and a more exaggerated one for expressiveness.
@@ -92,13 +95,14 @@ def generate_chatterbox(text: str, out: Path) -> None:
         py,
         f"""
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-import torchaudio
 
 model = ChatterboxMultilingualTTS.from_pretrained(device="cuda")
 wav = model.generate({text!r}, "it")
-torchaudio.save({str(out / 'voice-0.wav')!r}, wav if wav.dim() > 1 else wav.unsqueeze(0), model.sr)
+import sys; sys.path.insert(0, "/job")
+from openweights_tts import save_wav
+save_wav(wav, {str(out / 'voice-0.wav')!r}, sample_rate=model.sr)
 wav = model.generate({text!r}, "it", exaggeration=0.8)
-torchaudio.save({str(out / 'voice-1.wav')!r}, wav if wav.dim() > 1 else wav.unsqueeze(0), model.sr)
+save_wav(wav, {str(out / 'voice-1.wav')!r}, sample_rate=model.sr)
 print("chatterbox wavs written", flush=True)
 """,
         timeout_s=1500,
@@ -127,7 +131,7 @@ def main(request_path: str) -> None:
     metrics = {
         "model": request["model"],
         "seconds": round(time.monotonic() - started, 1),
-        "finished": out / "voice-0.wav",
+        "finished": str(out / "voice-0.wav"),
     }
     (out / "metrics.json").write_text(json.dumps(metrics, indent=2))
     log(f"done: {metrics}")

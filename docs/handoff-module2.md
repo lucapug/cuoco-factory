@@ -68,9 +68,13 @@ per gli esercizi). Run live eseguite: 2 run complete (~0.28 USD ciascuna,
   momento del clip va pensata una dinamica da animazione 2D (non corpo 3D).
   Nota anche in `pipeline/planner.py` (docstring) e nella memoria.
 - **REQUISITO UTENTE (9 dic, sera) — captions**: le voice line pronunciate in
-  italiano devono avere CAPTIONS/sottotitoli nel prodotto. Il testo lo abbiamo
-  già (è la `voice_line` del CSV): la caption è quasi gratis — da decidere
-  burn-in sull'asset o file sidecar (SRT/VTT) nella per-record trace.
+  italiano devono avere CAPTIONS/sottotitoli nel prodotto. **Deciso con
+  l'utente (stessa sera): audio in italiano + caption di default in INGLESE**
+  (burn-in sugli asset condivisi — regola dura "shared → English"; i peer e
+  il pubblico DTC sono internazionali), **caption italiana nel sidecar** della
+  per-record trace per accessibilità. Implementazione: `caption_it` verbatim
+  dal CSV + `caption_en` come terzo campo del PlannerPlan (traduzione LLM,
+  pennies, pinata nel trace); timing SRT deterministico dalla durata del WAV.
 - **VOCE — casting A/B in sospeso**: Kokoro 3 varianti OK e ascoltabili in
   `pipeline/runs/20261209T162258Z/`; Chatterbox fallito 5 volte per una catena
   di cause tutte trovate e fixate localmente (venv senza pip → --without-pip +

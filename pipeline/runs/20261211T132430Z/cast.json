@@ -1,0 +1,12 @@
+{
+  "run_id": "20261211T132430Z",
+  "line": "La nonna non sbaglia mai!",
+  "candidates": [
+    {
+      "job": "aijob-e00cqknkrk9eaw3yst",
+      "status": "FAILED",
+      "wavs": [],
+      "name": "chatterbox"
+    }
+  ]
+}
