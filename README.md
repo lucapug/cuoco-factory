@@ -1,10 +1,10 @@
 # cuoco-factory — Il Cuoco, an Italian recipe media factory
 
-Records in, media out: for each of 100 typical Italian recipes, the factory
-produces a **dish illustration**, a **keyframe of the same chef presenting the
-dish**, a **short spoken line in Italian**, and — for a 10-recipe sample — a
-**5-second clip of the chef dancing beside the dish**. All GPU generation runs
-on [Nebius Serverless AI](https://docs.nebius.com/).
+Records in, media out. The goal, for each of 100 typical Italian recipes: a
+**dish illustration**, a **keyframe of the same chef presenting the dish**, a
+**short spoken line in Italian** with captions — and, for a 10-recipe sample,
+a **5-second clip of the chef dancing beside the dish**. All GPU generation
+runs on [Nebius Serverless AI](https://docs.nebius.com/).
 
 This is the capstone project for
 [DataTalksClub — Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation)
@@ -13,27 +13,41 @@ This is the capstone project for
 across a batch better than per-record generation — and we measure whether a
 frontier-model anchor beats an open-model anchor downstream.
 
-## Pipeline
+## What the factory does today
+
+One recipe record goes in — 041, *torta della nonna* — and comes out with its
+dish illustration, its spoken line and the captions, after a judge accepted
+the dish. This is the pipeline's first vertical slice; the
+[proposal](docs/proposal.md) has the whole factory.
 
 ```mermaid
-flowchart LR
-    REC[recipe record] --> PL[Planner LLM: prompt JSON + voice line]
-    PL --> DISH[Sana: dish illustration, fixed style]
-    DISH --> J1{Judge: dish fidelity}
-    J1 -- retry --> DISH
-    J1 -- pass --> KEY[Qwen-Image-Edit: chef + dish, two references]
-    KEY --> J2{Judge: identity + no text}
-    J2 -- retry --> KEY
-    J2 -- pass --> S3[S3: assets + trace]
-    KEY -- top 10 --> VID[Wan2.2 I2V: dance clip, async Job]
-    VID --> S3
-    VOICE[Kokoro im_nicola: short Italian line] --> S3
+flowchart TD
+    REC["Recipe record: one row of data/recipes_100.csv"] --> PLANNER["Planner sub-agent: dish prompt, recipe negatives, English caption"]
+    PLANNER --> BATCH["Dish batch: Sana on a spot Endpoint, the same prompt at 8 seeds"]
+    BATCH --> JUDGE{"Judge: dish fidelity, option by option"}
+    JUDGE -->|"RETRY: the next option"| JUDGE
+    JUDGE -->|"no PASS in the batch: one more batch, new seeds"| BATCH
+    JUDGE -->|"first PASS"| VOICE["Voice Job: Chatterbox on a spot GPU, the record's line in Italian"]
+    VOICE --> TRACE["trace.json: plan, options with seed and verdict, captions, tokens, GPU costs"]
 ```
 
-Consistency strategy (Module 1 lessons): identity comes from the **anchor
-sheet** (casting winner) carried through reference-based image editing;
-cross-asset consistency comes from **image first, then image-to-video** on that
-exact image; voice consistency comes from **one fixed preset voice**.
+One `generate_dish` call is a batch, not a single try: the same prompt at
+eight explicit seeds, because the same prompt and seed still render
+differently from one call to the next. The judge reviews the options in order
+and stops at the first PASS: that dish is the record's. With no PASS in a
+batch, the agent makes another batch at new seeds, at most three.
+
+Three rules are code, not instructions, so the agent cannot skip them: no
+voice before a dish PASS; the voice speaks the record's own `voice_line`,
+verbatim; the Endpoint is stopped when the run ends, whatever happened to the
+agent.
+
+Every run leaves a trace — the plan, every option with its seed and verdict,
+the voice and its captions, the token usage, the GPU costs and every GPU
+substitution — in `runs/<run_id>/trace.json` and in the bucket. The first
+complete record's trace is committed:
+[`runs/20261211T155006Z/trace.json`](runs/20261211T155006Z/trace.json)
+(eight options, PASS at seed 9, 0.39 USD of GPU time).
 
 ## Repository layout
 
@@ -46,33 +60,72 @@ exact image; voice consistency comes from **one fixed preset voice**.
 | `assets/` | Pinned inputs the pipeline reads: the voice reference |
 | `casting/` | Stage 0: the chef casting — open (Sana on Nebius) and frontier (OpenAI images API) variants over the same candidate prompts — and the selected anchor |
 | `docs/` | [`proposal.md`](docs/proposal.md), [`project-rubric.md`](docs/project-rubric.md), decision records; `docs/internal/` holds working notes |
-| `runs/` | What every run writes, locally: traces are committed, media goes to the bucket |
+| `runs/` | What each run writes. Git keeps the traces and the selected audio; the media (`runs/<run_id>/media/`) stays local and goes to the bucket |
 
-## Casting (stage 0)
+To read the code: [`pipeline/README.md`](pipeline/README.md) says how the
+pipeline is built and why, [`scripts/README.md`](scripts/README.md) what each
+script does and costs, and a `trace.json` in `runs/` shows what one run
+decided.
 
-Ten candidate chefs, same prompts for both legs of the A/B:
+## Quickstart
 
 ```bash
-cp .env.example .env            # fill in tokens
-python casting/casting_open.py      # Sana via Nebius Endpoint
-python casting/casting_frontier.py  # gpt-image-1 via OpenAI API
+uv sync                                   # the pipeline package, and pytest
+cp .env.example .env                      # then fill it in: NEBIUS_API_KEY, BUCKET, optional HF_TOKEN
+uv run pytest                             # the offline tests: they need no keys
+uv run python scripts/run_041.py          # dry run: prints the flow, starts nothing
+uv run python scripts/run_041.py --live   # the real thing: about 0.4 USD
 ```
 
-Each run writes PNGs plus a `manifest.json` (prompt, seed/model pin, latency,
-sha256, cost) under `casting/runs/<run_id>/`. Selection protocol and criteria:
-[`casting/README.md`](casting/README.md).
+The tests and the dry run work without keys. A live run also needs the
+`nebius` CLI profile and the AWS CLI set up for the bucket, as in the course's
+Module 1 — and it stops before spending anything if a variable is missing.
+
+## Tests
+
+```bash
+uv run pytest    # unit and integration: offline, the same result on every run
+```
+
+| Tier | Where | What it checks |
+|---|---|---|
+| Unit | `tests/unit/` | Each rule in plain code: the gates, the seeds and batches of the dish options, the captions, the paths the pipeline reaches for |
+| Integration | `tests/integration/` | The real agents end to end, on models that answer from a script and with the GPU faked: a PASS ends with the voice, the gate refuses the voice otherwise, a retry batch samples new seeds, the trace is saved and uploaded with its assets. Every script loads; the dry run starts nothing |
+| Live | — | Nothing today: a check that needs the real services is a script in `scripts/`, run by hand |
+
+Nothing the first two tiers can reach is able to start a GPU or call a paid
+model, so they run in CI with no secrets: GitHub Actions runs them on every
+push and pull request, on Python 3.12 and 3.14
+(`.github/workflows/ci.yml`).
 
 ## Status
 
-- [x] Proposal drafted (`docs/proposal.md`)
-- [ ] Casting run — open leg (Sana / Nebius)
-- [ ] Casting run — frontier leg (gpt-image-1)
-- [ ] Anchor sheet selected and frozen
-- [ ] `recipes_100.csv` authored
-- [ ] Pipeline (Module 2), batch at scale (Module 3), evaluation + observability + SLO (Module 4)
+- [x] Casting (stage 0): both legs run, an anchor frozen for each —
+  [`casting/anchor/SELECTION.md`](casting/anchor/SELECTION.md)
+- [x] `data/recipes_100.csv`: 100 records
+- [x] Module 2 on one record: plan, dish options, judge, voice, captions,
+  trace — one complete record (041)
+- [x] Offline tests on every push, in CI
+- [ ] The chef keyframe and the clip
+- [ ] The whole record set, in a batch
+- [ ] Evaluation against the capstone criteria
+
+## Casting (stage 0)
+
+The chef was cast before any recipe ran: ten candidate prompts, the same for
+both legs of the A/B — Sana on a Nebius Endpoint, and `gpt-image-2.6-sunburst`
+via the OpenAI images API. The winner of the open leg is the production
+anchor.
+
+| Production anchor (open leg) | Frontier leg |
+|---|---|
+| ![The nonna, open leg](casting/anchor/anchor-open.png) | ![The nonna, frontier leg](casting/anchor/anchor-frontier.png) |
+
+Method and decision record: [`casting/README.md`](casting/README.md),
+[`casting/anchor/SELECTION.md`](casting/anchor/SELECTION.md).
 
 ## License
 
 MIT — see [LICENSE](LICENSE). The repository is private during development and
-goes public before the capstone submission (15 Jan 2027), per the course
-[reproducibility rubric](docs/project-rubric.md).
+goes public before the capstone submission (15 Jan 2027, 23:59 UTC), per the
+course [reproducibility rubric](docs/project-rubric.md).

@@ -15,15 +15,71 @@ verticale completo con voce castata, `caption_en` nel planner.
 streaming con criteri capstone aggiornati; batch su 100 record e golden set
 aspettano quelle info. Clip Wan2.2 parcheggiata (nota motion nel docstring
 di planner.py: niente inchino per la nonna, dinamica 2D-flat).
-**Da fare (utente)**: 1) commit del piano — NON committato: `pipeline/`
-(settings, media, recipe_card, planner, gpu_tools, agent, trace, run_041,
-test_gates, README + nuovi captions.py, test_dish_options.py,
-test_captions.py) + `runs/20261211T155006Z/trace.json` + log
-`2026-live-options.log` (i media restano locali per convenzione .gitignore);
-2) ascolto finale del take in-loop
-`runs/20261211T155006Z/media/voice-20261211-165439.wav`; 3) decide
-se la PASS del seed 9 va bene come dish del record (vedi sotto). Prossimo
-impegno del corso: HW3 (scadenza 21 dic 23:59 UTC).
+**Riorganizzazione per i reviewer, test e CI: FATTO l'11 dic sera** — sezione
+qui sotto.
+**Da fare (utente)**: 1) ascolto finale del take in-loop
+`runs/20261211T155006Z/media/voice-20261211-165439.wav`; 2) decide se la PASS
+del seed 9 va bene come dish del record (vedi sotto). Prossimo impegno del
+corso: HW3 (scadenza 21 dic 23:59 UTC).
+
+## RIORGANIZZAZIONE PER I REVIEWER, TEST, CI (11 dic, sera) — FATTO
+
+**Perché**: la struttura del repo non era amichevole per chi giudicherà il
+capstone (peer reviewer umani). Ora codice, script, test, dati ed evidenze
+hanno ciascuno una cartella; la mappa è nel `README.md` della radice (cosa fa
+oggi, quickstart, test, stato) e i dettagli in `pipeline/README.md` +
+`scripts/README.md`.
+**Layout**: `pipeline/` (solo codice, importato e mai lanciato; `jobs/` =
+script iniettati nei Job) · `scripts/` (tutto ciò che si lancia a mano e costa
+soldi) · `tests/` (`unit/`, `integration/`) · `data/` ·
+`assets/voice/nonna-ref.wav` · `casting/` (stage 0, invariato) · `docs/`
+(+ `docs/internal/` = questo file) · `runs/<run_id>/` (in git: trace, tune,
+cast, audio selezionato; `media/`, log e request solo locali). `uv sync`
+installa il pacchetto → `import pipeline` funziona da qualsiasi cartella.
+**Commit, in ordine**: `24e1a52` feat (opzioni dish + caption + record 041) ·
+`89030d3` docs handoff · `77e6fbd` chore (scratch dei run fuori da git) ·
+`fb6c4c7` refactor del layout (40 mosse con `git mv`: la storia segue i
+rename) · `716981d` test (pytest canonico + CI) · poi il commit dei docs.
+**Comandi**: `uv sync` · `uv run pytest` (39 test in ~1 s, SENZA chiavi) ·
+`uv run python scripts/run_041.py` (dry) · `… --live`. Il vecchio
+`test_voice.py` (sonda live a pagamento) è `scripts/check_voice_job.py`.
+**Test a tre livelli** (canone dell'utente: unit + integration ripetuti in
+CI/CD; le sonde nate in fase di costruzione non sono test):
+- unit, `tests/unit/` — ogni regola in codice piano: gate, seed e batch delle
+  opzioni dish, caption, path che la pipeline raggiunge (+ fail-fast: un
+  input del Job mancante ferma PRIMA di sottoporre qualcosa).
+- integration, `tests/integration/` — gli agenti VERI end-to-end (la stessa
+  chiamata di `run_041.py`) su modelli scriptati con `FunctionModel` e GPU
+  finta: PASS → voce; nessuna PASS → il gate rifiuta la voce anche se
+  l'agente la chiede; batch di retry con seed nuovi sullo stesso endpoint;
+  3 batch esauriti; trace salvata e caricata con gli asset. Ogni script si
+  carica senza partire; il dry run non avvia nulla.
+- live: NESSUN test oggi. Il marker `live` è registrato e deselezionato di
+  default (`uv run pytest -m live` per lanciarlo); `--strict-markers` fa
+  fallire un marker scritto male.
+**Prova che siano test di regressione**: 26 mutazioni nel sorgente (11
+regole dei singoli pezzi, 15 nel cablaggio: tool registrati, piano salvato,
+immagine mostrata al giudice, trace, costi, script) — 26 intercettate. Script
+`mutate2.py` fuori dal repo (workspace ZCode, `rehearsal/`).
+**CI**: `.github/workflows/ci.yml` — `uv sync --locked` + `uv run pytest` a
+ogni push e PR, Python 3.12 e 3.14, NESSUN segreto (nulla può spendere).
+Verificato in camera pulita — clone senza `.env` da un'altra cartella — su
+entrambe le versioni, prima del push. Esito della prima run su GitHub: vedi
+«Pending piccoli» in fondo.
+**Cose da sapere**:
+- `Card.media_dir` è obbligatorio: il default `Path("out")` scriveva relativo
+  alla cartella di lancio, e un test ha scritto un file nella radice del repo.
+- I modelli si costruiscono senza `NEBIUS_API_KEY` (`"not-set"`): test e dry
+  run girano senza `.env`; una run live si ferma prima, in
+  `settings.require_env`.
+- Il media del record 041 (8 PNG + WAV) è solo locale in
+  `runs/20261211T155006Z/media/` e nel bucket: in git c'è la sola
+  `trace.json` (scelta: il repo tiene le evidenze, non i media).
+- Le evidenze vecchie committate NON sono state riscritte: conservano i path
+  di quando sono state scritte (`…/pipeline/runs/…` in
+  `runs/20261209T154426Z-tune/tune.json`) e path assoluti locali
+  (`/Users/lucapug/…` in quel file e in 2 trace) — da valutare prima del
+  passaggio a public.
 
 ## Record 041 completo (11 dic) — il piano eseguito: in codice 1→3→2, sul campo 1→2
 
@@ -179,8 +235,8 @@ Wan2.2 clip (giravolte buffe + inchino di presentazione)**
 
 Repos:
 - `~/coding/cuoco-factory` — capstone, **private**, MIT, flip public prima
-  della submission (**16 gen 2027, 00:59 CET**). Main **ahead 6** — push GUI
-  ancora da fare.
+  della submission (**16 gen 2027, 00:59 CET**). Main allineato a
+  `origin/main` (push dell'11 dic, sera).
 - `~/coding/dtc/production-ai-agents-for-media-generation` — corso; fork
   `lucapug/dtc-media-agents` (branch `personal`, **public**), upstream sync
   fatto il 2 dic (+20 commit: Module 2 rilasciato intero).
@@ -325,7 +381,8 @@ zero con gli **offline fakes** del repo. Nuove deps:
 
 ## Pending piccoli (utente)
 
-1. Push dei 6 commit su `cuoco-factory` (GUI) + mini-push README hw1
+1. Mini-push README hw1 sul fork del corso (a parte: `cuoco-factory` è
+   allineato, push dell'11 dic sera)
 2. **Quote CHIUSE (4 dic)**: `compute.instance.count` 8→10 ✅ approvata
    (+3 vpc allocations); `compute.instance.gpu.l40s` (regular VMs without
    reservations) ❌ DECLINED — resta 8. Impatto: zero fino all'HW3. Per
@@ -351,13 +408,25 @@ zero con gli **offline fakes** del repo. Nuove deps:
 
 ```
 ~/coding/cuoco-factory/
-├── casting/anchor/        anchor-open.png · anchor-frontier.png · SELECTION.md
-├── casting/candidates.json   brief v3 (c21–c26, cartoon-forward)
-├── casting/runs/          manifest + sheet committati; PNG locali
-├── data/recipes_100.csv   schema v2, curato, commit-ready→committato
-├── docs/                  proposal.md · project-rubric.md · questo handoff
-└── .env                   OPENAI_API_KEY + SANA_BASE_URL/TOKEN (600)
+├── README.md                  cosa fa oggi · quickstart · test · stato
+├── pyproject.toml · uv.lock   progetto, pin, config pytest
+├── .github/workflows/ci.yml   pytest a ogni push (3.12 + 3.14, senza segreti)
+├── pipeline/                  agent · planner · judge · recipe_card · captions
+│   │                          gpu_tools · gpu_utils · media · trace · settings
+│   └── jobs/                  job_gen.py · openweights_tts.py (iniettati nei Job)
+├── scripts/                   run_041 · tune_dish_041 · voice_casting · check_voice_job
+├── tests/                     unit/ · integration/ · conftest.py (i finti)
+├── data/recipes_100.csv       schema v2, 100 record
+├── assets/voice/nonna-ref.wav reference sintetica della voce (pin)
+├── casting/                   anchor/ (anchor-open · anchor-frontier · SELECTION.md)
+│                              candidates.json · runs/ (manifest + sheet)
+├── docs/                      proposal.md · project-rubric.md · voice-selection.md
+│   └── internal/              handoff-module2.md (QUESTO file)
+├── runs/<run_id>/             trace.json in git · media/ solo locale (+ bucket)
+└── .env                       NEBIUS_API_KEY · BUCKET · HF_TOKEN (+ chiavi del casting)
 ```
+
+Comandi: `uv sync` · `uv run pytest` · `uv run python scripts/run_041.py [--live]`.
 
 HW1 (fork corso, `hw1/`): 7 risposte chiuse (median 2.67 s, ~0.0012 USD a
 N=1000) — sottomesso.

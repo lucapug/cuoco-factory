@@ -34,7 +34,7 @@ commands in the repository's [README](../README.md).
 | Dish render | 1024x1024, 20 steps, guidance 4.5. One batch = 8 options: the same prompt at seeds 7–14 (`DISH_SEED` + the option's index); at most 3 batches per run |
 | Voice model | Chatterbox Multilingual, cloned from the committed synthetic reference `assets/voice/nonna-ref.wav` (exaggeration 0.8, tail-trimmed); Kokoro `im_nicola` as the fallback — see [docs/voice-selection.md](../docs/voice-selection.md) |
 | Judge | `zai-org/GLM-5.3-Flash` on Nebius Token Factory, pinned, no fallback |
-| Dish GPU | H100 spot (Endpoint) · Voice GPU | H100 spot (Job, `santa-worker` image). The proposal targets L40S, which had no spot capacity on 2026-12-09: the substitution is in the trace's `gpu_events` |
+| Dish GPU | H100 spot (Endpoint) · Voice GPU: H100 spot (Job, `santa-worker` image). The proposal targets L40S, which had no spot capacity on 2026-12-09: the substitution is in the trace's `gpu_events` |
 | Bucket layout | `cuoco/runs/<run_id>/` — trace.json + assets |
 
 Negations never go in the prompts (Sana ignores them): they live in
