@@ -1,0 +1,17 @@
+Submitted job aijob-e00d6jv01nsgrn9beq voice-20261211-155025-1
+aijob-e00d6jv01nsgrn9beq PROVISIONING · 0.2s
+aijob-e00d6jv01nsgrn9beq STARTING · 50.9s
+aijob-e00d6jv01nsgrn9beq IMAGE_PULLING · 91.6s
+aijob-e00d6jv01nsgrn9beq RUNNING · 142.4s
+✓ aijob-e00d6jv01nsgrn9beq COMPLETED · 315s
+no unfinished Job
+voice WAV: /Users/lucapug/coding/cuoco-factory/pipeline/runs/20261211T145025Z-voicetest/media/voice-20261211-155025.wav
+duration: 1.4 s, 24000 Hz, 1 channel(s)
+GPU use                          running, s  start + load, s  generation, s      USD
+voice job rn9beq [gpu-h100-sxm]         324              152            172    0.172
+total                                                                          0.172
+
+start + load: VM start, image pull and model load, paid once per GPU start.
+generation: making the images. An Endpoint only knows its total time.
+USD is an estimate: GPU time x the price you set, GPU only. A Job that didn't complete
+isn't in this table, but it was billed for the time it ran.

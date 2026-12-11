@@ -235,21 +235,56 @@ def preempted(job) -> bool:
 
 
 def run_voice_job(text: str, run_id: str, media_dir: Path) -> str:
-    """One voice Job: inject job_gen.py + request.json into the worker image,
-    wait, copy the WAV and its metrics back, record the cost. Returns the WAV path."""
+    """One voice Job: inject the TTS script + request.json into the worker image,
+    wait, copy the WAV and its metrics back, record the cost. Returns the WAV path.
+
+    The voice model comes from settings (cast on 2026-12-11, see
+    pipeline/voice/VOICE-SELECTION.md): chatterbox cloned from the committed
+    synthetic reference (the production take is the trimmed twin), or the
+    Kokoro fallback."""
     name = f"voice-{datetime.now():%Y%m%d-%H%M%S}"
     remote = f"cuoco/runs/{run_id}/voice/{name}"
     local = media_dir / f"{name}.wav"
     media_dir.mkdir(parents=True, exist_ok=True)
-    request = json.dumps(
-        {
-            "kind": "speech",
-            "text": text,
-            "lang_code": settings.KOKORO_LANG_CODE,
-            "voice": settings.KOKORO_VOICE,
-            "out": f"/data/{remote}",
-        }
-    )
+
+    if settings.VOICE_MODEL == "chatterbox":
+        script = Path(__file__).parent / "voice" / "openweights_tts.py"
+        script_name = "openweights_tts.py"
+        # inject_files caps at 64 KiB per file: the reference (204 KB) travels
+        # in the bucket instead, which the Job has mounted at /data
+        ref_remote = f"cuoco/voice/references/{settings.VOICE_REFERENCE.name}"
+        s3("cp", str(settings.VOICE_REFERENCE), f"s3://{settings.BUCKET}/{ref_remote}")
+        request = json.dumps(
+            {
+                "model": "chatterbox",
+                "text": text,
+                "reference": f"/data/{ref_remote}",
+                "exaggeration": settings.VOICE_EXAGGERATION,
+                "trim": True,
+                "out": f"/data/{remote}",
+            }
+        )
+        inject_files = [
+            f"{script.resolve()}:/job/{script_name}",
+        ]
+        output = "voice-0-trim.wav"  # the production take
+    else:  # the Kokoro fallback
+        script = Path(__file__).parent / "job_gen.py"
+        script_name = "job_gen.py"
+        request = json.dumps(
+            {
+                "kind": "speech",
+                "text": text,
+                "lang_code": settings.KOKORO_LANG_CODE,
+                "voice": settings.KOKORO_VOICE,
+                "out": f"/data/{remote}",
+            }
+        )
+        inject_files = [
+            f"{script.resolve()}:/job/{script_name}",
+        ]
+        output = "voice-0.wav"
+
     local_request = media_dir / f"{name}-request.json"
     local_request.write_text(request)
 
@@ -259,7 +294,7 @@ def run_voice_job(text: str, run_id: str, media_dir: Path) -> str:
         job = ns.Job(
             name=f"{name}-{attempt}",
             image=settings.WORKER_IMAGE,
-            command=["python", "/job/job_gen.py", "/job/request.json"],
+            command=["python", f"/job/{script_name}", "/job/request.json"],
             gpu="h100",
             pricing="spot",
             timeout="1h",  # if anything hangs, the Job stops anyway
@@ -267,7 +302,7 @@ def run_voice_job(text: str, run_id: str, media_dir: Path) -> str:
             volumes=[f"s3://{settings.BUCKET}:/data"],
             env=hf_env,
             inject_files=[
-                f"{(Path(__file__).parent / 'job_gen.py').resolve()}:/job/job_gen.py",
+                *inject_files,
                 f"{local_request.resolve()}:/job/request.json",
             ],
         ).create()
@@ -280,23 +315,25 @@ def run_voice_job(text: str, run_id: str, media_dir: Path) -> str:
     if job.status != "COMPLETED":
         raise RuntimeError(f"Job {job.id} ended {job.status}: see nebius ai job logs {job.id}")
 
-    s3("cp", f"s3://{settings.BUCKET}/{remote}/voice-0.wav", str(local))
+    s3("cp", f"s3://{settings.BUCKET}/{remote}/{output}", str(local))
     local_metrics = media_dir / f"{name}-metrics.json"
     s3("cp", f"s3://{settings.BUCKET}/{remote}/metrics.json", str(local_metrics))
     metrics = json.loads(local_metrics.read_text())
+    gen_s = sum(metrics.get("latency_s", [])) or metrics.get("seconds", 0)
     add_cost(
         f"voice job {job.id[-6:]} [{gpu_platform('job', job.id)}]",
         seconds,
         JOB_PRICE,
-        gen_s=sum(metrics["latency_s"]),
+        gen_s=gen_s,
     )
     return str(local)
 
 
 def generate_voice(ctx: RunContext[Card], text: str) -> str:
     """
-    Voice the record's line with the Italian Kokoro preset, as one spot Job, and
-    return the WAV path. The gate lets it through only after a dish got PASS.
+    Voice the record's line with the cast voice (chatterbox cloned from the
+    committed synthetic reference), as one spot Job, and return the WAV path.
+    The gate lets it through only after a dish got PASS.
     """
     card = ctx.deps
     refusal = gate_speech(card)

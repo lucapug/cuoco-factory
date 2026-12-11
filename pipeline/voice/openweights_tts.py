@@ -161,27 +161,49 @@ for i, ref in enumerate(json.loads({refs_json!r})):
     )
 
 
-def generate_chatterbox(text: str, out: Path) -> None:
-    out.mkdir(parents=True, exist_ok=True)  # torchaudio.save doesn't create dirs
+def read_samples(path: str) -> tuple[int, np.ndarray]:
+    """(rate, samples) as float32 in [-1, 1] — save_wav's expected scale.
+    (Unnormalized int16 re-saved through save_wav saturates the whole file.)"""
+    with wave.open(path, "rb") as f:
+        return (
+            f.getframerate(),
+            np.frombuffer(f.readframes(f.getnframes()), dtype=np.int16).astype("float32")
+            / 32767.0,
+        )
+
+
+def generate_chatterbox(
+    text: str,
+    out: Path,
+    reference: str | None = None,
+    exaggeration: float = 0.8,
+    trim: bool = True,
+) -> None:
+    """One production take, or the casting takes when no reference is given.
+
+    reference: a WAV path inside the job (the committed synthetic timbre,
+    injected by the driver); None uses chatterbox's default voice (casting).
+    trim: also write the tail-trimmed twin (`voice-0-trim.wav`) — the vocoder
+    keeps generating past the text end, and the trimmed take is production.
+    """
+    out.mkdir(parents=True, exist_ok=True)  # save_wav doesn't create dirs
     # setuptools<81: chatterbox's watermarker (perth) imports pkg_resources,
     # which setuptools >=81 removed — the import then silently becomes None
     # and chatterbox crashes calling it. (Verified locally on 2026-12-09.)
     py = fresh_venv("cb", ["setuptools<81", "chatterbox-tts"])
-    # The multilingual class lives in chatterbox.mtl_tts (PyPI 0.1.7); the
-    # default voice (no audio_prompt_path) keeps the cast synthetic. Two
-    # takes: the default, and a more exaggerated one for expressiveness.
+    prompt = repr(reference) if reference else "None"
     run_python(
         py,
         f"""
+import sys; sys.path.insert(0, "/job")
+from openweights_tts import save_wav, read_samples, trim_tail
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 
 model = ChatterboxMultilingualTTS.from_pretrained(device="cuda")
-wav = model.generate({text!r}, "it")
-import sys; sys.path.insert(0, "/job")
-from openweights_tts import save_wav
+wav = model.generate({text!r}, "it", audio_prompt_path={prompt}, exaggeration={exaggeration})
 save_wav(wav, {str(out / 'voice-0.wav')!r}, sample_rate=model.sr)
-wav = model.generate({text!r}, "it", exaggeration=0.8)
-save_wav(wav, {str(out / 'voice-1.wav')!r}, sample_rate=model.sr)
+rate, samples = read_samples({str(out / 'voice-0.wav')!r})
+save_wav(trim_tail(samples, rate), {str(out / 'voice-0-trim.wav')!r}, sample_rate=rate)
 print("chatterbox wavs written", flush=True)
 """,
         timeout_s=1500,
@@ -202,7 +224,13 @@ def main(request_path: str) -> None:
     text = request["text"]
     started = time.monotonic()
     if request["model"] == "chatterbox":
-        generate_chatterbox(text, out)  # the candidate writes voice-0.wav/1.wav inside
+        generate_chatterbox(
+            text,
+            out,
+            reference=request.get("reference"),
+            exaggeration=request.get("exaggeration", 0.8),
+            trim=request.get("trim", True),
+        )  # production: voice-0.wav + voice-0-trim.wav
     elif request["model"] == "chatterbox-f":
         generate_chatterbox_f(text, out)
     elif request["model"] == "xtts":

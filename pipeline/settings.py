@@ -36,7 +36,14 @@ DISH_SEED = 7  # the casting pin: same seed family as the anchor
 # that contain almonds. The two layers are joined in gpu_tools.generate_dish.
 DISH_NEGATIVE_PROMPT = "text, letters, watermark, logo, people, photographic"
 
-# --- Kokoro, the voice (Italian preset, docs/proposal.md section 3) ------------
+# --- the voice (cast on 2026-12-11, see pipeline/voice/VOICE-SELECTION.md) -----
+# Production: Chatterbox Multilingual, cloned from the committed synthetic
+# reference (Kokoro af_bella reading an English line — never a real person),
+# theatrical exaggeration, tail-trimmed in-job. Kokoro stays the fallback model
+# (male im_nicola — kept only as a plumbing test voice).
+VOICE_MODEL = "chatterbox"
+VOICE_EXAGGERATION = 0.8
+VOICE_REFERENCE = Path(__file__).resolve().parent / "voice" / "references" / "nonna-ref.wav"
 KOKORO_MODEL = "hexgrad/Kokoro-82M"
 KOKORO_VOICE = "im_nicola"
 KOKORO_LANG_CODE = "i"
