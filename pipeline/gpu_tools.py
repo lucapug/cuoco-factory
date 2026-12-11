@@ -3,10 +3,10 @@
 The agent decides WHEN to start and stop the Endpoint (the 2.3 pattern); our
 code decides everything else — image, GPU, disk, token, and the seeds of a
 dish batch (the course's options pattern: several candidates, the judge
-picks). The voice line runs as
-a spot Job on the Module 1 worker image (it has Kokoro and espeak-ng), the
-2.3 Job pattern: our code injects job_gen.py + a request.json, the Job writes
-into the bucket and stops by itself, and we copy the result back.
+picks). The voice line runs as a spot Job on the Module 1 worker image, the
+2.3 Job pattern: our code injects a script from pipeline/jobs + a
+request.json, the Job writes into the bucket and stops by itself, and we
+copy the result back.
 """
 
 import json
@@ -232,7 +232,19 @@ def generate_dish(ctx: RunContext[Card], prompt: str) -> list[str] | str:
     return paths
 
 
-# --- the voice Job ------------------------------------------------------------
+# --- the voice Job ----------------------------------------------------------------
+
+# The scripts injected into a Job: they run inside the worker container (as /job/<name>),
+# never here. Files to ship, not modules to import.
+JOBS_DIR = Path(__file__).parent / "jobs"
+
+
+def job_input(path: Path, what: str) -> Path:
+    """A file a Job needs, checked before anything is submitted to Nebius:
+    a missing or moved file must cost nothing to find out."""
+    if not path.is_file():
+        raise FileNotFoundError(f"{what} is not at {path}: no Job was submitted")
+    return path
 
 
 def preempted(job) -> bool:
@@ -246,21 +258,21 @@ def run_voice_job(text: str, run_id: str, media_dir: Path) -> str:
     wait, copy the WAV and its metrics back, record the cost. Returns the WAV path.
 
     The voice model comes from settings (cast on 2026-12-11, see
-    pipeline/voice/VOICE-SELECTION.md): chatterbox cloned from the committed
-    synthetic reference (the production take is the trimmed twin), or the
-    Kokoro fallback."""
+    docs/voice-selection.md): chatterbox cloned from the committed synthetic
+    reference (the production take is the trimmed twin), or the Kokoro fallback."""
     name = f"voice-{datetime.now():%Y%m%d-%H%M%S}"
     remote = f"cuoco/runs/{run_id}/voice/{name}"
     local = media_dir / f"{name}.wav"
     media_dir.mkdir(parents=True, exist_ok=True)
 
     if settings.VOICE_MODEL == "chatterbox":
-        script = Path(__file__).parent / "voice" / "openweights_tts.py"
+        script = job_input(JOBS_DIR / "openweights_tts.py", "the TTS script")
         script_name = "openweights_tts.py"
         # inject_files caps at 64 KiB per file: the reference (204 KB) travels
         # in the bucket instead, which the Job has mounted at /data
         ref_remote = f"cuoco/voice/references/{settings.VOICE_REFERENCE.name}"
-        s3("cp", str(settings.VOICE_REFERENCE), f"s3://{settings.BUCKET}/{ref_remote}")
+        reference = job_input(settings.VOICE_REFERENCE, "the voice reference")
+        s3("cp", str(reference), f"s3://{settings.BUCKET}/{ref_remote}")
         request = json.dumps(
             {
                 "model": "chatterbox",
@@ -276,7 +288,7 @@ def run_voice_job(text: str, run_id: str, media_dir: Path) -> str:
         ]
         output = "voice-0-trim.wav"  # the production take
     else:  # the Kokoro fallback
-        script = Path(__file__).parent / "job_gen.py"
+        script = job_input(JOBS_DIR / "job_gen.py", "the worker script")
         script_name = "job_gen.py"
         request = json.dumps(
             {

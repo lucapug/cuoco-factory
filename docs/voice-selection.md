@@ -10,7 +10,7 @@ document the why. The voice line used for every round is 041's
 tail-trimmed** — the take `voice-2-ex0.8-trim` of round 2.
 
 - **Model**: `chatterbox-tts` 0.1.7 (`ChatterboxMultilingualTTS`), MIT licence.
-- **Reference timbre**: `references/nonna-ref.wav` — a SYNTHETIC clip: Kokoro's
+- **Reference timbre**: `assets/voice/nonna-ref.wav` — a SYNTHETIC clip: Kokoro's
   warm female voice `af_bella` reading an English line. The character's timbre
   is designed from generated material; no real person's voice is cloned.
 - **Settings**: `language_id="it"`, `exaggeration=0.8` (the theatrical energy
@@ -42,6 +42,6 @@ tail-trimmed** — the take `voice-2-ex0.8-trim` of round 2.
 ## Production wiring
 
 `pipeline/settings.py` pins: `VOICE_MODEL="chatterbox"`,
-`VOICE_EXAGGERATION=0.8`, `VOICE_REFERENCE` (this file's sibling
-`references/nonna-ref.wav`, injected into every speech Job). The tail trim
+`VOICE_EXAGGERATION=0.8`, `VOICE_REFERENCE` (`assets/voice/nonna-ref.wav`,
+a pinned input of the pipeline, shipped to every speech Job through the bucket). The tail trim
 runs in-job right after generation.

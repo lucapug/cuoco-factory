@@ -18,6 +18,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parent.parent
+RUNS_DIR = ROOT / "runs"  # what the runs write locally: the bucket's layout, cuoco/runs/<run_id>/
 load_dotenv(ROOT / ".env", override=True)
 
 # --- Sana, the dish illustrator (docs/proposal.md section 3) -------------------
@@ -41,14 +42,15 @@ DISH_OPTIONS = 8
 # that contain almonds. The two layers are joined in gpu_tools.generate_dish.
 DISH_NEGATIVE_PROMPT = "text, letters, watermark, logo, people, photographic"
 
-# --- the voice (cast on 2026-12-11, see pipeline/voice/VOICE-SELECTION.md) -----
+# --- the voice (cast on 2026-12-11, see docs/voice-selection.md) ---------------------
 # Production: Chatterbox Multilingual, cloned from the committed synthetic
 # reference (Kokoro af_bella reading an English line — never a real person),
 # theatrical exaggeration, tail-trimmed in-job. Kokoro stays the fallback model
 # (male im_nicola — kept only as a plumbing test voice).
 VOICE_MODEL = "chatterbox"
 VOICE_EXAGGERATION = 0.8
-VOICE_REFERENCE = Path(__file__).resolve().parent / "voice" / "references" / "nonna-ref.wav"
+# A pinned input of the pipeline rather than part of the package: the voice's identity
+VOICE_REFERENCE = ROOT / "assets" / "voice" / "nonna-ref.wav"
 KOKORO_MODEL = "hexgrad/Kokoro-82M"
 KOKORO_VOICE = "im_nicola"
 KOKORO_LANG_CODE = "i"

@@ -5,7 +5,7 @@ the dish. What makes that true is plain code, so it is checked here with a
 fake generator and a fake judge: the seeds a batch gets, when the batches run
 out, and that the review stops at the first PASS.
 
-    .venv/bin/python -m pipeline.test_dish_options
+    uv run pytest
 """
 
 import asyncio

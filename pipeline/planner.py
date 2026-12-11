@@ -47,7 +47,7 @@ Write three prompts, and the English caption of the voice line:
 
 - dish_prompt: for a text-to-image model. It describes the finished dish, ready
   to eat, composed the way the record's plating says.
-  KEEP IT SHORT: the tuned comparison of 2026-12-09 (pipeline/runs/
+  KEEP IT SHORT: the tuned comparison of 2026-12-09 (runs/
   20261209T154426Z-tune/) showed Sana follows a 2-4 sentence prompt far better
   than a long descriptive paragraph — the short variant got the judge's PASS,
   the long ones drifted into icing or lost the nuts. So: the style language

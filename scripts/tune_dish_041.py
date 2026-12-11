@@ -9,7 +9,7 @@ the judge's fixes from the first runs (baked golden shortcrust top, slim ivory
 pine nuts studded into the crust, dry matte icing-sugar dust). Every image
 goes to the same pinned judge with the same brief.
 
-    .venv/bin/python -m pipeline.tune_dish_041
+    uv run python scripts/tune_dish_041.py
 """
 
 import asyncio
@@ -30,7 +30,7 @@ from pipeline.judge import image_judge_for, judge
 from pipeline.media import ImageGenerator
 from pipeline.planner import make_planner
 from pipeline.recipe_card import Card
-from pipeline.settings import ROOT
+from pipeline.settings import ROOT, RUNS_DIR
 
 # Fixed negatives for ALL variants, so the prompt differences stay isolated:
 # the series rules + this dish's known confusions (judge feedback, run 3-4).
@@ -85,7 +85,7 @@ async def main() -> None:
     settings.require_env("NEBIUS_API_KEY", "BUCKET")
     rec = record()
     run_id = f"{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}-tune"
-    out = ROOT / "pipeline" / "runs" / run_id / "media"
+    out = RUNS_DIR / run_id / "media"
     out.mkdir(parents=True, exist_ok=True)
     print(f"run_id: {run_id}")
 

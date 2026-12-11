@@ -2,7 +2,7 @@
 
 The voice waits for a dish PASS, and speaks the record's own line.
 
-    .venv/bin/python -m pipeline.test_gates
+    uv run pytest
 """
 
 from types import SimpleNamespace

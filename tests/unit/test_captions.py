@@ -3,7 +3,7 @@
 The spoken line is captioned in Italian (the record's own voice line) and in
 English (the planner's), timed by the WAV: one cue, as long as the voice.
 
-    .venv/bin/python -m pipeline.test_captions
+    uv run pytest
 """
 
 import json

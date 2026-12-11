@@ -18,10 +18,10 @@ di planner.py: niente inchino per la nonna, dinamica 2D-flat).
 **Da fare (utente)**: 1) commit del piano — NON committato: `pipeline/`
 (settings, media, recipe_card, planner, gpu_tools, agent, trace, run_041,
 test_gates, README + nuovi captions.py, test_dish_options.py,
-test_captions.py) + `pipeline/runs/20261211T155006Z/trace.json` + log
+test_captions.py) + `runs/20261211T155006Z/trace.json` + log
 `2026-live-options.log` (i media restano locali per convenzione .gitignore);
 2) ascolto finale del take in-loop
-`pipeline/runs/20261211T155006Z/media/voice-20261211-165439.wav`; 3) decide
+`runs/20261211T155006Z/media/voice-20261211-165439.wav`; 3) decide
 se la PASS del seed 9 va bene come dish del record (vedi sotto). Prossimo
 impegno del corso: HW3 (scadenza 21 dic 23:59 UTC).
 
@@ -72,14 +72,14 @@ Run totale 651 s; cleanup pulito (endpoint eliminato, Job COMPLETED).
 ## VOCE CASTATA (11 dic) — produzione attiva
 
 **Chatterbox Multilingual** (MIT, `chatterbox.mtl_tts` PyPI 0.1.7), clone dalla
-reference sintetica `pipeline/voice/references/nonna-ref.wav` (af_bella che
+reference sintetica `assets/voice/nonna-ref.wav` (af_bella che
 legge una riga EN — mai voci di persone reali), `exaggeration=0.8`, coda
 tagliata col gate di energia (il vocoder continua oltre il testo). Decisione +
-3 round documentati in `pipeline/voice/VOICE-SELECTION.md`. Take di produzione
-verificato live (1.4 s): `pipeline/runs/20261211T145025Z-voicetest/media/`.
+3 round documentati in `docs/voice-selection.md`. Take di produzione
+verificato live (1.4 s): `runs/20261211T145025Z-voicetest/media/`.
 `run_voice_job` instrada da settings (`VOICE_MODEL=chatterbox`), fallback
 Kokoro `im_nicola` (maschile — solo plumbing test). Round 2 nel bucket:
-`pipeline/runs/20261211T135316Z/chatterbox-f/` (if_sara esiste: voce IT
+`runs/20261211T135316Z/chatterbox-f/` (if_sara esiste: voce IT
 femminile ma giovane; il direttore ha scelto il timbro af_bella ex0.8-trim).
 Gotha nuovi: **inject_files cap 64 KiB/file** (la reference viaggia nel
 bucket, montato su /data); **scala int16** — read_samples non normalizzato +
@@ -133,7 +133,7 @@ per gli esercizi). Run live eseguite: 2 run complete (~0.28 USD ciascuna,
   variato, vedi «Record 041 completo»; qui la storia del 9 dic sera): 9 RETRY
   su 10
   render totali, giudice sempre confermato a vista (7 verifiche, 0 errori).
-  Ingegneria del prompt FATTA (`pipeline/tune_dish_041.py`): 4 varianti a
+  Ingegneria del prompt FATTA (`scripts/tune_dish_041.py`): 4 varianti a
   seed fisso su endpoint caldo (0.19 USD) → **vinto il prompt BREVE** (v4
   PASS; i lunghi finivano in glassa o perdevano i pinoli) → regola di
   brevità 2-4 frasi + prompt-passante come target shape nel planner.
@@ -159,7 +159,7 @@ per gli esercizi). Run live eseguite: 2 run complete (~0.28 USD ciascuna,
   dal CSV + `caption_en` come terzo campo del PlannerPlan (traduzione LLM,
   pennies, pinata nel trace); timing SRT deterministico dalla durata del WAV.
 - **VOCE — casting A/B in sospeso**: Kokoro 3 varianti OK e ascoltabili in
-  `pipeline/runs/20261209T162258Z/`; Chatterbox fallito 5 volte per una catena
+  `runs/20261209T162258Z/`; Chatterbox fallito 5 volte per una catena
   di cause tutte trovate e fixate localmente (venv senza pip → --without-pip +
   get-pip; classe multilingue in `chatterbox.mtl_tts` PyPI 0.1.7, non
   `chatterbox.tts`; path file passato come dir; **setuptools ≥81 ha rimosso

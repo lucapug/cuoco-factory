@@ -12,3 +12,25 @@ dependencies = [
     "pillow>=10",
     "python-dotenv>=1",
 ]
+
+# `uv sync` installs the pipeline into the venv, so `import pipeline` works
+# wherever a script or a test is started from. The package sits at the repo root.
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "pipeline"
+
+[dependency-groups]
+dev = ["pytest>=9"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# A `live` test calls real services (GPU, LLM) and costs money: it never runs
+# unless it is asked for, with `pytest -m live`.
+addopts = "-m 'not live' --strict-markers"
+markers = [
+    "live: calls real GPU or LLM services and costs money — run on purpose with -m live",
+]

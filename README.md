@@ -39,12 +39,14 @@ exact image; voice consistency comes from **one fixed preset voice**.
 
 | Path | What |
 |---|---|
-| `docs/project-rubric.md` | The peer-review rubric this project is built against (frozen copy) |
-| `docs/proposal.md` | The capstone proposal (filled template) |
-| `casting/` | Stage 0: the chef casting — open (Sana on Nebius) and frontier (OpenAI images API) variants over the same 10 candidate prompts |
-| `data/` | `recipes_100.csv` input records (planned) |
-| `pipeline/` | Planner → generate → judge → storage (Modules 2–4, planned) |
-| `evaluation/` | Golden set, judge-vs-human labels, quality baseline (Module 4, planned) |
+| `pipeline/` | The factory's code: agent, planner, judge, GPU tools, trace — plus `jobs/`, the scripts injected into Nebius Jobs |
+| `scripts/` | Everything run by hand: the per-recipe run, casting, tuning — see [`scripts/README.md`](scripts/README.md) |
+| `tests/` | pytest: unit tests and integration tests, offline |
+| `data/` | `recipes_100.csv`, the input records |
+| `assets/` | Pinned inputs the pipeline reads: the voice reference |
+| `casting/` | Stage 0: the chef casting — open (Sana on Nebius) and frontier (OpenAI images API) variants over the same candidate prompts — and the selected anchor |
+| `docs/` | [`proposal.md`](docs/proposal.md), [`project-rubric.md`](docs/project-rubric.md), decision records; `docs/internal/` holds working notes |
+| `runs/` | What every run writes, locally: traces are committed, media goes to the bucket |
 
 ## Casting (stage 0)
 

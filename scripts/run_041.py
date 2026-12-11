@@ -6,8 +6,8 @@ dish as options (one prompt, several seeds), has them judged, and only after
 a PASS does it voice the record's line as a spot Job — the Module 2 patterns
 on the capstone's data.
 
-    .venv/bin/python -m pipeline.run_041           # dry: prompts and plan, no cost
-    .venv/bin/python -m pipeline.run_041 --live    # real GPUs (a few cents)
+    uv run python scripts/run_041.py           # dry: the flow, no cost
+    uv run python scripts/run_041.py --live    # real GPUs (a few cents)
 
 Whatever happens to the agent, the finally block stops the Endpoints and
 cancels unfinished Jobs; the trace records the costs and goes to the bucket.
@@ -18,14 +18,13 @@ import asyncio
 import csv
 import time
 from datetime import datetime, timezone
-from pathlib import Path
 
 from pipeline.agent import media_agent
 from pipeline.agent_utils import NamedCallback
 from pipeline.gpu_tools import jobs, stop_endpoints
 from pipeline.gpu_utils import delete_agent_endpoints, delete_unfinished_jobs, print_costs
 from pipeline.recipe_card import Card
-from pipeline.settings import ROOT, require_env
+from pipeline.settings import ROOT, RUNS_DIR, require_env
 from pipeline.trace import save_trace
 
 RECIPE_ID = "041"
@@ -42,7 +41,7 @@ def load_record(recipe_id: str) -> dict:
 async def main(live: bool) -> None:
     record = load_record(RECIPE_ID)
     run_id = f"{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}"
-    media_dir = ROOT / "pipeline" / "runs" / run_id / "media"
+    media_dir = RUNS_DIR / run_id / "media"
     card = Card(record=record, run_id=run_id, media_dir=media_dir)
     print(f"record {record['id']}: {record['recipe']} ({record['region']}, {record['course']})")
     print(f"voice line: {record['voice_line']}")

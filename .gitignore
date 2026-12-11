@@ -7,12 +7,19 @@ __pycache__/
 *.pyc
 .venv/
 .ipynb_checkpoints/
+.pytest_cache/
 
-# Local run scratch (committed artifacts live under casting/runs/<id>/: manifest + contact sheet only;
-# raw PNGs stay local - the open leg is reproducible from seed + pinned model revision)
-/runs/
+# Casting (stage 0): committed artifacts live under casting/runs/<id>/ — manifest + contact
+# sheet only; raw PNGs stay local, the open leg is reproducible from seed + pinned model revision
 casting/runs/**/*.png
 .DS_Store
 
-# pipeline: trace.json is committed, raw media stays local (and goes to the bucket)
-pipeline/runs/**/media/
+# runs/: what every run writes locally — same layout as the bucket (cuoco/runs/<run_id>/).
+# Git keeps only the evidence: run traces, tuning results, the audio a selection cites.
+# A run's media/ folder, logs and request files stay local (and in the bucket).
+/runs/**
+!/runs/**/
+!/runs/**/trace.json
+!/runs/**/tune.json
+!/runs/**/*.wav
+/runs/**/media/

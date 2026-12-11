@@ -10,7 +10,7 @@ back for the user's ears — the judge can't replace a human ear here:
   (xtts dropped: Coqui TTS needs Python <3.11, the worker runs 3.12, and its
   CPML license doesn't fit the MIT project)
 
-    .venv/bin/python -m pipeline.voice_casting
+    uv run python scripts/voice_casting.py [--only kokoro,chatterbox]
 """
 
 import json
@@ -21,15 +21,15 @@ from pathlib import Path
 import nebius_serverless as ns
 
 from pipeline import settings
+from pipeline.gpu_tools import JOBS_DIR
 from pipeline.gpu_utils import delete_unfinished_jobs, nebius, s3
 
 VOICE_LINE = "La nonna non sbaglia mai!"
-PIPELINE_DIR = Path(__file__).resolve().parent
 
 CANDIDATES = [
     {
         "name": "kokoro",
-        "script": PIPELINE_DIR / "job_gen.py",
+        "script": JOBS_DIR / "job_gen.py",
         "request": {
             "kind": "speech",
             "lang_code": settings.KOKORO_LANG_CODE,
@@ -44,7 +44,7 @@ CANDIDATES = [
     },
     {
         "name": "chatterbox",
-        "script": PIPELINE_DIR / "voice" / "openweights_tts.py",
+        "script": JOBS_DIR / "openweights_tts.py",
         "request": {"model": "chatterbox", "text": VOICE_LINE},
         "outputs": ["voice-0.wav", "voice-1.wav"],
     },
@@ -52,7 +52,7 @@ CANDIDATES = [
         # female + older-sounding takes, cloned from synthetic female references;
         # raw and tail-trimmed twins for the breath-artifact A/B
         "name": "chatterbox-f",
-        "script": PIPELINE_DIR / "voice" / "openweights_tts.py",
+        "script": JOBS_DIR / "openweights_tts.py",
         "request": {"model": "chatterbox-f", "text": VOICE_LINE},
         "recursive": True,
         "outputs": [],
@@ -122,7 +122,7 @@ def run_candidate(candidate: dict, run_id: str, out_dir: Path) -> dict:
 def main(only: str | None = None) -> None:
     settings.require_env("NEBIUS_API_KEY", "BUCKET")
     run_id = f"{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}"
-    out_dir = ROOT_DIR / "pipeline" / "runs" / run_id
+    out_dir = settings.RUNS_DIR / run_id
     out_dir.mkdir(parents=True, exist_ok=True)
     print(f"voice casting, run_id {run_id}: one line, three candidates\n{VOICE_LINE!r}\n")
 
@@ -144,8 +144,6 @@ def main(only: str | None = None) -> None:
             if "file" in wav and "error" not in wav:
                 print(f"  {out_dir / wav['file']}")
 
-
-ROOT_DIR = Path(__file__).resolve().parent.parent
 
 if __name__ == "__main__":
     import argparse
