@@ -48,6 +48,15 @@ CANDIDATES = [
         "request": {"model": "chatterbox", "text": VOICE_LINE},
         "outputs": ["voice-0.wav", "voice-1.wav"],
     },
+    {
+        # female + older-sounding takes, cloned from synthetic female references;
+        # raw and tail-trimmed twins for the breath-artifact A/B
+        "name": "chatterbox-f",
+        "script": PIPELINE_DIR / "voice" / "openweights_tts.py",
+        "request": {"model": "chatterbox-f", "text": VOICE_LINE},
+        "recursive": True,
+        "outputs": [],
+    },
 ]
 
 
@@ -80,16 +89,29 @@ def run_candidate(candidate: dict, run_id: str, out_dir: Path) -> dict:
         job.wait()
         result = {"job": job.id, "status": job.status, "wavs": []}
         if job.status == "COMPLETED":
-            for wav in candidate["outputs"]:
-                local = out_dir / f"{candidate['name']}-{wav}"
-                try:
-                    s3("cp", f"s3://{settings.BUCKET}/{remote}/{wav}", str(local))
-                    with wave.open(str(local), "rb") as f:
+            if candidate.get("recursive"):
+                # variable outputs (reference-dependent takes): copy everything back
+                local_dir = out_dir / candidate["name"]
+                s3("cp", f"s3://{settings.BUCKET}/{remote}/", f"{local_dir}/", "--recursive")
+                for wav in sorted(local_dir.glob("*.wav")):
+                    with wave.open(str(wav), "rb") as f:
                         result["wavs"].append(
-                            {"file": local.name, "duration_s": round(f.getnframes() / f.getframerate(), 2)}
+                            {
+                                "file": f"{candidate['name']}/{wav.name}",
+                                "duration_s": round(f.getnframes() / f.getframerate(), 2),
+                            }
                         )
-                except Exception as e:  # a missing output shouldn't kill the casting
-                    result["wavs"].append({"file": local.name, "error": str(e)[:120]})
+            else:
+                for wav in candidate["outputs"]:
+                    local = out_dir / f"{candidate['name']}-{wav}"
+                    try:
+                        s3("cp", f"s3://{settings.BUCKET}/{remote}/{wav}", str(local))
+                        with wave.open(str(local), "rb") as f:
+                            result["wavs"].append(
+                                {"file": local.name, "duration_s": round(f.getnframes() / f.getframerate(), 2)}
+                            )
+                    except Exception as e:  # a missing output shouldn't kill the casting
+                        result["wavs"].append({"file": local.name, "error": str(e)[:120]})
         return result
     except Exception as e:
         return {"job": None, "status": f"error: {str(e)[:160]}", "wavs": []}

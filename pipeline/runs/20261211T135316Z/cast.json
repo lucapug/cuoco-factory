@@ -1,0 +1,73 @@
+{
+  "run_id": "20261211T135316Z",
+  "line": "La nonna non sbaglia mai!",
+  "candidates": [
+    {
+      "job": "aijob-e00drzd9bx3r52hp8x",
+      "status": "COMPLETED",
+      "wavs": [
+        {
+          "file": "chatterbox-f/ref-af_bella.wav",
+          "duration_s": 4.25
+        },
+        {
+          "file": "chatterbox-f/ref-af_heart.wav",
+          "duration_s": 3.83
+        },
+        {
+          "file": "chatterbox-f/ref-if_sara.wav",
+          "duration_s": 2.3
+        },
+        {
+          "file": "chatterbox-f/voice-0-ex0.6-raw.wav",
+          "duration_s": 2.86
+        },
+        {
+          "file": "chatterbox-f/voice-0-ex0.6-trim.wav",
+          "duration_s": 2.86
+        },
+        {
+          "file": "chatterbox-f/voice-0-ex0.8-raw.wav",
+          "duration_s": 2.98
+        },
+        {
+          "file": "chatterbox-f/voice-0-ex0.8-trim.wav",
+          "duration_s": 1.4
+        },
+        {
+          "file": "chatterbox-f/voice-1-ex0.6-raw.wav",
+          "duration_s": 2.3
+        },
+        {
+          "file": "chatterbox-f/voice-1-ex0.6-trim.wav",
+          "duration_s": 2.3
+        },
+        {
+          "file": "chatterbox-f/voice-1-ex0.8-raw.wav",
+          "duration_s": 3.74
+        },
+        {
+          "file": "chatterbox-f/voice-1-ex0.8-trim.wav",
+          "duration_s": 3.74
+        },
+        {
+          "file": "chatterbox-f/voice-2-ex0.6-raw.wav",
+          "duration_s": 2.68
+        },
+        {
+          "file": "chatterbox-f/voice-2-ex0.6-trim.wav",
+          "duration_s": 1.3
+        },
+        {
+          "file": "chatterbox-f/voice-2-ex0.8-raw.wav",
+          "duration_s": 5.2
+        },
+        {
+          "file": "chatterbox-f/voice-2-ex0.8-trim.wav",
+          "duration_s": 1.3
+        }
+      ],
+      "name": "chatterbox-f"
+    }
+  ]
+}
