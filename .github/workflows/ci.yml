@@ -1,0 +1,42 @@
+# The offline test suite on every push and pull request: unit and integration
+# tests, on the oldest and the newest Python the project supports.
+#
+# No secrets here, on purpose. Nothing a test can reach is able to start a GPU
+# or call a paid model: the models answer from a script and the GPU side is
+# faked. The checks that need the real services are the scripts, run by hand
+# and for money (scripts/README.md). They never run here.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: pytest on Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      # --locked: install exactly what uv.lock says, and fail if pyproject.toml
+      # changed without the lock following
+      - name: Install
+        run: uv sync --locked
+
+      # pyproject.toml configures pytest: the tests folder, and the live tests
+      # deselected (there are none today; a live test would carry that marker)
+      - name: Test
+        run: uv run pytest

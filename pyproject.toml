@@ -28,8 +28,13 @@ dev = ["pytest>=9"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-# A `live` test calls real services (GPU, LLM) and costs money: it never runs
-# unless it is asked for, with `pytest -m live`.
+# Three tiers, two of them run by default. `uv run pytest` runs the offline
+# tests — unit (tests/unit) and integration (tests/integration): nothing they
+# reach can start a GPU or call a paid model. A `live` test would call the
+# real services and cost money, so it never runs unless asked for, with
+# `pytest -m live`. No test carries the marker today: the checks that need
+# the real services are the scripts (scripts/README.md), run by hand.
+# --strict-markers: a mistyped marker is an error, not a silently ignored tag.
 addopts = "-m 'not live' --strict-markers"
 markers = [
     "live: calls real GPU or LLM services and costs money — run on purpose with -m live",

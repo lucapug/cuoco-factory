@@ -1,185 +1,175 @@
-"""The dish options, tested offline: no agent, no LLM, no GPU (the 2.4 pattern).
+"""The dish options, in plain code.
 
 One batch is the same prompt at several seeds, and the judge's first PASS is
-the dish. What makes that true is plain code, so it is checked here with a
-fake generator and a fake judge: the seeds a batch gets, when the batches run
-out, and that the review stops at the first PASS.
-
-    uv run pytest
+the dish. What makes that true is code, so it is checked with a fake
+generator and a fake judge: the seeds a batch gets, when the batches run out,
+and that the review stops at the first PASS.
 """
 
 import asyncio
-import time
 from types import SimpleNamespace
 
 from pipeline import agent, gpu_tools, settings
 from pipeline.gpu_tools import generate_dish
-from pipeline.judge import Review
-from pipeline.planner import PlannerPlan
 from pipeline.recipe_card import Card, Dish, gate_speech
 
-PROMPT = "a wedge of torta della nonna on a cream plate"
-RECORD = {  # what the judge's brief is built from: the fields of a recipes_100.csv row
-    "recipe": "torta della nonna",
-    "region": "toscana",
-    "course": "dolce",
-    "key_ingredients": "custard tart; pine nuts; powdered sugar",
-    "plating": "wedge slice on a plate; visible custard layer; pine nuts on golden top",
-    "hot": "cold",
-    "voice_line": "La nonna non sbaglia mai!",
-}
-PLAN = PlannerPlan(
-    dish_prompt=PROMPT,
-    motion_prompt="steam rises",
-    negative_prompt="pine branches",
-    caption_en="Grandma is never wrong!",
-)
 
-
-class FakeContext:
+def ctx(card: Card) -> SimpleNamespace:
     """What a tool reads from its RunContext: the Card, and a usage to count tokens in."""
-
-    def __init__(self, card: Card):
-        self.deps = card
-        self.usage = None
+    return SimpleNamespace(deps=card, usage=None)
 
 
-class FakeEndpoint:
-    """A warm dish endpoint: the generator takes its URL and token from it."""
-
-    url = "http://dish-endpoint"
-    token = "fake"
-
-
-class FakeGenerator:
-    """Stands in for ImageGenerator: renders no image, remembers every call."""
-
-    renders = []  # (prompt, seed) of every generate_image_tool call, in order
-    last = None  # the last instance made, to read its settings from
-
-    def __init__(self, endpoint, model, **kwargs):
-        self.kwargs = kwargs
-        FakeGenerator.last = self
-
-    def generate_image_tool(self, prompt, prefix="sana", seed=None):
-        FakeGenerator.renders.append((prompt, seed))
-        return f"media/{prefix}-{len(FakeGenerator.renders)}.png"
-
-
-class FakeJudge:
-    """Stands in for the judge agent: answers from a script, counts its calls."""
-
-    def __init__(self, *verdicts: str):
-        self.verdicts = list(verdicts)
-        self.calls = 0
-
-    async def __call__(self, judge_agent, image, **kwargs):
-        self.calls += 1
-        verdict = self.verdicts.pop(0)
-        retry = verdict == "RETRY"  # a RETRY has to say what to change
-        return SimpleNamespace(
-            output=Review(
-                verdict=verdict,
-                problems=["no pine nuts visible"] if retry else [],
-                fix="add slim pine nuts on the crust" if retry else "",
-            )
-        )
-
-
-def warm_fake_endpoint() -> None:
-    """Make generate_dish find a running endpoint and a generator that costs nothing."""
-    gpu_tools.endpoints["sana"] = FakeEndpoint()
-    gpu_tools.running_since["sana"] = time.monotonic()
-    gpu_tools.ImageGenerator = FakeGenerator
-
-
-def card_with_dishes(count: int) -> Card:
+def card_with_dishes(record: dict, plan, media_dir, count: int) -> Card:
     """A card with `count` rendered options of one batch, none reviewed."""
-    card = Card(record=RECORD, run_id="test", plan=PLAN)
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
     for seed in card.next_seeds(count):
         card.dishes.append(
-            Dish(path=f"media/dish_seed{seed}.png", prompt=PROMPT, seed=seed, batch=1)
+            Dish(path=f"media/dish_seed{seed}.png", prompt=plan.dish_prompt, seed=seed, batch=1)
         )
     return card
 
 
-def test_batches() -> None:
-    card = Card(record=RECORD, run_id="test")
-    ctx = FakeContext(card)
-    warm_fake_endpoint()
+def first_seeds() -> list[int]:
+    return [settings.DISH_SEED + i for i in range(settings.DISH_OPTIONS)]
 
-    # no plan yet: refused before anything is rendered
-    refusal = generate_dish(ctx, PROMPT)
-    assert refusal == "Stop: the prompts aren't written yet. Call plan_recipe first."
-    card.plan = PLAN
 
-    # one batch: the same prompt at DISH_OPTIONS seeds, DISH_SEED + the option's index
-    n = settings.DISH_OPTIONS
-    first = generate_dish(ctx, PROMPT)
-    assert len(first) == n, first
-    seeds = [dish.seed for dish in card.dishes]
-    assert seeds == [settings.DISH_SEED + i for i in range(n)], seeds
+# --- generating a batch --------------------------------------------------------------------
+
+
+def test_a_batch_is_one_prompt_at_consecutive_seeds(
+    record, plan, warm_endpoint, generator, media_dir
+):
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
+
+    paths = generate_dish(ctx(card), plan.dish_prompt)
+
+    assert len(paths) == settings.DISH_OPTIONS
+    assert [dish.seed for dish in card.dishes] == first_seeds()
     assert {dish.batch for dish in card.dishes} == {1} and card.dish_batches == 1
-    assert FakeGenerator.renders == [(PROMPT, seed) for seed in seeds]
-    # the two negative layers reach the server joined: the series rules + the dish's
-    negatives = FakeGenerator.last.kwargs["negative_prompt"]
-    assert negatives == f"{settings.DISH_NEGATIVE_PROMPT}, pine branches", negatives
+    assert generator.renders == [(plan.dish_prompt, seed) for seed in first_seeds()]
 
-    # a retry batch: new seeds, it never repeats the ones already tried
-    generate_dish(ctx, PROMPT + " with slim pine nuts on the crust")
+
+def test_the_two_negative_layers_reach_the_server_joined(
+    record, plan, warm_endpoint, generator, media_dir
+):
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
+
+    generate_dish(ctx(card), plan.dish_prompt)
+
+    # the series rules (settings) + this dish's own confusions (the planner)
+    negatives = generator.last.kwargs["negative_prompt"]
+    assert negatives == f"{settings.DISH_NEGATIVE_PROMPT}, pine branches"
+
+
+def test_a_retry_batch_samples_new_seeds(
+    record, plan, prompt, warm_endpoint, generator, media_dir
+):
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
+    retry_prompt = prompt + " with slim pine nuts on the crust"
+
+    generate_dish(ctx(card), plan.dish_prompt)
+    generate_dish(ctx(card), retry_prompt)
+
+    n = settings.DISH_OPTIONS
     assert card.dish_batches == 2
-    assert [dish.seed for dish in card.dishes[n:]] == [settings.DISH_SEED + n + i for i in range(n)]
-    generate_dish(ctx, PROMPT)
-    assert card.dish_batches == card.max_dish_batches
-
-    # the fourth batch is refused: nothing is rendered
-    renders = len(FakeGenerator.renders)
-    refusal = generate_dish(ctx, PROMPT)
-    assert refusal.startswith("Stop: no dish batches left"), refusal
-    assert len(FakeGenerator.renders) == renders
+    assert [dish.seed for dish in card.dishes[n:]] == [
+        settings.DISH_SEED + n + i for i in range(n)
+    ]
+    assert {dish.batch for dish in card.dishes[n:]} == {2}
+    assert {dish.prompt for dish in card.dishes} == {plan.dish_prompt, retry_prompt}
 
 
-def test_review() -> None:
-    card = card_with_dishes(4)
-    ctx = FakeContext(card)
+def test_without_a_plan_nothing_is_rendered(record, prompt, warm_endpoint, generator, media_dir):
+    card = Card(record=record, run_id="test", media_dir=media_dir)
+
+    answer = generate_dish(ctx(card), prompt)
+
+    assert answer == "Stop: the prompts aren't written yet. Call plan_recipe first."
+    assert generator.renders == []
+
+
+def test_no_batch_beyond_the_limit(record, plan, warm_endpoint, generator, media_dir):
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
+    while card.dish_batches < card.max_dish_batches:
+        generate_dish(ctx(card), plan.dish_prompt)
+    renders = len(generator.renders)
+
+    answer = generate_dish(ctx(card), plan.dish_prompt)
+
+    assert answer.startswith("Stop: no dish batches left")
+    assert len(generator.renders) == renders  # refused before anything is rendered
+
+
+# --- reviewing a batch ---------------------------------------------------------------------
+
+
+def test_the_review_stops_at_the_first_pass(record, plan, media_dir, scripted_judge):
+    card = card_with_dishes(record, plan, media_dir, count=4)
     paths = [dish.path for dish in card.dishes]
+    judge = scripted_judge("RETRY", "RETRY", "PASS", "PASS")
 
-    # the judge stops at the first PASS: the options after it are never sent
-    fake = agent.judge = FakeJudge("RETRY", "RETRY", "PASS", "PASS")
-    result = asyncio.run(agent.review_dish(ctx))
-    assert fake.calls == 3, fake.calls
+    result = asyncio.run(agent.review_dish(ctx(card)))
+
+    assert judge.calls == paths[:3]  # the option after the PASS is never sent
     assert result["passed"] == paths[2]
-    assert [review["verdict"] for review in result["reviews"]] == ["RETRY", "RETRY", "PASS"]
-    assert [review["seed"] for review in result["reviews"]] == [7, 8, 9]
+    assert [(r["seed"], r["verdict"]) for r in result["reviews"]] == [
+        (7, "RETRY"),
+        (8, "RETRY"),
+        (9, "PASS"),
+    ]
     assert paths[3] not in card.reviews
     assert gate_speech(card) is None  # the PASS opens the gate to the voice
 
-    # asked again with no argument: a dish already got PASS, the judge isn't asked
-    again = asyncio.run(agent.review_dish(ctx))
-    assert fake.calls == 3 and again["reviews"] == [] and again["passed"] == paths[2]
 
-    # one option on request: reviewed once, the second ask returns the saved review
-    one = asyncio.run(agent.review_dish(ctx, paths[3]))
-    assert fake.calls == 4 and one["reviews"][0]["verdict"] == "PASS"
-    assert one["passed"] == paths[2]  # the first PASS stays the dish
-    asyncio.run(agent.review_dish(ctx, paths[3]))
-    assert fake.calls == 4
+def test_once_a_dish_passed_the_judge_is_not_asked_again(record, plan, media_dir, scripted_judge):
+    card = card_with_dishes(record, plan, media_dir, count=4)
+    judge = scripted_judge("RETRY", "PASS")
+    asyncio.run(agent.review_dish(ctx(card)))
+    calls = len(judge.calls)
 
-    # a path generate_dish never returned: refused, no judge call
-    fake = agent.judge = FakeJudge()
-    refusal = asyncio.run(agent.review_dish(ctx, "media/somewhere-else.png"))
-    assert refusal == "Stop: pass one of the paths generate_dish returned."
-    assert fake.calls == 0
+    again = asyncio.run(agent.review_dish(ctx(card)))
 
-    # no PASS in a batch: every option is reviewed, and the voice stays gated
-    card = card_with_dishes(3)
-    fake = agent.judge = FakeJudge("RETRY", "RETRY", "RETRY")
-    result = asyncio.run(agent.review_dish(FakeContext(card)))
-    assert fake.calls == 3 and result["passed"] is None
-    assert len(card.reviews) == 3 and gate_speech(card)
+    assert len(judge.calls) == calls and again["reviews"] == []
+    assert again["passed"] == card.dishes[1].path
 
 
-if __name__ == "__main__":
-    test_batches()
-    test_review()
-    print("dish option tests: all OK")
+def test_an_option_can_be_reviewed_on_request_once(record, plan, media_dir, scripted_judge):
+    card = card_with_dishes(record, plan, media_dir, count=4)
+    paths = [dish.path for dish in card.dishes]
+    judge = scripted_judge("RETRY", "PASS", "PASS")
+    asyncio.run(agent.review_dish(ctx(card)))
+    assert paths[2] not in card.reviews  # the review stopped at the first PASS
+
+    one = asyncio.run(agent.review_dish(ctx(card), paths[2]))  # on request
+
+    assert judge.calls == paths[:3]
+    assert one["reviews"] == [
+        {"path": paths[2], "seed": 9, "verdict": "PASS", "problems": [], "fix": ""}
+    ]
+    assert one["passed"] == paths[1]  # the first PASS stays the dish
+
+    asyncio.run(agent.review_dish(ctx(card), paths[2]))  # asked twice, judged once
+    assert judge.calls == paths[:3]
+
+
+def test_a_path_the_run_never_made_is_refused(record, plan, media_dir, scripted_judge):
+    card = card_with_dishes(record, plan, media_dir, count=2)
+    judge = scripted_judge()
+
+    answer = asyncio.run(agent.review_dish(ctx(card), "media/somewhere-else.png"))
+
+    assert answer == "Stop: pass one of the paths generate_dish returned."
+    assert judge.calls == []
+
+
+def test_without_a_pass_every_option_is_reviewed_and_the_voice_stays_gated(
+    record, plan, media_dir, scripted_judge
+):
+    card = card_with_dishes(record, plan, media_dir, count=3)
+    judge = scripted_judge("RETRY", "RETRY", "RETRY")
+
+    result = asyncio.run(agent.review_dish(ctx(card)))
+
+    assert judge.calls == [dish.path for dish in card.dishes]
+    assert result["passed"] is None and len(card.reviews) == 3
+    assert gate_speech(card)

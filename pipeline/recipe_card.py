@@ -3,8 +3,8 @@
 Adapted from the course lesson 2.4 (02-multi-agent-media-workflows, MIT): the
 Card stores the recipe record, the planner's prompts, every dish option the
 run made, its saved judge reviews, and the voice line. It lives in memory: a
-new Card() resets it. The gates are plain code, so they can be tested without
-the agent or any LLM call (test_gates.py, test_dish_options.py).
+new Card resets it. The gates are plain code, so they can be tested without
+the agent or any LLM call (tests/unit/test_gates.py, tests/unit/test_dish_options.py).
 """
 
 from dataclasses import dataclass, field
@@ -29,8 +29,10 @@ class Dish:
 class Card:
     record: dict  # one row of data/recipes_100.csv
     run_id: str
+    # where this run's assets land, locally. Given, never assumed: a default
+    # would write relative to whatever folder the process runs in
+    media_dir: Path
     max_dish_batches: int = 3  # new dish batches per run (course: max_image_attempts=3)
-    media_dir: Path = Path("out")  # where this run's assets land, locally
     plan: PlannerPlan | None = None
     dishes: list[Dish] = field(default_factory=list)  # every rendered option, in order
     reviews: dict[str, Review] = field(default_factory=dict)  # path -> saved Review

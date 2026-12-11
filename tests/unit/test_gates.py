@@ -1,87 +1,81 @@
-"""The gates on the Card, tested offline: no agent, no LLM, no GPU (the 2.4 pattern).
+"""The gates, in plain code: the voice waits for a dish PASS and speaks the record's own line.
 
-The voice waits for a dish PASS, and speaks the record's own line.
-
-    uv run pytest
+The proposal gates speech on the dish — no accepted dish, no voice — and the
+line spoken is the record's, verbatim. Both rules are code, so both are
+checked here without the agent or any LLM call (the 2.4 pattern).
 """
 
+from pathlib import Path
 from types import SimpleNamespace
 
 from pipeline import gpu_tools
 from pipeline.judge import Review
-from pipeline.planner import PlannerPlan
 from pipeline.recipe_card import Card, Dish, gate_speech
 
 
-def test_gates() -> None:
-    card = Card(record={"recipe": "torta della nonna"}, run_id="test")
+def add_dish(card: Card, seed: int) -> str:
+    """One more rendered option on the card, not reviewed yet."""
+    path = f"media/dish_seed{seed}.png"
+    card.dishes.append(Dish(path=path, prompt="a custard tart", seed=seed, batch=1))
+    return path
 
-    # no plan yet: speech is refused
-    refusal = gate_speech(card)
-    assert refusal and "plan_recipe" in refusal, "no plan yet"
 
-    # with a plan but no dish, still refused
-    card.plan = PlannerPlan(
-        dish_prompt="a tart",
-        motion_prompt="steam rises",
-        negative_prompt="",
-        caption_en="Grandma is never wrong!",
+def review(card: Card, path: str, verdict: str) -> None:
+    retry = verdict == "RETRY"  # a RETRY has to say what to change
+    card.reviews[path] = Review(
+        verdict=verdict,
+        problems=["no pine nuts visible"] if retry else [],
+        fix="add pine nuts on top" if retry else "",
     )
-    refusal = gate_speech(card)
-    assert refusal and "no dish got PASS" in refusal, "no dish yet"
-
-    # a dish with no review: still refused
-    card.dishes.append(Dish(path="media/dish-1.png", prompt="a custard tart", seed=7, batch=1))
-    assert gate_speech(card), "unreviewed dish"
-
-    # a RETRY dish: still refused
-    card.reviews["media/dish-1.png"] = Review(
-        verdict="RETRY", problems=["no pine nuts visible"], fix="add pine nuts on top"
-    )
-    assert gate_speech(card), "RETRY dish"
-
-    # a PASS dish: allowed
-    card.dishes.append(
-        Dish(path="media/dish-2.png", prompt="a custard tart with pine nuts", seed=8, batch=1)
-    )
-    card.reviews["media/dish-2.png"] = Review(verdict="PASS", problems=[], fix="")
-    assert gate_speech(card) is None, "PASS dish lets the voice through"
 
 
-def test_voice_line() -> None:
-    """The gate on the voice tool itself, and what it speaks: the record's own line."""
-    record = {"recipe": "torta della nonna", "voice_line": "La nonna non sbaglia mai!"}
-    card = Card(
-        record=record,
-        run_id="test",
-        plan=PlannerPlan(
-            dish_prompt="a tart",
-            motion_prompt="steam rises",
-            negative_prompt="",
-            caption_en="Grandma is never wrong!",
-        ),
-    )
-    ctx = SimpleNamespace(deps=card)
-    spoken = []
-
-    def fake_voice_job(text, run_id, media_dir):
-        spoken.append(text)
-        return "media/voice.wav"
-
-    gpu_tools.run_voice_job = fake_voice_job
-
-    # no PASS yet: the tool refuses, and no Job is started
-    assert gpu_tools.generate_voice(ctx).startswith("Stop:")
-    assert spoken == [] and card.voice is None
-
-    card.dishes.append(Dish(path="media/dish-3.png", prompt="a custard tart", seed=7, batch=1))
-    card.reviews["media/dish-3.png"] = Review(verdict="PASS", problems=[], fix="")
-    assert gpu_tools.generate_voice(ctx) == "media/voice.wav"
-    # the Italian line, verbatim — never the English caption
-    assert spoken == ["La nonna non sbaglia mai!"] and card.voice == "media/voice.wav"
+# --- the gate on the Card ------------------------------------------------------------------
 
 
-if __name__ == "__main__":
-    test_gates()
-    test_voice_line()
-    print("gate tests: all OK")
+def test_without_a_plan_the_voice_waits(record, media_dir):
+    refusal = gate_speech(Card(record=record, run_id="test", media_dir=media_dir))
+    assert refusal and "plan_recipe" in refusal
+
+
+def test_without_a_passing_dish_the_voice_waits(record, plan, media_dir):
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
+    assert gate_speech(card)  # no dish at all
+
+    unreviewed = add_dish(card, seed=7)
+    assert gate_speech(card)  # rendered, never reviewed
+
+    review(card, unreviewed, "RETRY")
+    assert gate_speech(card)  # reviewed and refused
+
+
+def test_a_passing_dish_opens_the_gate(record, plan, media_dir):
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
+    passing = add_dish(card, seed=8)
+    review(card, passing, "PASS")
+    assert gate_speech(card) is None
+
+
+# --- the voice tool ------------------------------------------------------------------------
+
+
+def test_the_voice_tool_starts_no_job_before_a_pass(record, plan, media_dir, voice_jobs):
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
+    add_dish(card, seed=7)
+
+    answer = gpu_tools.generate_voice(SimpleNamespace(deps=card))
+
+    assert answer.startswith("Stop:")
+    assert voice_jobs == [] and card.voice is None
+
+
+def test_the_voice_tool_speaks_the_record_line_verbatim(record, plan, media_dir, voice_jobs):
+    card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
+    passing = add_dish(card, seed=7)
+    review(card, passing, "PASS")
+
+    path = gpu_tools.generate_voice(SimpleNamespace(deps=card))
+
+    # the Italian line, exactly as the record carries it — never the English caption
+    assert voice_jobs == [record["voice_line"]] == ["La nonna non sbaglia mai!"]
+    assert card.voice == path
+    assert media_dir in Path(path).parents  # written where the card says, nowhere else

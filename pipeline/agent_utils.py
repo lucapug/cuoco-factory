@@ -25,7 +25,10 @@ def token_factory_model(model_name: str):
         model_name=model_name,
         provider=OpenAIProvider(
             base_url="https://api.tokenfactory.nebius.com/v1/",
-            api_key=os.environ["NEBIUS_API_KEY"],
+            # Read while the model is built, which happens at import. Without a key —
+            # the offline tests, a dry run — the models still build; a live run stops
+            # first, in settings.require_env, before anything costs money.
+            api_key=os.environ.get("NEBIUS_API_KEY") or "not-set",
         ),
     )
 
