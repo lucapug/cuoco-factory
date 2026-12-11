@@ -39,7 +39,8 @@ installa il pacchetto → `import pipeline` funziona da qualsiasi cartella.
 **Commit, in ordine**: `24e1a52` feat (opzioni dish + caption + record 041) ·
 `89030d3` docs handoff · `77e6fbd` chore (scratch dei run fuori da git) ·
 `fb6c4c7` refactor del layout (40 mosse con `git mv`: la storia segue i
-rename) · `716981d` test (pytest canonico + CI) · poi il commit dei docs.
+rename) · `716981d` test (pytest canonico + CI) · `adcde2d` docs (README +
+handoff) · `f9dc876` ci (pin di setup-uv, vedi sotto).
 **Comandi**: `uv sync` · `uv run pytest` (39 test in ~1 s, SENZA chiavi) ·
 `uv run python scripts/run_041.py` (dry) · `… --live`. Il vecchio
 `test_voice.py` (sonda live a pagamento) è `scripts/check_voice_job.py`.
@@ -64,8 +65,16 @@ immagine mostrata al giudice, trace, costi, script) — 26 intercettate. Script
 **CI**: `.github/workflows/ci.yml` — `uv sync --locked` + `uv run pytest` a
 ogni push e PR, Python 3.12 e 3.14, NESSUN segreto (nulla può spendere).
 Verificato in camera pulita — clone senza `.env` da un'altra cartella — su
-entrambe le versioni, prima del push. Esito della prima run su GitHub: vedi
-«Pending piccoli» in fondo.
+entrambe le versioni, prima del push (quella verifica ha trovato un errore
+che sul portatile non si vedeva: `monkeypatch.delenv` senza `raising=False`
+fallisce dove le chiavi non ci sono).
+**Su GitHub: VERDE** l'11 dic (run `48842608707`: 39 test su 3.12 e 39 su
+3.14, ~15 s per job, runner ubuntu). La prima run (`48842282710`) era fallita
+in «Set up job»: `astral-sh/setup-uv@v10` non esiste (quell'azione non
+pubblica tag major floating) → pinnata al commit della release `v10.4.2`.
+**Regola prima di pushare un workflow**: risolvere OGNI `uses:` con
+`gh api repos/<owner>/<repo>/commits/<ref> --jq .sha` — un 404 stampa un
+JSON che inizia con `{`: non è un ok (me l'ero letto come ok).
 **Cose da sapere**:
 - `Card.media_dir` è obbligatorio: il default `Path("out")` scriveva relativo
   alla cartella di lancio, e un test ha scritto un file nella radice del repo.
