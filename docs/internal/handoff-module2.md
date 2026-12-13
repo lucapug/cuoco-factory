@@ -6,21 +6,131 @@
 > Media", capstone privato in parallelo. Chat in italiano, artefatti pubblici
 > e prompt in inglese.
 
-## PROSSIMA SESSIONE — capstone in pausa fino allo streaming di mercoledì 16 dic
+## PROSSIMA SESSIONE — capstone fermo fino al Live Q&A di mercoledì 16 dic (17:00 CET)
 
-**Piano dell'11 dic ESEGUITO** (dettagli in «Record 041 completo (11 dic)»):
-l'allineamento M1-M2 è chiuso — dish a opzioni a seed variato, primo record
-verticale completo con voce castata, `caption_en` nel planner.
-**VINCOLO UTENTE: NON correre avanti su M3/M4** — mercoledì 16 dic pomeriggio
-streaming con criteri capstone aggiornati; batch su 100 record e golden set
-aspettano quelle info. Clip Wan2.2 parcheggiata (nota motion nel docstring
-di planner.py: niente inchino per la nonna, dinamica 2D-flat).
-**Riorganizzazione per i reviewer, test e CI: FATTO l'11 dic sera** — sezione
-qui sotto.
-**Da fare (utente)**: 1) ascolto finale del take in-loop
-`runs/20261211T155006Z/media/voice-20261211-165439.wav`; 2) decide se la PASS
-del seed 9 va bene come dish del record (vedi sotto). Prossimo impegno del
-corso: HW3 (scadenza 21 dic 23:59 UTC).
+**Stato al 13 dic sera** (dettagli in «Sessione 13 dic»): il record 041 è
+CHIUSO e confermato dall'utente (piatto seed 9, voce in-loop, caption);
+l'allineamento M1-M2 è chiuso dall'11 dic (piano eseguito: dish a opzioni a
+seed variato, primo record verticale completo, `caption_en` nel planner —
+«Record 041 completo»); riorganizzazione del repo, test e CI fatti l'11 dic
+(sezione sotto).
+**Rubrica aggiornata**: upstream dal 9-10 dic ha DUE track (Standard e
+Research) e una rubrica a 11 aree — sincronizzate in `personal` il 13 dic
+(merge `68a0475`). Il 16 dic è un Live Q&A, non uno streaming: porta le 4
+domande in «Sessione 13 dic».
+**VINCOLO UTENTE: NON correre avanti su M3/M4** (batch 100 record, golden set,
+passo video) finché il Q&A non chiarisce cosa si può rilassare nella Research
+track e come viene valutato un progetto Standard + esperimento.
+**Parere dato il 13 dic (non deciso)**: Standard come base, esperimento come
+livello sopra — «Capstone fra le due track».
+**Da fare (utente)**: Q&A del 16 dic con le 4 domande. Prossimo impegno del
+corso: HW3 «Factory Scale Challenge» (scadenza 21 dic 23:59 UTC = 22 dic
+00:59 CET): 200 record su 10 Job spot con kill e resume, chiede quota di
+almeno 10 preemptible VM e 10 dischi; `hw3/` non esiste ancora nel repo del
+corso. Lunedì 14 dic: sync upstream di routine (l'ultimo è del 13 dic).
+
+## Sessione 13 dic — rubrica a 11 aree, verdetti del record 041, direzione del video
+
+**Sync upstream anticipato (via dell'utente)**: `personal` da `9e4bca7` a
+`68a0475`, 8 commit di upstream (dal 9 dic), merge pulito, pushato. Porta solo
+documentazione e un workflow (`course-repository-webhook.yml`: parte solo su
+push a `main`, quindi sul fork non fa nulla). Cosa cambia per il capstone:
+- `projects/README.md` — DUE track. Standard: seguire i moduli e i requisiti.
+  Research: «design your project around an experiment» (ipotesi, baseline, una
+  modifica, stessi input, un check di qualità e una misura di costo o
+  latenza). Scritto come NON ancora definito: quali requisiti Standard si
+  possono rilassare nella Research e se userà una rubrica separata.
+- Rubrica da 8 a **11 aree** (0-2 punti l'una, massimo 22): immagini, audio e
+  video sono aree separate (0 punti per il tipo di media omesso: senza video il
+  massimo è 20), più l'area nuova «Problem description». L'elenco dei requisiti
+  Standard è rimasto identico.
+- Calendario: fine dell'insegnamento 27 dic (era 20); consegne invariate (15 gen
+  2027, secondo tentativo 29 gen).
+- Nuovo `projects/ideas.md`: idee e prompt per scegliere il problema PRIMA del
+  Live Q&A del 16 dic (17:00 CET).
+- DA ALLINEARE DOPO IL Q&A: `docs/project-rubric.md` nel capstone è ancora la
+  copia a 8 aree; `docs/proposal.md` indica ancora Kokoro per la voce e TI2V-5B
+  per il clip, e dà la battuta «by the chef»; il `motion_prompt` in
+  `pipeline/planner.py` anima ancora «the dish image».
+
+**Capstone fra le due track — prima inquadratura (13 dic, solo analisi)**.
+Requisiti Standard già soddisfatti: «almeno 2 modelli GPU media» (Sana +
+Chatterbox) e «Nebius» (il codice è MIT, il repo è ancora privato). Mancano, e
+sono M3 e M4 applicati al capstone (i «Capstone Step» dei due moduli): carico
+asincrono con stato persistito e ripresa (M3); batch da 100 immagini e audio e
+10 video con un'interruzione e ripresa (M3); golden set con etichette umane e
+baseline di qualità (M4, 4.1); successo, p95 e costo per asset accettato per
+run (M3 e M4, 4.3); SLO e go/no-go (M4, 4.4). Esperimenti già dentro il
+progetto, candidati per la Research:
+1. L'anchor tiene l'identità della nonna: keyframe senza anchor contro con
+   anchor, stesse ricette; misura = identità sopravvissuta e costo per keyframe
+   accettato (è la tesi della proposal).
+2. Le opzioni a seed variato spendono meglio della riscrittura del prompt: 9 dic
+   (1 PASS su 10) contro 11 dic (PASS alla terza recensione); oggi n = 1
+   ricetta.
+Parere dell'assistente: Standard come base ed esperimento sopra — ogni
+esperimento ha bisogno comunque di batch, giudice validato e costo per asset
+accettato, quindi nulla si spreca in nessuna delle due track.
+
+**4 domande per il Live Q&A del 16 dic** (utente: alcuni istruttori lavorano in
+Nebius, fare pure domande tecniche):
+1. Research track: quali requisiti Standard si possono rilassare, e c'è una
+   rubrica separata?
+2. Un progetto che soddisfa tutti i requisiti Standard e contiene un esperimento:
+   come viene valutato?
+3. Qual è il punteggio totale «sufficiente» per passare?
+4. Su Nebius esistono modelli di generazione video condizionati da PIÙ keyframe
+   (primo e ultimo frame, o keyframe intermedi)? Quali model ID?
+
+**Verdetti dell'utente sul record 041 (13 dic) — il record è CHIUSO**
+- **Voce** (`voice-20261211-165439.wav`, il primo take nato in-loop): chiarezza
+  ed enfasi buone → take valido; il timbro resta quello di una donna giovane.
+  **DECISO: voce fuori campo giovane** — le battute sono esclamate da una
+  seconda persona, non in prima persona dalla nonna. Verificato su
+  `data/recipes_100.csv`: su 100 battute 98 sono esclamazioni impersonali sul
+  piatto, 2 in prima persona (075, 081), 1 parla della nonna in terza persona
+  (041) → da riscrivere al massimo 075 e 081, se l'utente vuole (non fatto).
+  Conseguenze da fare: proposal e README («a short spoken line in Italian by
+  the chef»), `docs/voice-selection.md` («Not elderly yet» non è più un
+  difetto). Scartata per ora l'alternativa di invecchiare la prosodia; pista
+  non verificata: `Wan-AI/Wan2.2-S2V-14B` (immagine + audio → personaggio che
+  parla).
+- **Piatto** (seed 9): immagine VALIDA, ma PASS clemente → il 9 resta il piatto
+  del record. Il caso è la **prima etichetta umana del golden set: giudice
+  PASS, umano FAIL** (il brief chiede «wedge slice on a plate», l'immagine è la
+  torta intera con una fetta tolta). Il brief del giudice era giusto: `plating`
+  e prompt non si toccano. È una falsa accettazione, l'errore che pesa di più
+  (lezione 2.4).
+
+**Direzione del video (utente, 13 dic) — annotata; NON progettare prima del Q&A**
+- **Stile**: la nonna vincitrice è flat 2D e questo è lo spunto per il tipo di
+  animazione: 2D d'autore sul modello del *Pulcinella* di Giulio Gianini ed
+  Emanuele Luzzati (1973, sulle musiche di Rossini: *Il turco in Italia* per la
+  scheda MUBI, fonte unica da confermare prima di citarla in pubblico).
+  Sostituisce la motion spec del casting (giravolte + inchino teatrale), ancora
+  scritta in `casting/anchor/SELECTION.md`, `README.md` e `docs/proposal.md`
+  («dance clip»).
+- **Struttura**: il clip nasce da un PERCORSO di keyframe, non da un solo
+  frame. Vocabolario: ANCHOR (reference) = esempio che trasmette l'identità,
+  non è un frame del video; KEYFRAME = frame fissato prima di generare, il
+  video deve passare per lì. L'utente chiamava «seed image» l'anchor: nelle
+  docs usare anchor/reference («seed» nel capstone è già il seed numerico).
+- **Dinamica scelta (utente, sera)**: primo piano iniziale del piatto → la
+  camera si allontana → la nonna ENTRA nel campo → si muove verso un inchino
+  LEGGERO, non troppo teatrale. Non deve essere già inclinata in una posa
+  statica: l'inchino è un movimento ripreso. La frase (voce fuori campo) cade
+  sull'inchino. Due keyframe: primo piano del piatto, campo largo con la nonna.
+  Nota di etichette: l'utente l'ha chiamata «V1», ma è la variante a due
+  battute (nel tavolo del 13 dic era «V2»): vale la descrizione, non
+  l'etichetta. Restano annotati il campo largo con il piatto alle spalle della
+  nonna e la variante a tre battute (largo → primo piano → largo).
+- **Fatti**: clip da 5 s (proposal, helper del corso), non 3; battute di 4-8
+  parole (media 5,4) = circa 1-3 s. Il passo keyframe (Qwen-Edit con due
+  reference) non è ancora in `pipeline/`. Parere dell'assistente: il primo
+  keyframe dev'essere il piatto GIUDICATO, collocato nella cucina della nonna.
+- **Aperto**: quale modello/preset Wan2.2 su Nebius accetta più di un frame di
+  condizionamento — NON verificato (le fonti si contraddicono sul nome della
+  variante first-last-frame): domanda 4 del Q&A.
 
 ## RIORGANIZZAZIONE PER I REVIEWER, TEST, CI (11 dic, sera) — FATTO
 
@@ -107,7 +217,8 @@ Run totale 651 s; cleanup pulito (endpoint eliminato, Job COMPLETED).
   il path). Retry = batch con seed nuovi (15–22, poi 23–30), max 3 batch.
   Sul campo: 8 render in 14 s su endpoint caldo (~2 s l'uno); seed 7 e 8
   RETRY, **seed 9 PASS** → 3 chiamate al giudice, nessun retry necessario.
-- **Verifica a vista (PENDE all'utente)**: i due RETRY sono confermati (7 =
+- **Verifica a vista (DECISO il 13 dic: immagine valida, PASS clemente — vedi
+  «Sessione 13 dic»)**: i due RETRY sono confermati (7 =
   slab a strati tipo millefoglie; 8 = pinoli sul piatto, non sul top). Il
   seed 9 è la torta INTERA con una fetta tagliata, taglio con spesso strato
   di crema, pinoli e zucchero a velo sul top: identità del piatto chiara, ma
@@ -239,8 +350,10 @@ per gli esercizi). Run live eseguite: 2 run complete (~0.28 USD ciascuna,
 Per 100 ricette italiane, la pipeline per-ricetta è:
 
 **Planner LLM → Sana disegna il piatto → judge dish-fidelity → Qwen-Edit
-keyframe con DUE reference (anchor + piatto) → Kokoro `im_nicola` voce →
-Wan2.2 clip (giravolte buffe + inchino di presentazione)**
+keyframe con DUE reference (anchor + piatto) → Chatterbox voce (fuori campo,
+deciso 13 dic) → Wan2.2 clip su un percorso di keyframe (direzione 13 dic:
+primo piano del piatto → la camera si allontana → la nonna entra e si inchina
+piano)**
 
 Repos:
 - `~/coding/cuoco-factory` — capstone, **private**, MIT, flip public prima
@@ -412,6 +525,8 @@ zero con gli **offline fakes** del repo. Nuove deps:
    `pydantic-ai-minicourse.md`), in attesa che l'utente crei l'integrazione
    Notion e fornisca `NOTION_TOKEN` + pagina genitore. Nulla esiste ancora
    su Notion
+7. Battute 075 e 081 (le uniche in prima persona): riscriverle solo se si
+   vuole coerenza totale con la voce fuori campo — facoltativo (13 dic)
 
 ## Struttura capstone (per i percorsi)
 
