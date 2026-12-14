@@ -16,14 +16,16 @@ seed variato, primo record verticale completo, `caption_en` nel planner —
 (sezione sotto).
 **Rubrica aggiornata**: upstream dal 9-10 dic ha DUE track (Standard e
 Research) e una rubrica a 11 aree — sincronizzate in `personal` il 13 dic
-(merge `68a0475`). Il 16 dic è un Live Q&A, non uno streaming: porta le 4
-domande in «Sessione 13 dic».
+(merge `68a0475`). Il 16 dic è un Live Q&A, non uno streaming: porta le 2
+domande in «Sessione 14 dic».
 **VINCOLO UTENTE: NON correre avanti su M3/M4** (batch 100 record, golden set,
 passo video) finché il Q&A non chiarisce cosa si può rilassare nella Research
 track e come viene valutato un progetto Standard + esperimento.
-**Parere dato il 13 dic (non deciso)**: Standard come base, esperimento come
-livello sopra — «Capstone fra le due track».
-**Da fare (utente)**: Q&A del 16 dic con le 4 domande. Prossimo impegno del
+**STRATEGIA (utente, 14 dic — prima era solo parere non deciso)**: si lavora
+come capstone STANDARD-conforme, con gli esperimenti che emergono citati nel
+README (con eventuale nota della track); la scelta della track è rimandata a
+quando i criteri arrivano — niente domande su «cosa si può rilassare».
+**Da fare (utente)**: Q&A del 16 dic con le 2 domande. Prossimo impegno del
 corso: HW3 «Factory Scale Challenge» (scadenza 21 dic 23:59 UTC = 22 dic
 00:59 CET): 200 record su 10 Job spot con kill e resume, chiede quota di
 almeno 10 preemptible VM e 10 dischi; `hw3/` non esiste ancora nel repo del
@@ -72,15 +74,29 @@ Parere dell'assistente: Standard come base ed esperimento sopra — ogni
 esperimento ha bisogno comunque di batch, giudice validato e costo per asset
 accettato, quindi nulla si spreca in nessuna delle due track.
 
-**4 domande per il Live Q&A del 16 dic** (utente: alcuni istruttori lavorano in
-Nebius, fare pure domande tecniche):
-1. Research track: quali requisiti Standard si possono rilassare, e c'è una
-   rubrica separata?
-2. Un progetto che soddisfa tutti i requisiti Standard e contiene un esperimento:
-   come viene valutato?
-3. Qual è il punteggio totale «sufficiente» per passare?
-4. Su Nebius esistono modelli di generazione video condizionati da PIÙ keyframe
-   (primo e ultimo frame, o keyframe intermedi)? Quali model ID?
+**2 domande per il Live Q&A del 16 dic** (set finale 14 dic, revisione utente;
+alcuni istruttori lavorano in Nebius, fare pure domande tecniche):
+1. Quota — "If the quota increase is needed for HW3, can we count on approvals
+   arriving before the Dec 21 deadline? For reference: my Dec 4 request was
+   declined (VMs and disks, 8 -> 10)." Riformulata SENZA il contrasto
+   repo-vs-piattaforma su decisione dell'utente: non vuole segnalare il
+   disallineamento, vuole la garanzia di approvazione compatibile con la
+   deadline (contesto 14 dic: il README GitHub chiede l'aumento «before the
+   homework week», la pagina piattaforma M3 dice di stare dentro la quota
+   esistente; il chatbot Nebius Docs conferma endpoint custom da container).
+2. Video — "Does Nebius Serverless AI support video models conditioned on more
+   than one keyframe, for example first and last frame? Which model IDs?"
+   Dietro, catena verificata il 14 dic: `Wan2.1-FLF2V-14B-720P` open-weight
+   (Wan2.2 NON ha FLF2V; ha S2V-14B), nessun template FLF nel cookbook Nebius
+   (solo wan21-t2v-1.3b e wan22-i2v-a14b), endpoint custom da container
+   documentato con pesi via bucket volume ro ed esempio docs su `gpu-h100-sxm`.
+   È una mossa capstone post-Q&A: l'HW3 ha modelli FISSI.
+TAGLIATE (revisione utente 14 dic): (a) «Standard + esperimento, come
+valutato» — non serve il permesso: si lavora Standard-conforme e gli
+esperimenti si raccontano nel README (vedi STRATEGIA sopra); (b) «punteggio
+sufficiente» — la farà qualcun altro, euristica DTC = soglia ≈ metà del
+massimo (11/22, da conferma in streaming); (c) «rilassamenti Research» —
+l'info arriva comunque, non si chiede permesso di fare meno.
 
 **Verdetti dell'utente sul record 041 (13 dic) — il record è CHIUSO**
 - **Voce** (`voice-20261211-165439.wav`, il primo take nato in-loop): chiarezza
@@ -128,9 +144,11 @@ Nebius, fare pure domande tecniche):
   parole (media 5,4) = circa 1-3 s. Il passo keyframe (Qwen-Edit con due
   reference) non è ancora in `pipeline/`. Parere dell'assistente: il primo
   keyframe dev'essere il piatto GIUDICATO, collocato nella cucina della nonna.
-- **Aperto**: quale modello/preset Wan2.2 su Nebius accetta più di un frame di
-  condizionamento — NON verificato (le fonti si contraddicono sul nome della
-  variante first-last-frame): domanda 4 del Q&A.
+- **Aperto → verificato il 14 dic**: la variante first-last-frame open-weight
+  è `Wan-AI/Wan2.1-FLF2V-14B-720P` (Wan2.2 NON ha FLF2V; ha `Wan2.2-S2V-14B`).
+  Nebius: nessun template FLF gestito, ma endpoint custom da container
+  documentato (pesi via bucket volume, esempio docs `gpu-h100-sxm`). Dettagli
+  e fonti: file memoria `capstone-video-keyframes`. È la domanda 2 del Q&A.
 
 ## RIORGANIZZAZIONE PER I REVIEWER, TEST, CI (11 dic, sera) — FATTO
 
