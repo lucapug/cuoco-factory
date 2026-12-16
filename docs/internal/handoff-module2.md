@@ -2,6 +2,7 @@
 
 > File di ripresa per chat fresca. Lettura: prima questo, poi eventualmente il
 > memory (`dtc-production-ai-agents-course.md` + snapshot indice in fondo).
+> PER IL MODULO 3 (lezioni + HW3) vedere `docs/internal/handoff-module3.md`.
 > Utente: Luca — corso DataTalksClub "Production AI Agents for Generative
 > Media", capstone privato in parallelo. Chat in italiano, artefatti pubblici
 > e prompt in inglese.
