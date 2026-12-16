@@ -7,12 +7,33 @@
 > `handoff-module2.md`. Modulo 3 / HW3: `handoff-module3.md`.
 > Chat in italiano; artefatti pubblici e prompt in inglese.
 
-## Stato adesso (16 dic mattina)
+## Stato adesso (16 dic sera — POST Q&A)
 
-- **FERMA fino all'esito del Live Q&A di stasera (16 dic, 17:00 CET)** —
-  vincolo utente: zero progettazione su criteri M3/M4 finché il Q&A non
-  chiarisce i criteri dei progetti (poi si aggiorna QUESTO file e si riprende
-  SOLO col «via» dell'utente).
+- **Il Q&A è arrivato: i criteri sono pubblicati e chiari** (Standard e
+  Research con rubriche proprie, attempt 0 entro 7 gen 2027 — dettagli su
+  `projects/README.md` e `ideas.md` upstream, sincronizzati oggi pomeriggio).
+  La capstone si può riprendere: la pianificazione si riapre al «via»
+  dell'utente (protocollo: recap + proposta con default raccomandati, poi
+  stop). **La condizione del vincolo dell'11 dic è arrivata (criteri
+  pubblicati); la revoca formale spetta all'utente.**
+- Q&A: le 2 domande submitate hanno avuto risposta (vedi sezione sotto).
+
+## Esito Q&A (16 dic, 17:00 CET)
+
+- **Domanda quota** (ormai obsoleta per l'HW3): Mikhail Rozhkov (Nebius)
+  prende in carico l'ampliamento e si informa — non ricordava che fosse stato
+  un prerequisito dell'HW3 originale, poi superato dall'approccio
+  quota-friendly (una Spot GPU basta). Nessuna promessa: la richiesta
+  8→10 VMs+dischi è ora in mano agli istruttori; per il capstone Standard
+  (batch su gruppi sequenziali) NON serve.
+- **Domanda modelli video multi-keyframe**: risposta ATTESA E CONFERMATA —
+  nei loro template non c'è un modello multi-keyframe, ma si PUÒ portare un
+  modello proprio in un container servito da Nebius. La pista verificata il
+  14 dic (`Wan2.1-FLF2V-14B-720P` come endpoint custom) è SANCITA dal teacher.
+- Il resto del Q&A aveva già anticipato i commit del pomeriggio (Research
+  definita con rubrica propria, criteri, attempt 0, ideas page) — vedi hub
+  memoria. Aperto da chiarire in un altro momento: «Allow local GPUs and
+  other providers» vs «on Nebius» nel README Standard.
 - **Strategia (14 dic)**: si lavora Standard-conforme (rubrica 11 aree,
   massimo 22, in `projects/README.md` upstream); gli esperimenti che emergono
   si citano nel README; la scelta della track è rimandata a quando i criteri
