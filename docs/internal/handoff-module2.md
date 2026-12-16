@@ -1,13 +1,22 @@
-# Handoff — avvio Module 2 e walking skeleton (2026-12-02)
+# Handoff — periodo Module 2 (2–15 dic 2026) — ARCHIVIO delle sessioni
 
-> File di ripresa per chat fresca. Lettura: prima questo, poi eventualmente il
-> memory (`dtc-production-ai-agents-course.md` + snapshot indice in fondo).
-> PER IL MODULO 3 (lezioni + HW3) vedere `docs/internal/handoff-module3.md`.
+> ARCHIVIO cronologico del periodo Module 2: studio delle lezioni, HW2 e le
+> prime fasi capstone (skeleton 041, casting voce/piatto, riorganizzazione del
+> repo). Lo STATO CORRENTE della capstone è in `docs/internal/handoff-capstone.md`;
+> per il Modulo 3 (lezioni + HW3) vedere `docs/internal/handoff-module3.md`.
 > Utente: Luca — corso DataTalksClub "Production AI Agents for Generative
 > Media", capstone privato in parallelo. Chat in italiano, artefatti pubblici
 > e prompt in inglese.
 
-## PROSSIMA SESSIONE — capstone fermo fino al Live Q&A di mercoledì 16 dic (17:00 CET)
+## Stato corrente della capstone — spostato
+
+Lo stato autorevole della capstone vive in `docs/internal/handoff-capstone.md`
+(16 dic: la capstone attinge da TUTTI i moduli e non è inclusa in nessuno —
+il suo stato non sta più in questo file, che resta cronologia del periodo
+Module 2). Blocco «prossima sessione» qui sotto congelato al 13 dic per
+riferimento storico.
+
+## PROSSIMA SESSIONE — capstone fermo fino al Live Q&A di mercoledì 16 dic (17:00 CET) [STORICO]
 
 **Stato al 13 dic sera** (dettagli in «Sessione 13 dic»): il record 041 è
 CHIUSO e confermato dall'utente (piatto seed 9, voce in-loop, caption);

@@ -2,7 +2,7 @@
 
 > File di ripresa per una chat FRESCA dedicata al Modulo 3 del corso. Lettura:
 > prima questo, poi la memoria del corso (hub: `dtc-production-ai-agents-course`).
-> Lo stato della CAPSTONE vive in `docs/internal/handoff-module2.md` — la
+> Lo stato della CAPSTONE vive in `docs/internal/handoff-capstone.md` — la
 > capstone è FERMA fino all'esito del Live Q&A di STASERA (16 dic, 17:00 CET).
 > Chat in italiano; prompt e artefatti pubblici in inglese.
 
@@ -81,7 +81,7 @@ Codice di lezione in `03-batch-media-generation-at-scale/code/`: `batch_jobs.py`
 - Sync upstream ogni lunedì (ultimo fatto martedì 15 dic).
 - Markdown senza simboli di valuta nudi (usare «USD» o backtick).
 - Capstone FERMA: se l'utente porta l'esito del Q&A di stasera, si aggiorna
-  `handoff-module2.md` — zero progettazione capstone prima.
+  `handoff-capstone.md` — zero progettazione capstone prima.
 
 ## Q&A di stasera (16 dic, 17:00 CET)
 
