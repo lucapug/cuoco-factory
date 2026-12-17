@@ -47,6 +47,11 @@ loop, automated, is what the pipeline's Planner LLM will do per recipe.
 | neckerchief-dance: face ambiguous (nose unreadable) | candidate dropped; new selection criterion: `faces must be unambiguous` |
 | clips must show silly pirouettes and a theatrical dish-presenting bow | motion spec recorded in the brief note; candidate c11 renders the bow as a pose test |
 
+The round-1 motion note above is historical: the motion spec was revised on
+2026-12-13, after the anchor was chosen (the pirouette + theatrical bow does
+not suit the nonna). The current spec lives in
+[`anchor/SELECTION.md`](anchor/SELECTION.md).
+
 What the A/B measures is **downstream identity survival**, not sheet
 prettiness: both anchors drive the same per-recipe reference generations on a
 sample, and the judge (validated on the human golden set) counts how much

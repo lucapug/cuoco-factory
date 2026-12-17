@@ -1,9 +1,10 @@
 # cuoco-factory — Il Cuoco, an Italian recipe media factory
 
 Records in, media out. The goal, for each of 100 typical Italian recipes: a
-**dish illustration**, a **keyframe of the same chef presenting the dish**, a
+**dish illustration**, a **keyframe of the cast nonna beside the dish**, a
 **short spoken line in Italian** with captions — and, for a 10-recipe sample,
-a **5-second clip of the chef dancing beside the dish**. All GPU generation
+a **5-second clip** on a keyframe path: the camera pulls back from the dish
+close-up as the nonna enters the frame and bows gently. All GPU generation
 runs on [Nebius Serverless AI](https://docs.nebius.com/).
 
 This is the capstone project for
@@ -12,6 +13,12 @@ This is the capstone project for
 (reference sheet produced once, in a casting run) keeps identity consistent
 across a batch better than per-record generation — and we measure whether a
 frontier-model anchor beats an open-model anchor downstream.
+
+**Track: Standard** (attempt 0, submit by 7 Jan 2027, 23:59 UTC). Reviewers:
+the run instructions are in [Quickstart](#quickstart), the evidence in
+`runs/` (per-record traces committed with their assets) and in `docs/`, and
+the criteria we score against in
+[`docs/project-rubric.md`](docs/project-rubric.md).
 
 ## What the factory does today
 
@@ -127,5 +134,5 @@ Method and decision record: [`casting/README.md`](casting/README.md),
 ## License
 
 MIT — see [LICENSE](LICENSE). The repository is private during development and
-goes public before the capstone submission (15 Jan 2027, 23:59 UTC), per the
-course [reproducibility rubric](docs/project-rubric.md).
+goes public before the capstone submission (attempt 0: 7 Jan 2027, 23:59 UTC),
+per the course [reproducibility rubric](docs/project-rubric.md).

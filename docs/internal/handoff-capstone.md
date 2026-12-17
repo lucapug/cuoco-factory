@@ -1,21 +1,35 @@
 # Handoff — Capstone «Il Cuoco» (stato corrente)
 
-> File di ripresa AUTOREVOLE per il filone capstone, aggiornato al 16 dic 2026.
+> File di ripresa AUTOREVOLE per il filone capstone, aggiornato al 17 dic 2026.
 > La capstone attinge da TUTTI i moduli del corso (M1–M4) e non è inclusa in
 > nessuno: ogni insegnamento utile alla capstone confluisce QUI, non negli
 > handoff dei moduli. Storia del periodo Module 2 (2–15 dic): archivio in
 > `handoff-module2.md`. Modulo 3 / HW3: `handoff-module3.md`.
 > Chat in italiano; artefatti pubblici e prompt in inglese.
 
-## Stato adesso (16 dic sera — POST Q&A)
+## Stato adesso (17 dic — documenti riallineati)
 
+- **17 dic: il riallineamento dei documenti stanti è ESEGUITO** (ex sezione
+  «Da allineare», lista lì sotto): `docs/proposal.md` (Chatterbox,
+  FLF2V, voce fuori campo giovane, mermaid su percorso keyframe, costi
+  onestati), `docs/project-rubric.md` (copia sincronizzata upstream: 11 aree
+  Standard × 0–2, Research, tentativi 0/1/2), `pipeline/planner.py`
+  (motion_prompt = percorso keyframe FLF, docstring aggiornata),
+  `casting/anchor/SELECTION.md` + `casting/README.md` (spec motion nuova,
+  nota storica sulla vecchia), `README.md` repo (**track Standard
+  dichiarata**, pointer per i reviewer, spec clip, date attempt 0 7 gen
+  2027). 39 test pytest verdi.
+- **Fonte Luzzati VERIFICATA su fonti multiple (17 dic)**: *Pulcinella*
+  (1973, Gianini & Luzzati) con musiche da *Il turco in Italia* di Rossini —
+  IMDb `tt0070574`, archivio Annecy 1973 (film-730009), WQXR. Citabile negli
+  artefatti pubblici (il requisito della seconda fonte è soddisfatto).
+- Chat dedicata capstone aperta il 17 dic: il modulo 3 si studia in un'altra
+  chat, che scriverà qui cosa è trasferibile alla capstone.
 - **Il Q&A è arrivato: i criteri sono pubblicati e chiari** (Standard e
   Research con rubriche proprie, attempt 0 entro 7 gen 2027 — dettagli su
-  `projects/README.md` e `ideas.md` upstream, sincronizzati oggi pomeriggio).
-  La capstone si può riprendere: la pianificazione si riapre al «via»
-  dell'utente (protocollo: recap + proposta con default raccomandati, poi
-  stop). **La condizione del vincolo dell'11 dic è arrivata (criteri
-  pubblicati); la revoca formale spetta all'utente.**
+  `projects/README.md` e `ideas.md` upstream, sincronizzati il 16 pomeriggio).
+  La condizione del vincolo dell'11 dic è arrivata (criteri pubblicati); la
+  revoca formale spetta all'utente.
 - Q&A: le 2 domande submitate hanno avuto risposta (vedi sezione sotto).
 
 ## Esito Q&A (16 dic, 17:00 CET)
@@ -80,14 +94,25 @@
   umano FAIL** (brief chiedeva «wedge slice on a plate», immagine = torta
   intera con fetta tolta). Prima etichetta umana del golden set.
 
-## Da allineare (documenti stanti — DOPO il Q&A)
+## Da allineare — FATTO il 17 dic
 
-- `docs/proposal.md`: indica ancora Kokoro per la voce (→ Chatterbox),
-  TI2V-5B per il clip (→ pista FLF2V), «by the chef» (→ voce fuori campo giovane).
-- `docs/project-rubric.md`: ancora la copia a 8 aree (→ 11 aree, 2 track).
-- `pipeline/planner.py` `motion_prompt`: anima ancora «the dish image».
-- `casting/anchor/SELECTION.md` + `README.md`: motion spec vecchia
-  (giravolte + inchino teatrale).
+- [x] `docs/proposal.md`: Kokoro → Chatterbox multilingual (Kokoro resta
+  fallback nel codice), TI2V-5B → `Wan2.1-FLF2V-14B-720P` custom container
+  (Q&A sancito), «by the chef» → voce fuori campo giovane, mermaid
+  first/last frame, costi: numeri clip/voce marcati «da misurare sulle
+  nostre run» invece dei riferimenti corso (che erano per modelli diversi).
+- [x] `docs/project-rubric.md`: riscritta come copia sincronizzata upstream
+  (11 aree Standard × 0–2 = 22, Research max 24, tentativi 7/15/29 gen,
+  sharing = blog dettagliato + link social per il 2/2).
+- [x] `pipeline/planner.py`: `motion_prompt` descrive ora il percorso
+  keyframe (dish first frame → camera pull back → nonna entra e inchina in
+  movimento, linguaggio 2D d'autore); docstring con la direzione fissata.
+- [x] `casting/anchor/SELECTION.md`: sezione Motion spec riscritta
+  (13 dic); `casting/README.md`: nota storica sulla vecchia spec round-1
+  (la tabella storica resta com'è).
+- [x] `README.md` repo: track Standard dichiarata con pointer reviewer
+  (Quickstart, evidenze in `runs/`, rubrica), «chef dancing beside the dish»
+  → percorso keyframe, date corrette a attempt 0 (7 gen 2027).
 
 ## Prossimi passi (si sbloccano DOPO il Q&A di stasera, col «via»)
 
@@ -101,7 +126,8 @@
 4. **Passo video**: keyframe Qwen-Edit con DUE reference (utente 9 dic:
    niente servizi locali finché la factory 3090 non è risistemata), clip sulla
    pista verificata; keyframe giudicati PRIMA del clip.
-5. Allineare proposal, rubric, motion_prompt, SELECTION (lista sopra).
+5. ~~Allineare proposal, rubric, motion_prompt, SELECTION~~ — FATTO 17 dic
+   (vedi sopra); track Standard dichiarata nel README repo.
 6. Sperimenti da citare nel README: anchor sì/no sull'identità; opzioni a
    seed variato vs riscrittura prompt (oggi n=1 ricetta).
 

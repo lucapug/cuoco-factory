@@ -3,16 +3,17 @@
 The prompts live in the pipeline, not in the data (docs/proposal.md section 2):
 the CSV row carries the recipe facts, the planner writes the prompts. The
 voice line stays the record's own `voice_line`, verbatim — the culinary canon
-is the user's authority (factory rule 7: Italian, 4-8 words, Kokoro-safe).
+is the user's authority (factory rule 7: Italian, 4-8 words, TTS-safe).
 Its captions: the Italian one is that same line, the English one is the
 planner's (`caption_en`), because the assets are shared in English.
 
-FUTURE REFINEMENT — motion_prompt (annotated 2026-12-09, user):
-the casting motion spec ("silly pirouette + theatrical dish-presenting bow")
-does not suit the nonna character: a deep bow is out. The selected anchor is
-also deliberately a 2d-flat character rather than a 3d-solid one, so when the
-clip step comes the motion must be written in a 2d-animation language (flat
-moves, paper-cutout energy), not in a 3d-body language.
+The clip direction (settled 2026-12-13): the selected anchor is deliberately
+a 2d-flat character, so motion is written in a 2d-animation language (flat
+moves, paper-cutout energy), never in 3d body language. The clip follows a
+keyframe path — dish close-up, camera pulls back, the nonna enters the frame
+and bows gently in motion — in the spirit of Gianini & Luzzati's Pulcinella
+(1973). The 2026-12-09 casting spec ("silly pirouette + theatrical
+dish-presenting bow") is retired.
 """
 
 from pydantic import BaseModel, field_validator
@@ -62,11 +63,15 @@ Write three prompts, and the English caption of the voice line:
   pine nuts on the crust, golden custard layer in the cut side. Rustic wooden
   table, warm light."
 
-- motion_prompt: for an image-to-video model that will animate the dish image
-  into a 5-second clip. Describe what moves: a slow camera drift, steam or
-  powdered sugar settling, a garnish falling into place. The image is a flat,
-  2d storybook illustration: write motion that suits 2d animation, not a solid
-  3d world. Five seconds, one simple action.
+- motion_prompt: for the first-last-frame video model that will animate the
+  dish into a 5-second clip. The dish image is the clip's first frame; the
+  last frame shows the cast nonna beside the dish, bowing gently. Describe
+  what happens between the frames: the camera pulls back from the dish
+  close-up, the nonna enters the frame and bows — a light, living bow,
+  movement all the way through, never a static pose, never theatrical.
+  The image is a flat, 2d storybook illustration: write motion that suits
+  2d auteur animation (flat moves, paper-cutout energy), not a solid 3d
+  world. Five seconds, one simple path.
 
 - negative_prompt: RECIPE-SPECIFIC things the model may confuse for this dish.
   Think of what a text-to-image model could wrongly draw from this recipe's

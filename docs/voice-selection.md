@@ -19,6 +19,10 @@ tail-trimmed** — the take `voice-2-ex0.8-trim` of round 2.
 - **Not elderly yet**: the tone is pleasant but young. If the age reads too
   low in context, the lever is prosody (slower tempo, a slower reference),
   not a different timbre.
+  **Superseded 2026-12-13**: the young tone turned out to be the design, not
+  a defect — the speaker was re-cast as a **young off-screen voice-over**, a
+  second character exclaiming each record's line (the nonna herself does not
+  speak in first person). The timbre stays; what changed is who is speaking.
 
 ## Rounds
 

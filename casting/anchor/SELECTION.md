@@ -74,9 +74,13 @@ the director once the data is in.
   the traits must be written explicitly (the nonna lesson: brand = explicit
   tokens).
 
-## Motion spec (per-recipe clips)
+## Motion spec (per-recipe clips) — revised 2026-12-13
 
-**Silly pirouette + a theatrical dish-presenting bow** — deliberately in
-contrast with the anchor's age and warmth. Motion lives in the per-recipe
-motion prompts (Wan2.2 I2V on the judged keyframes), never in the anchor
-reference itself.
+The round-1 spec — "silly pirouette + a theatrical dish-presenting bow" — is
+retired: it predates the anchor and does not suit the nonna. The clip is now
+a keyframe path, 5 seconds: close-up of the dish → the camera pulls back →
+the nonna enters the frame and bows gently, in motion (never a static pose,
+never theatrical). The animation language is 2d auteur cut-out, in the
+spirit of Gianini & Luzzati's *Pulcinella* (1973 — their Oscar-nominated
+short, animated to Rossini's *Il turco in Italia*). Motion lives in the
+per-recipe motion prompts, never in the anchor reference itself.

@@ -1,84 +1,153 @@
-# Capstone Project: Production Multimodal Agent
+# Capstone — tracks, requirements, evaluation criteria
 
-Build a production multimodal agent and share it publicly. The capstone starts in Module 1 and has its first submission deadline on **15 Jan 2027**.
+> Local working copy of the capstone rules, synced 2026-12-17 from the
+> authoritative source:
+> [`projects/README.md` upstream](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/README.md).
+> Check upstream for later changes. **Our track: Standard.**
 
-## Requirements
+Build a project that generates images, audio or video on Nebius Serverless
+AI. Publish the code and document what you built so someone else can review
+it.
 
-* A production multimodal agent that uses **at least 2 GPU media models** (any combination of image, video, audio)
-* An **async workload**: the agent orchestrates long-running GPU jobs (job IDs, state persistence, resume — not blocking calls)
-* **Batch run**: 100 records for image and audio assets, 10 records for video assets
-* **Evaluation**: a golden set with human labels, the judge's verdicts compared with those labels, and a quality baseline for your run
-* **Observability**: a trace per record that answers "why this cost / why this long", plus success rate, p95 time per asset and cost per accepted asset for the run
-* **SLO**: per-run targets for success rate, p95 time per asset and cost per accepted asset, a pass/fail check and your go/no-go call
-* Run it on **Nebius Serverless AI** (Jobs, Endpoints) as the reference execution layer
-* Code is open-source (MIT), OpenAI- and S3-compatible
+## Choose a track
 
-## Records
+- **Standard** — *our track*: build a working media generation system that
+  applies the course modules.
+- **Research**: run an experiment to answer a question about media
+  generation.
 
-Bring your own records: a CSV or JSONL file with an id column. Records go in, generated media comes out.
+The project ideas can help choose a problem for either track. The optional
+proposal template sketches the idea; the idea can change while working. The
+platform collects the finished capstone.
 
-## Review
+## Standard requirements
 
-* Capstones are **peer-reviewed** against an 8-area rubric (covering the system, agent and media layers plus cost, reliability, observability, reproducibility and presentation)
-* To pass, submit your project, review peers, and share your work publicly
+- Build a multimodal agent with at least two tools and at least two GPU
+  media models.
+- Run the GPU workload on Nebius Serverless AI. Use asynchronous jobs with
+  IDs and saved state. Show that you can interrupt a run and resume without
+  repeating finished work.
+- Process a batch of 100 input records for images and audio or 10 for video.
+  Store the generated media in object storage.
+- Evaluate quality against human-labelled examples. Compare your judge with
+  those labels and report a baseline.
+- Trace each run and report its success rate, p95 time per asset and cost
+  per accepted asset. Set a service level objective (SLO) and check whether
+  your run meets it.
+- Document how to call the model APIs and connect to object storage.
+- Publish the source code under the MIT licence.
 
-## Timeline
+## Peer review
 
-* Start: Module 1 (two weeks, Mon 16 – Sun 29 Nov 2026) — pick your records, get the first GPU generation working, and fill in the [Capstone Proposal Template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md)
-* Modules 2–4 (weekly): Mon 30 Nov – Sun 20 Dec 2026
-* Teaching ends: Sun 20 Dec 2026
-* Attempt 1: submit by 15 Jan 2027; complete peer reviews by 22 Jan 2027
-* Attempt 2: submit by 29 Jan 2027; complete final peer reviews by 5 Feb 2027
-* Submission and peer-review deadlines are 23:59:59 UTC on the dates above.
+Choose a submission attempt for your track and submit the public GitHub
+repository and the commit to review. State the track in the repository
+README and point reviewers to the run instructions and evidence.
 
-## Peer-review rubric
+After the submission deadline, the platform assigns three other projects to
+review. Open each submitted commit, use the evaluation criteria for its
+track, and write feedback that explains the scores. Complete the assigned
+reviews by the deadline for the attempt chosen, and earn the minimum total
+project score to pass (the minimum is set after reviewing how scores are
+distributed).
 
-Peers score each area 0, 1 or 2.
+## Submission dates
 
-**System**
+| Track | Attempt | Submit by | Review three projects by |
+|---|---|---|---|
+| Standard | Capstone Project (Attempt 0) | 7 Jan 2027 | 12 Jan 2027 |
+| Standard | Capstone Project (Attempt 1) | 15 Jan 2027 | 22 Jan 2027 |
+| Standard | Capstone Project (Attempt 2) | 29 Jan 2027 | 5 Feb 2027 |
+| Research | Research Project (Attempt 0) | 7 Jan 2027 | 12 Jan 2027 |
+| Research | Research Project (Attempt 1) | 15 Jan 2027 | 22 Jan 2027 |
+| Research | Research Project (Attempt 2) | 29 Jan 2027 | 5 Feb 2027 |
 
-* 0: There is no working end-to-end system that takes records in and produces media out on Nebius Serverless AI.
-* 1: A working pipeline runs on Nebius Serverless AI, but the batch is incomplete (fewer records than required, or only part of the path works).
-* 2: A production multimodal system runs on Nebius Serverless AI: records in, media out, and a batch of 100 image and audio records, or 10 video records.
+All deadlines are at 23:59:59 UTC.
 
-**Agent**
+## Standard evaluation criteria
 
-* 0: There is no agent, or only a single blocking script with no tools.
-* 1: There is an agent, but it has fewer than two tools, or it does not orchestrate GPU work.
-* 2: An agent with at least two tools orchestrates long-running GPU jobs, with job IDs and persisted state, not only blocking calls.
+Reviewers score 11 criteria from 0 to 2, up to 22 points. At least 2 of the
+3 media types should be used.
 
-**Media**
+### Problem description
 
-* 0: No GPU media models are used, or only one model is used.
-* 1: Two or more GPU media models are used, but generated assets are missing or are not stored in object storage.
-* 2: At least two GPU media models (image, video or audio) are used, and assets are stored in object storage.
+- 0: Problem is not described
+- 1: Problem is described but shortly or not clearly
+- 2: Problem is well described and it's clear what the problem the project solves
 
-**Cost**
+### End-to-End System on Nebius Serverless AI
 
-* 0: There is no cost report.
-* 1: A cost figure is present, but it has no per-asset or per-request breakdown.
-* 2: A cost report explains the cost per asset or per request.
+- 0: There is no working end-to-end system that takes records in and produces media out on Nebius Serverless AI.
+- 1: A working pipeline runs on Nebius Serverless AI, but the batch is incomplete (fewer records than required, or only part of the path works).
+- 2: A production multimodal system runs on Nebius Serverless AI: records in, media out, and a batch of 100 image and audio records, or 10 video records.
 
-**Reliability**
+### Agent
 
-* 0: Failures and interruptions are not handled.
-* 1: There is some retry or error handling, but a killed run cannot resume without redoing finished work.
-* 2: A killed run resumes without redoing finished work.
+- 0: There is no agent, or only a single blocking script with no tools.
+- 1: There is an agent, but it has fewer than two tools, or it does not orchestrate GPU work.
+- 2: An agent with at least two tools orchestrates long-running GPU jobs, with job IDs and persisted state, not only blocking calls.
 
-**Observability**
+### Image generation
 
-* 0: There are no traces, metrics or logs.
-* 1: Some logs or metrics exist, but there is no per-request trace.
-* 2: Each request has a trace that answers why this cost and why this long, plus metrics, logs and a dashboard.
+- 0: The project uses no GPU image model.
+- 1: The project uses a GPU image model, but the run has no generated images in object storage.
+- 2: The project uses a GPU image model to generate images for the run and saves them in object storage.
 
-**Reproducibility**
+### Audio generation
 
-* 0: The run cannot be repeated from the repository.
-* 1: The code is public, but versions, prompts or inputs are not pinned enough to replay the run.
-* 2: The run is reproducible from public MIT code, with pinned versions and inputs, and is OpenAI- and S3-compatible.
+- 0: The project uses no GPU audio model.
+- 1: The project uses a GPU audio model, but the run has no generated audio in object storage.
+- 2: The project uses a GPU audio model to generate audio for the run and saves it in object storage.
 
-**Presentation**
+### Video generation
 
-* 0: The project is not shared publicly, or there is no way to understand what was built.
-* 1: A public repository or post exists, but it does not explain how to run the project or what it produced.
-* 2: The work is shared publicly, with a clear write-up of what was built, how to run it, and what the results were.
+- 0: The project uses no GPU video model.
+- 1: The project uses a GPU video model, but the run has no generated videos in object storage.
+- 2: The project uses a GPU video model to generate videos for the run and saves them in object storage.
+
+### Cost
+
+- 0: There is no cost report.
+- 1: A cost figure is present, but it has no per-asset or per-request breakdown.
+- 2: A cost report explains the cost per asset or per request.
+
+### Reliability
+
+- 0: Failures and interruptions are not handled.
+- 1: There is some retry or error handling, but a killed run cannot resume without redoing finished work.
+- 2: A killed run resumes without redoing finished work.
+
+### Observability
+
+- 0: There are no traces, metrics or logs.
+- 1: Some logs or metrics exist, but there is no per-request trace.
+- 2: Each request has a trace that answers why this cost and why this long, plus metrics, logs and a dashboard.
+
+### Reproducibility
+
+- 0: The run cannot be repeated from the repository.
+- 1: The code is public, but versions, prompts or inputs are not pinned enough to replay the run.
+- 2: The public MIT repository includes pinned versions, inputs, and instructions to reproduce the run, including how to configure the model API and object storage.
+
+### Sharing your project
+
+- 0: The participant has not published a post or write-up about the project.
+- 1: The participant published a post about the project on social media.
+- 2: The participant published a detailed blog post about the project and shared a link to it on social media.
+
+If the project is shared publicly, include the links in the submission: tell
+readers what was made, how it was built or tested and what was learned; show
+sample outputs and link to the repository.
+
+## Research evaluation criteria
+
+Five experiment criteria scored 0, 2 or 4; running on Nebius Serverless AI
+and sharing the project are each worth up to 2. Maximum 24 points. (Draft —
+the Research track is new and the criteria may be adjusted.)
+
+- **Question and hypothesis** (0/2/4): a testable hypothesis and the practical decision its results inform.
+- **Baseline and comparison** (0/2/4): both runs on the same inputs; the tested change isolated; confounding differences explained.
+- **Executed experiment** (0/2/4): both runs shown with example media outputs from each; how the sample was chosen.
+- **Measurements** (0/2/4): quality plus at least one of cost, latency or GPU memory, for each run.
+- **Reproducibility and conclusions** (0/2/4): public repository with inputs or a reproducible sample, pinned settings, run instructions; conclusions that follow from the evidence and explain the limits.
+- **Running the experiment on Nebius Serverless AI** (0/2): the run generated media on Nebius and identifies the Job or Endpoint used.
+- **Sharing your project** (0/2): as in the Standard track.
