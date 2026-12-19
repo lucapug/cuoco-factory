@@ -147,3 +147,98 @@
   `capstone-video-style-luzzati`, `capstone-video-keyframes`,
   `capstone-voice-speaker-decision`, `capstone-human-labels`,
   `course-nebius-ops`. Hub corso: `dtc-production-ai-agents-course`.
+
+## Transfer dal Modulo 3 + HW3 (19 dic — scritto dalla chat del Modulo 3)
+
+Convenzione hub: il modulo scrive qui i transfer per la chat capstone. HW3 è
+COMPLETO tranne il judge v2 sui 200 (in corso): driver idempotente con
+interruzione+resume REALE provati, giudice, costi — in
+`production-ai-agents-for-media-generation/hw3/` (scripts/ + runs/). È
+l'implementazione di riferimento per il Capstone Step (passo 1 qui sotto).
+
+**1. Il Capstone Step ha già un riferimento funzionante.** Il driver HW3
+(`hw3/scripts/run.py` + `hw3_common.py`) realizza esattamente il passo 1
+(batch con una interruzione → resume): macchina a stati con receipts per Job +
+state file JSON → riavvio senza perdite (dimostrato oggi: un crash DOPO il
+cancel ha perso un ciclo, non la run; al rerun g1/g2 sono stati registrati e il
+resume è partito). Submit con `--dry-run` prima, receipt `*-job.json`, ondate
+da 2 slot, `over_limits` che rifiuta NUOVE submission lasciando finire le
+attive. La prova di resume è quella della lezione 3.2: ID disegnati DAVVERO dai
+timing (`drawn_order_ids`) ∩ snapshot pre-cancel = 0, fingerprint originali
+invariati.
+
+**2. Limiti e SLO (3.4 → M4).** Limiti scelti PRIMA del lancio
+(budget/deadline/floor) + tassonomia `stop_reason` pronta per il go/no-go M4:
+`queue_completed` / `acceptance_rate_below_minimum` / `budget_limit` /
+`job_timeout` / `controller_error` / stati platform minuscoli. Claim del
+prefisso run con `manifest.json` + `IfNoneMatch="*"` (un solo controller).
+Numeri HW3 per calibrare: gruppo 25 immagini ≈ 6,5–8,2 min ≈ 0,25–0,31 USD;
+run 200 ≈ 2,37 USD GPU + 0,018 giudice; **il resume costa un startup intero**
+(g1-resume: 6,5 min per 4 asset) — sul batch capstone conta nel costo per asset
+accettato.
+
+**3. Costo per asset accettato (3.3 → SLO).** Vita COMPLETA di ogni Job
+(created→finished) × spot rate, tentativi interrotti inclusi; wall = prima
+submission → ultimo esito; fee giudice dai trace receipts. Per i Job cancellati
+`finished_at` può mancare: fallback sul timestamp dell'operazione di cancel o
+del LastModified dello snapshot (attenzione: `spot_resume.finished_time` fa
+`op["description"]` diretto e puù raises KeyError — hw3 usa `finished_time_safe`
+in `hw3_common.py` con `.get()`).
+
+**4. Spot rate volatile → budget calcolato LIVE.** H100 spot eu-north1: 0,85
+(inizio dic) → **2,276** (19 dic); on-demand stabile 4,50 → sconto ~49%.
+Endpoint pubblico unauthenticated
+`api.nebius.cloud/billing/v1alpha1/spot-price`; `hw3_common.current_spot_rate`
+lo legge all'avvio. I budget vanno calibrati sul rate reale (con allowance
+0,404, un budget 0,25 RIFIUTA la submission). Esiste anche il cap:
+`--spot-pricing-policy-id` (esclusivo con follows-spot-price/on-demand).
+Quota reale del progetto: 8 VM preemptible (non 2 da docs) → 2 Job paralleli
+comodi (HW3: peak 2 su 9 Job).
+
+**5. Giudice — tre lezioni durevoli.**
+(a) `module2.live_judge()` su Gemma 3 / Token Factory: 400 «Conversation roles
+must alternate» — doppio messaggio system (instructions + schema
+PromptedOutput). Fix provato: schema server-side via `response_format` +
+checklist nel messaggio utente (`hw3/scripts/judge.py::build_judge`, sonda in
+`hw3/runs/judge_probe.py`). Se il giudice capstone usa lo stesso costrutto
+(instructions + PromptedOutput), fare SUBITO i judge-format tests (le lezioni
+ci hanno speso 0,0115 USD).
+(b) **Brief = SOLO checklist** (lezione v1→v2 di HW3): passare l'intero prompt
+come «Storybook scene: …» fa auditare al giudice anche le prop di scena (k07
+RETRY per una coperta a stelle non visibile). Per il dish capstone: brief =
+must-show del piatto + must-not-show, MAI il testo del prompt/motion.
+(c) Cache verdetti per hash di identità (dati+brief+modello+istruzioni):
+re-judge gratis su rerun — utile per i 100 asset. E validare il giudice a vista
+prima del golden set: scaricare 1–2 RETRY e guardarle (HW3 k07: la firma
+era REALE — il giudice non allucinava).
+
+**6. Prompt dish — lezioni v1→v2 (Sana).** Sana firma sistematicamente gli
+angoli (171/190 RETRY di HW3) e mette lettere su libri/blocchi → negativi
+anti-firma espliciti IN CODA («Absolutely no text, no letters, no numbers, no
+signatures, no watermarks, no artist marks…»), niente prop che invitano
+lettering (libri aperti!), eroe enfatizzato («The single hero object, centered
+and brightly lit»). Il dish capstone (8 opzioni seed) usa Sana: attesi stessi
+artifact, stesse contromisure → first-PASS rate più alto = meno batch per dish
+= costo per asset accettato più basso (il retry-loop max-3-batch già previsto
+è la rotta rigenerazione).
+
+**7. Interruzione — comportamenti REALI osservati (per il resume dei record).**
+Il cancel NON è istantaneo: grace period → g1 ha continuato a disegnare 5→24
+durante CANCELLING (log fermi a 24/25: riflesso post-segnale). Upload troncati:
+3 PNG (k22–k24) salvate a metà e scartate dai fingerprint a 3 strati → finite
+nel resume (k22–k25). Checkpoint a conteggio ≥ soglia ma il listing può
+laggare: la soglia è orientativa, la PROVA è il fingerprint. HF_TOKEN via
+`--env` sui Job (stampa mascherata): download autenticati = cold start più
+corti = meno GPU-tempo (`hw3_common.submit_group` è il riferimento).
+
+**8. Repair triage per il passo video.** Giudice fa la diagnosi, il costo
+sceglie la rotta: artefatto localizzato → ritocco scriptato (crop/inpaint —
+e il passo video prevedeva già Qwen-Edit: è esattamente la rotta ritocco);
+difetto semantico → rigenerazione. Entrambi pagano un re-judge. Keyframe
+giudicati PRIMA del clip = il punto dove il ritocco costa un decimo.
+
+**9. Riuso diretto consigliato.** `hw3_common.py` (submit_group mascherato,
+current_spot_rate, finished_time_safe), la macchina a stati di `run.py`, il
+costrutto judge + cache, summarize con la proof — adattando il worker (dish
+Endpoint vs santa-worker Job) e i limiti al passo 1 (100 record). Budget
+suggerito per il batch capstone: leggerlo dal rate live, non dall'intuizione.
