@@ -40,7 +40,10 @@ DISH_OPTIONS = 8
 # pinoli of 041 — Sana drew pine boughs) are the PLANNER's job, because only
 # the record knows the dish: a global "almonds" would contradict the recipes
 # that contain almonds. The two layers are joined in gpu_tools.generate_dish.
-DISH_NEGATIVE_PROMPT = "text, letters, watermark, logo, people, photographic"
+DISH_NEGATIVE_PROMPT = (
+    "text, letters, watermark, logo, people, photographic, "
+    "scattered food on the table, ingredients outside the plate"
+)
 
 # --- the voice (cast on 2026-12-11, see docs/voice-selection.md) ---------------------
 # Production: Chatterbox Multilingual, cloned from the committed synthetic

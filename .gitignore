@@ -23,3 +23,8 @@ casting/runs/**/*.png
 !/runs/**/tune.json
 !/runs/**/*.wav
 /runs/**/media/
+
+# Dish style casting / tune runs (from 2026-12-20): manifests are evidence,
+# the PNGs are media (local + bucket), like runs/*/media/.
+/casting/runs/*-style/*.png
+/casting/runs/*-tune-v*/*.png

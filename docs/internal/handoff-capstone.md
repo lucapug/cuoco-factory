@@ -1,6 +1,6 @@
 # Handoff — Capstone «Il Cuoco» (stato corrente)
 
-> File di ripresa AUTOREVOLE per il filone capstone, aggiornato al 17 dic 2026.
+> File di ripresa AUTOREVOLE per il filone capstone, aggiornato al 20 dic 2026 sera.
 > La capstone attinge da TUTTI i moduli del corso (M1–M4) e non è inclusa in
 > nessuno: ogni insegnamento utile alla capstone confluisce QUI, non negli
 > handoff dei moduli. Storia del periodo Module 2 (2–15 dic): archivio in
@@ -32,7 +32,194 @@
   revoca formale spetta all'utente.
 - Q&A: le 2 domande submitate hanno avuto risposta (vedi sezione sotto).
 
-## Esito Q&A (16 dic, 17:00 CET)
+## Style casting (20 dic — griglia completa, verdetto direttore pendent)
+
+- **Griglia completa**: 24/24 render + 24/24 verdetti in
+  `casting/runs/20261220T125836Z-style/` (manifest.json con prompt, negativi,
+  verdetti, problemi; frozen-plan.json). Script: `scripts/style_casting.py`
+  (dry-run / --live / --resume, receipts su render+verdetti, frozen plan,
+  judge retry esponenziale 529, circuit breaker, endpoint lazy — render
+  prima, giudici dopo, endpoint fermato prima della fase giudici).
+  `scripts/README.md` aggiornato.
+- **Costo reale**: 3 sessioni H100 spot per 2 crash + 1 completa ≈ 0.46 USD
+  GPU totale (0.162 l'ultima: 266 s, 9 render); giudici GLM-Flash ≈ centesimi.
+- **Tally giudice**: baseline 1/6 PASS, storybook 0/6, photoreal 0/6,
+  painterly 0/6. I problemi concentrati su GEOMETRIA del piatto (fetta vs
+  torta intera, forma orecchiette, acciuga invisibile, «served hot» senza
+  vapore) — indipendenti dallo stile; le descrizioni condivise del casting
+  erano volutamente minime: la correzione è nel prompt engineering del batch.
+- **Scoperta chiave (isolation working)**: il FOTOREALISMO collassa la
+  composizione — 041 torta intera senza pinoli, 053 foglie senza orecchiette,
+  095 CIOTTI DI CECI SENZA PASTA. Stessa descrizione che in storybook/
+  painterly rende il piatto composto: il crollo è condizionato dallo stile,
+  non dalla descrizione. L'ipotesi «più riconoscibile» risulta RIFUTATA sui
+  dati: la fotografia cibo di Sana fa il beauty-shot del soggetto dominante e
+  perde i componenti → il criterio dish-fidelity diventa più duro, first-PASS
+  giù, costo per asset accettato su.
+- **Firme**: apparse nonostante la coda anti-firma v2 — storybook 041 s7/s8,
+  painterly (firma + monogramma evidenti, la mood da galleria invita alla
+  firma), e flag testo/signature su 14/24 item. Conferma HW3: i negativi non
+  bastano, il loop 8-opzioni+giudice è la mitigazione strutturale.
+- **Interruption/reale**: 2 crash reali gestiti (credenziali scadute utente;
+  529 Token Factory ~15 min di flap, anche il probe beccò la finestra sana).
+  OpenCode (piano utente) in cassaforte come re-pin del giudice SE la flappi-
+  ness persiste al batch: richiesta base URL + chiave .env + modello vision;
+  re-judge completo per consistency + judge-format tests (HW3 5a).
+- **Verdetto direttore PENDENT**: fogliare i 24 PNG (nomi ricetta-stile-seed).
+  Data la scoperta, la raccomandazione dell'ingegnere è di NON virare al
+  fotorealismo puro; scelta comunque sua.
+- **NUOVA REGOLA DI SERIE (catch del direttore, 20 dic, CODIFICATA)**:
+  ingredienti (o cose simili) sul tavolo FUORI dal piatto = sempre vietato —
+  istanze documentate: 095 photoreal s7 (ceci sparsi sul tavolo), 095
+  painterly s7 (lagane rese letteralmente nastro di raso sul tavolo + semi di
+  peperoncino sparsi). Ora in `settings.DISH_NEGATIVE_PROMPT` («scattered
+  food on the table, ingredients outside the plate») e nel Must-not-show del
+  brief giudice (`pipeline/judge.py`); 40 test verdi. I verdetti del casting
+  usavano il brief vecchio: il grid resta valido per lo stile, il brief
+  nuovo vale dal tune v3 in poi.
+- **DIREZIONE TERZA STRADA (interesse del direttore, 20 dic)**: illustrato
+  con resa fotorealistica dei MATERIALI del piatto + **grounding dei
+  componenti**: il planner produce il gloss per-ricetta (`components:
+  nome+aspetto`, es. lagane = tagliatelle larghe spezzate in pasta corta con
+  bordi ondulati), revisione UNA volta dal direttore → colonna `components`
+  nel CSV come canone (rule 7: la canone culinaria è autorità dell'utente);
+  dish prompt montato PER COMPONENTI (anti-collapse) + brief giudice =
+  checklist per componente. Tune v3 proposto: 041/053/095, S3a ibrido
+  materiali-foto / S3b più spinto / storybook riferimento, 2 semi = 18
+  render ≈ 0.2-0.3 USD — al «via».
+- **TUNE V3 ESEGUITO 20 dic pomeriggio** (`scripts/tune_style_v3.py`, run
+  `casting/runs/20261220T142719Z-tune-v3/`, 18 render 0.169 USD + giudici in
+  resume judge-only zero-GPU; bug mio: append a to_judge mancante nel loop
+  render — corretto, e il sistema receipts ha assorbito il crash gratis).
+  **Risultati**: (1) LA TERZA STRADA È REALE — 041 s3a_hybrid s7 dimostra
+  che scena illustrata + materiali fotorealistici del piatto convivono in
+  un'immagine sola (custard vero, bokeh credenza, zucchero matte); (2) il
+  GROUNDING HA FIXATO IL COLLAPSE — 095 storybook s8 ha lagane+ceci INSIEME
+  nella ciotola (nel casting erano ceci soli), nessuna istanza di cibo
+  sparso sul tavolo in 18 immagini (la regola nuova tiene, giudice non la
+  ha mai citata); (3) ma **0/18 PASS**: il giudice all-or-nothing su
+  must-show è il collo — componenti PICCOLI spariscono (chili «whisper»
+  mancante in 4/6 lagane, acciuga invisibile in 5/6 orecchiette), la
+  fedeltà di forma resta debole (orecchiette→tortellini/conchiglie,
+  lagane→garganelli), e la geometria fetta-vs-torta di 041 ignora
+  l'istruzione (torta intera con fetta togliuta = il gap vuoto). Tally:
+  s3a 0/6, s3b 0/6, storybook 0/6. Costo oggi totale ≈ 0.63 USD GPU.
+  **Decisione al direttore**: (a) brief severo invariato → il loop 8-opzioni
+  assorbe, costo per asset accettato onesto ma alto; (b) brief A LIVELLI —
+  componenti definienti (forma pasta, ingredienti principali) vs garnish
+  (chili, acciuga): RETRY solo sui definienti, garnish = PASS con nota nel
+  trace; (c) prominenza nel prompt (chili generoso, acciuga a filanti
+  visibili) come scelta canonica. Raccomandazione: (c)+(b) insieme, poi
+  tune v4 di conferma.
+
+## Decisioni direttore 20 dic sera + Tune v4 (pronto al «via»)
+
+- **Calibrazione giudice: SOLO opzione (b)** — giudice a DUE LIVELLI, niente
+  esaltazione di ingredienti (rifiutata la (c)). CODIFICATO in
+  `pipeline/judge.py`: `dish_brief(record, tiers)` e
+  `image_judge_for(record, tiers)` con sezioni Defining (RETRY se mancante/
+  sbagliato) vs Garnish (PASS con `garnish_notes`, mai RETRY);
+  `Review.garnish_notes` nuovo campo (default []). Test aggiornato, 41 verdi.
+- **HOT/COLD E FUMO ELIMINATI dal contratto visivo** (rendering del vapore
+  spesso deludente, soprattutto nel deep): `{hot}` tolto dal brief standard,
+  riga «no steam, vapor or heat cues» nell'istruzione dish_prompt del
+  planner. La colonna `hot` del CSV resta come dato.
+- **Verdetto di stile in formazione**: storybook ESCE dal confronto; il deep
+  è preferibile nel complesso; il hybrid di 095 «non regge il confronto».
+- **TUNE V4 ESEGUITO 20 dic sera** (`scripts/tune_style_v4.py`, run
+  `casting/runs/20261220T152519Z-tune-v4/`, 12 render 0.168 USD + giudici).
+  **Risultati: 2/12 PASS (17%) contro 0/42 dei giri precedenti** — il
+  giudice a due livelli + steam fuori + correzione fetta hanno sbloccato il
+  first-PASS. Il meccanismo funziona come progettato: 053 s3b_deep s7 PASS
+  con 3 garnish_notes (acciuga debole, chili a filamenti, cime poco
+  intrecciate — qualità documentata senza costo retry); i RETRY sono tutti
+  su definienti con il giudice che SPIEGA il perché (041: torta intera
+  integra blocca la vista del custard nel taglio = definiente); le regole
+  compongono correttamente (zucchero sul piatto = must-not-show, non
+  garnish). **Segnale di calibrazione**: il PASS di 095 s3a s8 è borderline
+  (nastri da stoffa, piatto non ciotola, texture secca) — il due livelli
+  rischia il clemente dall'altra parte: il discorso golden set M4 con
+  l'occhio del direttore resta la chiusura. deep 1/5, hybrid 1/6 (+1
+  pending in resume): differenza nel rumore, la decisione di stile resta
+  estetica (direttore: deep preferibile, 095 hybrid debole). Giudice = collo
+  di velocità confermato coi numeri (render 2 s/uno = 24 s totali; giudici
+  ~15-25 s + 529 backoff) → **batch: giudizi PARALLELI (5-8 concorrenti) +
+  cache per hash + judge_ms nel trace** (il p95 per asset deve contare la
+  latenza giudice, non solo la GPU).
+  Griglia: deep vs hybrid × 041/053/095 × semi 7/8, gloss componenti SENZA
+  fumo, giudice a due livelli.
+  **VERDETTO STILE 20 dic sera: DEEP**, col giudice a due livelli. 095
+  resta il piatto più difficile da rendere anche in v4 (1/6 deep, 1/6
+  hybrid — la pari: la scelta è estetica del direttore, che preferisce il
+  deep). Tune v4 completo 12/12 verdetti (pending risolto dal resume).
+
+## Prossimo turno: 21 dic, nuova chat (Mossa A — batch 100)
+
+Lo stile è deciso (deep), il giudice è a due livelli, il grounding dei
+componenti è provato. L'ordine del giorno del batch 100, in sequenza:
+
+1. **Canone componenti nel CSV**: `PlannerPlan.components` (gloss
+   nome+aspetto per ricetta) + colonna `components` in `recipes_100.csv` —
+   il planner scrive il draft, l'utente lo revisiona UNA volta (regola 7),
+   i TIERS (definienti/garnish) viaggiano col canone. Il gloss delle 3
+   ricette di tune è già in `scripts/tune_style_v4.py::COMPONENTS/TIERS`
+   come esempio di forma.
+2. **Driver batch** (state machine HW3 a livello record, receipts,
+   ondate, `--dry-run`): dish su Endpoint col prompt deep + negativi v2 +
+   grounding, giudice a due livelli IN PARALLELO (5-8 concorrenti) con
+   cache per hash, `judge_ms` nel trace.
+3. **Interruzione → resume documentata** sulla run reale (criterio
+   Reliability) + summary.json schema HW3 (costo per asset accettato,
+   resume = startup intero).
+4. **Golden set 30 + accordo giudice-umano + SLO** (M4) — qui si chiude la
+   calibrazione (il PASS borderline di 095 s3a s8 in v4 è il caso da
+   etichettare).
+5. LinkedIn post periodici (#prodmediagenzoomcamp) + blog post finale
+   (criterio Sharing: 2 punti = blog dettagliato + link social).
+
+I PNG dei giri di casting/tune del 20 dic restano LOCALI (gitignore: sono
+media; i manifests sono tracciati). Costo totale della giornata ≈ 0.97 USD
+GPU, 54 render giudicati, 2 crash reali assorbiti dal sistema receipts.
+  **CANONE APPROVATO 20 dic sera con CORREZIONE 1**: la fetta singola NON è
+  essenziale per 041 — scende in garnish («whole tart with a slice cut from
+  it is equally acceptable»); il chili resta garnish per richiesta esplicita
+  del direttore (preoccupazione di rendering). 041 defining = frolla+custard
+  nel taglio, pinoli; 053 e 095 come proposto.
+
+## Decisioni pre-via (20 dic)
+
+- **Default di design approvato**: dish su Endpoint, state machine HW3 al
+  livello record (receipt completa = skip); l'agente PydanticAI resta
+  l'orchestratore per-record.
+- **RITOCCO: bando SCOPIFICATO** (utente 20 dic, chiarimento): il bando vale
+  per le IMMAGINI DISH del batch (rotte: contratto prompt + rigenerazione +
+  giudice). Per i KEYFRAME VIDEO il fotoritocco per eliminare firme è
+  AMMESSO — il repair triage del transfer 8 vale lì.
+- **Post-training e keyframe** (risposta all'utente 20 dic): un adapter
+  anti-firme su Sana NON tocca Qwen-Edit (modello diverso); il beneficio
+  trasferisce solo VIA INPUT — dish pulito in ingresso = meno artifact
+  copiati nel keyframe. Il resto del keyframe si copre col proprio
+  contratto negativo + ritocco (ora ammesso).
+- **QUESTIONE STILE APERTA** (utente 20 dic): piatti FOTOREALISTICI
+  (riconoscibilità ≫) su tavolo + credenza, col personaggio che resta
+  storybook — brand «cucina vera presentata da un cast illustrato».
+  Conseguenze mappate: negativi globali dish («photographic» da TOGLIERE),
+  linguaggio motion_prompt, keyframe/clip = mixed media (dispositivo di
+  cornice/vignetta da valutare per rendere il mix intenzionale; morph FLF2V
+  da pilota su 1 record), continuità di set = template fotografico fisso
+  (Sana non accetta reference immagini), documenti da riaggiornare se
+  sceglie fotorealismo. Proposta: STYLE CASTING (mini design loop, 2–3
+  stili × 2–3 piatti, centesimi di USD) prima del batch, poi brief
+  congelato.
+- **Post-training anti-firme** (domanda utente 20 dic): famiglia esistente
+  (Diffusion-DPO con coppie sintetiche timbrate, DDPO/AlignProp con
+  reward-detectore, ESD, LoRA positivo-only — `train_sana_lora.py` in
+  diffusers, supporto ufficiale Sana). Su Nebius = training in GPU Job +
+  Endpoint custom container (pista sancita). DECISO: NON bloccante per il
+  batch 100 — prima le leve a costo zero (negativi v2 + brief-checklist),
+  misura first-PASS su gruppo pilota, esperimento eventuale DOPO (citabile
+  nel README o guscio Research). Rischi: drift stile vs brand, pin
+  adapter, container serving extra.
 
 - **Domanda quota** (ormai obsoleta per l'HW3): Mikhail Rozhkov (Nebius)
   prende in carico l'ampliamento e si informa — non ricordava che fosse stato
@@ -236,6 +423,9 @@ sceglie la rotta: artefatto localizzato → ritocco scriptato (crop/inpaint —
 e il passo video prevedeva già Qwen-Edit: è esattamente la rotta ritocco);
 difetto semantico → rigenerazione. Entrambi pagano un re-judge. Keyframe
 giudicati PRIMA del clip = il punto dove il ritocco costa un decimo.
+**AGGIORNAMENTO 20 dic: il ritocco è BANNATO nel capstone (utente) —
+rotte ammesse: contratto nel prompt + rigenerazione + giudice; Qwen-Edit
+sui keyframe resta generazione (due reference), non riparo.**
 
 **9. Riuso diretto consigliato.** `hw3_common.py` (submit_group mascherato,
 current_spot_rate, finished_time_safe), la macchina a stati di `run.py`, il

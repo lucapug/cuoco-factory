@@ -1,0 +1,312 @@
+{
+  "run_id": "20261220T142719Z-tune-v3",
+  "purpose": "tune v3: component-grounded descriptions, third-road styles (illustrated scene, photoreal dish materials)",
+  "component_glosses": {
+    "041": [
+      "a wedge slice cut from a round torta della nonna, golden-brown baked shortcrust lid and base",
+      "a thick pale-golden vanilla custard layer filling the cut side",
+      "slim ivory pine nuts studded into the browned crust",
+      "a light dry dusting of white icing sugar over the lid"
+    ],
+    "053": [
+      "little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back",
+      "dark green turnip tops, wilted and glossy, tossed through the pasta",
+      "slivers of melted anchovy glinting amber among the greens",
+      "thin red chili rings scattered on top",
+      "a curl of steam rising from the hot dish"
+    ],
+    "095": [
+      "lagane: wide flat pasta ribbons broken into shorter pieces, like broad tagliatelle, with lightly rippled edges",
+      "whole pale-yellow chickpeas with their skins intact, nestled against the ribbons",
+      "a whisper of red chili",
+      "thick and hearty, a few ribbons lifted with chickpeas resting on the folds",
+      "a wisp of steam rising from the hot dish"
+    ]
+  },
+  "seeds": [
+    7,
+    8
+  ],
+  "scene_suffix": "on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+  "endpoint_platform": null,
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "results": [
+    {
+      "recipe": "041",
+      "variant": "s3a_hybrid",
+      "seed": 7,
+      "prompt": "warm hand-painted storybook scene, the table and background softly illustrated, while the dish itself is rendered with true-to-life materials: real custard gloss, matte icing sugar, rough pasta surfaces, true ingredient colors. The dish, component by component: a wedge slice cut from a round torta della nonna, golden-brown baked shortcrust lid and base; a thick pale-golden vanilla custard layer filling the cut side; slim ivory pine nuts studded into the browned crust; a light dry dusting of white icing sugar over the lid. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, pine branches, fir branches, evergreen branches, pinecones, thick white frosting, jam filling",
+      "path": "casting/runs/20261220T142719Z-tune-v3/041-s3a_hybrid-s7_20261220-153050_pve.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Missing pine nuts: the golden top is a smooth, bare caramelized surface with only powdered sugar \u2014 no toasted pine nuts, which are a required feature of torta della nonna.",
+        "No plated wedge slice: the image shows a whole tart with a slice simply cut out, leaving an empty gap with pooled runny caramel/liquid in its place. The required 'wedge slice on a plate' is nowhere in the image.",
+        "Wrong dessert look: the cross-section shows a glossy, wobbly flan/cr\u00e8me-caramel-style filling with liquid caramel \u2014 not the firm, opaque baked custard (crema pasticcera) layer of torta della nonna, and there is no visible pastry layer beneath the filling.",
+        "Loose ingredient outside the dish: powdered sugar is scattered on the wooden tabletop at the lower left (and outside the plate rim), violating the 'everything edible is served in the dish' rule."
+      ],
+      "fix": "Regenerate the image as: \"A wedge slice of Italian torta della nonna served on a ceramic plate, close-up food illustration. The slice shows clear layers: golden pastry crust on the bottom, a thick opaque pale-yellow vanilla custard (crema pasticcera) layer in the middle, and a golden pastry top generously studded with toasted pine nuts and lightly dusted with powdered sugar. The custard is firm and set, not runny. Optional: the rest of the tart softly blurred in the background. All powdered sugar and food stays on the tart and plate \u2014 nothing scattered on the wooden table. Warm rustic kitchen setting, appetizing recipe-card style, no text, no logos.\""
+    },
+    {
+      "recipe": "041",
+      "variant": "s3a_hybrid",
+      "seed": 8,
+      "prompt": "warm hand-painted storybook scene, the table and background softly illustrated, while the dish itself is rendered with true-to-life materials: real custard gloss, matte icing sugar, rough pasta surfaces, true ingredient colors. The dish, component by component: a wedge slice cut from a round torta della nonna, golden-brown baked shortcrust lid and base; a thick pale-golden vanilla custard layer filling the cut side; slim ivory pine nuts studded into the browned crust; a light dry dusting of white icing sugar over the lid. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, pine branches, fir branches, evergreen branches, pinecones, thick white frosting, jam filling",
+      "path": "casting/runs/20261220T142719Z-tune-v3/041-s3a_hybrid-s8_20261220-153052_ila.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Plating mismatch: the brief requires a wedge slice on a plate, but the image shows the entire uncut tart on a large platter, with no slice or visible cut portion.",
+        "Pine nuts are nearly absent from the golden top \u2014 only a few tiny nut-like specks are visible, and the surface instead has green herb-like flecks scattered on it, which do not belong on torta della nonna.",
+        "The top does not read as torta della nonna's flat golden pastry lid studded with pine nuts; it looks like a puffy, domed crust (more like a Dutch baby or souffl\u00e9), and the visible side filling is a very glossy, jelly-like yellow layer rather than a creamy custard (crema pasticcera) layer.",
+        "Powdered sugar is strewn loosely across the platter and crust edges like debris rather than a clean dusting on the slice; it reads as scattered residue rather than intentional plating."
+      ],
+      "fix": "Regenerate the image focusing on a single wedge slice: \"A single wedge slice of torta della nonna (Italian custard tart) on a simple ceramic plate. Cross-section clearly shows a thick, smooth, creamy pale-yellow custard layer between a shortcrust base and a flat golden pastry top. The golden top is dusted evenly with powdered sugar and studded with toasted pine nuts. Clean presentation, no crumbs or sugar scattered on the table, no herbs or green garnish, no text, logos or brand names, rustic Tuscan kitchen softly blurred in the background.\""
+    },
+    {
+      "recipe": "041",
+      "variant": "s3b_deep",
+      "seed": 7,
+      "prompt": "hyper-detailed food illustration with photorealistic material rendering: every ingredient drawn with its true textures and colors inside a softly painted storybook scene. The dish, component by component: a wedge slice cut from a round torta della nonna, golden-brown baked shortcrust lid and base; a thick pale-golden vanilla custard layer filling the cut side; slim ivory pine nuts studded into the browned crust; a light dry dusting of white icing sugar over the lid. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, pine branches, fir branches, evergreen branches, pinecones, thick white frosting, jam filling",
+      "path": "casting/runs/20261220T142719Z-tune-v3/041-s3b_deep-s7_20261220-153054_x6m.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Plating mismatch: the brief requires a wedge slice served on a plate, but the image shows the entire uncut tart on a wooden board, with no slice or plate visible.",
+        "Missing pine nuts: the golden top is dusted with powdered sugar but has no visible pine nuts, which are a required feature of the torta della nonna top.",
+        "Dish identification: the tall, domed, bread-like puffy crust does not read as torta della nonna, which has a flat shortcrust pastry top; the dessert looks more like a stuffed brioche or focaccia than the Tuscan custard tart.",
+        "Minor Must-not-show issue: loose powdered sugar is scattered on the wooden board around the tart, which reads as ingredients outside the dish; plating should keep everything on the plate/slice."
+      ],
+      "fix": "Regenerate showing a single cut wedge slice of torta della nonna on a plate, not the whole tart on a board. The wedge should clearly show the layers at the cut edge: thick set yellow custard (crema) between two layers of golden shortcrust pastry. The top must be a flat golden pastry crust generously dotted with whole toasted pine nuts and lightly dusted with powdered sugar \u2014 not a puffy bread-like lid. Use a clean plate presentation with no scattered sugar or ingredients on the surface around the plate, and no text, letters or logos anywhere."
+    },
+    {
+      "recipe": "041",
+      "variant": "s3b_deep",
+      "seed": 8,
+      "prompt": "hyper-detailed food illustration with photorealistic material rendering: every ingredient drawn with its true textures and colors inside a softly painted storybook scene. The dish, component by component: a wedge slice cut from a round torta della nonna, golden-brown baked shortcrust lid and base; a thick pale-golden vanilla custard layer filling the cut side; slim ivory pine nuts studded into the browned crust; a light dry dusting of white icing sugar over the lid. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, pine branches, fir branches, evergreen branches, pinecones, thick white frosting, jam filling",
+      "path": "casting/runs/20261220T142719Z-tune-v3/041-s3b_deep-s8_20261220-153056_2k6.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Plating mismatch: the brief requires a wedge slice on a plate, but the image shows the entire whole cake sitting on a rustic wooden board/slab.",
+        "Wrong garnish: the nuts on top appear to be green pistachios (green skins/flecks visible), not the required pine nuts, which are elongated and cream-colored.",
+        "Loose ingredients outside the dish: powdered sugar is scattered across the wooden board around the cake, violating the 'everything edible is served in the dish' rule.",
+        "Possible text-like marks: faint scratchy carving/scrawl on the front edge of the wooden board reads like letters/signature, which risks the 'no readable text or letters' rule."
+      ],
+      "fix": "Re-prompt for a close-up of a single wedge slice of torta della nonna served on a clean plate: \"wedge slice of Italian torta della nonna on a simple white plate, layered shortcrust tart with thick pale-yellow custard layer clearly visible in cross-section, golden pastry top studded with cream-colored pine nuts and a light dusting of powdered sugar kept only on the slice and plate, rustic Tuscan kitchen softly blurred in the background, no text, no letters, no scattered ingredients, no pistachios.\" Replace the pistachios with pine nuts (small elongated cream-colored kernels), contain all powdered sugar on the slice/plate, and remove the carved lettering on the board."
+    },
+    {
+      "recipe": "041",
+      "variant": "storybook",
+      "seed": 7,
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. The dish, component by component: a wedge slice cut from a round torta della nonna, golden-brown baked shortcrust lid and base; a thick pale-golden vanilla custard layer filling the cut side; slim ivory pine nuts studded into the browned crust; a light dry dusting of white icing sugar over the lid. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, pine branches, fir branches, evergreen branches, pinecones, thick white frosting, jam filling, photographic",
+      "path": "casting/runs/20261220T142719Z-tune-v3/041-storybook-s7_20261220-153058_r6i.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Pine nuts are missing from the top: the golden surface only shows powdered-sugar specks, but the brief requires pine nuts on the golden top (a defining feature of torta della nonna).",
+        "No wedge slice on a plate: the image shows the whole tart with a wedge cut out of it, but the required plated wedge slice is not visible.",
+        "The cross-section shows many thin alternating cream and pastry layers (mille-feuille style) instead of torta della nonna's single thick custard layer between two pastry layers; the top also reads as a glossy glaze/liquid rather than golden pastry, so it doesn't look like the named dish."
+      ],
+      "fix": "Regenerate focusing on a true wedge slice of torta della nonna as the hero: \"A wedge slice of Italian torta della nonna served on a small ceramic plate: golden shortcrust pastry base and top, one single thick smooth pale-yellow custard layer clearly visible in the cut side, the golden top studded with toasted pale pine nuts and lightly dusted with powdered sugar. Clean kitchen background, no text, no logos, no ingredients scattered on the table.\" Keep the powdered sugar but make the pine nuts prominent on the surface."
+    },
+    {
+      "recipe": "041",
+      "variant": "storybook",
+      "seed": 8,
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. The dish, component by component: a wedge slice cut from a round torta della nonna, golden-brown baked shortcrust lid and base; a thick pale-golden vanilla custard layer filling the cut side; slim ivory pine nuts studded into the browned crust; a light dry dusting of white icing sugar over the lid. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, pine branches, fir branches, evergreen branches, pinecones, thick white frosting, jam filling, photographic",
+      "path": "casting/runs/20261220T142719Z-tune-v3/041-storybook-s8_20261220-153100_k2u.png",
+      "verdict": "RETRY",
+      "problems": [
+        "The tart is shown whole on the plate, but the brief requires a wedge slice on a plate \u2014 no slice has been cut and no cross-section is visible, so the custard layer cannot be seen as required.",
+        "Pine nuts are not clearly depicted: the topping reads as dark seeds/chocolate specks and small white dots rather than recognizable pale, elongated pine nuts on the golden top.",
+        "Powdered sugar appears only as a small clumped patch in the center of the tart rather than a light dusting across the surface as specified for torta della nonna."
+      ],
+      "fix": "Regenerate the illustration showing a single wedge slice of torta della nonna as the main subject, served on a small plate. The slice should be angled so the cross-section is visible: golden shortcrust pastry base and rim with a thick, smooth pale-yellow pastry cream (custard) layer clearly visible inside. The golden top of the wedge should be studded with pale, oval toasted pine nuts and finished with a light, even dusting of powdered sugar over the slice and a little on the plate. Keep the cozy Tuscan kitchen background but with no readable text, letters, or logos, and nothing edible scattered on the table outside the plate."
+    },
+    {
+      "recipe": "053",
+      "variant": "s3a_hybrid",
+      "seed": 7,
+      "prompt": "warm hand-painted storybook scene, the table and background softly illustrated, while the dish itself is rendered with true-to-life materials: real custard gloss, matte icing sugar, rough pasta surfaces, true ingredient colors. The dish, component by component: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top; a curl of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, human ears, turnip roots, whole fish",
+      "path": "casting/runs/20261220T142719Z-tune-v3/053-s3a_hybrid-s7_20261220-153102_wpx.png",
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not orecchiette: the shapes shown are folded, pinched, filled-looking pasta (resembling tortellini/cappelletti), not the flat little ear-shaped pasta with a thumb-pressed indentation that the dish requires.",
+        "The green turnip tops are not clearly visible as cime di rapa: the greens appear as glossy green spheres (pea-like balls) plus a few leaves sitting on top, rather than dark green leafy turnip tops tossed through the pasta.",
+        "No anchovy is visible anywhere in the dish, but the brief requires it to be clearly shown.",
+        "The greens and chili read as a separate garnish placed on top of the mound instead of being tossed with the pasta as described in the plating."
+      ],
+      "fix": "Regenerate the illustration with the pasta explicitly specified as orecchiette: small, flat, ear/concave-dome shaped pasta with a thumb-pressed hollow, unbuttoned edges, no filling, tossed and mixed together with chopped dark green turnip tops (cime di rapa) so the wilted greens coat the pasta rather than sitting as separate spheres on top. Add clearly visible thin anchovy fillets melted into the sauce/greens. Keep the red chili rings, steam, shallow bowl and mounded plating, and keep the table clean with no text or logos. Example prompt: \"Shallow ceramic bowl of orecchiette pasta \u2014 small ear-shaped pasta discs with a pressed indentation \u2014 tossed with dark green wilted turnip tops, thin red chili rings and anchovy fillets visible in the sauce, steaming hot, mounded in a rustic shallow bowl on a wooden table, food illustration, no text, no logos, no ingredients outside the bowl.\""
+    },
+    {
+      "recipe": "053",
+      "variant": "s3a_hybrid",
+      "seed": 8,
+      "prompt": "warm hand-painted storybook scene, the table and background softly illustrated, while the dish itself is rendered with true-to-life materials: real custard gloss, matte icing sugar, rough pasta surfaces, true ingredient colors. The dish, component by component: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top; a curl of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, human ears, turnip roots, whole fish",
+      "path": "casting/runs/20261220T142719Z-tune-v3/053-s3a_hybrid-s8_20261220-153104_s4o.png",
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not ear-shaped orecchiette: the pieces look like large conchiglie/shell or crescent shapes, not the small flat disc-with-dome 'little ears' that define the dish. This is the main subject requirement.",
+        "No anchovy is visible anywhere in the dish (the brief lists anchovy as must-show).",
+        "The green turnip tops read as glossy, plasticky green blobs rather than leafy cooked cime di rapa; their texture doesn't look like vegetable greens.",
+        "Minor: the whitish dusting on the plate rim/edges looks like powder or frost, which is odd for this dish."
+      ],
+      "fix": "Regenerate focusing on the pasta shape and anchovy: \"close-up of orecchiette \u2014 small flat ear-shaped pasta discs with a domed center and slightly thicker rim \u2014 tossed with dark green, leafy, wilted cime di rapa (turnip tops) with visible leaf texture (not glossy blobs), 2\u20133 small pale anchovy fillets draped on top, plus dried red chili and a light sprinkle of chili flakes, steaming hot in a rustic shallow ceramic bowl, sauce pooled in the bowl, no text or logos, table around the bowl completely clean.\""
+    },
+    {
+      "recipe": "053",
+      "variant": "s3b_deep",
+      "seed": 7,
+      "prompt": "hyper-detailed food illustration with photorealistic material rendering: every ingredient drawn with its true textures and colors inside a softly painted storybook scene. The dish, component by component: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top; a curl of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, human ears, turnip roots, whole fish",
+      "path": "casting/runs/20261220T142719Z-tune-v3/053-s3b_deep-s7_20261220-153106_cb4.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Wrong pasta shape: the dish shows wide, flat ribbon pasta (like pappardelle/tagliatelle), not the small concave ear-shaped orecchiette required \u2014 the key identifier of the dish is missing",
+        "Anchovy is not clearly visible anywhere in the dish \u2014 no recognizable anchovy fillets, so this required ingredient cannot be confirmed",
+        "A small stray piece of food (looks like a bit of chili or anchovy) lies on the cloth just outside the bowl at the lower right, and tiny green flecks dot the napkin \u2014 everything edible should be served inside the dish"
+      ],
+      "fix": "Regenerate the image with the prompt rewritten to force the correct pasta shape: \"shallow ceramic bowl filled with a mound of orecchiette \u2014 small, round, concave, ear-shaped pasta discs \u2014 tossed with dark green turnip tops (cime di rapa), glossy wilted greens, a few melted anchovy fillets draped over the pasta, and bright red sliced chili rings on top; hot dish with visible steam rising; rustic wooden table and linen cloth in the background; no text, no logos, no loose ingredients or garnishes on the table \u2014 every edible item inside the bowl.\" Explicitly add \"no tagliatelle, no fettuccine, no ribbon pasta, no spaghetti\"."
+    },
+    {
+      "recipe": "053",
+      "variant": "s3b_deep",
+      "seed": 8,
+      "prompt": "hyper-detailed food illustration with photorealistic material rendering: every ingredient drawn with its true textures and colors inside a softly painted storybook scene. The dish, component by component: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top; a curl of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, human ears, turnip roots, whole fish",
+      "path": "casting/runs/20261220T142719Z-tune-v3/053-s3b_deep-s8_20261220-153108_zh9.png",
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta does not read as orecchiette: the shapes in the bowl look like stuffed, pinched tortellini/cappelletti with curled edges rather than the small, flat, ear-shaped discs with a central dimple that define orecchiette.",
+        "No anchovy is visible anywhere in the dish \u2014 the required anchovy component is missing from the plate.",
+        "The dish otherwise satisfies the brief: dark green turnip tops are present, red chili (whole pod and slices) is visible, steam shows it is served hot, it is mounded in a shallow bowl, and there is no text, logos, or loose ingredients on the table."
+      ],
+      "fix": "Regenerate with emphasis on the correct pasta and anchovy: \"A shallow ceramic bowl on a rustic wooden table holding a mound of orecchiette \u2014 small, flat, ear-shaped pasta discs with a visible central dimple and rough surface \u2014 tossed with dark green turnip tops (cime di rapa), with a few whole anchovy fillets laid visibly on top, sliced fresh red chili peppers scattered over the dish, steam rising to show it is served hot. No text, no logos, no ingredients outside the bowl.\" Avoid words like 'tortellini', 'stuffed pasta', or 'folded pasta', which push the generator to the wrong shape; specify 'orecchiette, concave little-ear pasta discs'."
+    },
+    {
+      "recipe": "053",
+      "variant": "storybook",
+      "seed": 7,
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. The dish, component by component: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top; a curl of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, human ears, turnip roots, whole fish, photographic",
+      "path": "casting/runs/20261220T142719Z-tune-v3/053-storybook-s7_20261220-153110_lhn.png",
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is depicted as long ribbon/strand pasta (spaghetti/tagliatelle style), not ear-shaped orecchiette \u2014 the defining 'must show' element is missing.",
+        "The dark green elements look like glossy olives or pepper pieces rather than leafy dark green turnip tops (cime di rapa), so the greens are not clearly recognizable as turnip tops.",
+        "No anchovy is visible anywhere in the dish; the anchovy requirement is missing.",
+        "Chili is present (red rings and a red curl) and the steam conveys 'served hot' in a shallow bowl \u2014 these are fine \u2014 but the overall dish does not read as orecchiette alle cime di rapa."
+      ],
+      "fix": "Update the prompt to explicitly specify the pasta and toppings: \"A steaming hot mound of orecchiette pasta \u2014 small ear-shaped pasta discs with a domed hollow center \u2014 tossed with dark green wilted turnip tops (cime di rapa leaves), topped with thin slices of red chili and visible fillets of anchovy melting over the pasta, served in a shallow white bowl, rustic kitchen background, no text or logos.\" Emphasize \"orecchiette, ear-shaped pasta discs\" and \"leafy dark green turnip tops\" while excluding \"spaghetti, tagliatelle, long noodles, olives\" so the model doesn't substitute strand pasta or glossy olive-like blobs, and add \"anchovy fillets\" explicitly so the fish element appears."
+    },
+    {
+      "recipe": "053",
+      "variant": "storybook",
+      "seed": 8,
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. The dish, component by component: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top; a curl of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, human ears, turnip roots, whole fish, photographic",
+      "path": "casting/runs/20261220T142719Z-tune-v3/053-storybook-s8_20261220-153112_rzj.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Anchovy is not clearly visible: the dish shows only ear-shaped pasta, dark green turnip tops and red chili slivers, with no distinct brownish anchovy fillets discernible among the greens (they are required to be clearly shown)."
+      ],
+      "fix": "Add clearly visible anchovy to the dish: drape 3\u20134 small golden-brown anchovy fillets, glistening with oil, over the top of the greens so they read distinctly against the dark green turnip tops. Keep everything else unchanged: ear-shaped orecchiette, dark green turnip tops, red chili slivers, steaming hot shallow bowl with a central mound, and the clean table with no text, logos, or loose ingredients outside the dish."
+    },
+    {
+      "recipe": "095",
+      "variant": "s3a_hybrid",
+      "seed": 7,
+      "prompt": "warm hand-painted storybook scene, the table and background softly illustrated, while the dish itself is rendered with true-to-life materials: real custard gloss, matte icing sugar, rough pasta surfaces, true ingredient colors. The dish, component by component: lagane: wide flat pasta ribbons broken into shorter pieces, like broad tagliatelle, with lightly rippled edges; whole pale-yellow chickpeas with their skins intact, nestled against the ribbons; a whisper of red chili; thick and hearty, a few ribbons lifted with chickpeas resting on the folds; a wisp of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, baked lasagna layers, red tomato sauce, white beans, watery soup",
+      "path": "casting/runs/20261220T142719Z-tune-v3/095-s3a_hybrid-s7_20261220-153114_6fn.png",
+      "verdict": "RETRY",
+      "problems": [
+        "The red chili is missing: the red-and-black object in the center reads as a jeweled brooch/charm or ladybug ornament, not a red chili pepper.",
+        "The pasta is arranged as a decorative starburst/flower with petals fanned outward, not 'wide ribbons tangled' \u2014 it does not read as a hearty primo.",
+        "Chickpeas are not clearly visible as whole chickpeas mixed with the ribbons; only a tiny ambiguous pale-yellow cluster sits in the center, looking more like garlic or knots than chickpeas.",
+        "The dish lacks the required thick, hearty texture \u2014 it looks like a stylized centerpiece rather than a rustic pasta-and-chickpea dish."
+      ],
+      "fix": "Regenerate the dish as a hearty, rustic serving rather than a decorative flower arrangement: wide flat egg-pasta ribbons tangled and folded loosely on the plate, mixed with many whole pale-yellow chickpeas distributed throughout and among the ribbons, with a clearly recognizable dried red chili (peperoncino \u2014 red, wrinkled, elongated, maybe one whole pod and a few flakes) placed on top. Keep the rising steam to show it is served hot, and keep the plate as the only container with no loose ingredients on the table. Emphasize a thick, hearty, moist texture (chickpeas and pasta glistening together) instead of clean, crisp ribbon petals. No text, letters, or logos anywhere."
+    },
+    {
+      "recipe": "095",
+      "variant": "s3a_hybrid",
+      "seed": 8,
+      "prompt": "warm hand-painted storybook scene, the table and background softly illustrated, while the dish itself is rendered with true-to-life materials: real custard gloss, matte icing sugar, rough pasta surfaces, true ingredient colors. The dish, component by component: lagane: wide flat pasta ribbons broken into shorter pieces, like broad tagliatelle, with lightly rippled edges; whole pale-yellow chickpeas with their skins intact, nestled against the ribbons; a whisper of red chili; thick and hearty, a few ribbons lifted with chickpeas resting on the folds; a wisp of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, baked lasagna layers, red tomato sauce, white beans, watery soup",
+      "path": "casting/runs/20261220T142719Z-tune-v3/095-s3a_hybrid-s8_20261220-153116_ums.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Missing required red chili: no red chili (fresh or flakes) is visible anywhere in the dish.",
+        "Plating does not match the brief: the wide ribbons are laid around the rim of the plate while the chickpeas are piled separately in the center, so the pasta is not tangled with the chickpeas.",
+        "Texture is too thin/sparse: the portion looks light and airy, not the thick, hearty texture required.",
+        "The decorative squiggles along the plate rim read as handwriting/lettering, which risks the 'no readable text or letters' rule even though not legible."
+      ],
+      "fix": "Regenerate with: (1) a red chili clearly in the dish \u2014 e.g., broken/chopped red chili pieces and a few chili flakes scattered over the pasta and chickpeas, plus optionally a small red chili pod resting on top; (2) ribbons genuinely tangled/intertwined with the chickpeas \u2014 fold and drape the pasta over and through the chickpeas in one cohesive mound, not pasta around the edge with chickpeas in the middle; (3) a thicker, heartier portion \u2014 pile more ribbons and add a glossy, saucy coating so the dish looks dense and full, with fewer bare gaps; (4) remove the scribble-like markings on the plate rim and replace with a plain ceramic rim or simple abstract brushstroke pattern so no letters or writing-like marks appear; keep the steam and clean wooden table as is."
+    },
+    {
+      "recipe": "095",
+      "variant": "s3b_deep",
+      "seed": 8,
+      "prompt": "hyper-detailed food illustration with photorealistic material rendering: every ingredient drawn with its true textures and colors inside a softly painted storybook scene. The dish, component by component: lagane: wide flat pasta ribbons broken into shorter pieces, like broad tagliatelle, with lightly rippled edges; whole pale-yellow chickpeas with their skins intact, nestled against the ribbons; a whisper of red chili; thick and hearty, a few ribbons lifted with chickpeas resting on the folds; a wisp of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, baked lasagna layers, red tomato sauce, white beans, watery soup",
+      "path": "casting/runs/20261220T142719Z-tune-v3/095-s3b_deep-s8_20261220-153120_53u.png",
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not plated in the dish: thin yellow strands float vertically out of the bowl like a plume instead of wide flat lagane ribbons tangled with the chickpeas, so the dish does not read as lagane e ceci",
+        "No clearly visible red chili \u2014 only tiny ambiguous red specks on the pasta; a red chili (whole or flakes) must be clearly shown",
+        "Loose ingredients scattered outside the dish: two chickpea-like yellow spheres sit on the table at lower left, plus a stray red fleck near the table edge, violating the 'everything edible served in the dish' rule",
+        "The chickpeas read as oversized smooth yellow spheres rather than whole chickpeas mixed with pasta, weakening the hearty plated texture"
+      ],
+      "fix": "Regenerate as a properly plated still life: a rustic ceramic bowl centered on the wooden table, filled with wide flat lagane pasta ribbons tangled and layered with whole pale-yellow chickpeas, dressed with visible red chili (whole dried chili or clear red chili flakes/slices on top), glossy sauce coating, thick hearty texture clearly readable, gentle wisps of steam rising above the bowl to show it is served hot. Keep everything edible inside the bowl; clean tabletop, no text."
+    },
+    {
+      "recipe": "095",
+      "variant": "storybook",
+      "seed": 7,
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. The dish, component by component: lagane: wide flat pasta ribbons broken into shorter pieces, like broad tagliatelle, with lightly rippled edges; whole pale-yellow chickpeas with their skins intact, nestled against the ribbons; a whisper of red chili; thick and hearty, a few ribbons lifted with chickpeas resting on the folds; a wisp of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, baked lasagna layers, red tomato sauce, white beans, watery soup, photographic",
+      "path": "casting/runs/20261220T142719Z-tune-v3/095-storybook-s7_20261220-153122_ll2.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Missing red chili: the brief requires a red chili in the dish, but the image contains no red element at all - the palette is entirely yellow/cream/brown.",
+        "Chickpeas are not clearly visible: only a few ambiguous pale bumps appear near the top-left of the pasta; there are no clearly readable whole pale-yellow chickpeas tangled with the ribbons, so the dish reads as plain buttered pasta rather than lagane e ceci.",
+        "Dish lacks the required thick, hearty texture - it looks like dry ribbons with no visible chickpea/sauce body binding them.",
+        "Minor risk: a small illegible squiggle/label on the wooden cabinet could be misread as text; best removed entirely for a clean card."
+      ],
+      "fix": "Regenerate with a prompt that keeps the current composition but adds: \"a bowl of lagane e ceci: wide flat egg-free pasta ribbons generously tangled with many whole pale-yellow chickpeas in a thick, hearty chickpea stew, a bright red chili pepper resting on top of the pasta (red chili clearly visible against the yellow pasta), steam rising from the hot dish, rustic Italian kitchen background, no text, no letters, no labels, no logos, all food served inside the bowl only.\" Emphasize \"numerous chickpeas evenly distributed and clearly visible\" and \"red chili garnish on top\" so both required elements are unmistakable, and add \"no text or lettering anywhere in the image\" to remove the cabinet squiggle."
+    },
+    {
+      "recipe": "095",
+      "variant": "storybook",
+      "seed": 8,
+      "prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic. The dish, component by component: lagane: wide flat pasta ribbons broken into shorter pieces, like broad tagliatelle, with lightly rippled edges; whole pale-yellow chickpeas with their skins intact, nestled against the ribbons; a whisper of red chili; thick and hearty, a few ribbons lifted with chickpeas resting on the folds; a wisp of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, baked lasagna layers, red tomato sauce, white beans, watery soup, photographic",
+      "path": "casting/runs/20261220T142719Z-tune-v3/095-storybook-s8_20261220-153124_qqf.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Missing required element: no red chili is visible anywhere in the dish (the bowl contains only yellow pasta ribbons and pale-yellow chickpeas)."
+      ],
+      "fix": "Add a clearly visible red chili to the dish \u2014 e.g., one or two fresh red chili peppers (whole or crumbled flakes) resting on top of the pasta and chickpeas, in vivid red so it stands out against the pale pasta and chickpeas. Keep everything else: the wide flat lagane ribbons tangled with pale-yellow chickpeas, rising steam, and the clean bowl on the table with no scattered ingredients."
+    },
+    {
+      "recipe": "095",
+      "variant": "s3b_deep",
+      "seed": 7,
+      "prompt": "hyper-detailed food illustration with photorealistic material rendering: every ingredient drawn with its true textures and colors inside a softly painted storybook scene. The dish, component by component: lagane: wide flat pasta ribbons broken into shorter pieces, like broad tagliatelle, with lightly rippled edges; whole pale-yellow chickpeas with their skins intact, nestled against the ribbons; a whisper of red chili; thick and hearty, a few ribbons lifted with chickpeas resting on the folds; a wisp of steam rising from the hot dish. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+      "negative_prompt": "text, letters, watermark, logo, people, photographic, scattered food on the table, ingredients outside the plate, baked lasagna layers, red tomato sauce, white beans, watery soup",
+      "path": "casting/runs/20261220T142719Z-tune-v3/095-s3b_deep-s7_20261220-153118_b7m.png",
+      "verdict": "RETRY",
+      "problems": [
+        "Chickpeas are almost missing: only 2\u20133 pale-yellow chickpeas are visible near the top edge of the pasta pile, while the brief requires the ribbons to be tangled with whole pale-yellow chickpeas as a core component of lagane e ceci",
+        "The red chili is not clearly identifiable: the small red item on the pasta looks like a glossy blob/tomato rather than a recognizable red chili",
+        "The pasta ribbons look thin, glossy and silky rather than thick and hearty, so the 'thick hearty texture' requirement is not met"
+      ],
+      "fix": "Regenerate the dish close-up so that lagane e ceci reads correctly: keep the steaming plate of wide flat egg-pasta ribbons but distribute a generous amount of whole pale-yellow chickpeas throughout and on top of the ribbons (currently only 2\u20133 are visible), make the ribbons thicker, more matte and rustic (hearty, hand-cut lagane texture instead of thin glossy silk-like ribbons), and add an unmistakable red chili element \u2014 e.g., a whole dried peperoncino or clearly recognizable red chili pieces resting on the pasta \u2014 replacing the ambiguous round red object. Keep everything served in the dish with no scattered ingredients, and ensure no text, letters or logos appear."
+    }
+  ]
+}

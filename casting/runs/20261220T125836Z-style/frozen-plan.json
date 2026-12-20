@@ -1,0 +1,15 @@
+{
+  "note": "Frozen planner output of run 20261220T125836Z-style (crashed on judge 529 after 15 renders). --resume uses these verbatim: the planner is not deterministic, and the 15 PNGs already on disk were generated with these negatives and baseline prompts.",
+  "041": {
+    "baseline_prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, a wedge of torta della nonna on a cream plate: golden-brown baked pastry lid, a light dusting of white icing sugar as dry powder, slim ivory pine nuts scattered on the golden crust, smooth golden custard layer in the cut side. Rustic wooden table, warm light.",
+    "negative_prompt": "pine branches, fir branches, evergreen branches, pinecones, thick white frosting, jam filling"
+  },
+  "053": {
+    "baseline_prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, a mound of orecchiette alle cime di rapa in a shallow cream bowl: small ear-shaped pasta with dented hollow centers, dark green turnip tops tangled through the folds, a sliver of melted anchovy with a glistening amber shine, flecks of red chili. Rustic wooden table, warm light.",
+    "negative_prompt": "human ears, turnip roots, whole fish"
+  },
+  "095": {
+    "baseline_prompt": "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark outlines, muted terracotta olive and cream palette, flat illustrated look, not photographic, a wide cream bowl of lagane e ceci: broad golden flat pasta ribbons tangled with whole plump pale-yellow chickpeas, a scatter of thin red chili flakes over the top, thick hearty texture coating every ribbon. Rustic wooden table, warm light, a soft wisp of steam rising.",
+    "negative_prompt": "baked lasagna layers, red tomato sauce, white beans, watery soup"
+  }
+}

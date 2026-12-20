@@ -144,7 +144,8 @@ def test_an_option_can_be_reviewed_on_request_once(record, plan, media_dir, scri
 
     assert judge.calls == paths[:3]
     assert one["reviews"] == [
-        {"path": paths[2], "seed": 9, "verdict": "PASS", "problems": [], "fix": ""}
+        {"path": paths[2], "seed": 9, "verdict": "PASS", "problems": [], "fix": "",
+         "garnish_notes": []}
     ]
     assert one["passed"] == paths[1]  # the first PASS stays the dish
 
