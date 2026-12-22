@@ -114,12 +114,18 @@ push and pull request, on Python 3.12 and 3.14
 
 - [x] Casting (stage 0): both legs run, an anchor frozen for each —
   [`casting/anchor/SELECTION.md`](casting/anchor/SELECTION.md)
-- [x] `data/recipes_100.csv`: 100 records
+- [x] `data/recipes_100.csv`: 100 records, each with a reviewed component
+  canon (planner draft → director review → `components` column applied,
+  2026-12-22) — the dish prompt is the record's canon
 - [x] Module 2 on one record: plan, dish options, judge, voice, captions,
   trace — one complete record (041)
-- [x] Offline tests on every push, in CI
-- [ ] The chef keyframe and the clip
+- [x] Offline tests on every push, in CI (99)
+- [x] Batch proven live on 3 records (041, 053, 095): interruption →
+  resume held, 3/3 accepted first wave, 0.41 USD — the dish stage is ready
+  for the whole set ([run evidence](runs/20261221T153616Z-batch/summary.json))
+- [ ] Group voice proven live (the one-Job-per-group driver is written)
 - [ ] The whole record set, in a batch
+- [ ] The chef keyframe and the clip
 - [ ] Evaluation against the capstone criteria
 
 ## Casting (stage 0)
