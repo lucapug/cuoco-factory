@@ -47,9 +47,36 @@ def add_cost(item: str, seconds: float, usd_per_hour: float, gen_s: float | None
             "item": item,
             "seconds": seconds,
             "gen_s": gen_s,
+            "usd_per_hour": usd_per_hour,
             "usd": seconds * usd_per_hour / 3600,
         }
     )
+
+
+SPOT_PRICE_URL = "https://api.nebius.cloud/billing/v1alpha1/spot-price"
+
+
+def spot_rate(region: str = "eu-north1", platform: str = "gpu-h100-sxm") -> float | None:
+    """Today's spot price per GPU hour for one platform in one region, from
+    Nebius's public endpoint — no key needed. The latest effective price wins.
+    None when the endpoint can't be read: the caller then keeps its pin."""
+    import urllib.request
+
+    try:
+        request = urllib.request.Request(SPOT_PRICE_URL, headers={"User-Agent": "cuoco-factory"})
+        with urllib.request.urlopen(request, timeout=15) as response:  # noqa: S310 - fixed https URL
+            items = json.load(response).get("items") or []
+        prices = [
+            (item.get("effectiveTime") or "", float(item["price"]["value"]))
+            for item in items
+            if item.get("region") == region
+            and (item.get("computeInstance") or {}).get("platform") == platform
+            and (item.get("price") or {}).get("value") is not None
+        ]
+    except Exception as error:  # the price is a convenience, not a dependency
+        print(f"spot price not read ({error})")
+        return None
+    return max(prices)[1] if prices else None
 
 
 def print_costs() -> None:

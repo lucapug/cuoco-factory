@@ -11,7 +11,7 @@ import pytest
 from pydantic import ValidationError
 
 from pipeline.captions import srt, srt_time, wav_seconds
-from pipeline.judge import Review
+from pipeline.judge import Judgement, Review
 from pipeline.planner import PlannerPlan
 from pipeline.recipe_card import Card, Dish
 from pipeline.trace import build_trace
@@ -37,7 +37,6 @@ def test_the_duration_is_read_from_the_wav_header(voice_wav):
 def test_a_caption_is_one_non_empty_line(not_a_caption):
     with pytest.raises(ValidationError):
         PlannerPlan(
-            dish_prompt="a custard tart",
             motion_prompt="steam rises",
             negative_prompt="",
             caption_en=not_a_caption,
@@ -72,7 +71,7 @@ def test_the_trace_carries_the_captions_and_each_option_seed(
     card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
     option = str(media_dir / "dish_seed7.png")
     card.dishes.append(Dish(path=option, prompt=prompt, seed=7, batch=1))
-    card.reviews[option] = Review(verdict="PASS", problems=[], fix="")
+    card.reviews[option] = Judgement(Review(verdict="PASS", problems=[], fix=""))
     card.voice = str(voice_wav())
 
     trace = json.loads(json.dumps(build_trace(card, "test")))  # JSON all the way down
@@ -84,9 +83,13 @@ def test_the_trace_carries_the_captions_and_each_option_seed(
             "batch": 1,
             "seed": 7,
             "path": "dish_seed7.png",
-            "prompt": prompt,
+            "sha256": None,
+            "gen_s": None,
             "verdict": "PASS",
             "problems": [],
             "fix": "",
+            "garnish_notes": [],
+            "judge_ms": None,
+            "cached": False,
         }
     ]

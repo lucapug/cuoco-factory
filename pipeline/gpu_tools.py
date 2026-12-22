@@ -19,17 +19,40 @@ import nebius_serverless as ns
 from pydantic_ai import ModelRetry, RunContext
 
 from pipeline import settings
-from pipeline.gpu_utils import add_cost, s3
-from pipeline.media import ImageGenerator
+from pipeline.gpu_utils import add_cost, s3, spot_rate
+from pipeline.media import ImageGenerator, file_sha256
 from pipeline.recipe_card import Card, Dish, gate_speech
 
-# USD per hour, GPU only. Set to today's spot price before a live run
-# (factory rule 5: the spot price fluctuates every day). The public spot API
-# (curl https://api.nebius.cloud/billing/v1alpha1/spot-price) is the source.
+# USD per hour, GPU only: the pins, read from the spot API on 2026-12-11
+# (factory rule 5: the spot price fluctuates every day — the public endpoint
+# is https://api.nebius.cloud/billing/v1alpha1/spot-price: 2.19 on the 11th,
+# 2.276 on the 19th, 1.90 on the 21st of December 2026). A live run calls
+# refresh_prices() first, and the trace says which price it used.
 # 2026-12-09: L40S spot has no capacity in eu-north1 (an Endpoint went
 # STARTING -> STOPPED twice), so the skeleton runs on H100 spot.
 ENDPOINT_PRICE = 2.189  # H100 spot, spot API 2026-12-11 (eu-north1)
 JOB_PRICE = 2.189  # H100 spot, spot API 2026-12-11 (eu-north1)
+
+PRICES = {"source": "pinned", "usd_per_hour": ENDPOINT_PRICE, "read_at": None}
+
+
+def refresh_prices() -> dict:
+    """Price this run's GPU time with today's H100 spot rate, read live. If
+    the rate can't be read, the pinned values stand and the trace says so:
+    the price of a run is never a silent assumption."""
+    global ENDPOINT_PRICE, JOB_PRICE
+    rate = spot_rate()
+    if rate is not None:
+        ENDPOINT_PRICE = JOB_PRICE = rate
+    PRICES.update(
+        {
+            "source": "live" if rate is not None else "pinned",
+            "usd_per_hour": ENDPOINT_PRICE,
+            "read_at": datetime.now(timezone.utc).isoformat(),
+        }
+    )
+    print(f"H100 spot: {ENDPOINT_PRICE} USD/h ({PRICES['source']})")
+    return dict(PRICES)
 
 endpoints = {}  # model -> ns.Endpoint, every Endpoint this run created
 running_since = {}  # model -> when it last started, for its cost
@@ -191,13 +214,14 @@ def running_endpoint(model: str) -> ns.Endpoint:
     return endpoints[model]
 
 
-def generate_dish(ctx: RunContext[Card], prompt: str) -> list[str] | str:
+def generate_dish(ctx: RunContext[Card]) -> list[str] | str:
     """
-    Generate one batch of dish options with the dish prompt and return their
-    paths: the same prompt rendered once per seed, DISH_OPTIONS times, each
-    seed sent to the server explicitly. Then check the batch with review_dish.
-    Start the dish endpoint first. The whole prompt is the prompt: negations
-    go to the factory's negative prompt.
+    Generate one batch of dish options and return their paths: the record's
+    dish prompt — its component canon under the series style — rendered once
+    per seed, DISH_OPTIONS times, each seed sent to the server explicitly.
+    Then check the batch with review_dish. Start the dish endpoint first.
+    Nothing to pass: the prompt is the record's own, and negations go to the
+    factory's negative prompt.
     """
     card = ctx.deps
     if card.plan is None:
@@ -208,6 +232,7 @@ def generate_dish(ctx: RunContext[Card], prompt: str) -> list[str] | str:
             "what you have, or tell the user no dish passed."
         )
     endpoint = running_endpoint("sana")
+    prompt = card.dish_prompt
     # Two negative layers: the series rules (settings, global) + this dish's
     # confusions (the planner's, per record — never the dish's own ingredients).
     negative_prompt = settings.DISH_NEGATIVE_PROMPT
@@ -226,8 +251,14 @@ def generate_dish(ctx: RunContext[Card], prompt: str) -> list[str] | str:
     batch = card.dish_batches + 1
     paths = []
     for seed in card.next_seeds(settings.DISH_OPTIONS):
+        started = time.monotonic()
         path = generator.generate_image_tool(prompt, prefix=f"dish_seed{seed}", seed=seed)
-        card.dishes.append(Dish(path=path, prompt=prompt, seed=seed, batch=batch))
+        card.dishes.append(
+            Dish(
+                path=path, prompt=prompt, seed=seed, batch=batch,
+                sha256=file_sha256(path), gen_s=round(time.monotonic() - started, 2),
+            )
+        )
         paths.append(path)
     return paths
 

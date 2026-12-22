@@ -9,7 +9,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from pipeline import gpu_tools
-from pipeline.judge import Review
+from pipeline.judge import Judgement, Review
 from pipeline.recipe_card import Card, Dish, gate_speech
 
 
@@ -22,10 +22,12 @@ def add_dish(card: Card, seed: int) -> str:
 
 def review(card: Card, path: str, verdict: str) -> None:
     retry = verdict == "RETRY"  # a RETRY has to say what to change
-    card.reviews[path] = Review(
-        verdict=verdict,
-        problems=["no pine nuts visible"] if retry else [],
-        fix="add pine nuts on top" if retry else "",
+    card.reviews[path] = Judgement(
+        Review(
+            verdict=verdict,
+            problems=["no pine nuts visible"] if retry else [],
+            fix="add pine nuts on top" if retry else "",
+        )
     )
 
 
