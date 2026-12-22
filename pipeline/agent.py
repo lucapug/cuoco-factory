@@ -8,55 +8,40 @@ A dish is made as options (lesson 2.3): one batch is the same prompt at
 several seeds, and the judge's first PASS is the dish.
 """
 
+import time
 from pathlib import Path
 
 from pydantic_ai import Agent, RunContext
 
+from pipeline import settings
 from pipeline.agent_utils import NamedCallback, lesson_model
+from pipeline.canon import tiers
 from pipeline.gpu_tools import (
     generate_dish,
     generate_voice,
     start_dish_endpoint,
     stop_dish_endpoint,
 )
-from pipeline.judge import image_judge_for, judge
-from pipeline.planner import make_planner
+from pipeline.judge import Judgement, image_judge_for, judge, ride_out_overloads
+from pipeline.media import file_sha256
+from pipeline.planner import make_planner, record_text, without_own_ingredients
 from pipeline.recipe_card import Card
 
 
 async def plan_recipe(ctx: RunContext[Card]) -> dict:
     """
-    Write the dish and motion prompts for the record, and the English caption
-    of its voice line. Called once per card.
-    Returns {dish_prompt, motion_prompt, negative_prompt, caption_en}.
+    Write the recipe negatives, the motion prompt and the English caption of
+    the voice line for the record. Called once per card.
+    Returns {motion_prompt, negative_prompt, caption_en}. The dish prompt is
+    not among them: it is the record's component canon (Card.dish_prompt).
     """
     card = ctx.deps
     if card.plan is not None:  # one plan per card: asking again returns the saved one
         return card.plan.model_dump()
     planner = make_planner()
-    record_text = (
-        f"recipe: {card.record['recipe']}\n"
-        f"region: {card.record['region']}\n"
-        f"course: {card.record['course']}\n"
-        f"key ingredients: {card.record['key_ingredients']}\n"
-        f"plating: {card.record['plating']}\n"
-        f"served: {'hot' if card.record['hot'] == 'hot' else 'cold'}\n"
-        f"voice line (not yours to change): {card.record['voice_line']}"
-    )
-    card.plan = (await planner.run(record_text)).output
-    # Safety: the planner's negative_prompt must not contain an ingredient the
-    # dish itself has — that would push the model away from the dish. Strip it
-    # by full ingredient phrase: a first-word match would kill neighbours too
-    # ("pine nuts" would strip "pine branches").
-    for ingredient in card.record["key_ingredients"].split(";"):
-        phrase = ingredient.strip().lower()
-        if phrase and phrase in card.plan.negative_prompt.lower():
-            card.plan.negative_prompt = ", ".join(
-                part
-                for part in (s.strip() for s in card.plan.negative_prompt.split(","))
-                if phrase not in part.lower()
-            )
-            print(f"stripped '{phrase}' from the recipe negatives: the dish contains it")
+    card.plan = (await planner.run(record_text(card.record))).output
+    # The negatives must never push the model away from the dish's own ingredients
+    card.plan.negative_prompt = without_own_ingredients(card.record, card.plan.negative_prompt)
     return card.plan.model_dump()
 
 
@@ -68,7 +53,8 @@ async def review_dish(ctx: RunContext[Card], image: str | None = None) -> dict |
     stay unreviewed. With an image (one of the paths generate_dish returned):
     review that one.
     Returns {passed, reviews}: the first path that got PASS (None if none did)
-    and, for each image reviewed here, its path, seed, verdict, problems and fix.
+    and, for each image reviewed here, its path, seed, verdict, problems, fix
+    and garnish notes.
     """
     card = ctx.deps
     paths = [dish.path for dish in card.dishes]
@@ -83,9 +69,11 @@ async def review_dish(ctx: RunContext[Card], image: str | None = None) -> dict |
     reviews = []
     for path in todo:
         if path not in card.reviews:  # one review per image: no second vote
-            run = await judge(image_judge_for(card.record), Path(path), usage=ctx.usage)
-            card.reviews[path] = run.output
-        review = card.reviews[path]
+            # The brief is the record's canon on two levels: defining RETRY, garnish PASS with a note
+            judge_for = image_judge_for(card.record, tiers(card.record))
+            call = await ride_out_overloads(lambda: judge(judge_for, Path(path), usage=ctx.usage))
+            card.reviews[path] = Judgement(call.run.output, judge_ms=round(call.ms))
+        review = card.reviews[path].review
         reviews.append({"path": path, "seed": card.seed_of(path), **review.model_dump()})
         if review.verdict == "PASS":
             break  # the first PASS is the dish
@@ -96,17 +84,20 @@ MEDIA_INSTRUCTIONS = """
 You make the media assets for one recipe record. The tools know the record:
 you never need to look up its fields.
 
-1. Call plan_recipe once: it writes the prompts and the English caption, and saves them.
+1. Call plan_recipe once: it writes the recipe negatives, the motion prompt and
+   the English caption, and saves them. The dish prompt is the record's own
+   component canon: no tool asks you for it.
 2. Start the dish endpoint (start_dish_endpoint) and generate the dish with
-   generate_dish and the plan's dish_prompt. One call renders one batch: the
-   same prompt at several seeds. It returns the paths of the options.
+   generate_dish() — no argument. One call renders one batch: the same prompt
+   at several seeds. It returns the paths of the options.
 3. Check the batch with review_dish() — no argument. The judge reviews the
    options in order and stops at the first PASS. KEEP THE ENDPOINT RUNNING
    while you review: a retry batch on a warm endpoint costs seconds, a cold
    start costs minutes.
-4. If "passed" is None, call generate_dish once more with the prompt changed
-   by the reviews' fixes, and check the new batch with review_dish(). At most
-   three dish batches in total.
+4. If "passed" is None, call generate_dish() once more and check the new batch
+   with review_dish(). A retry is the same prompt at new seeds: the reviews'
+   fixes say what the judge saw and are kept in the trace, they don't change
+   the prompt. At most three dish batches in total.
 5. When a dish got PASS — or when no batch is left — call stop_dish_endpoint.
 6. If a dish got PASS, call generate_voice() — no argument. It speaks the
    record's own line, in Italian. Never add negations like "no text" to a dish

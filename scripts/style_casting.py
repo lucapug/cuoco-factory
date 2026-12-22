@@ -1,5 +1,10 @@
 """Style casting for the dish illustrations: three renderings of the same scene.
 
+Kept as the record of its run of 2026-12-20 (casting/runs/
+20261220T125836Z-style/), not as a tool: its baseline read a dish prompt from
+the planner, which no longer writes one (the dish prompt is the record's
+component canon since 2026-12-21), so the script does not run as it is.
+
 The director's question (2026-12-20): a finished dish is far more recognizable
 in photorealism than in cartoon stylization — can the series keep its
 illustrated cast and switch the DISH layer to photoreal food on a set kitchen

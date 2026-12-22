@@ -12,7 +12,8 @@ from pathlib import Path
 
 from pipeline import settings
 from pipeline.captions import srt, wav_seconds
-from pipeline.judge import Review
+from pipeline.canon import dish_prompt_for
+from pipeline.judge import Judgement
 from pipeline.planner import PlannerPlan
 
 
@@ -23,6 +24,8 @@ class Dish:
     prompt: str
     seed: int
     batch: int  # the dish batch of the run that rendered it, from 1
+    sha256: str | None = None  # the file's fingerprint, taken as soon as it is rendered
+    gen_s: float | None = None  # how long the render took
 
 
 @dataclass
@@ -32,11 +35,20 @@ class Card:
     # where this run's assets land, locally. Given, never assumed: a default
     # would write relative to whatever folder the process runs in
     media_dir: Path
-    max_dish_batches: int = 3  # new dish batches per run (course: max_image_attempts=3)
+    max_dish_batches: int = settings.MAX_DISH_BATCHES  # before the record gives up
     plan: PlannerPlan | None = None
     dishes: list[Dish] = field(default_factory=list)  # every rendered option, in order
-    reviews: dict[str, Review] = field(default_factory=dict)  # path -> saved Review
+    reviews: dict[str, Judgement] = field(default_factory=dict)  # path -> saved judgement
     voice: str | None = None  # the voice line, once generate_voice made it
+
+    @property
+    def dish_prompt(self) -> str:
+        """The prompt of every option of this record: the series style over the
+        record's component canon (pipeline/canon.py). The same for every batch —
+        a retry is the same prompt at new seeds. The canon is the contract: the
+        judge's fixes explain what it saw and go in the trace, they never
+        rewrite the prompt."""
+        return dish_prompt_for(self.record)
 
     @property
     def dish_batches(self) -> int:
@@ -58,8 +70,8 @@ class Card:
     def passed_dish(self) -> str | None:
         """The first dish that got PASS, or None."""
         for dish in self.dishes:
-            review = self.reviews.get(dish.path)
-            if review is not None and review.verdict == "PASS":
+            judgement = self.reviews.get(dish.path)
+            if judgement is not None and judgement.review.verdict == "PASS":
                 return dish.path
         return None
 

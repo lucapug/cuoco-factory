@@ -2,7 +2,7 @@
 
 A unit test checks one piece alone. This checks the wiring between the
 pieces, which is what a change elsewhere in the repository breaks first: that
-the planner's plan is what the generator renders, that the judge's verdicts
+the record's canon is what the generator renders, that the judge's verdicts
 open the gate to the voice, that the endpoint stops before the voice Job
 starts, and that the trace carries all of it. Only what leaves the process is
 replaced (see conftest.py), so nothing costs anything and the result is the
@@ -27,8 +27,9 @@ STOP = ("stop_dish_endpoint", {})
 VOICE = ("generate_voice", {})
 
 
-def a_batch(prompt: str) -> list[tuple[str, dict]]:
-    return [("generate_dish", {"prompt": prompt}), ("review_dish", {})]
+def a_batch() -> list[tuple[str, dict]]:
+    """One dish batch as the agent makes it: the tools take no prompt, it is the record's."""
+    return [("generate_dish", {}), ("review_dish", {})]
 
 
 def renders_of(*prompts: str) -> list[tuple[str, int]]:
@@ -46,7 +47,7 @@ def renders_of(*prompts: str) -> list[tuple[str, int]]:
 def test_a_pass_in_the_first_batch_ends_with_a_voice(factory):
     record, prompt = factory.record, factory.prompt
 
-    run = factory.play([PLAN, START, *a_batch(prompt), STOP, VOICE], judge="RETRY RETRY PASS")
+    run = factory.play([PLAN, START, *a_batch(), STOP, VOICE], judge="RETRY RETRY PASS")
 
     assert run.result.output == "done"
     # every model call of the run, across the three agents, in order
@@ -70,8 +71,9 @@ def test_a_pass_in_the_first_batch_ends_with_a_voice(factory):
         "endpoint:stopped",
         f"voice:{record['voice_line']}",
     ]
-    # the planner's prompt is what was rendered, once per seed of the batch
-    assert run.card.plan.dish_prompt == prompt
+    # the record's canon is what was rendered, once per seed of the batch; the
+    # plan carries no dish prompt any more
+    assert run.card.dish_prompt == prompt and "dish_prompt" not in run.card.plan.model_dump()
     assert run.renders == renders_of(prompt)
     # the judge saw the rendered files, and stopped at the first PASS
     assert len(run.images_shown) == 3
@@ -86,7 +88,7 @@ def test_a_pass_in_the_first_batch_ends_with_a_voice(factory):
 def test_without_a_pass_the_gate_refuses_the_voice_even_if_the_agent_asks(factory):
     prompt = factory.prompt
     # no dish passed, and the agent asks for the voice before it stopped the endpoint
-    steps = [PLAN, START, *a_batch(prompt), VOICE, STOP]
+    steps = [PLAN, START, *a_batch(), VOICE, STOP]
 
     run = factory.play(steps, judge="RETRY " * OPTIONS)
 
@@ -99,15 +101,15 @@ def test_without_a_pass_the_gate_refuses_the_voice_even_if_the_agent_asks(factor
 
 
 def test_a_retry_batch_renders_new_seeds_on_the_same_endpoint(factory):
+    """The judge's fixes never rewrite the prompt: the retry is the same canon at new seeds."""
     record, prompt = factory.record, factory.prompt
-    retry_prompt = f"{prompt}, slim ivory pine nuts studded into the crust"  # the judge's fix
 
     run = factory.play(
-        [PLAN, START, *a_batch(prompt), *a_batch(retry_prompt), STOP, VOICE],
+        [PLAN, START, *a_batch(), *a_batch(), STOP, VOICE],
         judge="RETRY " * OPTIONS + "RETRY PASS",
     )
 
-    assert run.renders == renders_of(prompt, retry_prompt)
+    assert run.renders == renders_of(prompt, prompt)
     assert run.card.dish_batches == 2
     assert run.card.passed_dish() == run.card.dishes[OPTIONS + 1].path
     assert run.spoken == [record["voice_line"]]
@@ -120,7 +122,7 @@ def test_a_retry_batch_renders_new_seeds_on_the_same_endpoint(factory):
 def test_when_no_batch_passes_the_batches_run_out_and_there_is_no_voice(factory):
     prompt = factory.prompt
     # the agent asks for a fourth batch and for the voice anyway
-    steps = [PLAN, START, *a_batch(prompt) * MAX_BATCHES, *a_batch(prompt), VOICE, STOP]
+    steps = [PLAN, START, *a_batch() * MAX_BATCHES, *a_batch(), VOICE, STOP]
 
     run = factory.play(steps, judge="RETRY " * (MAX_BATCHES * OPTIONS))
 
@@ -139,7 +141,7 @@ def test_when_no_batch_passes_the_batches_run_out_and_there_is_no_voice(factory)
 
 def test_the_trace_is_saved_and_uploaded_with_the_assets(factory, monkeypatch):
     record, prompt = factory.record, factory.prompt
-    run = factory.play([PLAN, START, *a_batch(prompt), STOP, VOICE], judge="RETRY RETRY PASS")
+    run = factory.play([PLAN, START, *a_batch(), STOP, VOICE], judge="RETRY RETRY PASS")
     card = run.card
     uploads = []  # every aws s3 call, as (command, from, to)
     monkeypatch.setattr(settings, "BUCKET", "bucket-test")
@@ -151,13 +153,22 @@ def test_the_trace_is_saved_and_uploaded_with_the_assets(factory, monkeypatch):
 
     assert path == card.media_dir.parent / "trace.json"
     saved = json.loads(path.read_text())  # what went to the file, and to the bucket
-    assert saved["schema_version"] == 2 and saved["run_id"] == "test-run"
+    assert saved["schema_version"] == 3 and saved["run_id"] == "test-run"
     assert saved["plan"] == card.plan.model_dump() and saved["record"] == record
     assert [(d["seed"], d["verdict"]) for d in saved["dishes"]] == (
         [(FIRST_SEED, "RETRY"), (FIRST_SEED + 1, "RETRY"), (FIRST_SEED + 2, "PASS")]
         + [(FIRST_SEED + i, None) for i in range(3, OPTIONS)]
     )
     assert saved["dishes"][0]["path"] == f"dish_seed{FIRST_SEED}.png"
+    # every option: its fingerprint, render time, the judge's time, garnish notes
+    first = saved["dishes"][0]
+    assert len(first["sha256"]) == 64 and first["gen_s"] >= 0
+    assert first["judge_ms"] >= 0 and first["cached"] is False
+    assert first["garnish_notes"] == [] and saved["dishes"][-1]["judge_ms"] is None
+    # the canon as the trace shows it: the prompt it assembles and the judge's checklist
+    assert saved["canon"]["dish_prompt"] == prompt
+    assert "custard layer visible in the cut side" in saved["canon"]["defining"][0]
+    assert "icing sugar" in saved["canon"]["garnish"][0]
     assert saved["voice"] == "voice-fake.wav" and saved["agent_output"] == "done"
     assert saved["captions"] == {
         "default": "en",
@@ -177,9 +188,12 @@ def test_the_trace_is_saved_and_uploaded_with_the_assets(factory, monkeypatch):
         {
             "item": "sana endpoint [gpu-fake]",
             "seconds": round(raw["seconds"], 1),
+            "usd_per_hour": ENDPOINT_PRICE,
             "usd": round(raw["usd"], 4),
         }
     ]
+    # and which spot rate priced them
+    assert saved["prices"]["source"] == "pinned" and saved["prices"]["usd_per_hour"] == ENDPOINT_PRICE
     assert saved["gpu_total_usd"] == saved["gpu_costs"][0]["usd"]
     # every model call is counted: planner 1, judge 3, media agent 6 (the last one is its answer)
     assert saved["usage"]["requests"] == 10 and saved["usage"]["total_tokens"] > 0

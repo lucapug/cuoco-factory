@@ -1,38 +1,59 @@
 """The per-record trace: why this cost, why this long (the Observability seed).
 
-One trace per run: the record, the plan, every dish option with its seed and
-judge verdict, the voice line and its captions, the token usage and the GPU
-cost report. Saved locally next to the media and uploaded to the capstone
-bucket under cuoco/runs/<run_id>/.
+One trace per run: the record and its component canon, the plan, every dish
+option with its seed, fingerprint, render time and judge verdict (with its own
+time and garnish notes), the voice line and its captions, the token usage and
+the GPU cost report at the spot rate the run was priced with. Saved locally
+next to the media and uploaded to the capstone bucket under
+cuoco/runs/<run_id>/.
 """
 
 import json
 from pathlib import Path
 
-from pipeline import settings
+from pipeline import gpu_tools, settings
+from pipeline.canon import CanonError, dish_prompt_for, tiers
 from pipeline.gpu_tools import GPU_EVENTS
-from pipeline.gpu_utils import costs, s3
+from pipeline.gpu_utils import costs as cost_ledger, s3
 
 
-def build_trace(card, run_id: str, usage=None, agent_output=None) -> dict:
-    """The trace dict for one run (card is a recipe_card.Card)."""
+def canon_block(record: dict) -> dict | None:
+    """The record's canon as the trace shows it: the dish prompt it assembles
+    and the judge's two-level checklist. None for a record without a canon."""
+    try:
+        checklist = tiers(record)
+    except CanonError:
+        return None
+    return {
+        "dish_prompt": dish_prompt_for(record),
+        "defining": checklist["defining"],
+        "garnish": checklist["garnish"],
+    }
+
+
+def build_trace(card, run_id: str, usage=None, agent_output=None, *, costs=None, prices=None) -> dict:
+    """The trace dict for one run (card is a recipe_card.Card). costs and
+    prices default to this process's ledger; a batch hands in the record's
+    share of its Endpoint sessions."""
+    ledger = cost_ledger if costs is None else costs
     return {
         # 2: dishes became the options of a batch (batch, seed); captions added
-        "schema_version": 2,
+        # 3 (2026-12-21): the dish prompt is the record's canon (`canon`), and
+        # every option carries its fingerprint, render time, judge time and
+        # garnish notes — the p95 per asset counts the judge, not just the GPU
+        "schema_version": 3,
         "run_id": run_id,
         "record": card.record,
+        "canon": canon_block(card.record),
         "plan": card.plan.model_dump() if card.plan else None,
         "dishes": [
             {
                 "batch": dish.batch,
                 "seed": dish.seed,
                 "path": Path(dish.path).name,
-                "prompt": dish.prompt,
-                "verdict": (card.reviews[dish.path].verdict if dish.path in card.reviews else None),
-                "problems": (
-                    card.reviews[dish.path].problems if dish.path in card.reviews else None
-                ),
-                "fix": (card.reviews[dish.path].fix if dish.path in card.reviews else None),
+                "sha256": dish.sha256,
+                "gen_s": dish.gen_s,
+                **judged(card.reviews.get(dish.path)),
             }
             for dish in card.dishes
         ],
@@ -45,13 +66,36 @@ def build_trace(card, run_id: str, usage=None, agent_output=None) -> dict:
             "requests": getattr(usage, "requests", None),
         },
         "gpu_costs": [
-            {"item": c["item"], "seconds": round(c["seconds"], 1), "usd": round(c["usd"], 4)}
-            for c in costs
+            {
+                "item": c["item"],
+                "seconds": round(c["seconds"], 1),
+                "usd_per_hour": c["usd_per_hour"],
+                "usd": round(c["usd"], 4),
+            }
+            for c in ledger
         ],
-        "gpu_total_usd": round(sum(c["usd"] for c in costs), 4),
+        "gpu_total_usd": round(sum(c["usd"] for c in ledger), 4),
+        # the spot rate the costs were priced with, and whether it was read live
+        "prices": dict(gpu_tools.PRICES if prices is None else prices),
         # why this GPU: planned vs actual, preemptions and fallbacks
         "gpu_events": GPU_EVENTS,
         "dish_gpu_requested": settings.DISH_GPU_REQUESTED,
+    }
+
+
+def judged(judgement) -> dict:
+    """One option's verdict as the trace keeps it (None while unreviewed)."""
+    if judgement is None:
+        return {"verdict": None, "problems": None, "fix": None, "garnish_notes": None,
+                "judge_ms": None, "cached": None}
+    review = judgement.review
+    return {
+        "verdict": review.verdict,
+        "problems": review.problems,
+        "fix": review.fix,
+        "garnish_notes": review.garnish_notes,
+        "judge_ms": judgement.judge_ms,
+        "cached": judgement.cached,
     }
 
 

@@ -24,7 +24,7 @@ def card_with_dishes(record: dict, plan, media_dir, count: int) -> Card:
     card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
     for seed in card.next_seeds(count):
         card.dishes.append(
-            Dish(path=f"media/dish_seed{seed}.png", prompt=plan.dish_prompt, seed=seed, batch=1)
+            Dish(path=f"media/dish_seed{seed}.png", prompt=card.dish_prompt, seed=seed, batch=1)
         )
     return card
 
@@ -37,16 +37,18 @@ def first_seeds() -> list[int]:
 
 
 def test_a_batch_is_one_prompt_at_consecutive_seeds(
-    record, plan, warm_endpoint, generator, media_dir
+    record, plan, prompt, warm_endpoint, generator, media_dir
 ):
     card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
 
-    paths = generate_dish(ctx(card), plan.dish_prompt)
+    paths = generate_dish(ctx(card))
 
     assert len(paths) == settings.DISH_OPTIONS
     assert [dish.seed for dish in card.dishes] == first_seeds()
     assert {dish.batch for dish in card.dishes} == {1} and card.dish_batches == 1
-    assert generator.renders == [(plan.dish_prompt, seed) for seed in first_seeds()]
+    assert generator.renders == [(prompt, seed) for seed in first_seeds()]
+    # every option carries what a resume and a p95 need: its fingerprint and its render time
+    assert all(len(dish.sha256) == 64 and dish.gen_s is not None for dish in card.dishes)
 
 
 def test_the_two_negative_layers_reach_the_server_joined(
@@ -54,21 +56,21 @@ def test_the_two_negative_layers_reach_the_server_joined(
 ):
     card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
 
-    generate_dish(ctx(card), plan.dish_prompt)
+    generate_dish(ctx(card))
 
     # the series rules (settings) + this dish's own confusions (the planner)
     negatives = generator.last.kwargs["negative_prompt"]
     assert negatives == f"{settings.DISH_NEGATIVE_PROMPT}, pine branches"
 
 
-def test_a_retry_batch_samples_new_seeds(
+def test_a_retry_batch_is_the_same_prompt_at_new_seeds(
     record, plan, prompt, warm_endpoint, generator, media_dir
 ):
+    """The canon is the contract: a retry samples again, it never rewrites the prompt."""
     card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
-    retry_prompt = prompt + " with slim pine nuts on the crust"
 
-    generate_dish(ctx(card), plan.dish_prompt)
-    generate_dish(ctx(card), retry_prompt)
+    generate_dish(ctx(card))
+    generate_dish(ctx(card))
 
     n = settings.DISH_OPTIONS
     assert card.dish_batches == 2
@@ -76,13 +78,15 @@ def test_a_retry_batch_samples_new_seeds(
         settings.DISH_SEED + n + i for i in range(n)
     ]
     assert {dish.batch for dish in card.dishes[n:]} == {2}
-    assert {dish.prompt for dish in card.dishes} == {plan.dish_prompt, retry_prompt}
+    assert {dish.prompt for dish in card.dishes} == {prompt}
+    second = [settings.DISH_SEED + n + i for i in range(n)]
+    assert generator.renders == [(prompt, seed) for seed in first_seeds() + second]
 
 
 def test_without_a_plan_nothing_is_rendered(record, prompt, warm_endpoint, generator, media_dir):
     card = Card(record=record, run_id="test", media_dir=media_dir)
 
-    answer = generate_dish(ctx(card), prompt)
+    answer = generate_dish(ctx(card))
 
     assert answer == "Stop: the prompts aren't written yet. Call plan_recipe first."
     assert generator.renders == []
@@ -91,10 +95,10 @@ def test_without_a_plan_nothing_is_rendered(record, prompt, warm_endpoint, gener
 def test_no_batch_beyond_the_limit(record, plan, warm_endpoint, generator, media_dir):
     card = Card(record=record, run_id="test", plan=plan, media_dir=media_dir)
     while card.dish_batches < card.max_dish_batches:
-        generate_dish(ctx(card), plan.dish_prompt)
+        generate_dish(ctx(card))
     renders = len(generator.renders)
 
-    answer = generate_dish(ctx(card), plan.dish_prompt)
+    answer = generate_dish(ctx(card))
 
     assert answer.startswith("Stop: no dish batches left")
     assert len(generator.renders) == renders  # refused before anything is rendered

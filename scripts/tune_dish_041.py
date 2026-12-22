@@ -1,5 +1,10 @@
 """Prompt tuning for recipe 041's dish, with a fixed seed and one warm endpoint.
 
+Kept as the record of its run of 2026-12-09 (runs/20261209T154426Z-tune/),
+not as a tool: the planner wrote the dish prompt then. Since 2026-12-21 the
+dish prompt is the record's component canon (pipeline/canon.py) and
+`PlannerPlan` has no `dish_prompt`, so this script does not run as it is.
+
 Iterating the prompt through the full agent pays the cold start per batch;
 here one endpoint stays warm for the whole session, each variant costs cents,
 and the SAME seed (7) makes the differences come from the prompt alone.

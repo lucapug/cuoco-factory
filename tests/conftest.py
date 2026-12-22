@@ -21,12 +21,11 @@ import pytest
 from PIL import Image
 
 from pipeline import agent, gpu_tools, gpu_utils, settings
+from pipeline.canon import dish_prompt_for
 from pipeline.judge import Review
 from pipeline.planner import PlannerPlan
 
-PROMPT = "a wedge of torta della nonna on a cream plate"
 PLAN = PlannerPlan(
-    dish_prompt=PROMPT,
     motion_prompt="steam rises",
     negative_prompt="pine branches",
     caption_en="Grandma is never wrong!",
@@ -51,9 +50,9 @@ def plan() -> PlannerPlan:
 
 
 @pytest.fixture
-def prompt() -> str:
-    """The dish prompt of the fake plan."""
-    return PROMPT
+def prompt(record) -> str:
+    """The dish prompt of the record: its component canon under the series style."""
+    return dish_prompt_for(record)
 
 
 @pytest.fixture
@@ -63,12 +62,17 @@ def media_dir(tmp_path) -> Path:
 
 @pytest.fixture(autouse=True)
 def clean_ledgers():
-    """Costs and GPU events are module-level ledgers: each test starts and ends with them empty."""
+    """Costs, GPU events and prices are module-level ledgers: each test starts
+    and ends with them as the repository has them."""
+    pinned = gpu_tools.ENDPOINT_PRICE, gpu_tools.JOB_PRICE, dict(gpu_tools.PRICES)
     gpu_tools.GPU_EVENTS.clear()
     gpu_utils.costs.clear()
     yield
     gpu_tools.GPU_EVENTS.clear()
     gpu_utils.costs.clear()
+    gpu_tools.ENDPOINT_PRICE, gpu_tools.JOB_PRICE = pinned[0], pinned[1]
+    gpu_tools.PRICES.clear()
+    gpu_tools.PRICES.update(pinned[2])
 
 
 # --- the GPU side -------------------------------------------------------------------------
