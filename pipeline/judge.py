@@ -78,7 +78,9 @@ def dish_brief(record: dict, tiers: dict | None = None) -> str:
     """
     must_not = (
         "readable text or letters, logos or brand names, loose ingredients "
-        "scattered on the table outside the dish (everything edible is served in the dish)"
+        "scattered on the table, board or cloth outside the dish — even "
+        "ingredients the dish itself uses (flour, icing sugar, chili flakes): "
+        "everything edible is served in the dish"
     )
     idea = (
         f"Idea: the finished dish \"{record['recipe']}\" "
@@ -95,7 +97,8 @@ def dish_brief(record: dict, tiers: dict | None = None) -> str:
             lines += [
                 "",
                 "Garnish components — their absence or faintness is a PASS with a garnish "
-                "note, never a RETRY:",
+                "note, never a RETRY. Garnish sits on the dish; anything scattered "
+                "around or beside it is a Must-not-show violation, not a garnish note:",
                 "; ".join(tiers["garnish"]),
             ]
         lines += ["", f"Must not show: {must_not}"]

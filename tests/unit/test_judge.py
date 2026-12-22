@@ -35,12 +35,14 @@ def test_with_tiers_the_brief_judges_on_two_levels_and_drops_the_plating(record)
 
     assert "Defining components — RETRY if any is missing or plainly wrong:" in brief
     assert "Garnish components — their absence or faintness is a PASS" in brief
+    assert "anything scattered around or beside it is a Must-not-show violation" in brief
     for look in tiers(record)["defining"]:
         assert look in brief
     # the canon is the whole visual contract: the older `plating` column would
     # contradict it (041: "wedge slice on a plate" next to a whole-tart allowance)
     assert "Plating" not in brief and record["plating"] not in brief
-    assert "scattered on the table outside the dish" in brief  # the director's rule
+    assert "scattered on the table, board or cloth outside the dish" in brief  # the director's rule
+    assert "even ingredients the dish itself uses" in brief  # icing sugar around the tart is a violation, not a garnish (2026-12-22)
     assert "hot" not in brief.lower()
 
 
