@@ -58,10 +58,14 @@ frames = pipe(
 sample_s = time.monotonic() - sample_started
 print(f"sampling done in {sample_s:.1f} s ({len(frames)} frames)", flush=True)
 
-tmp = out.with_name(f"{out.stem}.tmp{out.suffix}")  # keeps .mp4: imageio picks its backend from the extension
-export_to_video(frames, str(tmp), fps=request.get("fps", 16))
-tmp.replace(out)
-print(f"clip written: {out}", flush=True)
+import shutil
+
+# the mp4 muxer needs a seekable file: export on the container's local disk,
+# then copy to the bucket mount (sequential writes are all it supports)
+local_clip = Path("/tmp") / out.name
+export_to_video(frames, str(local_clip), fps=request.get("fps", 16))
+shutil.copy(local_clip, out)
+print(f"clip written: {out} ({local_clip.stat().st_size} bytes)", flush=True)
 
 latency = {
     "load_s": round(load_s, 1),
@@ -69,5 +73,7 @@ latency = {
     "total_s": round(time.monotonic() - started, 1),
     "frames": len(frames),
 }
-(out.parent / "latency.json").write_text(json.dumps(latency, indent=2))
+latency_local = Path("/tmp/latency.json")
+latency_local.write_text(json.dumps(latency, indent=2))
+shutil.copy(latency_local, out.parent / "latency.json")
 print("pilot done", flush=True)
