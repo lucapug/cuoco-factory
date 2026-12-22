@@ -746,3 +746,46 @@ guidance 6 / steps 30 prima della run dei 100. Anche deciso oggi
 (architettura video): SPRITE LAYER per la nonna — Wan genera solo la scena,
 nonna = sprite castato su layer sovrapposto, movimenti a pose alla Luzzati
 (memoria capstone-video-keyframes).
+
+**22 dic, chiusura di sessione — il direttore apre lo studio del MODULO 4**
+(in una nuova chat, con richiamo a handoff-module3 per il lato corso).
+**Decisione in sospeso che ne nasce**: quanto del M4 trasferire al capstone.
+Sbirciata ZCode su `04-evaluation-observability-production/` (repo corso):
+4 lezioni TUTTE in forma di stub (23-31 righe; README: «Lessons may still
+change before the module starts»):
+- **4.1 Evaluating media quality** = golden set + etichette umane + baseline
+  del giudice → È un requisito esplicito della rubrica capstone («Evaluate
+  quality against human-labelled examples...») — trasferimento quasi totale,
+  e la coda capstone lo prevedeva già (golden set 30 + SLO).
+- **4.2 Fine-Tuning for Consistent Style** (opzionale, la più costosa:
+  LoRA su Jobs, golden set base vs tuned, REGRESSION GATE su
+  stile/adesione/costo) → la lezione che il direttore ricordava come
+  «style-transfer»: È l'esperimento post-batch già pianificato nel design
+  (item 7: LoRA positivo-only anti-firme con `train_sana_lora.py`,
+  «dopo il batch, citabile nel README o guscio Research»). Il regression
+  gate del corso si innesta perfetto sul verdetto stile aperto (deep vs
+  fotoreal vs tuned).
+- 4.3 Tracing MLflow → il capstone ha trace proprio (schema 3): decidere
+  se MLflow aggiunge o duplica.
+- 4.4 Production readiness (SLO + go/no-go) → già in coda capstone.
+**STATO DI CORSA ALLA CHIUSURA** (tutto committato e pushato):
+- canone: chiuso, applicato 100/100 (viaggio completo: planner → mirror
+  italiano → modello esterno → direttore → inglese → check → apply);
+- run live: 095 deep accettata (seed 7), 095 fotoreal accettata (seed 7) +
+  **voce a gruppi PROVATA END-TO-END** (Job completato, wav 2.5 s) dopo
+  due bug di template trovati live e fixati con test di regressione;
+- stile: pivot fotoreal-everything in settings (STYLE_PREFIX nuovo),
+  giudice irrobustito (scattered-outside + erbe-solo-se-nel-brief);
+  VERDETTO DIRETTORE PENDENTE: accettare il fotoreal così, o sonda
+  guidance 6 / steps 30 prima della run dei 100;
+- video: architettura SPRITE LAYER decisa (Wan scena sola, nonna sprite
+  con alpha su layer, movimenti a pose alla Luzzati); bivio modello aperto:
+  (A) FLF2V custom endpoint vs (B) I2V gestito con pilot su 1 record
+  (consiglio) vs (C) Ken Burns fallback; rubrica video = binaria 0/1/2,
+  lo sprite non tocca punti se documentato;
+- niente risorse vive: endpoint chiusi dai driver, Jobs voce completati,
+  Jobs falliti terminati.
+**CODA AL RITORNO**: (1) verdetto stile → run dei 100; (2) pilot video B
+o chiusura su A; (3) studio M4 (nuova chat) → decisione di trasferimento
+(con la mappa qui sopra); (4) golden set + SLO (rubrica); (5) commit dei
+media eletti, LinkedIn + blog post.
