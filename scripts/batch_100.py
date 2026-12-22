@@ -294,6 +294,8 @@ def main(argv=None) -> None:
                         help="override the pinned dish sampling steps (default: settings.DISH_STEPS)")
     parser.add_argument("--guidance", type=float, default=None,
                         help="override the pinned dish guidance scale (default: settings.DISH_GUIDANCE)")
+    parser.add_argument("--style-prefix", default=None,
+                        help="override the pinned dish style prefix (default: settings.STYLE_PREFIX)")
     parser.add_argument("--min-acceptance", type=float, default=0.8,
                         help="below this share of accepted records the outcome is acceptance_rate_below_minimum")
     parser.add_argument("--judge-concurrency", type=int, default=8)
@@ -305,12 +307,15 @@ def main(argv=None) -> None:
     parser.add_argument("--voice-parallel", type=int, default=2, help="voice Jobs at a time")
     args = parser.parse_args(argv)
 
-    if args.steps is not None or args.guidance is not None:
+    if args.steps is not None or args.guidance is not None or args.style_prefix is not None:
         if args.resume:
-            raise SystemExit("pin overrides (--steps/--guidance) are a new-run decision: a resume honours the recorded pins")
+            raise SystemExit("pin overrides (--steps/--guidance/--style-prefix) are a new-run decision: a resume honours the recorded pins")
         settings.DISH_STEPS = args.steps if args.steps is not None else settings.DISH_STEPS
         settings.DISH_GUIDANCE = args.guidance if args.guidance is not None else settings.DISH_GUIDANCE
-        print(f"pin override: steps={settings.DISH_STEPS} guidance={settings.DISH_GUIDANCE}", flush=True)
+        if args.style_prefix is not None:
+            settings.STYLE_PREFIX = args.style_prefix
+        print(f"pin override: steps={settings.DISH_STEPS} guidance={settings.DISH_GUIDANCE} "
+              f"style_prefix={settings.STYLE_PREFIX[:60]}...", flush=True)
 
     if args.resume:
         run_dir = Path(args.resume)
