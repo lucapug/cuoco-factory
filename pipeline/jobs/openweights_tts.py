@@ -15,6 +15,8 @@ installed with per-step timeouts so a hanging pip can't eat the Job's hour.
   its CPML license was a poor fit for an MIT project anyway.
 """
 
+from __future__ import annotations
+
 import json
 import os
 import subprocess
@@ -23,7 +25,10 @@ import time
 import wave
 from pathlib import Path
 
-import numpy as np
+try:
+    import numpy as np
+except ImportError:  # driver-side imports (tests) need no numpy: np runs in the Job's venv
+    np = None
 
 
 def log(message: str) -> None:
@@ -241,7 +246,7 @@ model = ChatterboxMultilingualTTS.from_pretrained(device="cuda")  # loaded once 
 latency = {{}}
 for line_id, text in json.loads({lines_json!r}):
     started = time.monotonic()
-    wav = model.generate(text, "it", audio_prompt_path={prompt!r}, exaggeration={exaggeration})
+    wav = model.generate(text, "it", audio_prompt_path={reference!r}, exaggeration={exaggeration})
     raw = f"{out}/{{line_id}}.wav"
     save_wav(wav, raw, sample_rate=model.sr)
     rate, samples = read_samples(raw)
