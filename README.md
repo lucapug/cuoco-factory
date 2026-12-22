@@ -29,8 +29,10 @@ the dish. This is the pipeline's first vertical slice; the
 
 ```mermaid
 flowchart TD
-    REC["Recipe record: one row of data/recipes_100.csv"] --> PLANNER["Planner sub-agent: dish prompt, recipe negatives, English caption"]
-    PLANNER --> BATCH["Dish batch: Sana on a spot Endpoint, the same prompt at 8 seeds"]
+    REC["Recipe record: one row of data/recipes_100.csv"] --> CANON["Component canon: the dish as its parts, reviewed once by the director"]
+    CANON --> PROMPT["Dish prompt: the canon under the series style, assembled by code"]
+    REC --> PLANNER["Planner sub-agent: recipe negatives, motion prompt, English caption"]
+    PROMPT --> BATCH["Dish batch: Sana on a spot Endpoint, the same prompt at 8 seeds"]
     BATCH --> JUDGE{"Judge: dish fidelity, option by option"}
     JUDGE -->|"RETRY: the next option"| JUDGE
     JUDGE -->|"no PASS in the batch: one more batch, new seeds"| BATCH
@@ -42,7 +44,10 @@ One `generate_dish` call is a batch, not a single try: the same prompt at
 eight explicit seeds, because the same prompt and seed still render
 differently from one call to the next. The judge reviews the options in order
 and stops at the first PASS: that dish is the record's. With no PASS in a
-batch, the agent makes another batch at new seeds, at most three.
+batch, the agent makes another batch at new seeds, at most three — the same
+prompt: the canon is the contract. The judge checks the dish on two levels
+against the same canon: a defining component missing or wrong is a RETRY, a
+garnish component missing is a PASS with a note.
 
 Three rules are code, not instructions, so the agent cannot skip them: no
 voice before a dish PASS; the voice speaks the record's own `voice_line`,
@@ -60,10 +65,10 @@ complete record's trace is committed:
 
 | Path | What |
 |---|---|
-| `pipeline/` | The factory's code: agent, planner, judge, GPU tools, trace — plus `jobs/`, the scripts injected into Nebius Jobs |
+| `pipeline/` | The factory's code: agent, canon, planner, judge, batch driver, GPU tools, trace — plus `jobs/`, the scripts injected into Nebius Jobs |
 | `scripts/` | Everything run by hand: the per-recipe run, casting, tuning — see [`scripts/README.md`](scripts/README.md) |
 | `tests/` | pytest: unit tests and integration tests, offline |
-| `data/` | `recipes_100.csv`, the input records |
+| `data/` | `recipes_100.csv`, the input records, and `components_review.md`, the component canon as the director reviews it |
 | `assets/` | Pinned inputs the pipeline reads: the voice reference |
 | `casting/` | Stage 0: the chef casting — open (Sana on Nebius) and frontier (OpenAI images API) variants over the same candidate prompts — and the selected anchor |
 | `docs/` | [`proposal.md`](docs/proposal.md), [`project-rubric.md`](docs/project-rubric.md), decision records; `docs/internal/` holds working notes |
@@ -96,8 +101,8 @@ uv run pytest    # unit and integration: offline, the same result on every run
 
 | Tier | Where | What it checks |
 |---|---|---|
-| Unit | `tests/unit/` | Each rule in plain code: the gates, the seeds and batches of the dish options, the captions, the paths the pipeline reaches for |
-| Integration | `tests/integration/` | The real agents end to end, on models that answer from a script and with the GPU faked: a PASS ends with the voice, the gate refuses the voice otherwise, a retry batch samples new seeds, the trace is saved and uploaded with its assets. Every script loads; the dry run starts nothing |
+| Unit | `tests/unit/` | Each rule in plain code: the component canon and the prompt it assembles, the two-level brief, the ride through a 529, the verdict store, the gates, the seeds and batches of the dish options, the captions, the live spot rate, the paths the pipeline reaches for |
+| Integration | `tests/integration/` | The real agents end to end, on models that answer from a script and with the GPU faked: a PASS ends with the voice, the gate refuses the voice otherwise, a retry is the same prompt at new seeds, the trace is saved and uploaded with its assets. The batch driver on a real disk and state file: waves, limits, a dead judge, and a process killed mid-run (`os._exit`) whose resume renders nothing twice. Every script loads; the dry runs start nothing |
 | Live | — | Nothing today: a check that needs the real services is a script in `scripts/`, run by hand |
 
 Nothing the first two tiers can reach is able to start a GPU or call a paid

@@ -1,11 +1,160 @@
 # Handoff — Capstone «Il Cuoco» (stato corrente)
 
-> File di ripresa AUTOREVOLE per il filone capstone, aggiornato al 20 dic 2026 sera.
+> File di ripresa AUTOREVOLE per il filone capstone, aggiornato al 21 dic 2026.
 > La capstone attinge da TUTTI i moduli del corso (M1–M4) e non è inclusa in
 > nessuno: ogni insegnamento utile alla capstone confluisce QUI, non negli
 > handoff dei moduli. Storia del periodo Module 2 (2–15 dic): archivio in
 > `handoff-module2.md`. Modulo 3 / HW3: `handoff-module3.md`.
 > Chat in italiano; artefatti pubblici e prompt in inglese.
+
+## 21 dic — correzione sui negativi (fonte di verità: la chat del 20 dic)
+
+- **BUG DEL 20 DIC, CORRETTO IL 21**: tutti i render deep e hybrid di tune v3
+  e v4 hanno girato CON «photographic» nei negativi (lo dice il manifest di
+  ogni giro, campo `negative_prompt`) e SENZA la coda anti-firma v2 — mentre
+  al direttore era stato detto il contrario («quella parola esce», «resta
+  solo nello storybook»). Causa: tune v3/v4 leggevano i negativi da
+  `settings.DISH_NEGATIVE_PROMPT` (ancora quella storybook) invece che dalla
+  lista del casting (`BASE_NEGATIVES` in `scripts/style_casting.py`).
+- **Cosa implica**: il verdetto «deep» è stato dato su deep COL FRENO. Il
+  prefisso di deep chiede «photorealistic material rendering» dentro una
+  scena dipinta — cioè l'intento del direttore (piatto fotografico,
+  personaggio animato: chat del 20 dic) — ma il negativo lo contrastava, e
+  il «deep = tutto resta illustrazione» riferito al direttore era figlio del
+  bug. Deep SENZA freno non è mai stato visto: il primo run live del driver
+  su 041/053/095 fa da controllo a vista, a fianco dei 12 PNG di v4.
+- **Decisione del direttore, 21 dic**: via «photographic» dai negativi, coda
+  anti-firma v2 ripristinata — `settings.DISH_NEGATIVE_PROMPT` è ora la lista
+  v2 + la regola scattered-food. **Descrizione dello stile approvata** (vale
+  per proposal, README e settings): *an illustrated scene with the dish
+  rendered in photographic materials*.
+
+## Stato adesso (21 dic sera — TUTTO NON COMMITTATO, albero di lavoro su main = 67ce7f9)
+
+**In una riga**: pipeline allineata alle decisioni del 20 dic, canone bozzato
+per 100/100 record, driver batch costruito e provato (offline e live, con
+interruzione reale → resume), 99 test verdi. MANCANO: la revisione del
+direttore sul canone, il suo verdetto sull'aspetto del deep senza freno, i
+test e la prova live dell'ondata voce a gruppi (codice scritto, non provato),
+il commit.
+
+### Fatto il 21 dic (file nell'albero di lavoro, vedi `git status`)
+
+- **pipeline/**: `canon.py` NUOVO (colonna `components` D:/G: → prompt e
+  brief, file di revisione, apply sul CSV); `batch.py` NUOVO (driver: stadi
+  pending→planned→rendered→accepted→voiced | exhausted, ondate piano / render
+  / giudici / voce, stato JSON salvato a ogni opzione, CLAIM = un driver per
+  run, limiti, `summary.json` con la prova del resume); `planner.py` riscritto
+  (`PlannerPlan` = negative_prompt / motion_prompt / caption_en, più
+  `make_canon_drafter`, `record_text`, `without_own_ingredients`); `judge.py`
+  (brief senza Plating quando ci sono i tiers, `Judgement` con judge_ms /
+  cached / tokens / overloads, `ride_out_overloads` anti-529 che logga ogni
+  attesa, `VerdictStore`); `recipe_card.py` (`Card.dish_prompt` dal canone,
+  `Dish.sha256`/`gen_s`, reviews = `Judgement`); `agent.py` (`generate_dish`
+  senza prompt, retry = stessi prompt, giudice a tiers); `trace.py` schema 3
+  (canon, garnish_notes, judge_ms, sha256, prezzi); `gpu_tools.py`
+  (`refresh_prices()` spot live, costi con `usd_per_hour`); `gpu_utils.py`
+  (`spot_rate()` con User-Agent); `media.py` (`file_sha256`, `png_opens`);
+  `settings.py` (stile deep + descrizione approvata, negativi v2,
+  MAX_DISH_BATCHES, LLM_PRICE_PER_M); `jobs/openweights_tts.py` (modo
+  GRUPPO: `lines` → un load del modello per gruppo).
+- **scripts/**: `canon.py` NUOVO (draft / check / apply); `batch_100.py` NUOVO
+  (`--records`, `--live`, `--resume`, `--interrupt-after`, `--budget-usd`,
+  `--deadline-min`, `--min-acceptance`, `--judge-concurrency`, `--no-voice`,
+  `--voice-group-size 25`, `--voice-parallel 2`, `--no-upload`);
+  `tune_dish_041.py` e `style_casting.py` marcati storici (leggono
+  `dish_prompt` dal planner, che non lo scrive più); README aggiornato.
+- **data/**: `recipes_100.csv` con la colonna `components` (per ora solo
+  041/053/095); `components_review.md` = IL FILE DA REVISIONARE (100/100
+  blocchi, `check` dice «ready to apply»).
+- **tests/**: 99 verdi — unit (`test_canon`, `test_judge`, `test_prices`) e
+  integration (`test_batch.py`: ondate, limiti, giudice morto, verdetto in
+  cache, e un processo ucciso con `os._exit` la cui ripresa non ridisegna
+  nulla; `fake_ops.py`). `.gitignore` traccia `runs/**/summary.json`.
+- **docs**: proposal (stile, colonna, criterio dish-fidelity),
+  `pipeline/README.md`, README (diagramma e tabelle; MANCA la sezione Status
+  con l'esito del run).
+
+### Run live del 21 dic — `runs/20261221T153616Z-batch` (041 / 053 / 095)
+
+- Gamba 1 con `--interrupt-after 9`: morta con exit 3 dopo 9 render (endpoint
+  acceso, opzione 053 s7 su disco non salvata). Ripresa con `--live`: endpoint
+  orfano chiuso (109 s non sorvegliati), opzione adottata, 15 render, endpoint
+  fermato PRIMA dei giudici. **Prova del resume: 0 ridisegnati, 0
+  fingerprint cambiate.**
+- **3/3 accettati al primo batch**: 041 e 053 PASS al seed 10, 095 al seed 13
+  (in v4 era 1/6). 24 render, 15 verdetti. **Costo 0.41 USD** (GPU 0.40,
+  modelli 0.016) = **0.14 USD per asset accettato**; spot letto live a 2.015
+  USD/h; wall 23.5 min.
+- **Il giudice è il collo, confermato**: Token Factory 529 sulle richieste con
+  immagine mentre il probe solo testo rispondeva in 1 s; 19 overload
+  attraversati, 1359 s di attesa cumulativa; p50 25.6 s, p95 450 s a verdetto;
+  picco 3 giudici in parallelo. Zero GPU in billing durante l'attesa.
+- **Deep senza freno** (fogli di confronto in
+  `runs/20261221T153616Z-batch/compare-v4/`): il piatto è nettamente più
+  fotografico (custard, zucchero, ceci veri) e la cucina resta dipinta —
+  l'intento dichiarato. **DA CONFERMARE dall'occhio del direttore.**
+- **Calibrazione**: zucchero a velo sparso sul tagliere attorno alla torta →
+  finito in `garnish_notes` invece che in must-not-show (in v4 era violazione):
+  la regola scattered-food non è applicata in modo stabile → caso per il
+  golden set.
+- 8 file caricati su `s3://cuoco-factory-bucket/cuoco/runs/20261221T153616Z-batch/`.
+
+### Gotchas del 21 dic (duraturi)
+
+- `--resume DIR` SENZA `--live` è un dry run: ora stampa un WARNING se nello
+  stato c'è un endpoint aperto (per errore è costato un minuto di billing).
+- L'endpoint pubblico del prezzo spot risponde 403 allo User-Agent di Python:
+  serve un header (`gpu_utils.spot_rate`). Il prezzo nello stesso giorno:
+  1.90 → 1.935 → 2.015 USD/h.
+- pydantic-ai 2.80: `run.usage` è una proprietà, non un metodo.
+- Una lettura esterna di `state.json` ha dato un FileNotFoundError transitorio
+  (una volta, non riprodotto in 300 letture): se ricorre, rileggere.
+
+### Ondata voce a gruppi — STATO
+
+Codice SCRITTO, NON PROVATO: `pipeline/batch.py` (`voice_wave`, `voice_job`,
+`voice_home`, `to_voice`, esito morbido `voice_incomplete`, `VOICE_TRIES`),
+`scripts/batch_100.py` (`submit_voices` / `wait_voices` / `fetch_voices` e i
+flag), `pipeline/jobs/openweights_tts.py` (modo `lines`). I 99 test verdi NON
+coprono la voce: mancano i fake in `tests/integration/fake_ops.py`
+(submit / wait / fetch) e i test (gruppi, Job fallito, resume con Job
+aperto). Mai provata live.
+
+### Prossimo turno (ordine)
+
+1. **Direttore**: revisione di `data/components_review.md` (28 record senza
+   garnish: tutto definiente → il giudice rifiuta se manca uno qualsiasi) →
+   `uv run python scripts/canon.py check` → `apply`. E verdetto sull'aspetto
+   del deep senza freno (fogli `compare-v4/`).
+2. **Voce a gruppi**: fake e test, poi prova live su 041/053/095 (un Job per 3
+   battute, circa 0.2 USD).
+3. README: sezione Status con l'esito del run. Commit (solo su richiesta
+   dell'utente; `runs/20261221T153616Z-batch/` contiene media gitignored più
+   `summary.json` e i 3 `trace.json` tracciati).
+4. Pilota 10 record → run dei 100 con interruzione → golden set 30 + SLO.
+
+## Decisioni del 21 dic (dal recap di ripresa — via dell'utente)
+
+- **PARALLELISMO A GRUPPI — voce E giudici** (principio richiesto
+  esplicitamente dall'utente, 21 dic, perché non andasse perso): le fasi
+  costose del batch NON si pensano un record alla volta ma un GRUPPO di record
+  per volta. **Giudici in parallelo → risparmio di TEMPO**: la fase è
+  I/O-bound, più record giudicati insieme (5–8), ciascuno in ordine di seed
+  fino al primo PASS, GPU ferma intanto. **Voce in Job di GRUPPO → risparmio
+  di DENARO**: un cold start per gruppo, non per record (0.20 USD a Job freddo
+  → 100 record ≈ 20 USD, contro ≈ 1–2 USD a gruppi), come ondata separata
+  dopo il dish. **STATO**: giudici paralleli COSTRUITI (`pipeline/batch.py`,
+  `judge_wave`); voce a gruppi DECISA MA DA COSTRUIRE — al driver manca lo
+  stadio `accepted → voiced`. Lo stesso principio vale per ogni fase futura
+  con costo fisso per istanza (keyframe, clip).
+- **Prompt del dish dal canone, planner fuori dal dish prompt**: il piano per
+  record (negativi, motion, caption) è congelato nello stato prima del render;
+  retry = stessi prompt a semi nuovi, il `fix` del giudice va nel trace.
+- **Brief senza riga Plating** quando ci sono i tiers (il canone è il contratto
+  visivo intero); colonna `components` con voci `D:`/`G:`.
+- **Descrizione dello stile** (proposal, README, settings): *an illustrated
+  scene with the dish rendered in photographic materials*.
 
 ## Stato adesso (17 dic — documenti riallineati)
 
@@ -153,7 +302,7 @@
   hybrid — la pari: la scelta è estetica del direttore, che preferisce il
   deep). Tune v4 completo 12/12 verdetti (pending risolto dal resume).
 
-## Prossimo turno: 21 dic, nuova chat (Mossa A — batch 100)
+## Ordine del giorno del 20 dic (stato al 21 dic sera: vedi «Stato adesso»)
 
 Lo stile è deciso (deep), il giudice è a due livelli, il grounding dei
 componenti è provato. L'ordine del giorno del batch 100, in sequenza:
@@ -432,3 +581,117 @@ current_spot_rate, finished_time_safe), la macchina a stati di `run.py`, il
 costrutto judge + cache, summarize con la proof — adattando il worker (dish
 Endpoint vs santa-worker Job) e i limiti al passo 1 (100 record). Budget
 suggerito per il batch capstone: leggerlo dal rate live, non dall'intuizione.
+
+**Aggiornamento 22 dic: revisione del canone in italiano.** Il direttore
+revisiona il canone leggendo e scrivendo in italiano: mirror di lavoro in
+`data/components_review_it.md` (100 blocchi, i 28 senza garnish marcati
+`⚠ NESSUNA GARNISH`, vocabolario italiano standard). L'operativo
+`data/components_review.md` resta intoccato finché la revisione non chiude:
+a quel punto le decisioni tornano in inglese (solo le righe D:/G:, che
+entrano verbatim nel prompt e nel brief del giudice), poi `canon.py check`
+e `apply` sul via. Regola di formulazione: nome specifico della pasta solo
+come etichetta per il giudice, la descrizione visiva fa il lavoro per il
+generatore (nomi regionali = token deboli; falso amico maccheroni/macaroni).
+
+**22 dic, proseguo: provenienza del testo del canone.** La formulazione
+italiana del mirror è passata per una revisione sistematica del vocabolario
+(segnalazione del direttore: «orecchiello», «girotondo», «vescicata»,
+«puntinata», «una sparsa», «trascinati» ecc. non erano italiano standard;
+39 sostituzioni applicate, struttura riverificata invariata: 100 blocchi,
+stessi D:/G:, 28 marker). Catena di provenienza documentata: bozza planner
+(21 dic, inglese) → mirror italiano (ZCode) → completamento dei garnish con
+modello di frontiera esterno (scelta del direttore: riceve il mirror
+italiano PER INTERO, struttura intatta; aggiunge solo i garnish mancanti,
+sulle righe D:/G: esistenti si limita a PROPORRE in sezione finale, la
+decisione è del direttore; mandato scritto nell'header del mirror;
+l'estratto `components_review_it_28.md` è stato ritirato) → revisione
+umana finale del direttore → revisione e riporto in inglese di ZCode →
+`canon.py check` e `apply` sul via.
+
+**22 dic, sera: garnish applicati e scrematura delle proposte.** Il modello
+esterno ha restituito `components_review_it_completato.md` (+1 riga G per
+ciascuno dei 28 blocchi, nessuna riga esistente toccata, intestazioni e
+fatti `>` intatti — verificato) e `proposte_revisione_DG.md` (~60 proposte
+non banali, il resto era «confermare»). Direttore: completamenti approvati
+in blocco, scrematura delle proposte delegata a ZCode (criterio: solo ciò
+che aiuta la generazione del media, non variazioni soggettive). Applicato
+sul mirror: 28 righe G, marker `⚠` rimossi (nessun blocco è più senza
+garnish), e 6 proposte accettate — 010 polpa delle vongole in vista;
+013 glassa ridondante (ripeteva la salsa definente) sostituita da
+basilico; 027 osso della costina sulla cotoletta milanese; 036 scelta del
+caramello (l'«o» in riga rompe il controllo del giudice); 073 gubana =
+pasta dolce lievitata, non sfoglia (errore di traduzione ZCode corretto);
+082 tolto «opaco», in contrasto con la velatura d'olio approvata. Tutto il
+resto rifiutato: no-op già soddisfatte, condizionali su record che non
+specifica, soggettive, o contrarie al record (es. 090 porceddu in piedi È
+la piattatura del record; 095 il confronto con le tagliatelle aiuta il
+token debole; 056 le fossette sarebbero sbagliate per la barese).
+Da ridiscutere in revisione finale: 021 e 072 garnish quasi-duplicati di
+righe D:; 008 e 077 garnish tradizionali non nel record; 045 rischio
+D «cuore di ragù» vs G «intera e intatta». I due file ChatGPT restano in
+data/ come traccia della catena di provenienza.
+
+**22 dic, sera II: decisioni del direttore su 045/021/072.** 045: G ora
+«l'arancina unica, aperta a metà nel piatto» (risolve il contrasto col
+cuore di ragù definente; nota per il direttore: un'arancina disegnata
+intera fallirebbe comunque la D «cuore di ragù» — se si vuole tolleranza
+anche sulla versione intera, l'apertura dovrebbe salire a D). 021: G ora
+«gocce di formaggio fuso che colano nel piatto» (via il quasi-duplicato
+della superficie già ambrata). 072: correzione tecnica del direttore — la
+paprika è una polvere, non una patina lucida: D ora «una polvere rossa di
+paprika sulla superficie della salsa»; la G duplicata (spolverata di
+paprika) tolta, quindi 072 torna blocco senza G (3 D: il giudice è severo
+sulla paprika per scelta del direttore). Approvati anche parmigiano sulla
+stracciatella (008) e rosmarino sugli arrosticini (077).
+
+**22 dic, sera III: 045 promossa a D, 095 riscritta.** 045 arancina: tolta
+la contraddizione «intatta su un piattino» dalla riga di lettura del record
+(override del direttore annotato nella riga stessa, per provenienza) e
+«aperta a metà nel piatto» promossa da G: a D: — il blocco ora è 4 D senza
+G (aperta a metà e cuore di ragù sono definenti e coerenti fra loro).
+072 confermata dal direttore. 095 lagane e ceci: il direttore non ha mai
+visto bene la formulazione (problema radice: comprensione di «lagane» dal
+generatore); riscritta su proposta ChatGPT con immagine di riferimento
+verificata da ZCode (copia in data/, poi RIMOSSA dal repo su segnala-
+zione del direttore per igiene di licenza MIT: il riferimento vive fuori
+dal repo, in ~/coding/cuoco-factory-refs/lagane-e-ceci-chatgpt-reference.png —
+originale dell'utente in ~/Downloads).
+Nuova struttura 3 D + 2 G: nastri larghi/piatti/spessi tagliati a mano,
+bordi irregolari e ondulati; spezzati corti e irregolari, ogni pezzo piatto
+e aperto, ben più largo di uno spaghetto; ceci interi con buccia; G tocco
+misurato di peperoncino; G sovrapposizione naturale dei nastri con ceci in
+cima. Adattamenti ZCode alla proposta (vincoli del parser): la D di
+ChatGPT (~50 parole) spezzata in due righe; «not rolled or curled»
+riformulato in positivo («flat and open») — le negazioni sono rifiutate da
+parse_components. Nota per la revisione finale: nell'immagine ChatGPT ci
+sono peperoncini interi secchi accanto alla ciotola, non richiesti dal
+canone — decidere se volerli come G.
+
+**22 dic, notte: canone passato in inglese, check verde.** Il mirror
+italiano è stato riportato in `data/components_review.md`: le righe mai
+toccate sono tornate identiche all'inglese precedente (zero ritraduzione),
+mentre 13 righe sono state modificate (8 sostituzioni in posto + il blocco
+095 riscritto in 5 righe) e 27 righe G sono state aggiunte (i completamenti
+del modello esterno, meno la paprika del 072 rimossa dal direttore). Aggiornate
+anche le note di contesto `>` del 045 (override del direttore) e della 095
+(riscrittura con immagine di riferimento). Validazioni: conteggi identici al
+mirror, niente duplicati, nessuna riga oltre le 20 parole, tutte affermative;
+`canon.py check` = 100/100 blocchi, ready to `apply`. Il vecchio inglese è
+salvo in `data/components_review.pre-inglese.bak.md` (file non tracciato da
+git). PROSSIMO PASSO: `canon.py apply` sul via del direttore — scrive la
+colonna `components` di `data/recipes_100.csv`; poi la run dei 100 è
+sbloccata lato canone (restano la voce a gruppi da provare e la decisione
+sul must-not-show del zucchero a velo).
+
+**22 dic, notte II: canone APPLICATO.** `canon.py apply` sul via del
+direttore: colonna `components` scritta per 100/100 record di
+`data/recipes_100.csv`. Verificato a campione: 045 con l'arancina aperta a
+metà come D:, 072 con la polvere di paprika, 095 con le lagane descritte
+dalla forma, nessuna negazione nella colonna. Rimosso il backup
+`components_review.pre-inglese.bak.md` (annunciato); il mirror italiano e
+i due file ChatGPT restano in data/ come traccia di revisione. IL CANONE È
+CHIUSO: la run dei 100 è sbloccata lato canone. Restano prima della run:
+(1) voce a gruppi da provare (driver, script e Job scritti, 99 test non la
+coprono), (2) decisione sul must-not-show del zucchero a velo nel brief
+del giudice, (3) README sezione Status, (4) commit — non fatto, su
+richiesta del direttore.

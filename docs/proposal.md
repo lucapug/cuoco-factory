@@ -13,7 +13,8 @@
 
 - **What personalized media asset set does each run produce, and why does it matter?**
   One record = one Italian recipe. Per record the run produces:
-  1. a **dish illustration** (the recipe's finished dish, one fixed storybook style),
+  1. a **dish illustration** (the recipe's finished dish, one fixed style: an
+     illustrated scene with the dish rendered in photographic materials),
   2. a **cast keyframe** — *the same cast nonna* beside the dish (the clip's
      last frame),
   3. a **short spoken line in Italian**, with captions, spoken by a **young
@@ -41,10 +42,17 @@
   | `region` | `lazio` |
   | `course` | `pasta` |
   | `key_ingredients` | `guanciale, pecorino, egg, black pepper` |
+  | `components` | `D: a twirled mound of spaghetti; D: crisp guanciale cubes on top; G: a dusting of pecorino` |
   | `voice_line` | `Ah, la carbonara! Mai panna, mai!` |
 
-  The Planner LLM expands each record into `dish_prompt` / `motion_prompt` /
-  speech text — prompts live in the pipeline, not in the data.
+  `components` is the record's **component canon**: the dish as its parts,
+  each with the look it has on the plate, tagged defining (`D:`) or garnish
+  (`G:`). The Planner LLM drafts it and the director reviews it once (factory
+  rule 7: the culinary canon is the user's authority); from then on the dish
+  prompt is assembled from it, and the judge's brief is the same list split by
+  tag — so what is drawn and what is checked can never disagree. The planner
+  still writes, per record, the recipe's likely confusions, the motion prompt
+  and the English caption. Prompts live in the pipeline, not in the data.
 - **Target batch size for the capstone:** 100 records for image + audio;
   deterministic sample (`seed=42`, 10 records) escalated to video.
 
@@ -99,10 +107,12 @@ flowchart LR
   GPU **Jobs** on the 10-record sample, with job IDs, persisted state and
   resume (Module 3).
 - **Two observable acceptance criteria the judge/check will enforce:**
-  1. **Dish fidelity** — a VLM judge confirms that the record's
-     `key_ingredients` are visible and plausibly arranged in the dish
-     illustration, and that the image contains no readable text or watermarks.
-     Failures retry up to 2 times; target ≥ 95% accepted.
+  1. **Dish fidelity** — a VLM judge checks the dish against the record's
+     component canon on two levels: every defining component present and
+     right (otherwise RETRY), garnish components only noted on a PASS; and the
+     image contains no readable text, signatures or watermarks. A failure
+     retries at new seeds, up to 2 times, with the same prompt; target ≥ 95%
+     accepted.
   2. **Identity + cleanliness** — a VLM judge compares the keyframe against
      the anchor sheet (same character: face, hair, signature red floral
      apron) and again
