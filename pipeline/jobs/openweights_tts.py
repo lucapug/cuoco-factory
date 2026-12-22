@@ -1,7 +1,9 @@
 """Voice-casting job for the open-weight TTS candidate (chatterbox).
 
 Injected into a Nebius Job and run as `python /job/openweights_tts.py /job/request.json`.
-Request: {"model": "chatterbox", "text": "...", "out": "/data/..."}.
+One record:  {"model": "chatterbox", "text": "...", "out": "/data/..."}.
+A group:     {"model": "chatterbox", "lines": [{"id": "041", "text": "..."}, ...], "out": "/data/..."}
+             — one model load for the whole group (the batch's voice wave).
 
 The model gets its own venv (its torch pins must not fight the worker's),
 installed with per-step timeouts so a hanging pip can't eat the Job's hour.
@@ -210,6 +212,50 @@ print("chatterbox wavs written", flush=True)
     )
 
 
+def generate_chatterbox_many(
+    lines: list[dict],
+    out: Path,
+    reference: str,
+    exaggeration: float = 0.8,
+) -> dict:
+    """A GROUP of lines in one Job: the model is loaded once.
+
+    The cost of a voice Job is its start — the venv, the install, the model
+    load — not its lines (about 2 s each). One line or fifty cost the same to
+    start, so the batch speaks its records in groups (director's rule of
+    2026-12-21: voice clips are made in parallel over a group of instances,
+    to save money). Each line gets its raw and its tail-trimmed take,
+    `<id>.wav` and `<id>-trim.wav`. Returns the metrics.
+    """
+    out.mkdir(parents=True, exist_ok=True)
+    py = fresh_venv("cb", ["setuptools<81", "chatterbox-tts"])
+    lines_json = json.dumps([(line["id"], line["text"]) for line in lines])
+    run_python(
+        py,
+        f"""
+import sys, json, time; sys.path.insert(0, "/job")
+from openweights_tts import save_wav, read_samples, trim_tail
+from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+
+model = ChatterboxMultilingualTTS.from_pretrained(device="cuda")  # loaded once for the group
+latency = {{}}
+for line_id, text in json.loads({lines_json!r}):
+    started = time.monotonic()
+    wav = model.generate(text, "it", audio_prompt_path={prompt!r}, exaggeration={exaggeration})
+    raw = f"{out}/{{line_id}}.wav"
+    save_wav(wav, raw, sample_rate=model.sr)
+    rate, samples = read_samples(raw)
+    save_wav(trim_tail(samples, rate), f"{out}/{{line_id}}-trim.wav", sample_rate=rate)
+    latency[line_id] = round(time.monotonic() - started, 2)
+    print("line " + line_id + " written", flush=True)
+(out / "latency.json").write_text(json.dumps(latency, indent=2))
+print("chatterbox group done", flush=True)
+""",
+        timeout_s=1500 + 60 * len(lines),
+    )
+    return json.loads((out / "latency.json").read_text())
+
+
 def generate_xtts(text: str, out: Path) -> None:
     raise RuntimeError(
         "xtts dropped from the casting: Coqui TTS needs Python <3.11 "
@@ -221,8 +267,24 @@ def main(request_path: str) -> None:
     request = json.loads(Path(request_path).read_text())
     out = Path(request["out"])
     out.mkdir(parents=True, exist_ok=True)
-    text = request["text"]
     started = time.monotonic()
+    if request.get("lines"):  # a group of lines: {"model": "chatterbox", "lines": [{"id", "text"}], ...}
+        latency = generate_chatterbox_many(
+            request["lines"],
+            out,
+            reference=request["reference"],
+            exaggeration=request.get("exaggeration", 0.8),
+        )
+        metrics = {
+            "model": request["model"],
+            "lines": len(latency),
+            "seconds": round(time.monotonic() - started, 1),
+            "latency_s": latency,
+        }
+        (out / "metrics.json").write_text(json.dumps(metrics, indent=2))
+        log(f"done: {len(latency)} lines in {metrics['seconds']} s")
+        return
+    text = request["text"]
     if request["model"] == "chatterbox":
         generate_chatterbox(
             text,
