@@ -299,3 +299,16 @@ def test_the_batch_script_dry_run_starts_nothing(tmp_path):
     assert "Defining components" in done.stdout  # and its two-level brief
     assert list(tmp_path.iterdir()) == []
 
+
+
+def test_the_driver_overload_callback_resolves_its_log_helper():
+    # latent NameError class: the callback only fires on a live 529 (found
+    # 2026-12-22, first Token Factory flapping of the 095 probes)
+    import importlib.util
+    from pathlib import Path
+
+    spec = importlib.util.spec_from_file_location(
+        "batch100_driver", Path(__file__).parents[2] / "scripts" / "batch_100.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    assert callable(module.log)

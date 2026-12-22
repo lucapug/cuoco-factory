@@ -37,7 +37,7 @@ from pathlib import Path
 import nebius_serverless as ns
 
 from pipeline import gpu_tools, gpu_utils, settings
-from pipeline.batch import Batch, Ops, hard_exit, load_rows, load_state, new_state, save_state, summary
+from pipeline.batch import Batch, Ops, hard_exit, load_rows, load_state, log, new_state, save_state, summary
 from pipeline.canon import dish_prompt_for, tiers
 from pipeline.judge import VerdictStore, dish_brief, image_judge_for
 from pipeline.judge import ride_out_overloads

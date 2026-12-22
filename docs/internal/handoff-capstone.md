@@ -878,3 +878,23 @@ Per la run dei 100: tenere i pin 4.5/20 (metà tempo di campionamento,
 giudice più Economico) è la raccomandazione ingegnere, salvo preferenza
 estetica del direttore per l'atmosfera g6. Flag --steps/--guidance
 aggiunti al driver per sonde future (override solo nuova run).
+
+**22 dic, sera II: sonda STORYBOOK — VERDETTO DIRETTORE: RIFIUTATA A VISTA,
+fotorealismo CONFERMATO.** Run `runs/20261222T142818Z-batch` (095, prefix
+storybook verbatim del casting + canone di oggi, pin 4.5/20): 8 render,
+poi il giudice è andato in loop su un NameError latente — il driver non
+importava `log` da pipeline.batch e la callback anti-529 di
+ride_out_overloads è l'UNICO posto che la chiama: mai fired finora (zero
+overload in tutte le run di oggi) e il flapping del pomeriggio l'ha
+esposta. FIX: `log` importato + test di regressione (il modulo driver
+deve risolvere il suo helper di log). Run fermata a mano; nessun endpoint
+orfano (il disegno render/giudici disaccoppiato ha funzionato: endpoint
+già chiuso, zero GPU in billing). Il direttore ha GIUDICATO A VISTA i PNG
+storybook e ha sepolto lo stile: seed 7 = illustrazione piatta coerente ma
+composizione più vuota (un ceccio solo, chili quasi invisibile) e — prova
+visiva decisiva — una FIRMA d'artista nell'angolo in basso a destra, il
+comportamento che la coda anti-firma combatte e che il mood «da galleria»
+invita (già documentato nel casting). Il fotorealismo resta lo stile:
+«il riconoscimento viene dalla forma (canone), il fotoreal la rende
+meglio». **RUN DEI 100 PRONTA**: pin confermati = fotoreal 4.5/20 (consiglio
+ingegnere: giudice 1 chiamata vs 7 della gamba g6), via al direttore.
