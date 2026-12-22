@@ -723,3 +723,26 @@ superfici (table, board, cloth). 99/99 verdi, commit e push. La run 095 in
 corsa usa il brief precedente (già caricato): la regola varrà dalla run
 successiva. Nota: dopo il re-login Nebius (profilo serverless scaduto,
 pattern noto) la run 095 è ripartita — endpoint in avvio, esito in arrivo.
+
+**22 dic, primo pomeriggio: VOCE A GRUPPI PROVATA LIVE + sonda fotoreal.**
+Secondo bug voce trovato e fixato (stessa famiglia: `(out / "latency.json")`
+con nome nudo nel template — il Job moriva DOPO aver sintetizzato e scritto
+il WAV; audio perso nel fallimento). Fix + test esteso (niente nomi nudi nel
+composito), 100/100, pushati. **PROVA: run fotoreal
+`runs/20261222T114930Z-batch` — dish 095 accettata al primo batch (seed 7)
+e voice Job COMPLETED (5.1 min, 0.168 USD, voice.wav 2.5 s / 24 kHz);
+voiced 1/1; 0.3156 USD totali, 11.5 min, giudice 1 chiamata zero 529.**
+La voce a gruppi è ora provata end-to-end. Il giudice ha APPLICATO la
+regola erbe nuova («No unbriefed herb sprigs...» nel verdetto) e la regola
+scattered. SULLO STILE FOTOREAL (verdetto direttore pendente): il MONDO è
+fotografico (cucina, tavolo, luce, bokeh ✓), il MATERIALE del cibo resta
+semi-ceroso (soffitto Sana 1600M), e il chili è reso come strano rametto
+con bacche rosse — il giudice l'ha letto come «restrained cluster of red
+chilies» e accettato (generoso: possibile affinamento del brief chili).
+Confronti: deep seed 7 (mattina) in runs/20261222T111846Z-batch, fotoreal
+seed 7 in runs/20261222T114930Z-batch, riferimento ChatGPT fuori repo
+(cuoco-factory-refs). Decisione aperta: (A) accettare / (B) sonda
+guidance 6 / steps 30 prima della run dei 100. Anche deciso oggi
+(architettura video): SPRITE LAYER per la nonna — Wan genera solo la scena,
+nonna = sprite castato su layer sovrapposto, movimenti a pose alla Luzzati
+(memoria capstone-video-keyframes).

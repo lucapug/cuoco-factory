@@ -1,0 +1,196 @@
+{
+  "schema_version": 3,
+  "run_id": "20261222T114930Z-batch/095",
+  "record": {
+    "id": "095",
+    "recipe": "lagane e ceci",
+    "region": "basilicata",
+    "course": "primo",
+    "key_ingredients": "wide flat pasta ribbons; chickpeas; red chili",
+    "plating": "wide ribbons tangled with whole pale-yellow chickpeas; thick hearty texture",
+    "hot": "hot",
+    "voice_line": "Larghe come la fame, buone come la casa!",
+    "components": "D: lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; D: the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; D: whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons; G: a restrained touch of red chili pepper; G: several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons; a restrained touch of red chili pepper; several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges",
+      "the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle",
+      "whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons"
+    ],
+    "garnish": [
+      "a restrained touch of red chili pepper",
+      "several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "layered baked lasagna, b\u00e9chamel, tomato sauce, melted cheese, casserole dish, small macaroni tubes, falafel, hummus",
+    "motion_prompt": "Softly painted 2d storybook scene, flat paper-cutout energy. The camera pulls back slowly from the tangled wide ribbons and pale chickpeas while thin steam keeps drifting up through the frame. A flat 2d nonna enters from the side in small steps, apron swaying, stops beside the dish and leans into a light, living bow toward it, one hand resting on the table, then eases back up a little. Gentle continuous movement throughout, never a static pose, nothing theatrical.",
+    "caption_en": "Wide as hunger, good as home!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "095_b1_s7_20261222-125326_zqr.png",
+      "sha256": "00001fe183f857013819571b3f78cdee7190084b69b263e85fe0fda6f6d64511",
+      "gen_s": 5.74,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed. To keep future renders consistent, retain the current prompt emphasis on: broad, flat, thick hand-cut lagane ribbons broken into short irregular lengths with gently wavy uneven edges; whole pale-yellow chickpeas with skins intact nestled among and on top of the ribbons; a single restrained red chili accent; nothing scattered outside the dish.",
+      "garnish_notes": [
+        "Red chili pepper: present as a restrained small cluster of red chilies (with stems) placed near the center of the pasta \u2014 appropriately subtle, not overdone.",
+        "Composition garnish check: broad ribbons overlap and fold naturally among the chickpeas, and several chickpeas rest on top of the ribbons \u2014 both present.",
+        "No unbriefed herb sprigs or leaves on the dish; the only green bits belong to the chili stems, which the brief names."
+      ],
+      "judge_ms": 30257,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "095_b1_s8_20261222-125328_9n5.png",
+      "sha256": "c30ef14c9f4deed3e05b56362b401a48097dc2726bd5d4f80b9f90525b0960ec",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "095_b1_s9_20261222-125330_3bo.png",
+      "sha256": "1bfc01da3ac5dafced5b068546f23215e91a0a14d7d77aaed5cdb4d803988b7c",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "095_b1_s10_20261222-125332_48x.png",
+      "sha256": "4174a96a1cfb36abe224b46192ec0a33b76ae5a73e1b7da0e39b669e3a1782be",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "095_b1_s11_20261222-125334_921.png",
+      "sha256": "46ac737ba13c6bd2088a4a47623adef2df26c63cbe43373a933485c8f27ad285",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "095_b1_s12_20261222-125336_xwj.png",
+      "sha256": "5fa64d57a43d15e589f5cdde5cfa33cf290e30d7776fd3922562930364a1c603",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "095_b1_s13_20261222-125338_rl5.png",
+      "sha256": "71efa646dea4b8ceef863a44299107433443a8bd2bc384e8bb1a24817c0ffd4d",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "095_b1_s14_20261222-125340_vpb.png",
+      "sha256": "3c7bc73437aff0a4731cbc14f724ff8f4ccffc85208c9f325620976070025c15",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Larghe come la fame, buone come la casa!",
+    "en": "Wide as hunger, good as home!",
+    "duration_s": 2.5,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,500\nLarghe come la fame, buone come la casa!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,500\nWide as hunger, good as home!\n"
+  },
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 20.2,
+      "usd_per_hour": 1.958,
+      "usd": 0.011
+    },
+    {
+      "item": "voice Job yy3m4j (one of 1 lines)",
+      "seconds": 308.9,
+      "usd_per_hour": 1.958,
+      "usd": 0.168
+    }
+  ],
+  "gpu_total_usd": 0.179,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.958,
+    "read_at": "2026-12-22T11:49:31.899737+00:00"
+  },
+  "gpu_events": [
+    {
+      "event": "gpu_fallback",
+      "requested": "l40s",
+      "actual": "gpu-h100-sxm",
+      "reason": "l40s spot unavailable (capacity)",
+      "at": "2026-12-22T11:53:20.691282+00:00"
+    }
+  ],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261222T114930Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "095/media/095_b1_s7_20261222-125326_zqr.png"
+    },
+    "batches": 1
+  }
+}
