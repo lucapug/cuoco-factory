@@ -695,3 +695,18 @@ CHIUSO: la run dei 100 è sbloccata lato canone. Restano prima della run:
 coprono), (2) decisione sul must-not-show del zucchero a velo nel brief
 del giudice, (3) README sezione Status, (4) commit — non fatto, su
 richiesta del direttore.
+
+**22 dic, notte III: albero consegnato — 6 commit, pushati su origin/main.**
+Suite 99/99 (un test aggiornato per premissa superata, non per bug: la
+colonna components non è più «3 approvate, 97 in attesa» ma «100
+revisionate e applicate» — test rinominato
+test_the_records_file_carries_a_reviewed_canon_for_every_record). Commit:
+587f989 canon core+wiring (planner/agent/card/trace, csv), 4f15d1b
+provenienza revisione (mirror italiano + due file ChatGPT), c2d93e5 judge
+overload+prices live, 9af5b78 batch+resume+evidenze (summary.json e 3
+trace.json — i media restano locali per policy .gitignore), dfb0e52 voce a
+gruppi (scritta, NON provata), 4c05ecd docs. Push 67ce7f9..4c05ecd.
+Prossimo candidato deciso col direttore: eventuale test live della 095
+riscritta sul driver reale — `uv run python scripts/batch_100.py --records
+095 --live --budget-usd 1` (una riga, centesimi, stesso percorso provato
+ieri) — in attesa di via.
