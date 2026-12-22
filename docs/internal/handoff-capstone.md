@@ -789,3 +789,38 @@ change before the module starts»):
 o chiusura su A; (3) studio M4 (nuova chat) → decisione di trasferimento
 (con la mappa qui sopra); (4) golden set + SLO (rubrica); (5) commit dei
 media eletti, LinkedIn + blog post.
+
+**22 dic, addendum: analisi di COPERTURA CODICE del M4** (richiesta del
+direttore per studiare senza aspettare i markdown). Fonte:
+`examples/mediafactory/` nel repo corso — l'implementazione di riferimento
+dichiara esplicitamente i punti M4 (README: «finetune.py (M4.2)», layout
+run «M4 Ready», checks deterministici a costo zero).
+- **4.2 LoRA stile — COPERTURA ALTA (studiable subito)**:
+  `workflows/finetune.py` (294 righe: prepare_dataset con dedupe SHA-256,
+  caption via judge/VLM con flag di leak del trigger, contact_sheet +
+  manifest; ticketed Job con timeout), `config/lora_config.yaml` completo
+  (AI-Toolkit compatible; **base_model = Sana_1600M_1024px_diffusers,
+  revision ac0da2ff — LO STESSO modello del capstone, stessa revision**),
+  SPEC §8.4 normativa (3 fasi), integrazione app: style preset con
+  `lora {uri, sha256, scale, trigger}`, spec_hash include il sha del LoRA,
+  batch grouping per `(role, model, revision, lora_sha256)`. Manca il
+  codice del confronto base-vs-tuned (la parte «regression gate» resta
+  metodologia dallo stub).
+- **4.1 golden set — COPERTURA PARZIALE**: rubric.yaml per applicazione +
+  worker/checks.py (check deterministici $0: PNG/MP3/MP4 + Whisper ASR
+  opzionale) + giudice M2; MANCA il codice golden set (label umane,
+  confronto giudice-vs-umano, baseline) — ma è anche il pezzo che il
+  capstone costruisce su misura (golden set 30 proprio).
+- **4.3 MLflow — ZERO codice mlflow nell'esempio**: ciò che c'è è il
+  CONTRATTO della tracciatura (§7.3 run folder: events.jsonl, metrics.json,
+  summary.json con latency per ruolo {p50,p95,count}, dead_letter.jsonl) +
+  cost.py + tickets.py. L'export MLflow è SDK boilerplate dai docs.
+- **4.4 production readiness — COPERTURA BUONA**: summary.json «aligns
+  with M3 HW3 & M4.4 SLO check» (pass rate, p50/p95, costi, kill/resume
+  proof), due-level budget in batch.py, circuit breaker, recovery.
+**Conclusione per lo studio**: LEGGERE PRIMA `examples/mediafactory/SPEC.md`
+(§7 Contracts, §8.3 cost/budget, §8.4 fine-tune) — sostituisce gran parte
+della prosa mancante; poi finetune.py + lora_config (4.2 è esercitabile
+SUBITO sui render del capstone: stesso modello, stessa revision); 4.1 si
+costruisce sui propri dati (metodologia mezza pagina); 4.3 = contratto qui
++ quickstart MLflow esterno.
