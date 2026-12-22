@@ -914,3 +914,45 @@ model load ~538 s. Costo debug ≈ 1.2-1.5 USD. DOMANI: un solo comando
 (`scripts/video_pilot.py`) col fix in, poi il clip si guarda — atterraggio
 camera per lo sprite = la misura del bivio A/B. Il ramo personal del repo
 corso è allineato a upstream (M4 in locale, uv.lock rigenerato post-merge).
+
+**22 dic, CHIUSURA DEFINITIVA di sessione** (contesto chat al 50% — domani
+si riparte da una CHAT FRESCA su questo handoff; leggere da § «Stato adesso»
+più i blocchi datati 22 dic).
+
+**VERDETTO CLIP PILOTA (direttore, dopo visione di pilot.mp4)**: centratura
+del piatto e fluidità dello zoom-out BUONE; ma entro i ~5 s la camera
+atterra a INQUADRATURA MEDIA — non c'è campo largo sufficiente per la nonna
+a FIGURA INTERA a sinistra. Bivio di framing aperto (decisione domani):
+- (i) **MEZZO BUSTO** (consiglio ingegnere): la nonna entra a busto dal
+  bordo sinistro sul fondo sfocato della cucina — funziona con l'atterraggio
+  ATTUALE, il volto Luzzati legge meglio, grammatica da reaction shot, pose
+  facili. Prototipo da costruire: cutout alpha dell'anchor
+  (casting/anchor/anchor-open.png) + overlay ffmpeg sul frame finale di
+  `runs/video-pilot-095/095/media/pilot.mp4`.
+- (ii) **SONDA CROP STRETTO**: primo frame ritagliato al centro (55-60%
+  del piatto) → il medesimo zoom-out percorre più strada → atterraggio più
+  largo; una generazione (~0.4 USD, `--style-prefix` non serve, serve solo
+  il crop nel request del pilota). Se atterra largo: figura intera
+  fattibile SENZA FLF.
+- (iii) **FLF pinnato** su keyframe largo composito: in cassaforte (Q&A
+  sancito), solo se (i) e (ii) non soddisfano.
+Nota: lo sprite layer rende il bivio NON distruttivo — busto oggi, figura
+intera domani via Qwen-Edit dell'anchor + ricomposizione.
+
+**AL RITORNO — CODA (in ordine)**:
+1. Verdetto framing video (i / ii / iii sopra) → prototipo busto o sonda
+   crop;
+2. «via» alla RUN DEI 100: `uv run python -u scripts/batch_100.py --live` —
+   pin CONFIRMATI fotoreal 4.5/20 (già in settings; sonde g6/s30 e
+   storybook rifiutate — vedi blocchi 22 dic), stima 10-20 USD,
+   resume/receipts/voce a gruppi PROVATI;
+3. In parallelo alla run: label del golden set (iniziato: seed 9 del 041)
+   + SLO/readiness/licences dai TEMPLATE depositati in
+   `04-evaluation-observability-production/code/` (clone corso ALLINEATO a
+   upstream, ramo personal, uv.lock rigenerato);
+4. CONGELATI fino a M4 completo (lezioni stub, materiale in arrivo
+   dall'istruttore): 4.1 baseline formale del golden set, 4.2 LoRA+gate,
+   4.3 MLflow, 4.4 go/no-go narrato — la mappa di trasferimento è nella §
+   «chiusura di sessione».
+Risorse vive: NESSUNA (endpoint chiusi, Jobs terminati, watchdog fermati).
+Clip pilota: `runs/video-pilot-095/095/media/pilot.mp4` (locale + bucket).
