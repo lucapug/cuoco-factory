@@ -34,4 +34,8 @@ def test_group_script_interpolates_reference_lines_and_out(monkeypatch, tmp_path
     assert "{prompt" not in script
     assert "{exaggeration" not in script
     assert "{lines_json" not in script
+    # no bare driver-side name may leak into the script: the Job died once on
+    # `(out / "latency.json")` after the audio had already been synthesized
+    assert "(out /" not in script
+    assert "with open('/data" in script or str(tmp_path / "latency.json") in script
     assert metrics == {"095": 2.0}

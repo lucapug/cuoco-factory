@@ -253,7 +253,8 @@ for line_id, text in json.loads({lines_json!r}):
     save_wav(trim_tail(samples, rate), f"{out}/{{line_id}}-trim.wav", sample_rate=rate)
     latency[line_id] = round(time.monotonic() - started, 2)
     print("line " + line_id + " written", flush=True)
-(out / "latency.json").write_text(json.dumps(latency, indent=2))
+with open({str(out / "latency.json")!r}, "w") as fh:
+    fh.write(json.dumps(latency, indent=2))
 print("chatterbox group done", flush=True)
 """,
         timeout_s=1500 + 60 * len(lines),
