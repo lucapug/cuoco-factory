@@ -58,7 +58,7 @@ frames = pipe(
 sample_s = time.monotonic() - sample_started
 print(f"sampling done in {sample_s:.1f} s ({len(frames)} frames)", flush=True)
 
-tmp = out.with_suffix(out.suffix + ".tmp")  # a killed Job leaves no half mp4
+tmp = out.with_name(f"{out.stem}.tmp{out.suffix}")  # keeps .mp4: imageio picks its backend from the extension
 export_to_video(frames, str(tmp), fps=request.get("fps", 16))
 tmp.replace(out)
 print(f"clip written: {out}", flush=True)
