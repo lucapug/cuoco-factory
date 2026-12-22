@@ -824,3 +824,41 @@ della prosa mancante; poi finetune.py + lora_config (4.2 è esercitabile
 SUBITO sui render del capstone: stesso modello, stessa revision); 4.1 si
 costruisce sui propri dati (metodologia mezza pagina); 4.3 = contratto qui
 + quickstart MLflow esterno.
+
+**22 dic, correzione all'analisi M4 (catch del direttore)**: esiste ANCHE
+`04-evaluation-observability-production/code/` su upstream/main — assente
+nel clone locale (indietro con upstream; fetch già fatto). La cartella si
+dichiara «Code for lessons 4.3 and 4.4» ed è COMPLETA:
+- **4.3**: markdown vero (10.8 KB) + trace_run.py (run → MLflow, una trace
+  per immagine, verdetto come feedback, idempotente) + trace_metrics.py
+  (3 numeri cross-check col summary) + nb-tracing-mlflow.ipynb + MLflow
+  Devlab su CPU (mlflow_devlab.sh: check/secret/up/status/ui/stop/down,
+  ~8 min, token in ~/.config/media-course/mlflow.env) + fixture
+  `data/m3-fake/` (una run M3 finti con reviews per hash).
+- **4.4**: markdown vero (8.4 KB) + slo.py --check (exit 1 su fallimento)
+  + slo.yaml (3 target con `why`: success_rate ≥0.90, p95 ≤60 s, costo
+  ≤0.012 USD/asset) + readiness.md (tabella go/no-go a 5 righe:
+  interruption recovery, safety, permissions/overspend, licenze modelli,
+  marcatura AI-content EU AI Act Art. 50 + judge trust) + scan_secrets.py
+  + prices.yaml + examples/m3-reference-run (esempio svolto).
+- **4.1**: md stub (1 KB) MA con obiettivo e criterio di completamento
+  («evals.json» con il tasso di accordo giudice/umano) + judge_live.py
+  (7 KB: giudica live le immagini di una run M3 con tracing MLflow,
+  gemma-3-27b, salva le reviews dove trace_run le raccoglie) + module3.py
+  (lettore della run di riferimento). MANCA: il builder del golden set e
+  il calcolo dell'accordo — si costruiscono (mezza pagina) sulle reviews
+  per hash della fixture.
+- **4.2**: UNICO buco vero — md stub (obiettivo: LoRA da recipe preparata
+  + gate pass/fail su stile/adesione/costo) e NESSUN codice nel modulo.
+  Il materiale migliore resta il workflow unificato di mediafactory
+  (SPEC §8.4, finetune.py + lora_config.yaml) che dichiara di UNIFICARE i
+  «four Lesson 4.2 scripts» (prepare_dataset.py, lora_config.yaml,
+  train_lora_job.sh, finetune_tool.py) — script che su upstream M4 non
+  sono presenti. Config già sul Sana del capstone, stessa revision.
+Study order consigliata aggiornata: (1) 4.3 e 4.4 dai markdown + code
+(sono completi, notebook inclusi, CPU-only); (2) 4.1 = stub + judge_live +
+fixture, costruisci evals.json sulle reviews per hash; (3) 4.2 = mediafactory
+finetune + AI Toolkit docs; gli obiettivi «You're done when» degli stub sono
+i criteri di uscita di ogni lezione. Per studiare in locale: clone dietro
+upstream — `git fetch upstream` già fatto; valutare merge di upstream/main
+(verosimilmente pulito) o lettura via `git show upstream/main:<path>`.
