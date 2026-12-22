@@ -1,0 +1,68 @@
+{
+  "records": 1,
+  "completed_records": 1,
+  "outcome": "queue_completed",
+  "endpoint_ids": [
+    "aiendpoint-e00wdkgwr9v26e55wp"
+  ],
+  "peak_parallel_judges": 1,
+  "actual_wall_min": 9.3,
+  "downtime_min": 0.0,
+  "total_cost_usd": 0.173,
+  "gpu_usd": 0.166,
+  "llm_usd": 0.007,
+  "spot_rate_usd_per_hour": 1.895,
+  "accepted_illustrations": 1,
+  "voiced_records": 0,
+  "voice_jobs": 0,
+  "voice_usd": 0,
+  "rendered_illustrations": 8,
+  "reviewed_illustrations": 7,
+  "first_pass_records": 1,
+  "exhausted_records": [],
+  "acceptance_rate": 1.0,
+  "min_acceptance": 0.8,
+  "cost_per_accepted_asset_usd": 0.173,
+  "p50_service_s_per_asset": 148.0,
+  "p95_service_s_per_asset": 148.0,
+  "p50_wall_s_per_asset": 339.0,
+  "p95_wall_s_per_asset": 339.0,
+  "judge": {
+    "calls": 7,
+    "hits": 0,
+    "overloads": 0,
+    "waited_s": 0.0,
+    "tokens": [
+      13762,
+      15799
+    ],
+    "peak_parallel": 1,
+    "p50_ms": 16757,
+    "p95_ms": 22873
+  },
+  "planner": {
+    "calls": 1,
+    "tokens": [
+      767,
+      2623
+    ]
+  },
+  "interruptions": 0,
+  "completed_before_interruption": [],
+  "generated_on_resume": [
+    "095 s7",
+    "095 s8",
+    "095 s9",
+    "095 s10",
+    "095 s11",
+    "095 s12",
+    "095 s13",
+    "095 s14"
+  ],
+  "options_adopted_on_resume": [],
+  "regenerated_count": 0,
+  "regenerated": [],
+  "changed_fingerprints": 0,
+  "verdict_cache_hits_since_resume": 0,
+  "resumable": false
+}

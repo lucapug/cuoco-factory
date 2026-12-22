@@ -862,3 +862,19 @@ finetune + AI Toolkit docs; gli obiettivi «You're done when» degli stub sono
 i criteri di uscita di ogni lezione. Per studiare in locale: clone dietro
 upstream — `git fetch upstream` già fatto; valutare merge di upstream/main
 (verosimilmente pulito) o lettura via `git show upstream/main:<path>`.
+
+**22 dic, sera: sonda parametri ESEGUITA — esito: i parametri NON muovono il
+soffitto di materiale.** Run `runs/20261222T141101Z-batch` (095, fotoreal,
+guidance 6 / steps 30, stessi seed 7-14, --no-voice): accettata al primo
+batch (seed 7) ma con **7 chiamate giudice** (6 RETRY — contro 1 della
+gamba 4.5/20 di mattina); 0.173 USD, 9.3 min. Confronto per-seed con la
+gamba 4.5/20: atmosfera più cinematografica e forma lagane leggermente
+meglio leggibile, ma il MATERIALE del cibo è identico (nastri ceralatici,
+ceci cerei, chili stilizzato) — il soffitto È del modello (Sana 1600M),
+non dei parametri di campionamento. Leve rimaste: aggettivi di materiale
+nel canone per-record (es. «matte, flour-dusted» sulla pasta — piccolo
+giro mirror), sperimento LoRA post-M4.2, cambio di classe di modello.
+Per la run dei 100: tenere i pin 4.5/20 (metà tempo di campionamento,
+giudice più Economico) è la raccomandazione ingegnere, salvo preferenza
+estetica del direttore per l'atmosfera g6. Flag --steps/--guidance
+aggiunti al driver per sonde future (override solo nuova run).

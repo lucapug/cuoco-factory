@@ -1,0 +1,229 @@
+{
+  "schema_version": 3,
+  "run_id": "20261222T141101Z-batch/095",
+  "record": {
+    "id": "095",
+    "recipe": "lagane e ceci",
+    "region": "basilicata",
+    "course": "primo",
+    "key_ingredients": "wide flat pasta ribbons; chickpeas; red chili",
+    "plating": "wide ribbons tangled with whole pale-yellow chickpeas; thick hearty texture",
+    "hot": "hot",
+    "voice_line": "Larghe come la fame, buone come la casa!",
+    "components": "D: lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; D: the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; D: whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons; G: a restrained touch of red chili pepper; G: several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons; a restrained touch of red chili pepper; several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges",
+      "the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle",
+      "whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons"
+    ],
+    "garnish": [
+      "a restrained touch of red chili pepper",
+      "several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "layered baked lasagna, soupy pasta e ceci, white beans, chickpea pods, flatbread",
+    "motion_prompt": "Gentle steam curls off the hot ribbons while the camera pulls back in one smooth, continuous move from the dish close-up to a wider table view. A flat 2d nonna enters from the side with a simple paper-cutout walk \u2014 small shuffling steps, shawl swaying softly \u2014 and settles beside the plate. She gathers her hands and bows gently toward the dish, a light, living bend of the waist with a warm little nod, holding a soft breathing sway through the final frame. Motion never stops, never stiff, never theatrical.",
+    "caption_en": "Wide as hunger, good as home!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "095_b1_s7_20261222-151511_niw.png",
+      "sha256": "34f2e1d0fa42a930963650206762df74b4eaf99326d4163734597d221e279030",
+      "gen_s": 6.08,
+      "verdict": "RETRY",
+      "problems": [
+        "Lagane shape is wrong: the pasta is shown as long, continuous, smoothly draped ribbon strands (like uncut pappardelle/fettuccine nests) instead of the required short, irregular, hand-cut broken lengths lying flat and open.",
+        "Ribbon edges look smooth and even, lacking the slightly uneven, gently wavy hand-cut edges specified in the brief.",
+        "Chickpeas are essentially missing/misrendered: only two oversized, perfectly smooth pale spheres (reading as eggs) sit half-buried at the edge of the pile; there are no small whole chickpeas with skins intact nestled among and against the ribbons, and none resting on top."
+      ],
+      "fix": "Regenerate with emphasis on the defining components: \"lagane: broad, flat, rather thick hand-cut pasta ribbons broken into short irregular lengths (roughly 3\u20136 cm pieces), each piece lying flat and open with slightly uneven, gently wavy cut edges \u2014 not long continuous noodles and not tight coils; many small whole pale-yellow chickpeas with their skins intact, distributed throughout and nestled among and against the ribbons, a few resting on top, sized appropriately small relative to the pasta.\" Keep the rustic ceramic plate, wooden table and warm kitchen backdrop; keep a single restrained dried red chili as the only garnish; no text, no loose ingredients outside the dish.",
+      "garnish_notes": [
+        "Red chili garnish is present and restrained (one chili on top), but it is rendered oddly \u2014 it carries a green stem and pale greenish-white flecks on its surface, so specify a clean whole dried red chili.",
+        "No chickpeas resting on top of the ribbons (currently a defining-component failure, not just a garnish note)."
+      ],
+      "judge_ms": 22441,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "095_b1_s8_20261222-151513_zjg.png",
+      "sha256": "6446b6f798dc7d5bc403ed8b88024ef823e578c2f4666d8e486bb3e5bade946a",
+      "gen_s": 2.33,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no lagane pasta. There are no broad, flat, open ribbons of hand-cut pasta anywhere in the bowl \u2014 the dish reads as beans only. Some yellow pieces look vaguely folded/closed (shell-like) rather than flat and open ribbons.",
+        "Wrong defining component: the legumes are not chickpeas. They are smooth, glossy, oval/kidney-shaped beans (resembling peeled fava or butter beans) \u2014 chickpeas should be round, matte-skinned, dimpled with a visible beak, with skins intact.",
+        "Must-not-show violation: fresh green herb/bay-like leaves are sitting on the dish; no herbs are named in this brief.",
+        "Must-not-show violation: red chili flakes/powder are scattered in a heavy ring on the bare plate around the food (plus stray red specks and droplets), instead of a restrained touch sitting on the dish itself."
+      ],
+      "fix": "Regenerate the dish so it clearly reads as lagane e ceci: add broad, flat, rather thick ribbons of hand-cut pasta (like wide, irregular tagliatelle) with slightly uneven, gently wavy edges, broken into short irregular lengths, each piece lying flat and open \u2014 much wider than a noodle \u2014 overlapping and folding naturally in the bowl. Mix in whole pale-yellow chickpeas with skins intact (round, matte, slightly dimpled with the characteristic beak) nestled among the ribbons, with a few chickpeas resting on top. Keep the red chili as a restrained touch sprinkled only on the food itself, not dusted or scattered around the plate, and remove all green herb leaves. Nothing scattered outside the plated food, no text or logos.",
+      "garnish_notes": [
+        "Red chili is present but rendered as a heavy dusting around the plate rather than a restrained touch on the food \u2014 treated as a Must-not-show scatter violation, not a garnish note."
+      ],
+      "judge_ms": 16757,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "095_b1_s9_20261222-151515_smg.png",
+      "sha256": "daeea470a24efd420886c6a49f7cece7163b048576adf7175444fd32a647e9ae",
+      "gen_s": 2.37,
+      "verdict": "RETRY",
+      "problems": [
+        "Readable garbled lettering / watermark-style text in the bottom-left corner of the image (readable text or letters must not appear).",
+        "A fresh green herb sprig rests on the dish among the pasta and chickpeas; no herb is named in the brief, so herbs on the dish are forbidden.",
+        "Loose red chili flakes and small white food specks are scattered on the wooden table just outside the dish (right of the plate), and a red chili lies loose on the back counter \u2014 everything edible must be served in the dish.",
+        "Defining component mismatch: the lagane are drawn as long, continuous, draped ribbons, whereas the brief requires the ribbons broken into short irregular lengths, each piece flat and open."
+      ],
+      "fix": "Regenerate with: (1) no text, letters or watermarks anywhere in the frame; (2) no herb sprig or leaves \u2014 only pasta and chickpeas plus a restrained pinch of red chili in the dish; (3) keep every edible element inside the dish \u2014 no chili flakes, seeds or crumbs on the table; a clean bare wood surface around the plate; (4) show the lagane as short (~5\u20138 cm), broad, flat, irregularly hand-cut pieces with rough wavy edges, piled open and flat so the whole chickpeas nestle between and on top of them, instead of long continuous draped ribbons.",
+      "garnish_notes": [
+        "Red chili garnish is present but very restrained (small red flecks/pieces on the pasta) \u2014 intensity is fine; it must be kept strictly inside the dish when regenerating.",
+        "Ribbons overlapping and folding among the chickpeas with chickpeas resting on top are clearly present."
+      ],
+      "judge_ms": 18742,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "095_b1_s10_20261222-151518_9no.png",
+      "sha256": "8f123f76a81cf6cb5407c32174bfe6d2f392faea928b51fa002b0ed34cf7e5d0",
+      "gen_s": 2.37,
+      "verdict": "RETRY",
+      "problems": [
+        "Readable garbled text/watermark in the bottom-left corner of the image (white lettering) \u2014 'Must not show' violation.",
+        "The pasta reads as long, continuous, coiled ribbons (like a pappardelle nest) draped over the pile, not as lagane broken into short irregular lengths lying flat and open \u2014 a defining component of the dish.",
+        "The legumes look like smooth, plump soybeans/white beans rather than chickpeas: too large, too glossy-smooth, and lacking the chickpea's characteristic rounded, slightly pointed shape and matte, textured skin."
+      ],
+      "fix": "Regenerate the image. 1) Add explicit negative instructions: no text, letters, watermark, or signature anywhere in the frame, including corners. 2) Rework the pasta: describe \"short, hand-broken lengths of lagane \u2014 broad, flat, rather thick ribbons with slightly uneven, gently wavy edges \u2014 each piece lying flat and open on the plate, NOT long continuous draped noodles; no nests or coils.\" 3) Refine the legumes so they read unmistakably as chickpeas: \"whole chickpeas, matte pale-yellow with skins intact, rounded with a slight point, some nestled among the broken lagane and a few resting on top\" \u2014 avoid smooth oversized soybean shapes. 4) Keep the single whole red chili as the restrained garnish and the rustic kitchen-table setting.",
+      "garnish_notes": [
+        "Red chili garnish is present as a single whole pod with stem \u2014 a restrained touch, acceptable.",
+        "Broad ribbons overlapping naturally among the legumes with a few legumes on top are present."
+      ],
+      "judge_ms": 12792,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "095_b1_s11_20261222-151520_5co.png",
+      "sha256": "3b3152551773a67f2ca7fa45a94c73285abc775bf0f1216bfd9560d81bfa4aeb",
+      "gen_s": 2.41,
+      "verdict": "RETRY",
+      "problems": [
+        "Readable handwritten signature/text is visible in the bottom-left corner of the image \u2014 a 'Must not show' violation (no readable text or letters allowed anywhere in the frame).",
+        "The lagane are not correct: the pasta is rendered as long, continuous, glossy satin-like ribbons that loop and drape, rather than being broken into short irregular lengths. Each piece should be a short, flat, open segment much wider than a noodle.",
+        "The ribbon edges are too smooth and even, and the surface looks thin, silky and translucent \u2014 the brief calls for thick, hand-cut pasta with slightly uneven, gently wavy edges and a matte dough-like appearance."
+      ],
+      "fix": "Regenerate the image. 1) Remove all text: add \"no text, no watermark, no signature, no lettering\" to the negative prompt so the bottom-left corner stays clean wood. 2) Rework the pasta: describe \"short, irregularly broken lengths of thick, matte, hand-cut lagane pasta, each piece lying flat and open with slightly uneven, gently wavy edges, loosely piled \u2014 not long continuous looping ribbons, not silky or glossy\". 3) Keep the whole pale-yellow chickpeas nestled among and against the ribbons with a few resting on top. 4) Optionally add a restrained touch of red chili pepper (a small piece/flake) placed ON the dish itself, never scattered on the table or board.",
+      "garnish_notes": [
+        "Red chili garnish absent \u2014 acceptable as a garnish note, not a retry; suggest adding a small restrained piece of red chili on the dish in the next render",
+        "Chickpeas do rest on and among the ribbons, so that garnish condition is satisfied"
+      ],
+      "judge_ms": 15757,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "095_b1_s12_20261222-151522_nvv.png",
+      "sha256": "67bd0a058a05f3b599a27906f06a501d3fd25608b447f310642af40cdcbef43b",
+      "gen_s": 2.41,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component wrong \u2014 the pasta does not read as lagane: the ribbons are long, continuous, noodle-like strands coiled and tangled into loops and a nest. The brief requires short, irregular, broken lengths, each piece lying flat and open, much wider than a noodle, with gently wavy uneven edges. Here nothing is broken into short pieces and nothing lies flat and open.",
+        "Must-not-show violation \u2014 small red chili flakes/fragments are scattered on the wooden table to the right of the bowl, outside the dish. Everything edible must be served in the dish; no loose chili may sit on the table.",
+        "Chickpeas are present but weak: they are sparse, undersized and read more like small beans than whole pale-yellow chickpeas; they should be bean-sized, more numerous, and nestled among and against the ribbons with a few resting on top."
+      ],
+      "fix": "Rewrite the prompt to rebuild the pasta and clean the table: \"A rustic ceramic bowl of lagane e ceci on a wooden kitchen table: broad, flat, rather thick hand-cut pasta ribbons (lagane), each piece BROKEN into a SHORT, IRREGULAR length, lying FLAT and OPEN (no coiling, no loops, no tangled nest), with slightly uneven, gently wavy edges, loosely layered like irregular wide strips; whole pale-yellow chickpeas with skins intact, clearly bean-sized and generously scattered, nestled among the ribbons with a few resting on top; a restrained touch of red chili \u2014 one or two small pieces on the dish itself only; nothing on the table around the bowl \u2014 no scattered chili flakes, flour or any loose food outside the dish; warm rustic kitchen background, shallow depth of field.\" Emphasize 'short broken flat pieces, never coiled or folded-over noodles' and 'table surface completely clean except the bowl.'",
+      "garnish_notes": [
+        "A restrained touch of red chili is present (a small red fleck on the bowl rim) \u2014 acceptable as garnish, but the additional flakes on the table are a Must-not-show violation, not a garnish issue",
+        "Ribbons do overlap and fold among the chickpeas and a few chickpeas rest on top, so that garnish aspect is satisfied once the pasta form itself is corrected"
+      ],
+      "judge_ms": 15907,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "095_b1_s13_20261222-151525_mmw.png",
+      "sha256": "22d3eafa114c51979f6600de949c6d20eacdcddfaf625165781bce72f0dc74cf",
+      "gen_s": 2.39,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Red chili pepper: present as a single small chili tucked in the dish \u2014 restrained as briefed.",
+        "Ribbons overlap and fold naturally among the chickpeas, with several chickpeas resting on top \u2014 present."
+      ],
+      "judge_ms": 22873,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "095_b1_s14_20261222-151527_9hj.png",
+      "sha256": "50084fba7bb62dd351a967602f863441a1929676659d46cf57ae79aed6847770",
+      "gen_s": 2.39,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Larghe come la fame, buone come la casa!",
+    "en": "Wide as hunger, good as home!"
+  },
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 22.8,
+      "usd_per_hour": 1.895,
+      "usd": 0.012
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.895,
+    "read_at": "2026-12-22T14:11:02.591726+00:00"
+  },
+  "gpu_events": [
+    {
+      "event": "gpu_fallback",
+      "requested": "l40s",
+      "actual": "gpu-h100-sxm",
+      "reason": "l40s spot unavailable (capacity)",
+      "at": "2026-12-22T14:15:05.101409+00:00"
+    }
+  ],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261222T141101Z-batch",
+    "stage": "accepted",
+    "passed": {
+      "seed": 13,
+      "path": "095/media/095_b1_s13_20261222-151525_mmw.png"
+    },
+    "batches": 1
+  }
+}
