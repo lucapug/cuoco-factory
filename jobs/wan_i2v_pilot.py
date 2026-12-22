@@ -61,10 +61,11 @@ print(f"sampling done in {sample_s:.1f} s ({len(frames)} frames)", flush=True)
 import shutil
 
 # the mp4 muxer needs a seekable file: export on the container's local disk,
-# then copy to the bucket mount (sequential writes are all it supports)
+# then copy to the bucket mount — copyFILE, not copy: the mount rejects the
+# chmod that copy runs after the data is written (found 2026-12-22, third attempt)
 local_clip = Path("/tmp") / out.name
 export_to_video(frames, str(local_clip), fps=request.get("fps", 16))
-shutil.copy(local_clip, out)
+shutil.copyfile(local_clip, out)
 print(f"clip written: {out} ({local_clip.stat().st_size} bytes)", flush=True)
 
 latency = {
@@ -75,5 +76,5 @@ latency = {
 }
 latency_local = Path("/tmp/latency.json")
 latency_local.write_text(json.dumps(latency, indent=2))
-shutil.copy(latency_local, out.parent / "latency.json")
+shutil.copyfile(latency_local, out.parent / "latency.json")
 print("pilot done", flush=True)
