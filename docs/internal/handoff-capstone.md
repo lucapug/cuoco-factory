@@ -898,3 +898,19 @@ invita (già documentato nel casting). Il fotorealismo resta lo stile:
 «il riconoscimento viene dalla forma (canone), il fotoreal la rende
 meglio». **RUN DEI 100 PRONTA**: pin confermati = fotoreal 4.5/20 (consiglio
 ingegnere: giudice 1 chiamata vs 7 della gamba g6), via al direttore.
+
+**22 dic, sera III: pilota video — 3 tentativi, coda di 3 bug diversi, sessione
+fermata dal direttore (studio fatto, niente rilanci oggi).** I tentativi sono
+una catena didattica: (1) export su `pilot.mp4.tmp` → imageio non ha backend
+senza estensione mp4; (2) export su `.tmp.mp4` → il muxer mp4 ha bisogno di
+file SEEKABILE: il mount S3 del bucket fallisce a trailer write (EINVAL);
+(3) export su disco locale del contenitore + `shutil.copy` sul mount →
+il mount RIFIUTA il chmod di copy dopo che i dati erano scritti
+(PermissionError a copymode). FIX PRONTO NON LANCIATO: `shutil.copyfile`
+(copia il contenuto, niente permessi). IL SAMPLING È PROVATO 3 VOLTE SU 3:
+81 frame a 832×480 in ~77 s su H100 spot; pesi Wan2.2-I2V-A14B ~9 min di
+download per Job (l'argomento ammortamento per un endpoint persistente);
+model load ~538 s. Costo debug ≈ 1.2-1.5 USD. DOMANI: un solo comando
+(`scripts/video_pilot.py`) col fix in, poi il clip si guarda — atterraggio
+camera per lo sprite = la misura del bivio A/B. Il ramo personal del repo
+corso è allineato a upstream (M4 in locale, uv.lock rigenerato post-merge).
