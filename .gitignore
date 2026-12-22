@@ -20,6 +20,7 @@ casting/runs/**/*.png
 /runs/**
 !/runs/**/
 !/runs/**/trace.json
+!/runs/**/summary.json
 !/runs/**/tune.json
 !/runs/**/*.wav
 /runs/**/media/

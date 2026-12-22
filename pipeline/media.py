@@ -10,6 +10,7 @@ the course for the future clip step.
 """
 
 import base64
+import hashlib
 import io
 import random
 import string
@@ -37,6 +38,24 @@ def save_video(video: bytes, filename: str) -> str:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(video)
     return str(path)
+
+
+def file_sha256(path: str | Path) -> str:
+    """A file's fingerprint: what a resume checks to know a rendered option
+    is still the file it was (course lesson 3.2)."""
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def png_opens(path: str | Path) -> bool:
+    """Whether a PNG file is whole. A process killed mid-write leaves half a
+    file behind: it has the name of an option and none of its content, and
+    must be rendered again rather than adopted."""
+    try:
+        with Image.open(path) as image:
+            image.load()
+        return True
+    except (OSError, ValueError):  # no file, half a file, or not an image
+        return False
 
 
 def generate_filename(out_dir: str | Path, prefix: str = "sana", ext: str = "png") -> str:

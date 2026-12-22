@@ -1,0 +1,206 @@
+{
+  "schema_version": 3,
+  "run_id": "20261221T153616Z-batch/053",
+  "record": {
+    "id": "053",
+    "recipe": "orecchiette alle cime di rapa",
+    "region": "puglia",
+    "course": "primo",
+    "key_ingredients": "ear-shaped pasta; green turnip tops; chili; anchovy",
+    "plating": "little ear-shaped pasta tossed with dark green turnip tops; shallow bowl mound",
+    "hot": "hot",
+    "voice_line": "Fatte col pollice, una a una!",
+    "components": "D: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; D: dark green turnip tops, wilted and glossy, tossed through the pasta; D: a mounded toss served in a shallow bowl; G: slivers of melted anchovy glinting amber among the greens; G: thin red chili rings scattered on top"
+  },
+  "canon": {
+    "dish_prompt": "hyper-detailed food illustration with photorealistic material rendering: every ingredient drawn with its true textures and colors inside a softly painted storybook scene. The dish, component by component: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; a mounded toss served in a shallow bowl; slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back",
+      "dark green turnip tops, wilted and glossy, tossed through the pasta",
+      "a mounded toss served in a shallow bowl"
+    ],
+    "garnish": [
+      "slivers of melted anchovy glinting amber among the greens",
+      "thin red chili rings scattered on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "human ears, animal ears, turnip bulbs, whole turnips, shell pasta",
+    "motion_prompt": "Five seconds, one simple path. The shot opens tight on the steaming mound of orecchiette in its shallow bowl, soft curls of steam rising off the dark green turnip tops. The camera drifts slowly back, letting the bowl settle into the frame. From the side edge a flat 2d paper-cutout nonna walks gently in, her sleeves and apron swaying with each step; she stops beside the dish and eases into a small, warm bow, head and shoulders dipping once and rising with a light bob, her weight shifting softly as she straightens. Nothing holds still: the steam keeps drifting, the greens tremble faintly, she keeps breathing and swaying through the whole bow. Flat, hand-drawn storybook energy \u2014 cutout shapes on softly painted textures, no solid 3d world, no theatrical flourish.",
+    "caption_en": "Made with the thumb, one by one!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "053_b1_s7_20261221-164037_x55.png",
+      "sha256": "7428c6bb9ec8f275a09cc1935f85800ee9ba9754de61f3ce2fb937b7cb9463a9",
+      "gen_s": null,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta does not clearly read as orecchiette: the pieces look like collapsed, folded tubes or generic shells rather than little ear shapes with a thumb-pressed hollow and a slightly domed back; the heavy glossy coating further obscures the characteristic shape",
+        "Loose green flecks/herb bits are scattered on the wooden table outside the bowl (e.g. lower centre-left of the frame), violating the rule that everything edible must be served in the dish"
+      ],
+      "fix": "Regenerate the image so the pasta clearly reads as orecchiette: small ear-shaped discs, each with a visible thumb-pressed concave hollow facing outward and a slightly domed, thicker-rimmed back, with a lighter sauce coating so the shape stays legible. Keep all edible elements inside the bowl \u2014 remove the green flecks/crumbs scattered on the wooden table. Optionally add thin slivers of melted anchovy glinting amber among the greens to strengthen the garnish.",
+      "garnish_notes": [
+        "Red chili rings scattered on top: clearly present (curly red rings on the mound and one lower on the pasta)",
+        "Melted anchovy slivers glinting amber among the greens: not visible \u2014 absent/faint"
+      ],
+      "judge_ms": 434467,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "053_b1_s8_20261221-164700_2ye.png",
+      "sha256": "6959adad049646d31bf2a27e5f46b674cae92c37810b21b6772b05e93ea66b9c",
+      "gen_s": 5.69,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta does not clearly read as orecchiette. The pieces are thick, curled, folded shapes with ruffled edges that look more like stuffed pasta or dumplings than little ears \u2014 no distinct thumb-pressed hollow with a slightly domed back is visible on the pieces.",
+        "The pasta pieces are uniformly green-tinted throughout, so they don't read as pale durum orecchiette; the dish reads as a single green mass rather than pale ear-shaped pasta with dark wilted turnip tops tossed through it."
+      ],
+      "fix": "Regenerate with emphasis on the pasta itself: \"shallow ceramic bowl holding a mounded toss of pale golden-white orecchiette \u2014 small ear-shaped discs, each with a visible thumb-pressed hollow in the center and a slightly domed, thicker-rimmed back \u2014 tossed with glossy, dark green wilted turnip tops (cime di rapa) clinging to and between the pale pasta pieces, so the pale discs stand out against the greens.\" Explicitly state the pasta is undyed durum (not green/spinach pasta) and that shapes are simple solid ear-discs, not folded, stuffed, or crimped forms. Keep the rustic kitchen backdrop and shallow bowl, and add \"thin red chili rings on top; slivers of melted anchovy glinting amber among the greens; no text, no logos, no loose ingredients on the table.\"",
+      "garnish_notes": [
+        "Thin red chili rings are clearly present and well rendered.",
+        "Melted anchovy slivers glinting amber are not visible (faint/absent) \u2014 record as garnish note, not a retry reason."
+      ],
+      "judge_ms": 13688,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "053_b1_s9_20261221-164702_r68.png",
+      "sha256": "507ba375dff1c757487f0908d3824ffeca559099a5b322c5219ccbf90916233c",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Wrong pasta shape: the yellow pieces are plump, filled-looking tortellini/cappelletti with a swollen domed center \u2014 the opposite of orecchiette, which must show an ear shape with a thumb-pressed concave hollow and a slightly domed back.",
+        "Pasta is barely integrated: only a handful of pieces peek out from under a solid blanket of greens, so it does not read as pasta 'tossed through' the turnip tops."
+      ],
+      "fix": "Rewrite the prompt so the pasta is unmistakably orecchiette: \"small ear-shaped orecchiette pasta, each piece showing a concave thumb-pressed hollow on top with a slightly domed back, tossed evenly through glossy wilted dark green cime di rapa so pasta and greens are intermixed, mounded in a shallow ceramic bowl.\" Explicitly exclude: \"no tortellini, no filled pasta, no plump dome shapes.\" Keep the glossy wilted greens and shallow bowl as they are.",
+      "garnish_notes": [
+        "Thin red chili garnish is present as curly red threads/loops on top, though they read more as loose strands than distinct rings.",
+        "Melted anchovy slivers glinting amber are not discernible; at most a faint amber sheen among the greens \u2014 faint/absent, noted only."
+      ],
+      "judge_ms": 10234,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "053_b1_s10_20261221-164704_ada.png",
+      "sha256": "155d5ce2c147be5aa9d5ec3179244fc7769e57252f5400db07e58f5d4549e1e5",
+      "gen_s": 2.02,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Amber melted anchovy slivers are not visible among the greens \u2014 acceptable omission, mention anchovy in the card copy or add subtle amber glints in a future revision",
+        "Thin red chili rings are clearly present and prominent on top, though slightly curly/wavy rather than clean thin rings",
+        "Fresh bright-green sprig on the peak reads more like basil than wilted turnip tops \u2014 minor, not a violation of the brief",
+        "Small dark specks on the pasta read as cracked pepper rather than anchovy \u2014 reinforces the anchovy note above"
+      ],
+      "judge_ms": 113752,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "053_b1_s11_20261221-164721_a6q.png",
+      "sha256": "e131ce877a7924bacd5ff78245f7bd29f4af79106802effb1cf250368424395c",
+      "gen_s": 16.48,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "053_b1_s12_20261221-164723_uew.png",
+      "sha256": "4c43621c316a10f2c9e903a4f3d5f004f942bd2382ba95e89c1da3001b694256",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "053_b1_s13_20261221-164725_lph.png",
+      "sha256": "0596339ab1112b128b9bbe27e56d32cb3ca3d23ff7a13f32331cdc287b53d51b",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "053_b1_s14_20261221-164727_bpr.png",
+      "sha256": "b9b855a72a6352c9103da3ca61e43305f7d817dad4e1a40b302d9e2893732eff",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Fatte col pollice, una a una!",
+    "en": "Made with the thumb, one by one!"
+  },
+  "judge_model": "zai-org/GLM-5.3-Flash",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.3,
+      "usd_per_hour": 2.015,
+      "usd": 0.0181
+    }
+  ],
+  "gpu_total_usd": 0.0181,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 2.015,
+    "read_at": "2026-12-21T15:41:33.052105+00:00"
+  },
+  "gpu_events": [
+    {
+      "event": "gpu_fallback",
+      "requested": "l40s",
+      "actual": "gpu-h100-sxm",
+      "reason": "l40s spot unavailable (capacity)",
+      "at": "2026-12-21T15:46:54.908941+00:00"
+    }
+  ],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261221T153616Z-batch",
+    "stage": "accepted",
+    "passed": {
+      "seed": 10,
+      "path": "053/media/053_b1_s10_20261221-164704_ada.png"
+    },
+    "batches": 1
+  }
+}

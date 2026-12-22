@@ -33,6 +33,8 @@ DISH_SEED = 7  # the casting pin: same seed family as the anchor
 # prompt and seed still render differently from one call to the next, so the
 # choice among seeds is what raises the odds of a dish that passes.
 DISH_OPTIONS = 8
+# New dish batches per record before the record gives up (course: max_image_attempts=3)
+MAX_DISH_BATCHES = 3
 # Rule 1 of the factory: negations are ignored in the prompt, they live in
 # negative_prompt. The brief and the prompts stay positive.
 # TWO LAYERS: this global list carries only the series rules that hold for
@@ -40,8 +42,15 @@ DISH_OPTIONS = 8
 # pinoli of 041 — Sana drew pine boughs) are the PLANNER's job, because only
 # the record knows the dish: a global "almonds" would contradict the recipes
 # that contain almonds. The two layers are joined in gpu_tools.generate_dish.
+# The series rules, in order: text and signatures (Sana signs corners and
+# letters props — the anti-signature tail of the style casting, 2026-12-20;
+# negatives alone don't stop it, the options loop is the structural fix),
+# no people (the nonna never enters a dish image: the hero is the dish),
+# nothing edible outside the dish (director's rule of 2026-12-20).
+# NO "photographic" here: the dish is rendered in photographic materials
+# (director's intent, 2026-12-20) and that negative fights the style.
 DISH_NEGATIVE_PROMPT = (
-    "text, letters, watermark, logo, people, photographic, "
+    "text, letters, numbers, signatures, watermarks, artist marks, logo, people, "
     "scattered food on the table, ingredients outside the plate"
 )
 
@@ -60,6 +69,10 @@ KOKORO_LANG_CODE = "i"
 
 # --- the judge (the 2.2 model, pinned: no fallback) ----------------------------
 JUDGE_MODEL = "zai-org/GLM-5.3-Flash"
+# What a Token Factory model costs, USD per million tokens (input, output):
+# the course's figure for its judge (lesson 3.3). An estimate the batch's
+# budget and cost per asset are computed with, not an invoice.
+LLM_PRICE_PER_M = (0.10, 0.30)
 
 # --- GPU images (course Module 1/2) --------------------------------------------
 SANA_ENDPOINT_IMAGE = "cr.eu-north1.nebius.cloud/e00gw2b7v3pxetvpy7/sana-serve:d315ae1"
@@ -73,15 +86,23 @@ WORKER_IMAGE = "docker.io/mnrozhkov/santa-worker:v0.1.0"  # Sana + Wan2.2 + Koko
 DISH_GPU_REQUESTED = "l40s"
 DISH_GPU = "h100"
 
-# --- the cast anchor's style language (casting/runs/20261130T155009Z-open) ------
-# Every dish prompt keeps this language, so the batch looks like one series.
+# --- the dish style (director's verdict of 2026-12-20: "deep") -------------------------
+# The brand: an illustrated scene with the dish rendered in photographic
+# materials — real custard gloss, matte icing sugar, rough pasta surfaces —
+# inside a softly painted kitchen that belongs to the cast anchor's world
+# (casting/runs/20261130T155009Z-open), so the dishes and the nonna are one
+# series. The planner no longer writes the dish prompt: pipeline/canon.py
+# assembles it from this language and the record's component canon, in the
+# shape tune v4 measured:
+#   {STYLE_PREFIX}. The dish, component by component: {canon}. {SCENE_SUFFIX}
 STYLE_PREFIX = (
-    "warm hand-painted 2d storybook illustration, soft gouache textures, gentle dark "
-    "outlines, muted terracotta olive and cream palette, flat illustrated look, "
-    "not photographic"
+    "hyper-detailed food illustration with photorealistic material "
+    "rendering: every ingredient drawn with its true textures and colors "
+    "inside a softly painted storybook scene"
 )
 SCENE_SUFFIX = (
-    "warm morning light, clean uncluttered background, a rustic wooden table"
+    "on a rustic wooden table, a vintage Italian credenza and a few kitchen "
+    "cabinets softly blurred in the background, warm morning light"
 )
 
 # --- environment ---------------------------------------------------------------
