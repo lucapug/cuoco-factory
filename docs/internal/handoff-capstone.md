@@ -710,3 +710,16 @@ Prossimo candidato deciso col direttore: eventuale test live della 095
 riscritta sul driver reale — `uv run python scripts/batch_100.py --records
 095 --live --budget-usd 1` (una riga, centesimi, stesso percorso provato
 ieri) — in attesa di via.
+
+**22 dic, notte IV: must-not-show rafforzato (segnale golden set, approvato
+dal direttore).** Il brief del giudice già vietava gli ingredienti sparsi
+fuori dal piatto, ma il giudice incanalava l'osservazione nelle
+garnish_notes quando l'ingrediente era anche un garnish del canone (lo
+zucchero a velo della 041). Fix in pipeline/judge.py, solo brief: la riga
+garnish ora dice «Garnish sits on the dish; anything scattered around or
+beside it is a Must-not-show violation, not a garnish note», e must_not
+nomina gli ingredienti-trappola (flour, icing sugar, chili flakes) e le
+superfici (table, board, cloth). 99/99 verdi, commit e push. La run 095 in
+corsa usa il brief precedente (già caricato): la regola varrà dalla run
+successiva. Nota: dopo il re-login Nebius (profilo serverless scaduto,
+pattern noto) la run 095 è ripartita — endpoint in avvio, esito in arrivo.
