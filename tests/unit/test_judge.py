@@ -43,6 +43,7 @@ def test_with_tiers_the_brief_judges_on_two_levels_and_drops_the_plating(record)
     assert "Plating" not in brief and record["plating"] not in brief
     assert "scattered on the table, board or cloth outside the dish" in brief  # the director's rule
     assert "even ingredients the dish itself uses" in brief  # icing sugar around the tart is a violation, not a garnish (2026-12-22)
+    assert "herbs are allowed only where the brief names them" in brief  # no invented sprouts (2026-12-22)
     assert "hot" not in brief.lower()
 
 

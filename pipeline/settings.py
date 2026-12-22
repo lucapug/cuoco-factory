@@ -86,19 +86,18 @@ WORKER_IMAGE = "docker.io/mnrozhkov/santa-worker:v0.1.0"  # Sana + Wan2.2 + Koko
 DISH_GPU_REQUESTED = "l40s"
 DISH_GPU = "h100"
 
-# --- the dish style (director's verdict of 2026-12-20: "deep") -------------------------
-# The brand: an illustrated scene with the dish rendered in photographic
-# materials — real custard gloss, matte icing sugar, rough pasta surfaces —
-# inside a softly painted kitchen that belongs to the cast anchor's world
-# (casting/runs/20261130T155009Z-open), so the dishes and the nonna are one
-# series. The planner no longer writes the dish prompt: pipeline/canon.py
-# assembles it from this language and the record's component canon, in the
-# shape tune v4 measured:
+# --- the dish style (director's pivot of 2026-12-22: photorealistic everything) -------
+# The brand was an illustrated scene with the dish in photographic materials
+# ("deep", 2026-12-20) — but live runs showed Sana applying the illustration
+# frame to everything, the dish included (glossy-plastic food, 2026-12-21/22).
+# The director's call: photorealistic for the whole image, no painted scene.
+# The planner no longer writes the dish prompt: pipeline/canon.py
+# assembles it from this language and the record's component canon:
 #   {STYLE_PREFIX}. The dish, component by component: {canon}. {SCENE_SUFFIX}
 STYLE_PREFIX = (
-    "hyper-detailed food illustration with photorealistic material "
-    "rendering: every ingredient drawn with its true textures and colors "
-    "inside a softly painted storybook scene"
+    "photorealistic food photography for an Italian recipe series: every "
+    "ingredient rendered with its true textures and materials in a real "
+    "rustic Italian kitchen"
 )
 SCENE_SUFFIX = (
     "on a rustic wooden table, a vintage Italian credenza and a few kitchen "

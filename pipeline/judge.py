@@ -80,7 +80,9 @@ def dish_brief(record: dict, tiers: dict | None = None) -> str:
         "readable text or letters, logos or brand names, loose ingredients "
         "scattered on the table, board or cloth outside the dish — even "
         "ingredients the dish itself uses (flour, icing sugar, chili flakes): "
-        "everything edible is served in the dish"
+        "everything edible is served in the dish; fresh herb sprigs or leaves "
+        "on the dish that no component in this brief mentions (herbs are "
+        "allowed only where the brief names them)"
     )
     idea = (
         f"Idea: the finished dish \"{record['recipe']}\" "

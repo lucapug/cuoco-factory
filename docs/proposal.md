@@ -13,8 +13,9 @@
 
 - **What personalized media asset set does each run produce, and why does it matter?**
   One record = one Italian recipe. Per record the run produces:
-  1. a **dish illustration** (the recipe's finished dish, one fixed style: an
-     illustrated scene with the dish rendered in photographic materials),
+  1. a **dish photograph** (the recipe's finished dish, one fixed style:
+     photorealistic food photography in a real rustic Italian kitchen —
+     director's pivot of 2026-12-22, previously an illustrated scene),
   2. a **cast keyframe** — *the same cast nonna* beside the dish (the clip's
      last frame),
   3. a **short spoken line in Italian**, with captions, spoken by a **young
