@@ -5,8 +5,15 @@ what the sprite template needs: does the unpinned camera land with the left
 third clean and the plate composed right?
 
     uv run python scripts/video_pilot.py   # submits, waits (~20-40 min: weights download), downloads
+
+Sonda crop-stretch (23 dic): `--crop 0.6 --focus-y 0.64 --run-id video-pilot-095-stretch`
+torna un primo frame più stretto (il piatto riempie la cornice) così il medesimo
+zoom-out percorre più strada e l'atterraggio lascia spazio alla sinistra per lo
+sprite. Il crop è già aspect-corretto sull'output, così l'ImageOps.fit del Job
+non recide una seconda volta.
 """
 
+import argparse
 import json
 import sys
 import time
@@ -28,16 +35,40 @@ NEGATIVE = settings.DISH_NEGATIVE_PROMPT  # anti-signature tail v2
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--crop", type=float, default=1.0, help="keep this fraction of the first frame's width (0 < f <= 1)")
+    ap.add_argument("--focus-y", type=float, default=0.5, help="vertical center of the crop, fraction of image height")
+    ap.add_argument("--run-id", default="video-pilot-095", help="run folder in runs/ and cuoco/runs/ on the bucket")
+    args = ap.parse_args()
+
     settings.require_env("NEBIUS_API_KEY", "BUCKET")
     gpu_tools.refresh_prices()
 
-    run_id = "video-pilot-095"
+    run_id = args.run_id
     remote = f"cuoco/runs/{run_id}"
     local_dir = Path("runs") / run_id / "095" / "media"
     local_dir.mkdir(parents=True, exist_ok=True)
 
+    first_frame = FIRST_FRAME
+    if not 1.0 > args.crop > 0.0:
+        raise SystemExit(f"--crop must be in (0, 1), got {args.crop}")
+    if args.crop < 1.0:
+        # aspect-matched to the output so the Job's ImageOps.fit only resizes
+        from PIL import Image
+
+        with Image.open(FIRST_FRAME) as im:
+            w, h = im.size
+            cw = round(w * args.crop)
+            ch = round(cw * 480 / 832)
+            cy = round(h * args.focus_y)
+            x0 = (w - cw) // 2
+            y0 = min(max(cy - ch // 2, 0), h - ch)
+            first_frame = local_dir / "first_frame_crop.png"
+            im.crop((x0, y0, x0 + cw, y0 + ch)).save(first_frame)
+            print(f"crop {args.crop}: box ({x0}, {y0}, {x0 + cw}, {y0 + ch}) -> {first_frame}")
+
     # the accepted dish photo travels to the bucket the Job mounts at /data
-    gpu_tools.s3("cp", str(FIRST_FRAME), f"s3://{settings.BUCKET}/{remote}/first_frame.png")
+    gpu_tools.s3("cp", str(first_frame), f"s3://{settings.BUCKET}/{remote}/first_frame.png")
 
     request = json.dumps(
         {
