@@ -36,7 +36,7 @@ def rows(text: str) -> list[dict]:
 
 
 def records_file() -> str:
-    return (settings.ROOT / "data" / "recipes_100.csv").read_text(newline="")
+    return open(settings.ROOT / "data" / "recipes_100.csv", newline="").read()
 
 
 # --- the column --------------------------------------------------------------------------
@@ -195,7 +195,7 @@ def test_apply_writes_only_the_given_records_and_leaves_the_rest_as_it_was(tmp_p
     written = apply_to_csv(target, {"001": carbonara})
 
     assert written == 1
-    after = target.read_text(newline="")
+    after = open(target, newline="").read()
     old_lines, new_lines = before.split("\n"), after.split("\n")
     assert len(old_lines) == len(new_lines) == 102  # 101 lines and the trailing newline
     assert [i for i, (a, b) in enumerate(zip(old_lines, new_lines)) if a != b] == [1]  # only 001

@@ -1340,3 +1340,7 @@ template del corso; ora il documento è il PIANO, non una proposta). Tutte le
 cità nel repo aggiornate (README, pipeline/*.py docstring, tests, handoff);
 restano «proposal» solo dove indicano il TEMPLATE del corso e gli usi
 inglesi generici («the planner's proposal»). H1 interno: «Capstone Plan».
+
+**24 dic, FIX CI su 3.12.** I run CI del 22 dic su main erano FAILURE (verde
+solo locale: il venv è 3.14, e `Path.read_text(newline=…)` esiste da 3.13).
+Fix: `open(path, newline="")` in `pipeline/canon.py` e nei test canon.

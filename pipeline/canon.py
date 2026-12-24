@@ -171,7 +171,7 @@ def raw_fields(line: str) -> list[str]:
 def apply_to_csv(csv_path: Path, components_by_id: dict[str, list[Component]]) -> int:
     """Write the `components` column of the records file, leaving every other
     byte of the file as it is. Returns the number of records written."""
-    raw = csv_path.read_text(newline="")
+    raw = open(csv_path, newline="").read()
     lines = raw.split("\n")
     header = raw_fields(lines[0])
     if not header or header[-1] != "components":
