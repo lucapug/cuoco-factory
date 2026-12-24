@@ -1376,3 +1376,23 @@ costruzione, niente dissolve. PENDENTE: scelta del direttore. Il paragrafo
 «splice» della plan è stato CORRETTO (la cucitura invisibile-per-
 costruzione vale solo per il filler senza canvas; nel canvas approvato il
 raccordo è uno step visibile misurato).
+
+**24 dic, VERDETTO RACCORDO: v19 IN PRODUZIONE.** Il direttore sceglie la
+**dissolvenza** («più convincente: il salto è attenuato e l'atterraggio dà
+una scena completa senza la fastidiosa fascia scura laterale, che è anche
+alle spalle del personaggio»). Il rifiuto della v21 (corsia avanzante su
+canvas 1:1, giunto invisibile 3.1) è per l'ATTERRAGGIO: la vignetta scura
+permanente sul bordo sinistro sta dietro la nonna. ESEGUITO: dissolve
+giunzione 6 frame dentro il rig (`soften_junction`, pesi identici al
+candidato approvato; flag `--no-junction-dissolve` per il controllo
+storico); **DEFINITIVO: `final-095-v19.mp4` alla radice di refs** (rig,
+busto 290 + dissolve; vs il candidato = solo rumore di ricodifica 2.3,
+single-encode più pulito). **DOPPIO CONTROLLO BYTE-MATCH in suite**
+(girano in locale, skip in CI): produzione = final-095-v19.mp4 default;
+storico = final-095-v9.mp4 con `--pose2-height 280
+--no-junction-dissolve`. Suite 111 verdi + 1 skip. Scoperta gratuita: il
+canvas 1:1 della run 5 di ieri ESISTEVA già sul bucket (scena
+pixel-perfect a (16,134), recuperato in `margins-1to1/`) — la
+«rigenerazione» proposta costava ZERO USD ma la sua corsia è stata
+rifiutata per composizione, non per il canvas. plan.md e scripts/README
+aggiornati.

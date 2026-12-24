@@ -60,6 +60,7 @@ FPS = 16
 ZOOM_END, PAN_END, TRAVEL = 32, 80, 110   # the digital pan on the pilot's own tail
 IN_FROM, IN_TO, SWAP = 36, 64, 66
 VOICE_HOLD_FRAMES = round(2.5 * FPS)      # freeze-and-speak after the swap
+JUNCTION_DISSOLVE = 6                     # frames bridging zoom -> pan (director, 2026-12-24)
 
 CAPTION_FONT = "/System/Library/Fonts/Helvetica.ttc"
 TITLE_FONT = "/System/Library/Fonts/SnellRoundhand.ttc"
@@ -88,6 +89,10 @@ def parse_args(argv=None):
     p.add_argument("--caption-font", default=CAPTION_FONT)
     p.add_argument("--title-font", default=TITLE_FONT)
     p.add_argument("--sub-font", default=SUB_FONT)
+    p.add_argument("--no-junction-dissolve", action="store_true",
+                   help="skip the 6-frame dissolve bridging zoom and pan "
+                        "(the approved junction treatment; off reproduces "
+                        "the final-095-v9.mp4 historical control)")
     return p.parse_args(argv)
 
 
@@ -275,6 +280,18 @@ def burn_title(out, title, title_en, title_font_path, sub_font_path, H, W):
         out[i] = np.asarray(im).astype(np.float32)
 
 
+def soften_junction(out):
+    """Bridge the zoom->pan splice with a 6-frame dissolve anchored to the
+    zoom's last frame: the extended scene and its strip appear through a
+    cross-fade instead of in one step (director's verdict, 2026-12-24: the
+    v19 treatment — a brief veil beats the v21 landing, where the strip's
+    dark vignette stays behind the character)."""
+    anchor = out[ZOOM_END - 1].copy()       # the last pure zoom frame
+    for k, f in enumerate(range(ZOOM_END - 1, ZOOM_END - 1 + JUNCTION_DISSOLVE)):
+        w = smoothstep((k + 1) / JUNCTION_DISSOLVE)
+        out[f] = anchor * (1 - w) + out[f] * w
+
+
 def compose(args):
     """The whole offline composition on the parsed CLI args: reads the
     pilot (and the margin canvas), returns the final frame array."""
@@ -305,6 +322,8 @@ def compose(args):
     out = freeze_and_speak(out)
     burn_caption(out, args.caption, args.caption_font, H, W)
     burn_title(out, args.title, args.title_en, args.title_font, args.sub_font, H, W)
+    if not args.no_junction_dissolve:
+        soften_junction(out)
     return out
 
 

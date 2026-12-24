@@ -113,21 +113,31 @@ def test_the_whole_composition_is_a_pure_function_of_its_inputs(tmp_path):
     assert "Audio: aac" in ffprobe.stderr
 
 
-def test_the_real_byte_match_control():
-    """The approved-artifact control: the rig must reproduce
-    final-095-v9.mp4 byte-for-byte. Skipped wherever the assets are not."""
+def test_the_real_byte_match_controls():
+    """Two approved-artifact controls, both skipped wherever the assets are
+    not on the machine:
+
+    - PRODUCTION: the rig reproduces the shipped ``final-095-v19.mp4``
+      byte-for-byte with the default args (bust 290, junction dissolve).
+    - HISTORICAL: ``final-095-v9.mp4`` with the archived treatment flags
+      (bust 280, no junction dissolve).
+    """
     pilot = ROOT / "runs" / "video-pilot-095" / "095" / "media" / "pilot.mp4"
     margins = ROOT / "runs" / "outpaint-margin-095" / "media" / "margins"
     voice = ROOT / "runs" / "20261222T114930Z-batch" / "095" / "media" / "voice.wav"
-    reference = Path.home() / "coding" / "cuoco-factory-refs" / "final-095-v9.mp4"
-    if not all(p.exists() for p in (pilot, margins, voice, reference)):
+    refs = Path.home() / "coding" / "cuoco-factory-refs"
+    references = [(refs / "final-095-v19.mp4", []),
+                  (refs / "final-095-v9.mp4",
+                   ["--pose2-height", "280", "--no-junction-dissolve"])]
+    if not all(p.exists() for p in (pilot, margins, voice, references[0][0], references[1][0])):
         pytest.skip("the approved 095 assets are not on this machine")
 
-    out = ROOT / "runs" / "video-compose-control" / "final-095-v9-control.mp4"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    vc.main([str(pilot), str(out), str(margins), "134",
-             "--title", "Lagane e ceci", "--title-en", "(Lagane with chickpeas)",
-             "--caption", "Wide as hunger, good as home!",
-             "--voice", str(voice), "--pose2-height", "280"])
-    assert out.read_bytes() == reference.read_bytes(), \
-        "the rig drifted from the approved artifact — do not ship until it matches again"
+    for reference, extra in references:
+        out = ROOT / "runs" / "video-compose-control" / f"{reference.stem}-control.mp4"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        vc.main([str(pilot), str(out), str(margins), "134",
+                 "--title", "Lagane e ceci", "--title-en", "(Lagane with chickpeas)",
+                 "--caption", "Wide as hunger, good as home!",
+                 "--voice", str(voice), *extra])
+        assert out.read_bytes() == reference.read_bytes(), \
+            f"the rig drifted from {reference.name} — do not ship until it matches again"

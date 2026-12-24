@@ -1,12 +1,12 @@
 """The video composition rig, piece by piece.
 
 The composition of the final clip is deterministic offline code — these are
-the regression guards for its pieces, on synthetic arrays: the sprite
+the regression guards for its stages, on synthetic arrays: the sprite
 anchoring math, the alpha rules, the pan window over the margin canvas (the
 splice invariance: margin width == pan travel means the first pan frame is
-the zoom's last frame), the canvas-less filler, the freeze-and-speak and
-the caption window. The full pipeline and the real byte-match control live
-in tests/integration/test_video_compose.py.
+the zoom's last frame), the canvas-less filler, the freeze-and-speak, the
+junction dissolve and the caption window. The full pipeline and the real
+byte-match controls live in tests/integration/test_video_compose.py.
 """
 
 import importlib.util
@@ -147,6 +147,26 @@ def test_freeze_and_speak_holds_the_last_frame_for_the_voice():
     assert out.shape[0] == expected
     assert (out[-1] == out[-2]).all()       # frozen
     assert (out[expected - 1] == out[80]).all()  # the held frame is the last pan frame
+
+
+def test_the_junction_dissolve_bridges_only_the_splice_frames():
+    """The director's junction treatment: frames ZOOM_END-1 .. +5 fade
+    toward the zoom's last frame; nothing else moves."""
+    out = np.random.default_rng(9).uniform(0, 255, (110, H, W, 3)).astype(np.float32)
+    before = out.copy()
+    vc.soften_junction(out)
+    # the anchor frame itself is untouched (it IS the zoom's last frame)
+    assert (out[vc.ZOOM_END - 1] == before[vc.ZOOM_END - 1]).all()
+    # the approved weighting: six slots starting AT the anchor frame, each
+    # blended by smoothstep((k+1)/6) — the first slot is a self-blend (the
+    # anchor fades into itself) and the last has w == 1, so the visible
+    # cross-fade lives on frames ZOOM_END..+4
+    for k, f in enumerate(range(vc.ZOOM_END - 1, vc.ZOOM_END - 1 + vc.JUNCTION_DISSOLVE)):
+        w = vc.smoothstep((k + 1) / vc.JUNCTION_DISSOLVE)
+        expected = (before[vc.ZOOM_END - 1] * (1 - w) + before[f] * w).astype(np.float32)
+        assert (out[f] == expected).all(), f"frame {f}: wrong dissolve weight"
+    assert (out[:vc.ZOOM_END - 1] == before[:vc.ZOOM_END - 1]).all()
+    assert (out[vc.ZOOM_END + 5:] == before[vc.ZOOM_END + 5:]).all()
 
 
 def test_burn_caption_draws_only_from_the_swap_on(tmp_path):
