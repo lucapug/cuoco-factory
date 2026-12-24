@@ -1396,3 +1396,62 @@ pixel-perfect a (16,134), recuperato in `margins-1to1/`) — la
 «rigenerazione» proposta costava ZERO USD ma la sua corsia è stata
 rifiutata per composizione, non per il canvas. plan.md e scripts/README
 aggiornati.
+
+## 24 dic — CHIUSURA PARTE 5 E PAUSA: STUDIO DEL MODULO 4 (chat dedicata)
+
+**Perché ora**: il materiale completo del M4 è stato pubblicato, e il
+prossimo passo del capstone (la run dei 100) è di fatto la soglia
+«sperimentazione/prototipazione → produzione a scala» — il tema stesso del
+modulo (evaluation, monitoring). Il direttore studia il M4 in una chat
+dedicata e passerà i transfer in `handoff-module4.md` (stessa convenzione
+di handoff-module2/3). La ripresa sarà la chat **«Capstone parte 6»**.
+
+**Stato alla pausa (tutto committato e pushato su origin/main, `e971fbe`,
+CI verde su 3.12 e 3.14)**:
+- **Passo video CHIUSO**: la ricetta del clip è nel rig di produzione
+  `scripts/video_compose.py` (pilot I2V + pan deterministico su canvas
+  margine + sprite layer due-pose + freeze-and-speak + caption EN +
+  titolo ricettario + mux voce + dissolve giunzione 6 frame). Il
+  definitivo 095: `final-095-v19.mp4` in refs. **Doppio controllo
+  byte-match in suite** (produzione v19 default; storico v9 con
+  `--pose2-height 280 --no-junction-dissolve`) — girano in locale, skip
+  in CI. Rifiutata la corsia avanzante (v21, giunto invisibile 3.1) per
+  la vignetta scura dietro la nonna all'atterraggio: verdetto di
+  COMPOSIZIONE, il canvas 1:1 resta in refs (`margins-1to1/`).
+- **Rig coperto da test** (111 verdi + 1 skip): unit delle fasi
+  (`tests/unit/test_compose_stages.py`), integration end-to-end con
+  determinismo a byte su input sintetici + controlli reali
+  (`tests/integration/test_video_compose.py`).
+- **Repo riordinato**: `scripts/archive/` + `jobs/archive/` (esperimenti
+  superseded), runs/ 266→151 M (eliminate le prove archiviate), asset
+  durevoli del controllo in refs, README Status aggiornato, la proposal
+  è `docs/plan.md` (rinominata, il documento è il PIANO). Regola igiene
+  raffinata: diretti prodotti esterni (nome con citazione) fuori repo;
+  elaborazioni nostre deterministiche dentro (`casting/sprites/`).
+- **Casi golden set pronti in attesa di etichette**: seed 9 del 041
+  (giudice PASS, umano FAIL), s11 del midfield r3 (giudice PASS,
+  direttore FAIL — run locale in `runs/keyframe-midfield-095-r3/`).
+- **Nessuna risorsa viva** su Nebius; costo giornata ≈ 0 USD (tutto
+  locale; il canvas 1:1 è stato RECUPERATO dal bucket, non rigenerato).
+- **Check di /tmp fatto** (convenzione tmp-scratch-loss-handoff-check):
+  solo scratch rigenerabile, niente da trasferire.
+
+**Coda alla ripresa (parte 6, dopo il transfer M4)**:
+1. **La RUN DEI 100** (`uv run python -u scripts/batch_100.py --live`,
+   pin confermati fotoreal 4.5/20, stima 10-20 USD) — ora da pensare COME
+   DATASET DI EVALUATION M4: golden set 30 con etichette umane + accordo
+   giudice-umano (target ≥ 80%) + SLO (rubrica) sui suoi risultati; i
+   template depositati in `04-evaluation-observability-production/code/`
+   (slo.py/slo.yaml, readiness, judge_live) nel clone del corso
+   allineato a upstream.
+2. Clip per i record del campione con la ricetta chiusa (per-record:
+   pilot accettato + voice accettata + canvas margine + title/caption da
+   CSV/planner; sprite invariate).
+3. Eventuale 4.2 LoRA post-batch (esperimento: config già sul Sana,
+   stesso modello e revision; gate di regressione).
+4. LinkedIn post periodici + blog post finale (criterio Sharing).
+
+**Dove vive cosa**: l'handoff è la fonte autoritativa (§ 23-24 dic);
+`capstone-video-keyframes` e `capstone-design-feedback` in memoria;
+deliverable e controlli in `~/coding/cuoco-factory-refs/` (radice +
+`capstone-parte4/` con README).
