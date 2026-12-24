@@ -2,7 +2,7 @@
 
 Everything that must stay reproducible lives here as a pin: model ids and
 revisions, image sizes, steps, seeds, the judge model. The numbers follow
-docs/proposal.md (section 3) and the casting pins (casting/anchor/SELECTION.md).
+docs/plan.md (section 3) and the casting pins (casting/anchor/SELECTION.md).
 
 `.env` at the repo root provides NEBIUS_API_KEY (Token Factory + the nebius
 CLI profile), BUCKET (the capstone Object Storage bucket, name only) and the
@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RUNS_DIR = ROOT / "runs"  # what the runs write locally: the bucket's layout, cuoco/runs/<run_id>/
 load_dotenv(ROOT / ".env", override=True)
 
-# --- Sana, the dish illustrator (docs/proposal.md section 3) -------------------
+# --- Sana, the dish illustrator (docs/plan.md section 3) -------------------
 SANA_MODEL = "Efficient-Large-Model/Sana_1600M_1024px_diffusers"
 SANA_REVISION = "ac0da2ff55fbe434795be0dce883042e4d49e2fc"
 DISH_SIZE = "1024x1024"
@@ -79,7 +79,7 @@ SANA_ENDPOINT_IMAGE = "cr.eu-north1.nebius.cloud/e00gw2b7v3pxetvpy7/sana-serve:d
 WORKER_IMAGE = "docker.io/mnrozhkov/santa-worker:v0.1.0"  # Sana + Wan2.2 + Kokoro + ffmpeg
 
 # --- the planned vs actual GPU (traced, never silent) --------------------------
-# The proposal targets L40S (gpu-l40s-a) for dish and voice. On 2026-12-09 L40S
+# The plan targets L40S (gpu-l40s-a) for dish and voice. On 2026-12-09 L40S
 # spot had no capacity in eu-north1, so the pipeline fell back to H100 spot;
 # the substitution is recorded in the run's GPU events (gpu_tools.GPU_EVENTS),
 # because a silent fallback is a hidden variable for reproducibility.

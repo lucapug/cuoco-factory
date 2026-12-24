@@ -6,7 +6,7 @@ caption — and, for a 10-recipe sample, a **5-second clip**: the camera pulls
 back from the dish close-up (generated I2V), then pans over the scene as the
 cast nonna enters as a sprite layer, the line plays and the English caption
 burns in under the recipe-book title. The composition method is documented
-in [proposal § The clip](docs/proposal.md). All GPU generation runs on
+in [plan § The clip](docs/plan.md). All GPU generation runs on
 [Nebius Serverless AI](https://docs.nebius.com/).
 
 This is the capstone project for
@@ -27,7 +27,7 @@ the criteria we score against in
 One recipe record goes in — 041, *torta della nonna* — and comes out with its
 dish illustration, its spoken line and the captions, after a judge accepted
 the dish. This is the pipeline's first vertical slice; the
-[proposal](docs/proposal.md) has the whole factory.
+[plan](docs/plan.md) has the whole factory.
 
 ```mermaid
 flowchart TD
@@ -73,7 +73,7 @@ complete record's trace is committed:
 | `data/` | `recipes_100.csv`, the input records, and `components_review.md`, the component canon as the director reviews it |
 | `assets/` | Pinned inputs the pipeline reads: the voice reference |
 | `casting/` | Stage 0: the chef casting — open (Sana on Nebius) and frontier (OpenAI images API) variants over the same candidate prompts — and the selected anchor |
-| `docs/` | [`proposal.md`](docs/proposal.md), [`project-rubric.md`](docs/project-rubric.md), decision records; `docs/internal/` holds working notes |
+| `docs/` | [`plan.md`](docs/plan.md), [`project-rubric.md`](docs/project-rubric.md), decision records; `docs/internal/` holds working notes |
 | `runs/` | What each run writes. Git keeps the traces and the selected audio; the media (`runs/<run_id>/media/`) stays local and goes to the bucket |
 
 To read the code: [`pipeline/README.md`](pipeline/README.md) says how the

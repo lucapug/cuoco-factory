@@ -26,7 +26,7 @@
 - **Decisione del direttore, 21 dic**: via «photographic» dai negativi, coda
   anti-firma v2 ripristinata — `settings.DISH_NEGATIVE_PROMPT` è ora la lista
   v2 + la regola scattered-food. **Descrizione dello stile approvata** (vale
-  per proposal, README e settings): *an illustrated scene with the dish
+  per plan, README e settings): *an illustrated scene with the dish
   rendered in photographic materials*.
 
 ## Stato adesso (21 dic sera — TUTTO NON COMMITTATO, albero di lavoro su main = 67ce7f9)
@@ -71,7 +71,7 @@ il commit.
   integration (`test_batch.py`: ondate, limiti, giudice morto, verdetto in
   cache, e un processo ucciso con `os._exit` la cui ripresa non ridisegna
   nulla; `fake_ops.py`). `.gitignore` traccia `runs/**/summary.json`.
-- **docs**: proposal (stile, colonna, criterio dish-fidelity),
+- **docs**: plan (stile, colonna, criterio dish-fidelity),
   `pipeline/README.md`, README (diagramma e tabelle; MANCA la sezione Status
   con l'esito del run).
 
@@ -153,13 +153,13 @@ aperto). Mai provata live.
   retry = stessi prompt a semi nuovi, il `fix` del giudice va nel trace.
 - **Brief senza riga Plating** quando ci sono i tiers (il canone è il contratto
   visivo intero); colonna `components` con voci `D:`/`G:`.
-- **Descrizione dello stile** (proposal, README, settings): *an illustrated
+- **Descrizione dello stile** (plan, README, settings): *an illustrated
   scene with the dish rendered in photographic materials*.
 
 ## Stato adesso (17 dic — documenti riallineati)
 
 - **17 dic: il riallineamento dei documenti stanti è ESEGUITO** (ex sezione
-  «Da allineare», lista lì sotto): `docs/proposal.md` (Chatterbox,
+  «Da allineare», lista lì sotto): `docs/plan.md` (Chatterbox,
   FLF2V, voce fuori campo giovane, mermaid su percorso keyframe, costi
   onestati), `docs/project-rubric.md` (copia sincronizzata upstream: 11 aree
   Standard × 0–2, Research, tentativi 0/1/2), `pipeline/planner.py`
@@ -432,7 +432,7 @@ GPU, 54 render giudicati, 2 crash reali assorbiti dal sistema receipts.
 
 ## Da allineare — FATTO il 17 dic
 
-- [x] `docs/proposal.md`: Kokoro → Chatterbox multilingual (Kokoro resta
+- [x] `docs/plan.md`: Kokoro → Chatterbox multilingual (Kokoro resta
   fallback nel codice), TI2V-5B → `Wan2.1-FLF2V-14B-720P` custom container
   (Q&A sancito), «by the chef» → voce fuori campo giovane, mermaid
   first/last frame, costi: numeri clip/voce marcati «da misurare sulle
@@ -462,7 +462,7 @@ GPU, 54 render giudicati, 2 crash reali assorbiti dal sistema receipts.
 4. **Passo video**: keyframe Qwen-Edit con DUE reference (utente 9 dic:
    niente servizi locali finché la factory 3090 non è risistemata), clip sulla
    pista verificata; keyframe giudicati PRIMA del clip.
-5. ~~Allineare proposal, rubric, motion_prompt, SELECTION~~ — FATTO 17 dic
+5. ~~Allineare plan, rubric, motion_prompt, SELECTION~~ — FATTO 17 dic
    (vedi sopra); track Standard dichiarata nel README repo.
 6. Sperimenti da citare nel README: anchor sì/no sull'identità; opzioni a
    seed variato vs riscrittura prompt (oggi n=1 ricetta).
@@ -1039,7 +1039,7 @@ chatgpt.png` (fuori repo, igiene MIT). **DECISO di documentare la
 citazione**: «second pose derived from the anchor with an external image
 model (ChatGPT); pose transfer only, identity held by the anchor;
 Nebius-native alternative under evaluation: Qwen-Edit (two references)» —
-da README/proposal + tabella licenze readiness. Categoria: GENERAZIONE
+da README/plan + tabella licenze readiness. Categoria: GENERAZIONE
 (trasferimento di posa), non riparo — ammessa come Qwen-Edit.
 (4) **ANIMAZIONE DUE-POSE DECISA E PROTOTIPATA (rig v15, zero GPU)**:
 entra con posa 1 (indica il piatto), a inizio frase SCAMBIA con la posa 2
@@ -1319,7 +1319,7 @@ copiati in `cuoco-factory-refs/capstone-parte4/` (il controllo byte-match
 sopravvive a pulizie di runs/). (6) README repo: Status aggiornato (voce
 a gruppi ✓, clip ✓ col rig certificato). Non committato finché non detto.
 
-**24 dic, PROPOSAL ALLINEATA AL METODO REALE.** `docs/proposal.md` §3: clip =
+**24 dic, PLAN ALLINEATA AL METODO REALE (rinominata da proposal.md, 24 dic).** `docs/plan.md` §3: clip =
 Wan2.2-I2V gestito (via B provata), FLF custom archiviato; keyframe = pose
 castate recipe-independent (ChatGPT pose transfer fuori repo, Qwen-Edit
 alternativa in valutazione). §4: mermaid aggiornato (dish → judge → I2V
@@ -1334,3 +1334,9 @@ voce mux adelay allo swap, caption EN sincronizzata, titolo ricettario
 come ausilio di riconoscimento (soffitto fotoreal di Sana),
 freeze-and-speak, controllo byte-match. README intro aggiornata. Commit
 docs.
+
+**24 dic, RINOMINA: proposal.md → plan.md** (il nome «proposal» era quello del
+template del corso; ora il documento è il PIANO, non una proposta). Tutte le
+cità nel repo aggiornate (README, pipeline/*.py docstring, tests, handoff);
+restano «proposal» solo dove indicano il TEMPLATE del corso e gli usi
+inglesi generici («the planner's proposal»). H1 interno: «Capstone Plan».

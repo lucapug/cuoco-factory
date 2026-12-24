@@ -98,7 +98,7 @@ class Card:
 def gate_speech(card: Card) -> str | None:
     """Why the voice line can't be made yet, or None if it can.
 
-    The proposal gates speech on the dish: no accepted dish, no voice.
+    The plan gates speech on the dish: no accepted dish, no voice.
     """
     if card.plan is None:
         return "Stop: the prompts aren't written yet. Call plan_recipe first."

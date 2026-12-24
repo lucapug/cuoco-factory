@@ -1,6 +1,6 @@
 """The Planner LLM: what stays per record around the dish's canon.
 
-The prompts live in the pipeline, not in the data (docs/proposal.md section 2):
+The prompts live in the pipeline, not in the data (docs/plan.md section 2):
 the CSV row carries the recipe facts, the planner writes what the record
 needs beyond them. The dish prompt is no longer the planner's: since
 2026-12-21 it is the record's component canon, assembled by

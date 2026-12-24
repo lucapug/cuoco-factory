@@ -128,7 +128,7 @@ def start_dish_endpoint() -> str:
                 name=name,
                 image=settings.SANA_ENDPOINT_IMAGE,
                 port=8000,
-                gpu="h100",  # the proposal targets L40S, but L40S spot has no capacity today
+                gpu="h100",  # the plan targets L40S, but L40S spot has no capacity today
                 pricing="spot",  # cheaper, but Nebius can take the GPU back: then it stops
                 disk="500Gi",
                 shm="16Gi",

@@ -1,4 +1,4 @@
-# Capstone Proposal — Il Cuoco, an Italian Recipe Media Factory
+# Capstone Plan — Il Cuoco, an Italian Recipe Media Factory
 
 > Filled from the course [proposal template](https://github.com/DataTalksClub/production-ai-agents-for-media-generation/blob/main/projects/proposal-template.md), Module 1 (Nov 2026).
 > Numbers marked **(course)** come from course/own Module 1 measurements and are re-measured on our runs as the capstone progresses. Peer-review rubric: [`project-rubric.md`](project-rubric.md).

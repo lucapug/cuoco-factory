@@ -61,7 +61,7 @@ push a `main`, quindi sul fork non fa nulla). Cosa cambia per il capstone:
 - Nuovo `projects/ideas.md`: idee e prompt per scegliere il problema PRIMA del
   Live Q&A del 16 dic (17:00 CET).
 - DA ALLINEARE DOPO IL Q&A: `docs/project-rubric.md` nel capstone è ancora la
-  copia a 8 aree; `docs/proposal.md` indica ancora Kokoro per la voce e TI2V-5B
+  copia a 8 aree; `docs/plan.md` indica ancora Kokoro per la voce e TI2V-5B
   per il clip, e dà la battuta «by the chef»; il `motion_prompt` in
   `pipeline/planner.py` anima ancora «the dish image».
 
@@ -76,7 +76,7 @@ run (M3 e M4, 4.3); SLO e go/no-go (M4, 4.4). Esperimenti già dentro il
 progetto, candidati per la Research:
 1. L'anchor tiene l'identità della nonna: keyframe senza anchor contro con
    anchor, stesse ricette; misura = identità sopravvissuta e costo per keyframe
-   accettato (è la tesi della proposal).
+   accettato (è la tesi del plan).
 2. Le opzioni a seed variato spendono meglio della riscrittura del prompt: 9 dic
    (1 PASS su 10) contro 11 dic (PASS alla terza recensione); oggi n = 1
    ricetta.
@@ -116,7 +116,7 @@ l'info arriva comunque, non si chiede permesso di fare meno.
   `data/recipes_100.csv`: su 100 battute 98 sono esclamazioni impersonali sul
   piatto, 2 in prima persona (075, 081), 1 parla della nonna in terza persona
   (041) → da riscrivere al massimo 075 e 081, se l'utente vuole (non fatto).
-  Conseguenze da fare: proposal e README («a short spoken line in Italian by
+  Conseguenze da fare: plan e README («a short spoken line in Italian by
   the chef»), `docs/voice-selection.md` («Not elderly yet» non è più un
   difetto). Scartata per ora l'alternativa di invecchiare la prosodia; pista
   non verificata: `Wan-AI/Wan2.2-S2V-14B` (immagine + audio → personaggio che
@@ -134,7 +134,7 @@ l'info arriva comunque, non si chiede permesso di fare meno.
   Emanuele Luzzati (1973, sulle musiche di Rossini: *Il turco in Italia* per la
   scheda MUBI, fonte unica da confermare prima di citarla in pubblico).
   Sostituisce la motion spec del casting (giravolte + inchino teatrale), ancora
-  scritta in `casting/anchor/SELECTION.md`, `README.md` e `docs/proposal.md`
+  scritta in `casting/anchor/SELECTION.md`, `README.md` e `docs/plan.md`
   («dance clip»).
 - **Struttura**: il clip nasce da un PERCORSO di keyframe, non da un solo
   frame. Vocabolario: ANCHOR (reference) = esempio che trasmette l'identità,
@@ -150,7 +150,7 @@ l'info arriva comunque, non si chiede permesso di fare meno.
   battute (nel tavolo del 13 dic era «V2»): vale la descrizione, non
   l'etichetta. Restano annotati il campo largo con il piatto alle spalle della
   nonna e la variante a tre battute (largo → primo piano → largo).
-- **Fatti**: clip da 5 s (proposal, helper del corso), non 3; battute di 4-8
+- **Fatti**: clip da 5 s (plan, helper del corso), non 3; battute di 4-8
   parole (media 5,4) = circa 1-3 s. Il passo keyframe (Qwen-Edit con due
   reference) non è ancora in `pipeline/`. Parere dell'assistente: il primo
   keyframe dev'essere il piatto GIUDICATO, collocato nella cucina della nonna.
@@ -572,7 +572,7 @@ zero con gli **offline fakes** del repo. Nuove deps:
 ├── assets/voice/nonna-ref.wav reference sintetica della voce (pin)
 ├── casting/                   anchor/ (anchor-open · anchor-frontier · SELECTION.md)
 │                              candidates.json · runs/ (manifest + sheet)
-├── docs/                      proposal.md · project-rubric.md · voice-selection.md
+├── docs/                      plan.md · project-rubric.md · voice-selection.md
 │   └── internal/              handoff-module2.md (QUESTO file)
 ├── runs/<run_id>/             trace.json in git · media/ solo locale (+ bucket)
 └── .env                       NEBIUS_API_KEY · BUCKET · HF_TOKEN (+ chiavi del casting)

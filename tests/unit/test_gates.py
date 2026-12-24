@@ -1,6 +1,6 @@
 """The gates, in plain code: the voice waits for a dish PASS and speaks the record's own line.
 
-The proposal gates speech on the dish — no accepted dish, no voice — and the
+The plan gates speech on the dish — no accepted dish, no voice — and the
 line spoken is the record's, verbatim. Both rules are code, so both are
 checked here without the agent or any LLM call (the 2.4 pattern).
 """
