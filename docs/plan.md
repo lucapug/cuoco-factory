@@ -154,10 +154,12 @@ flowchart LR
   director (the plate deformed, re-centered, "walked on the table", and a
   giant hand was hallucinated) — the pan is a camera move, so it belongs to
   the deterministic tier; the zoom stays generated (rubric: video
-  generation on GPU). The splice is invisible **by construction**: the
-  margin strip is exactly as wide as the pan travel, so the first pan frame
-  equals the zoom's last frame pixel for pixel (verified by comparing the
-  splice delta against the clip's own intrinsic inter-frame delta).
+  generation on GPU). The junction between the two movements is a visible
+  step in the approved cut (measured 2026-12-24: frame 31→32 diff ≈ 60
+  against an intrinsic motion of ≈ 5/frame — the extended scene and its
+  strip appear in one step); the archived FINALE variant softens it with a
+  6-frame dissolve, placed after the pop. A smoother splice is an open
+  refinement — options and mockups in the handoff (2026-12-24).
 - **The left strip, via outpainting.** The pan reveals scene to the left
   that the dish frame never contained. A margin canvas (1024×512, the
   native aspect of the SDXL inpainting model, margin 134 px) is generated

@@ -24,7 +24,14 @@ module-root = ""
 module-name = "pipeline"
 
 [dependency-groups]
-dev = ["pytest>=9"]
+dev = [
+    "pytest>=9",
+    # the offline media tests: the video composition rig and its regression
+    # controls run on numpy + imageio (the mp4 muxer ships its own ffmpeg)
+    "numpy>=2",
+    "imageio>=2.37",
+    "imageio-ffmpeg>=0.5",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

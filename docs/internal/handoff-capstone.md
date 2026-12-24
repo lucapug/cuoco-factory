@@ -1344,3 +1344,35 @@ inglesi generici («the planner's proposal»). H1 interno: «Capstone Plan».
 **24 dic, FIX CI su 3.12.** I run CI del 22 dic su main erano FAILURE (verde
 solo locale: il venv è 3.14, e `Path.read_text(newline=…)` esiste da 3.13).
 Fix: `open(path, newline="")` in `pipeline/canon.py` e nei test canon.
+
+**24 dic, TEST DEL RIG VIDEO (canone utente: unit + integration in CI) + STUDIO
+DEL RACCORDO.** (1) **Test**: numpy/imageio/imageio-ffmpeg entrano nei
+dev-deps (pyproject + uv.lock); `scripts/video_compose.py` rifattorizzato in
+funzioni importabili con main() guard (matematica identica: doppio
+byte-match riverificato 280=v9, 290=v17); `tests/unit/test_video_compose.py`
+(9 test: sprite_stats, prep alpha-clip, composite blend/bordi, smoothstep,
+finestra pan su canvas con striscia, center-crop + seam soften, filler con
+invariante margine=viaggio, freeze-and-speak, caption solo da SWAP);
+`tests/integration/test_video_compose.py` (pipeline completa su input
+sintetici con sprite REALI, determinismo run-doppio a byte, mux aac
+presente; + controllo byte-match REALE su v9 skipif-assets — gira in
+locale, salta in CI). Suite: 97+3 skip → 108 verdi + 3 skip (font/scipy
+overlay). (2) **STUDIO DEL RACCORDO (misurato sul file approvato)**: il
+trauma è UNO step 31→32: la scena teletrasporta a destra ~110-134px e
+compaiono d'un colpo 110px di fascia QUASI NERA (media 118→10). La dissolve
+di FINALE era messa DOPO il pop (33-38: non lo toccava, 31→32 resta 60).
+**Mockup costruiti in `cuoco-factory-refs/capstone-parte4/`**:
+`final-095-v18-advancing.mp4` (corsia avanzante xf=TRAVEL·t: cucitura
+esatta IMPOSSIBILE sul canvas attuale — la scena nel canvas è
+ri-campionata 890→832 → delta 37.8; atterraggio con vignetta scura
+sul bordo sinistro, media fascia 19.7),
+`final-095-v19-dissolve31.mp4` (v9 + dissolve NEL punto giusto 31→36:
+picco 60→15.6),
+`final-095-v20-adv-dissolve.mp4` (v18 + dissolve: picco 60→11.1, ~2×
+intrinseco). Contact sheets `splice-junction-*.png`, `splice-landing.png`.
+**Opzione pulita non ancora costruita**: rigenerare il canvas con scena
+incollata 1:1 (job ~0.3 USD) + corsia avanzante = cucitura esatta per
+costruzione, niente dissolve. PENDENTE: scelta del direttore. Il paragrafo
+«splice» della plan è stato CORRETTO (la cucitura invisibile-per-
+costruzione vale solo per il filler senza canvas; nel canvas approvato il
+raccordo è uno step visibile misurato).
