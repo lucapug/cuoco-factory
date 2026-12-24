@@ -62,13 +62,17 @@
 | Role | Exact Model ID & Revision | Modality | Target GPU & Preset | Licence |
 |---|---|---|---|---|
 | `dish` | `Efficient-Large-Model/Sana_1600M_1024px_diffusers` (`ac0da2ff…`) | Text-to-image (`1024x1024` PNG) | `gpu-l40s-a` (`1gpu-8vcpu-32gb`) | Apache-2.0 (Hugging Face) |
-| `keyframe` | `Qwen/Qwen-Image-Edit-2511` (pin revision at first run) | Image editing with two references (chef anchor + dish image) | `gpu-h100` (course lesson-01b/04 preset family) | Apache-2.0 (Hugging Face) |
+| `keyframe` | — (cast poses, recipe-independent) | The grandmother's two sprite poses (pointing, arms-open) are cast ONCE from the anchor, outside the batch: `scripts/sprite_cutouts.py` rebuilds them deterministically; the pointing pose is a pose transfer from the anchor with an external image model (ChatGPT, source kept out of the repo); the Nebius-native alternative under evaluation is Qwen-Image-Edit (two references) | none (offline elaboration) | Apache-2.0 (Hugging Face, anchor) |
 | `voice` | `resemble-ai/chatterbox-multilingual` (PyPI `chatterbox-tts`, pinned at first run) | Text-to-speech with voice cloning (`WAV`, Italian; the line is spoken by the young voice-over, cloned from the synthetic reference `assets/voice/nonna-ref.wav`) | `gpu-l40s-a` (`1gpu-8vcpu-32gb`) | MIT (Hugging Face) |
-| `clip` | `Wan-AI/Wan2.1-FLF2V-14B-720P` (pin revision at first run) | First-last-frame video: the dish image is the **first frame**, the cast keyframe (the nonna bowing) is the **last frame**; ~5 s MP4 | `gpu-h100`, served from our own container with weights preloaded from a bucket volume | Apache-2.0 (Hugging Face) |
+| `clip` | `Wan-AI/Wan2.2-I2V-A14B-Diffusers` (pin revision at first run) | Image-to-video: the accepted dish is the **first frame**, the motion prompt asks the camera to pull back; ~5 s MP4 | Managed `wan22-i2v-a14b` endpoint on `gpu-h100` (spot) | Apache-2.0 (Hugging Face) |
 
-Nebius has no multi-keyframe video template: the FLF2V model runs from our
-own container — a path confirmed by the course teachers at the 2026-12-16
-Q&A. `Kokoro-82M` stays in the code as the fallback voice model.
+The first-last-frame alternative (`Wan2.1-FLF2V-14B-720P` served from our
+own container — a path the course teachers sanctioned at the 2026-12-16
+Q&A) stays archived: with the grandmother composited as a sprite layer
+(below), the landing frame no longer needs to be pinned, and the managed
+I2V endpoint is the proven, zero-extra-engineering road (pilot passed on
+record 095, 2026-12-22). `Kokoro-82M` stays in the code as the fallback
+voice model.
 
 Casting stage (Module 1, outside the batch): the anchor sheet is generated
 once from 10 candidate prompts — open leg on Sana/Nebius, frontier leg via
@@ -83,30 +87,29 @@ flowchart LR
     PL --> DISH[Sana: dish illustration]
     DISH --> J1{Judge: dish fidelity}
     J1 -- retry --> DISH
-    J1 -- pass --> KEY[Qwen-Image-Edit: cast keyframe, nonna bowing, from anchor + dish]
-    KEY --> J2{Judge: identity and no text}
-    J2 -- retry --> KEY
-    J2 -- pass --> S3[S3: assets + per-record trace]
+    J1 -- pass --> S3[S3: assets + per-record trace]
     DISH --> VOICE[Chatterbox: Italian voice line, the young voice-over]
     VOICE --> S3
-    DISH -- first frame --> VID[Wan2.1 FLF2V: 5 s clip, async GPU Job]
-    KEY -- last frame --> VID
-    VID --> S3
+    DISH -- first frame --> VID[Wan2.2 I2V: zoom-out clip, async GPU Job]
+    VID --> MARGIN[SDXL inpainting Job: the pan's left margin strip, per frame]
+    MARGIN --> COMP[Compose rig: deterministic pan + sprite layer + caption + title + voice mux]
+    S3 -- accepted voice.wav --> COMP
+    COMP --> FINAL[final record clip, offline]
+    FINAL --> S3
 ```
 
 - **Brief → Planner (LLM) → GPU Tools → Judge/Checks → Object Storage:**
-  the Planner turns the recipe record into structured JSON (`dish_prompt`,
-  `motion_prompt`, speech text). The dish image is generated first, judged,
-  then fed **together with the anchor sheet** into Qwen-Image-Edit as the two
-  references for the cast keyframe — the course's cross-asset pattern (image
-  first, then reference). Every accepted asset, its pins (model revision,
-  seed, prompt id) and its judge verdicts land in object storage as part of a
-  per-record trace.
-- **Which step runs asynchronously:** the video clips. First-last-frame
-  generation is ticketed/long-running (a 14B model at 720P served from our
-  own container, weights preloaded from the bucket volume), so it runs as
-  GPU **Jobs** on the 10-record sample, with job IDs, persisted state and
-  resume (Module 3).
+  the Planner turns the recipe record into structured JSON (`motion_prompt`,
+  `caption_en`, speech text; the dish prompt is the record's canon column).
+  The dish image is generated first and judged; the grandmother enters as a
+  **sprite layer** (see below), never inside the generated video. Every
+  accepted asset, its pins (model revision, seed, prompt id) and its judge
+  verdicts land in object storage as part of a per-record trace.
+- **Which step runs asynchronously:** the video pieces. The I2V clip and the
+  margin-canvas outpainting are ticketed/long-running, so they run as GPU
+  **Jobs** on the 10-record sample, with job IDs, persisted state and
+  resume (Module 3); the final composition is an offline script
+  (`scripts/video_compose.py`).
 - **Two observable acceptance criteria the judge/check will enforce:**
   1. **Dish fidelity** — a VLM judge checks the dish against the record's
      component canon on two levels: every defining component present and
@@ -114,13 +117,88 @@ flowchart LR
      image contains no readable text, signatures or watermarks. A failure
      retries at new seeds, up to 2 times, with the same prompt; target ≥ 95%
      accepted.
-  2. **Identity + cleanliness** — a VLM judge compares the keyframe against
-     the anchor sheet (same character: face, hair, signature red floral
-     apron) and again
-     requires no readable text. Judge verdicts are validated against a
-     human-labeled golden set (target: judge–human agreement ≥ 80% on a
-     30-record golden sample) and identity-preservation rate is reported per
-     casting leg (open vs frontier anchor).
+  2. **Identity + cleanliness** — identity is held by the cast sprite: the
+     grandmother's poses were judged once against the anchor sheet at
+     casting time (same character: face, hair, signature red floral apron),
+     and per record the sprite is composited at the pixel level, so identity
+     cannot drift with generation. The clip frame itself must contain no
+     readable text besides the burned-in caption and title. Judge verdicts
+     are validated against a human-labeled golden set (target: judge–human
+     agreement ≥ 80% on a 30-record golden sample).
+
+### The clip: composition method (proven on record 095, 2026-12-23/24)
+
+The 5-second clip is assembled from generated pieces and deterministic
+compositing — each piece is the one the director approved frame by frame.
+All of it is implemented in `scripts/video_compose.py` (offline, per-record
+via CLI); the control reproduces the approved `final-095-v9.mp4`
+**byte-for-byte**.
+
+```mermaid
+flowchart LR
+    DISH -- first frame --> ZOOM["clip 1: I2V zoom-out (generated, GPU Job)"]
+    ZOOM --> SPLICE[splice at frame 32]
+    CANVAS[margin canvas 1024x512, 49 frames] -- window slide --> PAN["clip 2: deterministic pan 3 s (offline)"]
+    PAN --> SPLICE
+    SPLICE --> SPRITE[grandmother sprite layer: enters pointing, hard swap to arms-open]
+    SPRITE --> FREEZE[freeze-and-speak: last frame held ~2.5 s]
+    FREEZE --> BURN[caption EN burn-in + recipe title]
+    BURN --> MUX[voice mux, adelay at the swap] --> OUT[final clip]
+```
+
+- **Two distinct clips and their splice.** Movement 1 (0–2 s) is the
+  **generated zoom-out**: the accepted dish feeds the managed Wan2.2 I2V
+  endpoint with a pull-back prompt. Movement 2 (2–5 s) is the
+  **deterministic pan**: a constant-size window sliding over the extended
+  scene. A model-generated pan was tried and rejected frame by frame by the
+  director (the plate deformed, re-centered, "walked on the table", and a
+  giant hand was hallucinated) — the pan is a camera move, so it belongs to
+  the deterministic tier; the zoom stays generated (rubric: video
+  generation on GPU). The splice is invisible **by construction**: the
+  margin strip is exactly as wide as the pan travel, so the first pan frame
+  equals the zoom's last frame pixel for pixel (verified by comparing the
+  splice delta against the clip's own intrinsic inter-frame delta).
+- **The left strip, via outpainting.** The pan reveals scene to the left
+  that the dish frame never contained. A margin canvas (1024×512, the
+  native aspect of the SDXL inpainting model, margin 134 px) is generated
+  once per record as a GPU Job:
+  `stabilityai/stable-diffusion-xl-1.0-inpainting-0.1` fills the masked
+  left strip **per frame** (same seed per frame for temporal coherence —
+  the pan moves ~2 px/frame), and a **strip-only manual composite** puts
+  the generated pixels back onto the untouched scene: the model never
+  re-synthesizes the dish. Canvases are stored as **PNG, never mp4** (the
+  mp4 round-trip came back BGR-shifted and lossy). Trade-off, accepted by
+  the director: the strip is generated content ("spectacular — it wins
+  hands down") but temporally incoherent across frames, so it reads as an
+  intentional authored vignette.
+- **The grandmother is a sprite layer.** She is NEVER inside the generated
+  video. Her two poses (entering, pointing at the dish; arms-open, the
+  anchor pose) are recipe-independent cast assets
+  ([`casting/sprites/`](../casting/sprites/README.md), rebuilt
+  deterministically by `scripts/sprite_cutouts.py`); she slides in at the
+  pan's speed with no fade (cut-out cardboard, in the spirit of the Luzzati
+  reference), and at the start of the spoken line there is a **hard swap**
+  between poses, aligned on the hair top so the head does not jump —
+  flat-animation grammar, intentional.
+- **Voice, caption, title.** The accepted Italian `voice.wav` (the young
+  off-screen voice-over) is muxed onto the silent clip with an `adelay`
+  that lands it exactly at the swap moment (`-c:v copy`, no re-encode).
+  From that same moment the **English caption** burns in at the bottom
+  (white with a dark outline), synchronized to the Italian line. The
+  **recipe title** (Snell Roundhand script with an arc flourish, the
+  English translation in parentheses below) is present on every frame: it
+  is a deliberate recognition aid, because Sana's food photorealism has a
+  material ceiling — the title tells you what you are looking at even when
+  the textures stay semi-waxy.
+- **Freeze-and-speak.** When the pan lands, the final frame is held for the
+  remaining voice duration: the grandmother speaks over a still scene, and
+  the clip always ends in the composed tableau.
+- **Reproducibility and control.** The whole composition is offline and
+  deterministic; with the 095 inputs and `--pose2-height 280` the rig
+  reproduces the director-approved `final-095-v9.mp4` byte-for-byte
+  (verified 2026-12-24), so any regression in the rig is caught against a
+  real approved artifact. The production default (290) rests the bust on
+  the bottom edge.
 
 ## 5. Initial Budget Estimate (Using the Lesson 1.5 Cost Model)
 

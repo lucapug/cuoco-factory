@@ -1318,3 +1318,19 @@ evidenza tracciata, `keyframe-midfield-095-r3/` (s11 = caso golden set),
 copiati in `cuoco-factory-refs/capstone-parte4/` (il controllo byte-match
 sopravvive a pulizie di runs/). (6) README repo: Status aggiornato (voce
 a gruppi ✓, clip ✓ col rig certificato). Non committato finché non detto.
+
+**24 dic, PROPOSAL ALLINEATA AL METODO REALE.** `docs/proposal.md` §3: clip =
+Wan2.2-I2V gestito (via B provata), FLF custom archiviato; keyframe = pose
+castate recipe-independent (ChatGPT pose transfer fuori repo, Qwen-Edit
+alternativa in valutazione). §4: mermaid aggiornato (dish → judge → I2V
+zoom → margin canvas → compose rig → finale) + criterio identità = sprite
+castata (giudicata una volta in casting, composito a pixel per-record).
+NUOVA sezione «The clip: composition method» con il metodo completo:
+raccordo dei due clip (zoom generato + pan deterministico, cucitura
+invisibile per costruzione, margine = viaggio del pan), fascia sinistra
+per outpainting (SDXL-inpainting 1024×512, strip-only composite, PNG mai
+mp4), sprite layer (ingresso senza fade, swap secco allineato ai capelli),
+voce mux adelay allo swap, caption EN sincronizzata, titolo ricettario
+come ausilio di riconoscimento (soffitto fotoreal di Sana),
+freeze-and-speak, controllo byte-match. README intro aggiornata. Commit
+docs.

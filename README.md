@@ -1,11 +1,13 @@
 # cuoco-factory — Il Cuoco, an Italian recipe media factory
 
 Records in, media out. The goal, for each of 100 typical Italian recipes: a
-**dish illustration**, a **keyframe of the cast nonna beside the dish**, a
-**short spoken line in Italian** with captions — and, for a 10-recipe sample,
-a **5-second clip** on a keyframe path: the camera pulls back from the dish
-close-up as the nonna enters the frame and bows gently. All GPU generation
-runs on [Nebius Serverless AI](https://docs.nebius.com/).
+**dish illustration**, a **short spoken line in Italian** with an English
+caption — and, for a 10-recipe sample, a **5-second clip**: the camera pulls
+back from the dish close-up (generated I2V), then pans over the scene as the
+cast nonna enters as a sprite layer, the line plays and the English caption
+burns in under the recipe-book title. The composition method is documented
+in [proposal § The clip](docs/proposal.md). All GPU generation runs on
+[Nebius Serverless AI](https://docs.nebius.com/).
 
 This is the capstone project for
 [DataTalksClub — Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation)
