@@ -123,10 +123,22 @@ push and pull request, on Python 3.12 and 3.14
 - [x] Batch proven live on 3 records (041, 053, 095): interruption →
   resume held, 3/3 accepted first wave, 0.41 USD — the dish stage is ready
   for the whole set ([run evidence](runs/20261221T153616Z-batch/summary.json))
-- [ ] Group voice proven live (the one-Job-per-group driver is written)
+- [x] Group voice proven live end-to-end (one Job per group of lines,
+  2026-12-22: [run evidence](runs/20261222T114930Z-batch/summary.json))
+- [x] The clip, proven on record 095 (2026-12-23/24): I2V zoom-out pilot +
+  digital pan over a generated margin canvas + the grandmother two-pose
+  sprite rig + EN caption + recipe-book title + voice mux — the rig
+  ([`scripts/video_compose.py`](scripts/video_compose.py)) reproduces the
+  director-approved `final-095-v9.mp4` **byte-for-byte** (control), with
+  the production default 290 resting the bust on the bottom edge; the
+  sprites are recipe-independent
+  ([`casting/sprites/`](casting/sprites/README.md))
 - [ ] The whole record set, in a batch
-- [ ] The chef keyframe and the clip
+- [ ] The clip for the batch records
 - [ ] Evaluation against the capstone criteria
+
+The full running state lives in
+[`docs/internal/handoff-capstone.md`](docs/internal/handoff-capstone.md).
 
 ## Casting (stage 0)
 

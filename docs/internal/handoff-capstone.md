@@ -956,3 +956,365 @@ intera domani via Qwen-Edit dell'anchor + ricomposizione.
    «chiusura di sessione».
 Risorse vive: NESSUNA (endpoint chiusi, Jobs terminati, watchdog fermati).
 Clip pilota: `runs/video-pilot-095/095/media/pilot.mp4` (locale + bucket).
+
+## 23 dic — sessione «capstone parte 4»: design clip due movimenti + campo medio (PAUSA a metà catena)
+
+**Design clip del direttore (due movimenti nei 5 s)**: zoom-out 0-2 s, poi
+PAN SINISTRA 2-5 s (piatto a destra, spazio a sinistra per il mezzo busto
+della nonna in posa presentazione, voce freeze-and-speak all'ingresso).
+Costruito in LOCALE a costo zero il rig mockup (v1→v8, 4 rifiuti poi «ci
+sei»): `/tmp/capstone-parte4/mockup-pan-busto-v8.mp4`. Lezioni nel file
+memoria (margine largo ESATTAMENTE il viaggio del pan → handoff pixel-
+identico provato col delta-cucitura = delta-intrinseco 5.187=5.187; nonna
+entra alla velocità del pan senza fade = cartone ritagliato Luzzati; il
+margine inventato in post LEGGE COME VIGNETTA d'autore).
+
+**Misura che ha bloccato la grammatica separata sulla base attuale**: al
+frame 32 del pilota il piatto occupa ~725/832 px (87%) → un pan separato
+muove ~15px = impercettibile → la grammatica separata (2 s solo zoom + 3 s
+solo pan, curiosità del direttore) ESIGE il keyframe campo medio. Insight
+unificante: grammatica e larghezza base sono LA STESSA decisione (quando
+avviene l'allargamento). v8 = grammatica SOVRAPPOSTA (il moto residuo del
+modello non decresce mai: diff 5-8/frame fino alla fine) — in cassaforte,
+legittima e senza keyframe.
+
+**VIA DATO il 23 dic pomeriggio alla catena campo medio → clip cucito.**
+Stato alla PAUSA (il direttore ferma prima dello stitch):
+- **Probe keyframe r1** (`scripts/keyframe_midfield.py`, NUOVO non
+  committato): 8 seed a 832×480, 0.161 USD, endpoint su/giù pulito.
+  Scoperte: il server Sana accetta landscape ✓ MA un seed su 8
+  LETTERBOXA (bande nere incastate — aspect drift), e le FRAZIONI di
+  composizione sono ignorate («half the frame width, right of center»
+  non segue). 0/8 PASS (canone a distanza: erbe non nel brief, lagane
+  rese come nidi lunghi, ceci come soia — famiglie note).
+- **Probe r2**: 12 seed a **1024×576** (bucket meglio in-distribuzione:
+  ZERO letterbox ✓), prompt qualitativo («wide-angle view of the whole
+  table from a few steps back, plate small in the frame» — tolto right-of-
+  center: lo spostamento laterale è lavoro del PAN). 0.169 USD. Framing:
+  risposta PARZIALE — piatti ~65-85% di larghezza, mai il campo medio
+  pieno chiesto; migliore cornice: **s12** (`key_s12_20261223-094739_b9m.png`,
+  ~70%, ambiente leggibile) e s8/s18. Nota: ~70% è già molto più largo
+  della base dish (95%) → lo zoom del clip (k≈1.4) porterebbe il piatto a
+  ~50% → sufficiente per pan + busto. 0/12 PASS stretti (atteso).
+- **Job stitch SCRITTO NON LANCIATO**: `jobs/wan_i2v_stitch.py` +
+  `scripts/video_stitch_pilot.py` (NUOVI, non committati) — UN Job carica
+  Wan una volta, campiona clip A (33 frame zoom, seed 7) e clip B (48
+  frame pan, seed 8) condizionato sull'ultimo frame di A, esporta A+B+
+  stitch (81 frame) con la lezione copyfile. Driver: --image/--run-id/
+  --seed. Stima realistica 0.5-0.7 USD (download+load dominano).
+- **Cutout nonna pronto**: rembg/u2net in ambiente effimero, padella
+  dell'anchor azzerata (alpha=0 su y 78-283 / x 110-325 del cutout),
+  busto crop (110,78,910,748) → rig v8 riusabile sul clip vincitore.
+- **Non committato** (da valutare insieme ai prossimi passi):
+  `scripts/keyframe_midfield.py`, `jobs/wan_i2v_stitch.py`,
+  `scripts/video_stitch_pilot.py`, i flag --crop/--focus-y/--run-id in
+  `scripts/video_pilot.py` (braccia crop in cassaforte).
+- Run locali: `runs/keyframe-midfield-095/` (r1, 832×480) e
+  `-r2/` (1024×576, 12 seed + manifest).
+**Costo totale del 23 dic**: ~0.66 USD (0.33 probe keyframe + 0.33 dei
+Job crop cancellati, pochi minuti). **Risorse vive: NESSUNA.**
+**Al ritorno**: verdetto sul keyframe (s12 o altro / rigenerare) → via
+stitch → rig v8 sul vincitore (busto + voce) → giudizio direttore fra
+grammatica sovrapposta (v8) e separata (campo medio). Il passo video non
+tocca la run dei 100, che resta pronta (`--live`, pin confermati).
+
+**23 dic, ripresa — VERDETTO DIRETTORE SUI PROBE E SVOLTA DI DIREZIONE.**
+(1) Il direttore corregge la mia valutazione: **s11 NON è ben riuscita —
+pasta e ceci NON sono mescolati** (cumulo sopra i nastri), l'opposto del
+mio QC; anche il PASS del giudice era clemente → **dato di calibrazione
+golden set** (giudice PASS, occhio umano FAIL). Le sue referenze di
+qualità piatto in r2: s8, s13, s16 — ma tutti troppo in primo piano.
+(2) **DECISO: ritorno alla base ORIGINALE** — piatto in primo piano come
+frame di partenza (il dish accettato), zoom-out 2 s + pan ~3 s generati,
+ingresso nonna da sinistra. I probe mid-field (r1-r3, ~0.50 USD) vanno in
+archivio con il dato: Sana ha un SOFFITTO ~70-80% di piatto in cornice,
+il campo medio vero non è raggiungibile col prompt. Il prompt β (scena
+come soggetto, stile «scene photography») aveva APERTO il pool (~55-80%)
+e prodotto l'unico PASS (s11) — ma la qualità del piatto scende con la
+distanza e il campo medio pieno non arriva.
+(3) **SECONDA POSA DELLA NONNA (ChatGPT, del direttore)**: dal anchor, posa
+«indicazione/presentazione» (mano aperta a coppa + indice che indica il
+piatto). Provenienza: `~/coding/cuoco-factory-refs/nonna-pose-pointing-
+chatgpt.png` (fuori repo, igiene MIT). **DECISO di documentare la
+citazione**: «second pose derived from the anchor with an external image
+model (ChatGPT); pose transfer only, identity held by the anchor;
+Nebius-native alternative under evaluation: Qwen-Edit (two references)» —
+da README/proposal + tabella licenze readiness. Categoria: GENERAZIONE
+(trasferimento di posa), non riparo — ammessa come Qwen-Edit.
+(4) **ANIMAZIONE DUE-POSE DECISA E PROTOTIPATA (rig v15, zero GPU)**:
+entra con posa 1 (indica il piatto), a inizio frase SCAMBIA con la posa 2
+(bracci alzati dell'anchor) mentre la voce parte (freeze-and-speak). Le
+due pose sono allineate per top-capelli + sinistra-capelli condivisa
+(scambio senza salti di testa); lo scambio SECCO è grammatica Luzzati
+autentica. Lezioni del rig (3 iterazioni su correzioni del direttore):
+(i) l'ingresso parte SEMPRE completamente fuori campo — ogni partenza
+parziale disegna un frammento di corpo d'improvviso; (ii) gli sprite si
+ancorano al BORDO CORPO (interi in campo), non alla sinistra-capelli che
+li spingeva fuori; (iii) **niente erase geometrici a box su zone intrecciate
+(padella-capelli-mano): la segmentazione per COLORE del padella
+(dist<62 dal suo campione, limitata alla sua zona) + keep-largest-component
+(scipy.ndimage) ha salvato mano e crocchia che il box mangiava** —
+e va fatta su ENTRAMBE le pose: nella posa 1 una padella era FUSA ai
+capelli (sopravviveva al keep-largest come parte del blob nonna) e un suo
+archetto è sopravvissuto anche al primo giro color-based → kill mirato
+aggiuntivo sul rettangolino residuo; (iv) il
+margine del pan digitale è il tema con più iterazioni (v3→v7): stirato
+piatto = striscia vuota + blocchi di quantizzazione h264; band adiacente
+invertita = linee SPECULARI ai reali (il flip è leggibile anche sfocato);
+trasporto della banda più liscia = colore straniero (scelse la pasta!).
+**Formula finale (v7)**: per ogni riga, trasporto DIRETTO (senza flip) della
+banda a minima energia-di-bordo che sia anche COLORE-ACCODATA alla colonna
+viva al raccordo (score = energia + 2·dist-colore; gain di luminosità
+per-riga 0.9-1.1), sfocata 10, più soften verticale 7 della fascia
+assemblata (fonde le scelte per-riga) e falloff 0.93→1.0 verso l'esterno; (v) LANCZOS su
+RGBA: azzerare RGB dove alpha==0 e tagliare alpha<8 (ringing).
+`/tmp/capstone-parte4/mockup-two-pose-v15.mp4`.
+(5) **STITCH ESEGUITO E VERDETTO: il pan GENERATO è da archiviare.**
+Quattro run per tre bug miei da una riga nel job script (numpy→PIL, dtype
+float32, `+` invece di concat — lezioni: i confini di tipo vanno testati
+PRIMA del submit, e esportare/copiare ogni clip PRIMA di assemblare la
+successiva; fallimenti ~1.26 USD + successo 0.45 ≈ 1.71 USD). Il log del
+run 4 prova la catena tecnica: load 537 s, A 33 frame (26.6 s), B 49 frame
+(Wan arrotonda 48→49 per la divisibilità per 4 — il cucito reale sarà
+82 frame ≈ 5.1 s), condizionamento B sull'ultimo frame di A funzionante.
+**Ma il direttore, frame per frame, ha RECATO il pan generato**: il piatto
+si deforma, dopo un accenno di spostamento si RICENTRA, «sembra che cammini
+sul tavolo» invece di scorrere rigido, e Wan allucina una MANO gigante che
+entra da basso a destra a ~3.75 s (prior «food presentation»; «people» nei
+negativi ignorato). **DECISO: il pan del clip è DETERMINISTICO** — il
+metodo approvato nel mockup (finestra a dimensione costante su margine dal
+contenuto reale sfocato, ordine invertito, banda di defocus) applicato alla
+coda del PILOTA originale (lo zoom approvato, con la sua coda viva). Il
+composito finale (rig due-pose + voce riusata + caption EN «Wide as hunger,
+good as home!» burn-in + freeze-and-speak, 6.88 s) è costruito in locale a
+costo zero da `pilot.mp4`: `/tmp/capstone-parte4/final-095-v2.mp4`.
+**Conoscenza comprata dallo stitch**: (1) lo zoom riproduce a domanda
+(anche in variante 33 frame), (2) il condizionamento a continuazione
+(ultimo-frame→pan) funziona TECNICAMENTE ma il contenuto no — il pan è del
+tier deterministico, (3) i fallimenti del job script erano tutti ai CONFINI
+di tipo/formato, mai nel sampling.
+
+**23 dic, OUTPAINTING DELLA FASCIA (il direttore vuole vederla generata).**
+5 run di Job per la fascia del pan (SD-inpainting → poi SDXL-inpainting
+`diffusers/stable-diffusion-xl-1.0-inpainting-0.1`, canvas 1024×512, fascia
+134, composito manuale strip-only, generazione half-res con upscale, seed
+unico, guidance 5.5): ≈ 0.48 USD totali. **Findings duraturi**: (i) il
+santa-worker NON ha ffmpeg sul PATH (la nota di settings mente) → i frame
+si estraggono in LOCALE e si caricano come PNG; (ii) il round-trip mp4 del
+job usciva BGR e lossy → **l'output dei job image va in PNG, mai mp4**;
+(iii) SDXL-inpainting a tele strette-piccole sbianca o produce mush — al
+canone 1024×512 con composito manuale funziona; (iv) `stabilityai/
+stable-diffusion-2-inpainting` non esiste più su HF (404); (v) gli script
+driver vanno lanciati con overlay `uv run --with imageio` (numpy/imageio
+NON sono nella venv del repo). Fix di montaggio lato compose: direzione di
+scorrimento (la fascia CRESCE durante il pan, entra dal lato raccordo) +
+crop verticale del canvas + match di luminosità per-riga della fascia verso
+il legno adiacente. **Due finali pronti al giudizio**: v8/v16 (trasporto
+deterministico, approvato) e **v12** (fascia generata, texture legno vero,
+matchata: `/tmp/capstone-parte4/final-095-v12.mp4` vs v8). Qwen-Image-Edit
+NON è nel catalogo Nebius (feature request aperta) — endpoint custom
+eventuale.
+
+**23 dic, TITOLO RICETTARIO (richiesta del direttore) + OUTPAINTING IN
+CORSA.** (1) Il composito porta ora il titolo del piatto dal CSV in alto al
+centro: **Snell Roundhand** (corsivo con svolazzi, scelto fra Snell/Chancery/
+Savoye) con ombra morbida, filigrana ad arco con gioiello centrale, e sotto
+la traduzione EN fra parentesi in Georgia Italic («(Lagane with chickpeas)»,
+dizione del direttore) — aiuta il riconoscimento sopperendo allo scarso
+fotorealismo di Sana. In produzione il titolo esce dal CSV (recipe,
+title-case manuale con «e» minuscola) e la traduzione dal planner.
+`/tmp/capstone-parte4/final-095-v8.mp4`. **Il direttore: «perfetto».**
+(2) Il direttore chiede di VEDERE la fascia generata (outpainting): il
+pan-margin probe gira SD-inpainting (`stabilityai/stable-diffusion-2-
+inpainting`) nel santa-worker, canvas 960×480, fascia 128px mascherata,
+stesso seed per frame (coerenza col pan a ~2.3 px/frame), ~0.25 USD.
+Due fallimenti a costo zero (ffmpeg assente nel worker NONOSTANTE la nota
+di settings — i frame si estraggono in LOCALE e si caricano come PNG;
+driver da lanciare con overlay `uv run --with imageio`). All'uscita:
+compose con fascia generata al posto del trasporto → confronto.
+(3) Il direttore anticipa il tema di un EVENTUALE SECONDO CAPSTONE (track
+research): riprodurre le attività di questo con gli ESPERIMENTI su
+inferenza LOCALE (3090) e su Nebius solo la PRODUZIONE — diagnosi:
+l'imposta di cold-start (pesi+rete) domina i probe a generazione singola
+(oggi: 5-10% di lavoro utile per Job). Da seminare su ideas page quando la
+run dei 100 chiude; l'analisi costi locale-vs-cloud è citabile anche nel
+capstone corrente.
+
+**23 dic, RISOLUZIONE FINALE DEL PASSO VIDEO (dopo la catena v9→v16 e la
+correzione del direttore).** Scoperta chiave di catena: la mia archaeology
+era sbagliata DUE volte (scambiati gli output dei run outpaint: margins.mp4
+= SDXL 960×480 full-frame con ri-sintesi deriva-blu; margins2/ = canvas
+nativo 1024×512 con composito manuale) — e soprattutto: **il readback
+imageio dei mp4 prodotti dai Job è color-matrix-shifted (blu) mentre il
+file è corretto sul player del direttore** → le mie «correzioni colore»
+(v15/v16) correggevano un fantasma e peggioravano sul player. **CATENA
+CAUSALE CORRETTA (la mia teoria «matrice di decode» era sbagliata): il blu
+di v14/v15 è nel CONTENUTO — il canvas di margins.mp4 è la ri-sintesi SDXL
+della scena, che è fredda di suo (drift del modello), e il branch margini
+attivo la mostrava per tutto il pan; v9 non la mostrava mai (il suo branch
+era rotto/non applicato: pan = trasporto sulla scena viva calda).** Le
+regole che restano: (a) mai correggere colori dal readback locale senza un
+confronto a pixel col file approvato (il mio diff-era-cast era un falso
+positivo: il «blu» era contenuto reale); (b) il giudizio finale è sul
+player del direttore; (c) ogni variazione al composito va verificata con
+diff numerico contro il file approvato PRIMA di presentare (misurato:
+v15-vs-v9 = 105-114 al pan, v14-vs-v9 = 103-110 — entrambe con il branch
+canvas attivo; FINALE-vs-v9 = rumore di codifica ~1-2 ✓). **DELIVERABLE FINALE:
+`/tmp/capstone-parte4/final-095-FINALE.mp4`** = il file v9 approvato + SOLO
+un dissolve di 6 frame (33-38) fra l'ultimo frame dello zoom e il contenuto
+pan (il pop diventa dissolvenza; verificato: diff vs v9 = solo rumore di
+ricodifica ~1-2 fuori dalla dissolvenza). Tutto il resto è letteralmente
+v9. Archiviate v10-v16 (canvas generato: fascia incoerente fra frame =
+«video accelerato», atterraggio scuro non riconoscibile come estensione —
+i PNG margins2/margins2_matched restano su disco come materiale ricerca).
+Costo totale giornata ≈ 2.8 USD. Prossimo: giudizio del direttore su
+FINALE → chiusura sessione → poi la run dei 100 (indipendente, al suo via).
+
+**23 dic, RICETTA DEFINITIVA DELLA v9 (confermata per bisect a pixel) + il
+parlato.** Il direttore: «il finale di giornata sia final-095-v9.mp4; capire
+come è stata costruita ESATTAMENTE». Bisect dei candidati ricetta contro il
+file approvato (diff frame-70 per frame): C1 (margins.mp4) = 111-114 ✗;
+**C2 (margins2/ PNGs, canvas nativo 1024×512, margine 134) = 30-32 ✓** — la
+v9 è il canvas NATIVO con il composito attuale (slide x0 = 134−110·(1−t),
+fascia 110→0, crop verticale). Residuo ~30 uniforme (colori identici a
+±0.5, no offset verticale): doppio resampling del canvas nativo (890→832) +
+encode, da documentare non da correggere. **GOTCHA PARLATO: il file FINALE
+prodotto dal patch a mano manca della traccia audio** (iio.imwrite scrive
+solo video; il mux voce era nel blocco finale di compose.py che il patch non
+ha toccato) — fixato rimuxando (voice.wav, adelay 4125 ms, -c:v copy).
+**REGOLA DURATURA: ogni file finale va prodotto passando dal blocco mux di
+compose.py o con un mux ffmpeg esplicito — mai iio.imwrite nudo.**
+**DELIVERABLE**: `final-095-v9.mp4` (con audio ✓) = finale di giornata;
+`final-095-FINALE.mp4` = variante con dissolve alla giunzione (ora con
+audio ✓). Entrambi preservati in `~/coding/cuoco-factory-refs/` (v9 copiato;
+FINALE da copiare). Comando esatto della v9: `uv run --with imageio --with
+imageio-ffmpeg --with numpy --with pillow python compose.py pilot.mp4
+final-095-v9.mp4 <runs/outpaint-margin-095/media/margins2> 134` con il
+compose.py nello stato del 23 dic sera (margin branch canvas-window, slide
+x0 = MARGIN_W − TRAVEL·(1−t), vy center-crop, rig due-pose, freeze,
+caption, titolo ricettario, mux voce). Il compose.py attuale ha IN PIÙ il
+branch mp4 (irrilevante per margins2) e il dissolve della giunzione
+(FINALE); per riprodurre v9 esatta: rimuovere il dissolve (i frame 33-38
+restano i pan frame puri).
+
+**23 dic, CHIUSURA SESSIONE — DELIVERABLE APPROVATO E ULTIMO FIX PENDENTE.**
+Il direttore approva **`final-095-v9.mp4`** come finale di giornata (preservato
+in `~/coding/cuoco-factory-refs/final-095-v9.mp4`; variante con dissolve
+alla giunzione: `final-095-FINALE.mp4`, stessa cartella). **ULTIMO FIX
+PENDENTE ALLA RIPRESA (segnalato dal direttore, causa già identificata)**:
+all'atterraggio il mezzo busto a braccia aperte NON poggia sul bordo
+inferiore della scena — resta una striscia discreta fra il fondo del busto
+e il bordo. **Causa nel rig (compose.py)**: la posa 2 è ancorata per
+top-capelli a HEAD_Y=190 con altezza sprite H2=280 → il bordo inferiore
+dello sprite ferma a y≈470 su un frame alto 480 → ~10px di scena visibile
+sotto il busto. **Fix**: riscalare la posa 2 a H2≥290 mantenendo l'anchor
+della testa (la testa resta al suo posto, il fondo del busto esce dal bordo
+inferiore); stesso controllo per la posa 1 in ingresso. Il tutto nel
+composito costruito da `pilot.mp4` + `margins2/` con la ricetta documentata
+sopra (comando esatto nel § ricetta v9).
+**STATO CHIUSURA**: deliverable approvato e preservato; costo giornata
+≈ 2.8 USD; nessuna risorsa viva su Nebius; **run dei 100 = unico passo
+aperto** (pronta, `--live`, pin confermati, al via del direttore). Alla
+riparazione: chat fresca da questo handoff, leggere § «23 dic» + § ricetta
+v9 + questo blocco; il primo compito è il fix del poggiamento del busto,
+poi il giudizio sul finale definitivo del 095.
+
+## 24 dic — sessione «capstone parte 5»: RIG RICOSTRUITO E VERIFICATO (byte-match)
+
+**L'incidente.** La chat parte 4 aveva lasciato il rig (`compose.py`, cutout
+sprite, mockup) in `/tmp/capstone-parte4/` — svuotato dal sistema. **NUOVA
+CONVENZIONE (regista)**: quando l'utente chiede un handoff per chat fresca,
+verificare se la prossima sessione sarà il giorno dopo; se sì, check delle
+sottocartelle di tmp/ e trasferimento di ciò che non va perduto nelle
+posizioni del progetto. Registrata in memoria.
+
+**Come è stato ricostruito (niente rifacimenti a memoria):**
+- il transcript tool-call di parte 4
+  (`~/.zcode/cli/rollout/model-io-sess_a392d907-8fec-4a10-b2a4-c2a9234ae469.jsonl`,
+  29 MB) contiene la STORIA COMPLETA dei tool call con i risultati: 29
+  mutazioni di compose.py (1 Write + 16 Edit + 12 patch-heredoc), con per
+  ognuna l'esito vero (successo/AssertionError/sfondo);
+- replay meccanico in ordine cronologico: ogni patch ha un `assert old in
+  content` che è un CHECKSUM contro lo stato reale — tutti verdi, zero
+  mismatch;
+- la catena di mutazioni ha RISOLTO L'ARCHEOLOGIA: lo stato che ha prodotto
+  v9 è quello dopo la patch «dh center-crop» (16:35 UTC), NON lo stato
+  finale di sessione (che ha in più il branch mp4 e il dissolve, aggiunti
+  DOPO la produzione di v9 — per il byte-match il dissolve va tolto).
+
+**Il bisect empirico sui candidati di ricetta (contro il v9 approvato):**
+- il pacchetto recuperato a mano in `cuoco-factory-refs/capstone-parte4/`
+  (README + compose 2-arg) diceva «v9 = pan sul proprio pilota, canvas
+  generato archiviato» — FALSO: il suo compose produce diff ~1.3 con max
+  ai frame sprite; localizzato: frame 20 e 40 = 0.00 bit-exatti (encoder,
+  canvas e posa 1 IDENTICI), frame ≥66 = diff (posa 2 recuperata ≠
+  originale);
+- **il vero v9 È la versione con canvas generato**: `compose.py pilot.mp4
+  out.mp4 <runs/outpaint-margin-095/media/margins> 134` — slide
+  `sx = round(MARGIN_W − TRAVEL·(1−t))` + center-crop verticale; e
+  `margins/` ≠ `margins2/` a pixel (due outpaint diverse; v9 usa margins/,
+  la nota «margins2» dell'handoff del 23 dic era lo scambio che il
+  bisect aveva già corretto).
+- con lo stato v9 ricostruito + sprite RI-DERIVATI (pipeline 6 step
+  deterministici: 2× rembg u2net → keep-largest → color-fix colore posa 1
+  e 2 → kill arco fuso, mai box geometrici): **BYTE-MATCH PERFETTO**.
+
+**Trasferito nel repo (solo codice, media in refs — igiene MIT):**
+- `scripts/video_compose.py` — il compositore, per-ricetta via CLI
+  (title/title-en/caption/voice/pilot/margins+134); matematica identica
+  bit-per-bit allo stato v9; il controllo con gli input 095 riproduce
+  `final-095-v9.mp4` byte-per-byte (riverificato dopo il trasferimento);
+- `scripts/sprite_cutouts.py` — la pipeline dei cutout (deterministica,
+  sorgenti: anchor del repo + ChatGPT pose in refs, output in refs);
+- `cuoco-factory-refs/capstone-parte4/`: PNG esatte ri-derivate
+  (pose1-clean2, pose2-colorfix + stadi intermedi), le copie recuperate
+  a mano in `recovered-originals/`, README corretto (ricetta v9 con
+  canvas, provenienza sprite, fix busto pendente).
+- NON committato (su richiesta dell'utente).
+
+**Per le prossime ricette** (da fare in seguito, NON fatte oggi): per ogni
+record servono pilot.mp4 accettato, voice.wav accettata, canvas margine
+generato per quel pilota (job SDXL-inpainting a canone 1024×512, fascia
+134) e title/caption dal CSV+planner; gli sprite sono LA STESSA nonna per
+tutte (le PNG in refs si riusano così come sono).
+
+**Prossimo compito**: fix del poggiamento del busto (H2≥290, anchor testa)
+→ variante per il giudizio del direttore. La run dei 100 resta pronta e
+indipendente (`--live`, pin confermati, al suo via).
+
+**24 dic, addendum: FIX BUSTO GENERATO.** Variante costruita sul rig
+vincitore: posa 2 a H2=290 (anchor testa invariata) →
+`cuoco-factory-refs/capstone-parte4/final-095-v17-bustofix.mp4`
+(+ `bustofix-landing-compare.png` v9|v17). Il busto poggia sul bordo
+inferiore ✓; la posa 1 non richiede fix (fondo già fuori campo, 566>480).
+Residuo da giudizio: a scala +3.5% la mano destra tocca un filo più il
+bordo della pasta. Repo `scripts/video_compose.py` resta sullo stato
+byte-match (H2=280) finché il direttore non approva v17: se approvato,
+H2=290 diventa il valore di produzione e il riferimento byte-match va
+rigenerato.
+
+**24 dic, RIORDINO DEL REPO (approvato dal direttore) + rig di produzione.**
+(1) **RIG DI PRODUZIONE**: `scripts/video_compose.py` ora legge gli sprite
+da `casting/sprites/` nel repo e ha `--pose2-height` (default 290 = busto
+che poggia, APPROVATO dal direttore; 280 = controllo byte-match su v9).
+Doppia verifica a byte: 280 → `final-095-v9.mp4` IDENTICO; 290 →
+`final-095-v17-bustofix.mp4` IDENTICO. (2) **Regola igiene RAFFINATA**
+(direttore): i diretti prodotti di modelli esterni (nome con citazione,
+es. `nonna-pose-pointing-chatgpt.png`) restano FUORI dal repo; le nostre
+elaborazioni deterministiche che li usano come input ENTRANO — le due
+sprite di produzione vivono in `casting/sprites/` (+README di provenienza),
+sorgenti e intermedi restano in `cuoco-factory-refs/capstone-parte4/`
+(copie recuperate approssimate in `recovered-originals/`). (3) **ARCHIVI**:
+`scripts/archive/` (run_041, tune_dish_041, style_casting, tune_v3/v4,
+keyframe_midfield, video_stitch_pilot) e `jobs/archive/wan_i2v_stitch.py`;
+`scripts/README.md` riscritto (8 script di produzione + sezione archive).
+(4) **RUNS PULITE** (266→151 M): eliminate le prove archiviate (gamba
+morta 111723, storybook 142818, stretch60/72, stitch, midfield r1/r2,
+frame input rigenerabili, margins.mp4/margins2/margins2_matched, log,
+scratch 20261209/11 a zero file tracciati). **Tenute**: le dirs con
+evidenza tracciata, `keyframe-midfield-095-r3/` (s11 = caso golden set),
+`video-pilot-095/`, `outpaint-margin-095/media/margins/` (canvas di v9).
+(5) **ASSET DUREVOLI IN REFS**: `margins-canvas-095/` + `pilot-095.mp4`
+copiati in `cuoco-factory-refs/capstone-parte4/` (il controllo byte-match
+sopravvive a pulizie di runs/). (6) README repo: Status aggiornato (voce
+a gruppi ✓, clip ✓ col rig certificato). Non committato finché non detto.
