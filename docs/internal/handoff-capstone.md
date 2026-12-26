@@ -7,6 +7,187 @@
 > `handoff-module2.md`. Modulo 3 / HW3: `handoff-module3.md`.
 > Chat in italiano; artefatti pubblici e prompt in inglese.
 
+## Transfer dal Modulo 4 (26 dic — dalla chat di studio M4, per «Capstone parte 6»)
+
+Convenzione hub: il modulo scrive qui. Documento storico del modulo:
+`handoff-module4.md`. Template nel clone del corso
+(`04-evaluation-observability-production/code/`): `slo.py`, `slo.yaml`,
+`readiness.md`, `scan_secrets.py`, `capstone_brief.md`, `trace_run.py`,
+`trace_metrics.py`, `runfolder.py`. **Stato M4**: modulo CHIUSO il 26 dic, tutte e quattro le
+lezioni con port marimo ed esercizio. L'esercizio 4.4 su `hw3-run2` è un NO-GO
+dimostrato (SLO 1 su 3, marking AI rosso): `runs/04-evaluation-observability-production/
+hw3-run2/{slo.yaml,slo.md,readiness.md}` nel clone del corso = primo esempio compilato
+da imitare per la run dei 100.
+Rubrica di riferimento: 11 criteri Standard, il punteggio pieno in
+Cost / Reliability / Observability / Reproducibility si prende da qui.
+
+### A. Valutazione contro etichette umane (rubrica: «evaluate quality against
+human-labelled examples; compare your judge with those labels; report a baseline»)
+
+- **Cosa c'è già**: due casi con etichetta umana — 041 seed 9 (giudice PASS,
+  umano FAIL), s11 keyframe r3 (giudice PASS, direttore FAIL); piano già scritto:
+  golden set da 30. Giudice a due livelli in `pipeline/judge.py`.
+- **Cosa trasferire dalla 4.1**:
+  - etichette UMANE scritte prima di vedere il verdetto del giudice (form con i
+    tre controlli separati: brief originale, contenuto, stile-vs-reference);
+  - **accordo** = match ÷ immagini che entrambi hanno davvero giudicato (misura
+    il giudice); **pass rate** = PASS ÷ riviste su un campione SEPARATO (misura
+    la run); mai lo stesso insieme;
+  - lezioni dall'esercizio 4.1: (1) un golden set dove tutto ha lo stesso difetto
+    dà un accordo alto che misura il generatore, non il giudice → la **varietà va
+    progettata**: 30 asset scelti a strati (attesi PASS, attesi FAIL di tipi
+    DIVERSI — non solo firma —, casi di confine); (2) il verdetto cambia con la
+    rubrica, non con l'immagine (rubrica a punteggio PASSò 3 PNG che il
+    checkpoint respingeva) → la rubrica del giudice va pinnata e dichiarata;
+  - target già scritto nel piano: accordo ≥ 80%.
+- **Metodo del gate a 4 condizioni (4.2)**: condizioni dichiarate prima, verdetto
+  in un file (`gate.json`); riusabile per il LoRA di stile opzionale post-batch
+  e per qualsiasi cambio di modello. Mai riusare i brief di test per scegliere.
+
+### B. Osservabilità e SLO (rubrica: «trace each run; report success rate, p95
+time per asset and cost per accepted asset; set an SLO and check it»)
+
+- **Cosa c'è già**: `pipeline/trace.py` schema 3 per record (opzioni con seed,
+  sha256, tempo di render, tempo e note del giudice); `scripts/batch_100.py`
+  stampa costo per asset accettato, p50/p95 del service time per asset accettato,
+  `regenerated_count`, limiti budget 5 USD / scadenza 240 min / accettazione minima
+  0.8; stato persistito e ripresa.
+- **Cosa trasferire dalla 4.3**:
+  - definizioni: tasso di successo = accettate ÷ disegnate (non rivista ≠
+    accettata); p95 = 95° percentile del tempo per asset (la coda, non la media);
+    costo per accettato = (costo dei passi + costo fisso) ÷ accettate;
+  - **una traccia per record** con i passi (dish → opzioni → giudice → voce →
+    video) e una traccia di **costo fisso** (avvio endpoint, load, attese,
+    Job interrotti): si può scrivere un loader nello stile di `trace_run.py`
+    oppure tracciare in vivo con `mlflow.pydantic_ai.autolog()` (una riga) —
+    e la UI di MLflow fa da **dashboard**, che la rubrica chiede per il 2/2;
+  - numero d'ordine dalla run HW3 (`hw3-run2`, 200 immagini): costo fisso 94% del
+    totale, GPU spesa su asset rifiutati 96.5%, 1.19 USD per accettato con 2 PASS
+    su 200. Nella run dei 100 l'endpoint caldo ammortizza il fisso, ma la firma
+    rischia di fare lo stesso effetto sui rifiutati.
+- **Cosa trasferire dalla 4.4**:
+  - `slo.yaml`: tre target CON il motivo, scritti prima di guardare i risultati
+    (esempio corso: ≥ 0.90, ≤ 60 s, ≤ 0.012 USD — non copiarli: motivarli sulla
+    run dei 100);
+  - `slo.py --check` → tabella in `slo.md`, exit 1 se un target manca; numero non
+    calcolabile = fallito;
+  - regola della decisione: **go** se SLO passato e nessuna riga rossa; **go with
+    conditions** se ogni rossa ha responsabile e data; altrimenti **no-go**. La
+    decisione va scritta in `slo.md` e nell'ultima riga di `readiness.md`.
+
+### C. Readiness a cinque righe — stato della capstone
+
+| # | Riga | Stato capstone (26 dic) | Evidenza da produrre |
+|---|---|---|---|
+| 1 | Interruption recovery | verde se la run dei 100 usa davvero un'interruzione + ripresa | `regenerated_count = 0` dopo uno stop VERO (non simulato a parole) |
+| 2 | Safety | verde | giudice a due livelli prima della consegna; asset bloccato = retry a seed nuovi, poi resta non accettato |
+| 3 | Permissions | da provare | budget/scadenza/timeout già in `batch_100.py`; chiavi scoped da elencare; `scan_secrets.py` sulla run e sulle tracce PRIMA di rendere pubblico il repo |
+| 4 | Licenze | da rivedere | Sana «research purposes only» (ok corso, no commercio); riga per ogni modello in `licences.md`; **ora anche il giudice**: Gemma fuori catalogo, Nemotron = OpenMDW-1.1 |
+| 5 | AI-content marking | **rossa** | nessun modello marca l'output: scegliere metadata, etichetta visibile o testo di dichiarazione (AI Act art. 50) — se resta rossa serve responsabile e data |
+
+### D. Documento per i valutatori
+
+- `capstone_brief.md` (una pagina): cosa fa la factory, tabella SLO con ultimo
+  risultato, tabella readiness, accordo giudice-umano, decisione, rischi. Ogni
+  affermazione punta a un file in `runs/`. Compilarlo per ultimo.
+
+### Ordine proposto per la chat fresca (l'utente comanda)
+
+0. **Sbloccare il giudice** (sezione 26 dic): ufficializzare il sostituto, oppure
+   aspettare Gemma. Senza giudice non ci sono né etichette nuove né run.
+1. Scegliere i 30 del golden set a strati e scriverne le etichette umane.
+2. Scrivere `slo.yaml` coi tre target motivati, **prima** della run.
+3. Run dei 100 con interruzione + ripresa; tracce in MLflow.
+4. Accordi giudice-umano, baseline, `slo.py --check`, `scan_secrets.py`.
+5. `readiness.md`, decisione, `capstone_brief.md`; README con l'incidente del
+   giudice (appunto del direttore, vedi sotto).
+
+**Avvertenza**: con la firma di Sana non risolta, l'esito più probabile della
+run dei 100 è un tasso di successo basso → no-go. È un risultato legittimo e
+raccontabile (il corso lo presenta come «the check did its job»), ma va deciso
+prima del via se si vuole mostrare il no-go oppure portare varietà nel campione.
+
+## 26 dic — BLOCCO: il modello del giudice non è più in catalogo
+
+- **Fatto**: `google/gemma-3-27b-it` risponde 404 `model_not_found` sul Token
+  Factory (tre tentativi, 26 dic). La chiave del corso (`NEBIUS_API_KEY` nel `.env`
+  del Modulo 2) è valida: la lista modelli risponde con 17 voci, nessuna Gemma.
+  Funzionava fino al 23 dic (giudice capstone). Il login Nebius NON c'entra: vale
+  per CLI e SDK serverless, il giudice passa dalla chiave statica.
+- **Impatto capstone**: ogni giudizio nuovo è fermo (pipeline/judge.py via
+  `module2.live_judge()`): run dei 100, QC live, retry. I verdetti già salvati
+  (casting, record 041, keyframe s11, HW3) restano validi.
+- **Impatto corso**: 4.4 NON è bloccata (il notebook non fa chiamate vive al
+  giudice: SLO e go/no-go leggono recensioni e `trace_metrics.json` esistenti).
+  Bloccati: fresh judge 4.1, `judge_live.py` 4.3.
+- **Candidato sostituto** (non validato, non deciso): `nvidia/Nemotron-3.5-Super-VL`,
+  l'unico vision nel catalogo. Un cambio di modello = giudice NUOVO: rifare la
+  calibrazione (tally su immagini già giudicate) prima di usarlo per la run dei 100.
+- **Test fatto 26 dic con Nemotron** (`hw3/runs/judge_corner_probe.py`, 6 chiamate,
+  esiti in `judge_corner_probe.json`): nessuna firma nell'angolo di k17 (anche
+  schiarito) né di k02 né nella k17 intera; il controllo k08 (RETRY) dà «yes, bottom
+  right corner», confermato a occhio. L'ipotesi «firma presente ma illeggibile per
+  l'angolo buio» non è sostenuta. Nemotron funziona come giudice vision con output
+  strutturato: 692 token in per immagine, prezzo non noto.
+- **DA FARE se il giudice diventa ufficialmente Nemotron** (appunto dell'utente,
+  26 dic, da trasferire e chiudere nel filone capstone):
+  1. **Rivedere il golden set**: i primi elementi già costruiti portano verdetti
+     di Gemma; con un giudice nuovo vanno ri-giudicati, altrimenti golden set,
+     baseline e run dei 100 non sono omogenei. Vale anche per le etichette già
+     citate come golden (record 041 seed 9, keyframe s11 r3): sono verdetti del
+     giudice vecchio, le etichette UMANE restano buone e sono il metro per la
+     ricalibrazione del nuovo.
+  2. **Rifacimento dei giudizi necessari**: stabilire cosa si ri-giudica (tutto
+     ciò che entra in golden set e baseline) e cosa no (casting storico, HW3,
+     sondere già archiviate), e scriverlo.
+  3. **README del capstone**: documentare l'«incidente» del cambio forzato del
+     giudice (Gemma uscito dal catalogo Token Factory tra il 23 e il 26 dic
+     2026) e il rimedio adottato (ricalibrazione + rifacimento dei giudizi),
+     con la data e il motivo. Da fare quando il sostituto è ufficializzato.
+- **Scheda Nemotron 3.5 Super VL** (console Token Factory, da utente 26 dic):
+  endpoint PUBBLICO condiviso, «per test, non produzione», disponibilità e regione
+  possono cambiare senza preavviso; regione di elaborazione `us-north1` (fuori da
+  eu-north1); quantizzazione FP4; tool calling e reasoning; licenza OpenMDW-1.1;
+  prezzi 0,30 / 0,06 cached / 0,90 USD per 1M token in/cached/out = 3× Gemma.
+  Costi stimati: 200 giudizi HW3-style ~0,10 USD. Per la run dei 100: leggere e
+  annotare, prima del via, prezzo e regione dalla console (sono «approssimativi»).
+  4. **Licenza d'uso**: aggiungere Nemotron a `licences.md` del corso (oggi
+     elenca i modelli con le condizioni lette dalle model card).
+- Pydantic-ai 2.80: le immagini si passano come `BinaryContent(bytes,
+  media_type="image/png")`.
+
+## 26 dic — alternative T2I a Sana su Nebius (verificate sul cookbook, non provate)
+
+Fonte: l'utente ha fatto cercare a ChatGPT alternative a Sana; ZCode ha verificato
+sul repo `nebius/serverless-ai-cookbook` (ultimo commit 11 dic 2026). **Nessuna è un
+modello pubblico a chiamata in Token Factory** (la lista della key, 26 dic, ha 17
+modelli, zero immagini): sono tutti template da DEPLOYARE su GPU a nolo, fatturati
+a tempo finché l'endpoint esiste — stessa architettura dell'endpoint Sana del corso
+(L40S preemptible).
+
+| Modello | Dove sta nel cookbook | Fatti |
+|---|---|---|
+| Qwen-Image | `templates/endpoint-qwen-image` | Apache-2.0; H100 preemptible via vLLM-Omni; `/v1/images/generations` stile OpenAI; 20 step, 1024²; disco 500 GiB, prima pull dei pesi lenta |
+| Qwen-Image-Edit-2511 | `templates/endpoint-qwen-image-edit-2511` | Apache-2.0; editor i2i a istruzioni (`/v1/images/edits`); H100 preemptible come sopra |
+| FLUX.2 Klein base 4B | `inference/flux2-klein-lora` | immagine Docker CUSTOM + adapter LoRA con SHA-256; default B200 preemptible (300 GiB) → la via più pesante; licenza DA VERIFICARE |
+| Z-Image Turbo | `quickstarts/comfyui-devlab` | solo quickstart ComfyUI su Devlab (install via SSH); ~19,3 GiB, 8 step, 1024²; run registrato su L40S on demand |
+
+Letture di ZCode (non decise): Qwen-Image = candidato più diretto per la run dei 100
+(stessa forma API dell'endpoint Sana, licenza pulita); misurare cold start, s/immagine
+e pass rate sui 4 brief PRIMA di scegliere — il costo fisso è il 94% in HW3, quindi
+pesa il tempo di load, non solo la qualità. Attenzione: «ottima resa del testo» è un
+rischio per brief che vietano lettere/numeri. Edit-2511 utile per keyframe e per
+correggere la firma a posteriori. Z-Image Turbo entra nei 24 GB della 3090 → candidato
+capstone 2 (livello locale). Klein + LoRA → capstone 2. L'annuncio del PM su LinkedIn
+citato da ChatGPT NON è stato verificato.
+
+**DECISIONE del direttore (26 dic): capstone 1 resta su Sana** (track
+standard). Per il capstone 2, terzo esperimento-tipo oltre outpainting e
+LoRA: **Z-Image Turbo a confronto con Sana** sugli stessi brief e, se entrambi
+girano sulla 3090 (24 GB; ~19,3 GiB e ~10,9 GB: da misurare), il confronto
+**cloud-vs-local** per modello. Tabella da costruire: qualità (stesso giudice) /
+tempo / costo per (modello, luogo).
+
 ## 21 dic — correzione sui negativi (fonte di verità: la chat del 20 dic)
 
 - **BUG DEL 20 DIC, CORRETTO IL 21**: tutti i render deep e hybrid di tune v3
