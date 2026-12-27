@@ -7,6 +7,82 @@
 > `handoff-module2.md`. Modulo 3 / HW3: `handoff-module3.md`.
 > Chat in italiano; artefatti pubblici e prompt in inglese.
 
+## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
+
+**Coda per domani, in ordine**:
+1. `nebius iam whoami` prima di qualsiasi cosa tocchi Nebius (regola del direttore).
+2. Campione di MISURA nuovo, etichettato alla cieca con la rubrica v2 davanti:
+   decisione aperta — solo le 42 immagini mai etichettate dei batch 21–22 dic
+   (041/053/095) oppure (consigliato) 15 still nuove su 5 ricette diverse x 3 semi
+   (`scripts/golden_stills.py --records … --seeds 1004,1005,1006 --live`, ~0,17 USD)
+   più un gruppo di quelle. Costruire con `golden_set.py` in una cartella separata
+   (il set dei 30 resta la TARATURA e non si ri-misura).
+3. `judge --round v2` con GLM e Nemotron sui nuovi, `report`, e QUI la scelta
+   finale del giudice (se Nemotron: `JUDGE_MODEL` in settings, `LLM_PRICE_PER_M`
+   0,30/0,90, licenza in `licences.md`, README con la decisione).
+4. Poi si torna al piano a 7 passi: `slo.yaml` prima della run, run dei 100 con
+   interruzione vera e ripresa, misure, readiness, brief.
+
+**Stato del repo alla pausa — NON COMMITTATO (solo l'handoff)**: `pipeline/judge.py`
+(rubrica v2), `tests/unit/test_judge.py`, `scripts/golden_set.py`,
+`scripts/golden_stills.py`, `scripts/README.md`, `docs/plan.md` (sezione golden
+set), `.gitignore`, `runs/golden-set-30/` (json + modulo + log), still in
+`runs/20261227T073851Z-golden-stills/`. Suite: 113 verdi + 1 skip. Nessuna risorsa
+viva su Nebius. Spesa del giorno: 0,172 USD di GPU + ~0,20 USD di giudici.
+`/tmp/golden-inventory/` controllato: probe e log copiati in `runs/golden-set-30/`,
+le griglie PNG sono rigenerabili.
+
+## 27 dic pomeriggio — GOLDEN SET ETICHETTATO, RUBRICA v2, GIUDICE DECISO SUI DATI
+
+Fatto: 21 still generate (`runs/20261227T073851Z-golden-stills/`, 0,172 USD, endpoint
+spento ed eliminato); golden set congelato in `runs/golden-set-30/` (30 casi
+mescolati, `manifest.json` = provenienza, `index.html` = modulo cieco); il direttore
+ha etichettato alla cieca (`labels.json`): **11 PASS / 19 FAIL** (non degenere);
+due giri di giudizi sugli stessi 30, uno per rubrica (`verdicts-<round>.json`,
+`agreement-<round>.json`). Target del piano: accordo ≥ 80%.
+
+| Giudice | v1 (brief del 22 dic) | v2 (decisione del direttore) | Falsi PASS / falsi RETRY in v2 | Tempo | USD a giudizio |
+|---|---|---|---|---|---|
+| GLM-5.3-Flash (attuale) | 20/30 = 66,7% | **25/30 = 83,3%** | 0 / 5 | 15 s | 0,0014 |
+| Nemotron-3.5-Super-VL | 23/30 = 76,7% | **26/30 = 86,7%** | 3 / 1 | 6 s | 0,0021 |
+
+**Errore corretto**: la prima versione di `golden_set.py report` confrontava
+«RETRY» con «FAIL» come stringhe e dava 6,7% / 20% (riportati al direttore come
+veri, poi smentiti). I falsi PASS/RETTY erano giusti, il totale no. Corretto il 27
+dic sera: confronto per classe (PASS vs non-PASS).
+
+**Cosa dice la misura**: i 19 FAIL umani erano già quasi tutti d'accordo in v1
+(GLM ne vede 18, Nemotron 17): il giudice SANNO respingere. Il disaccordo in v1
+stava tutto sui PASS del direttore: 9 (GLM) e 5 (Nemotron) dei suoi 11 PASS avevano
+un RETRY, quasi tutti per «loose ingredients scattered» — Sana spolvera polvere sul
+tavolo quasi sempre e il direttore la accetta («as usual some powder, I accept it»),
+più la lettura letterale di GLM dello SFONDO sfocato (un pomodoro sul credenza).
+
+**Decisione A del direttore (27 dic)**: ha ragione il direttore → **rubrica v2** in
+`pipeline/judge.py`: «fuori dal piatto» = solo uno sversamento o mucchio visibile;
+la spolverata leggera sul bordo del piatto e sulla tavola attorno NON è violazione;
+lo sfondo sfocato non è il piatto; i defining vanno INTEGRATI come chiede il brief
+(tossed through, nestled among), non solo presenti (decisione nata da G06: ceci e
+lagane non mescolati, FAIL del direttore). Test allineato (113 verdi).
+
+**Residui in v2**: GLM è severo sui casi che il direttore PASSa con una nota
+(G15/G20 cubetti da kebab al posto degli arrosticini; G29 lagane a nastro lungo;
+G08 cacao sparso; G28 torta senza fetta) — giudice fedele al brief, direttore
+clemente sui defining. Nemotron è più indulgente: 3 falsi PASS (G06, G19 senza
+skewer, G24 cannolo) — più veloce (6 s contro 15–30, e non attraversa i 529 come
+GLM), ma passa piatti che il direttore respinge.
+
+**Regola di metodo (lezione 4.1)**: i 30 sono ormai il set di TARATURA (la rubrica
+è stata decisa guardandoli). L'accordo da dichiarare nel brief va MISURATO su
+casi nuovi, etichettati alla cieca con la rubrica v2 davanti. Pool disponibile:
+42 immagini dei batch 21–22 dic mai etichettate (solo 041/053/095) — da
+integrare con still nuove su altre ricette se si vuole varietà. Poi la scelta
+finale del giudice (GLM vs Nemotron) si prende su quel numero.
+
+Strumenti: `scripts/golden_set.py build|judge|report [--round v1|v2]` (`judge` non
+parte senza `labels.json` completo; `report` stampa falsi PASS/RETRY). Script e
+file json/HTML del golden set sono tracciati (`.gitignore`), le immagini no.
+
 ## 27 dic — «Capstone parte 6»: golden set e giudice (in corso)
 
 **Correzione al blocco «il modello del giudice non è più in catalogo» qui sotto**: quel
@@ -28,7 +104,7 @@ risponde. Quindi nessuna migrazione forzata.
   Proposta in attesa: etichette umane alla cieca sui 30, poi GLM e Nemotron sugli
   stessi 30 e si sceglie sull'accordo misurato.
 
-**Misure del 27 dic** (`/tmp/golden-inventory/judge_token_probe.json`, 3 immagini,
+**Misure del 27 dic** (`runs/golden-set-30/judge_token_probe_27dic.json`, 3 immagini,
 brief vero a due livelli): per giudizio GLM ~1,95k token in, 1,6–8,5k out (ragionamento),
 17–107 s; Nemotron ~1,78k in, 1,0–2,2k out, 4,5–7,4 s. Prezzi: GLM 0,15/0,50 USD per
 1M (nebius.com), Nemotron 0,30/0,90 (console, 26 dic) → 0,001–0,005 USD a giudizio per
