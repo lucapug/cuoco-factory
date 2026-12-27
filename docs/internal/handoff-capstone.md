@@ -7,6 +7,41 @@
 > `handoff-module2.md`. Modulo 3 / HW3: `handoff-module3.md`.
 > Chat in italiano; artefatti pubblici e prompt in inglese.
 
+## 27 dic — «Capstone parte 6»: golden set e giudice (in corso)
+
+**Correzione al blocco «il modello del giudice non è più in catalogo» qui sotto**: quel
+blocco riguarda il giudice del CORSO (Gemma). Il giudice della CAPSTONE è e è sempre
+stato `zai-org/GLM-5.3-Flash` (`pipeline/settings.py`, `JUDGE_MODEL`; lo dice anche
+«Cosa esiste già» più sotto). Gemma 404 anche il 27 dic; GLM-5.3-Flash in catalogo e
+risponde. Quindi nessuna migrazione forzata.
+
+**Decisioni del direttore (27 dic)**:
+- Golden set di **30** casi (non 15: sotto, l'accordo non sostiene la soglia dell'80%).
+- I casi stanno **fuori dalle 100**: il golden set misura il giudice, la run misura il
+  sistema. Le ricette sono le stesse del file, con immagini già esistenti o rese a semi
+  1001+ (la run pesca da `DISH_SEED = 7` in batch da 8).
+- **Via alla B**: integrare le 48 immagini esistenti (041/053/095, batch 21–22 dic) con
+  immagini nuove su altre ricette. Scelte: 001, 004, 009, 027, 047, 064, 077 x semi
+  1001–1003 = 21 still, `scripts/golden_stills.py --live`, solo piatto, negativi solo
+  globali (quelli di ricetta li scrive il planner durante la run: differenza dichiarata).
+- Nemotron come giudice: via dato, ma sulla premessa sbagliata (vedi correzione).
+  Proposta in attesa: etichette umane alla cieca sui 30, poi GLM e Nemotron sugli
+  stessi 30 e si sceglie sull'accordo misurato.
+
+**Misure del 27 dic** (`/tmp/golden-inventory/judge_token_probe.json`, 3 immagini,
+brief vero a due livelli): per giudizio GLM ~1,95k token in, 1,6–8,5k out (ragionamento),
+17–107 s; Nemotron ~1,78k in, 1,0–2,2k out, 4,5–7,4 s. Prezzi: GLM 0,15/0,50 USD per
+1M (nebius.com), Nemotron 0,30/0,90 (console, 26 dic) → 0,001–0,005 USD a giudizio per
+entrambi; 2400 giudizi (caso pessimo della run) = 3–10 USD. `LLM_PRICE_PER_M` in
+settings (0,10/0,30) sottostima GLM. Su 3 immagini: 2 verdetti uguali, 1 diverso
+(095 s11: GLM RETRY, Nemotron PASS) — troppo poco per dire qualcosa.
+
+**Inventario immagini**: 48 utilizzabili (8 + 8 + 32), 23 già giudicate da GLM, 25 mai
+giudicate. Tipi di FAIL visti: componente mancante, componente sbagliato, forma
+sbagliata, piatto sbagliato, ingredienti extra sul piatto, dispersi fuori dal piatto,
+testo/firma. Corto: PASS (4–5 veri) e ricette (3). Esclusi: casting e sprite (nonna),
+run 9–11 dic (prompt negativo diverso), frame di outpaint/keyframe.
+
 ## Transfer dal Modulo 4 (26 dic — dalla chat di studio M4, per «Capstone parte 6»)
 
 Convenzione hub: il modulo scrive qui. Documento storico del modulo:
@@ -347,8 +382,7 @@ aperto). Mai provata live.
   (motion_prompt = percorso keyframe FLF, docstring aggiornata),
   `casting/anchor/SELECTION.md` + `casting/README.md` (spec motion nuova,
   nota storica sulla vecchia), `README.md` repo (**track Standard
-  dichiarata**, pointer per i reviewer, spec clip, date attempt 0 7 gen
-  2027). 39 test pytest verdi.
+  dichiarata**, pointer per i reviewer, spec clip, date attempt 0 11 gen 2027 (23:00 UTC; SLITTATE a lunedì il 27 dic: 11/18 gen, 1 feb — commit upstream e997475). 39 test pytest verdi.
 - **Fonte Luzzati VERIFICATA su fonti multiple (17 dic)**: *Pulcinella*
   (1973, Gianini & Luzzati) con musiche da *Il turco in Italia* di Rossini —
   IMDb `tt0070574`, archivio Annecy 1973 (film-730009), WQXR. Citabile negli
@@ -356,7 +390,7 @@ aperto). Mai provata live.
 - Chat dedicata capstone aperta il 17 dic: il modulo 3 si studia in un'altra
   chat, che scriverà qui cosa è trasferibile alla capstone.
 - **Il Q&A è arrivato: i criteri sono pubblicati e chiari** (Standard e
-  Research con rubriche proprie, attempt 0 entro 7 gen 2027 — dettagli su
+  Research con rubriche proprie, attempt 0 entro 11 gen 2027 23:00 UTC (slittato a lunedì il 27 dic) — dettagli su
   `projects/README.md` e `ideas.md` upstream, sincronizzati il 16 pomeriggio).
   La condizione del vincolo dell'11 dic è arrivata (criteri pubblicati); la
   revoca formale spetta all'utente.
@@ -619,7 +653,7 @@ GPU, 54 render giudicati, 2 crash reali assorbiti dal sistema receipts.
   first/last frame, costi: numeri clip/voce marcati «da misurare sulle
   nostre run» invece dei riferimenti corso (che erano per modelli diversi).
 - [x] `docs/project-rubric.md`: riscritta come copia sincronizzata upstream
-  (11 aree Standard × 0–2 = 22, Research max 24, tentativi 7/15/29 gen,
+  (11 aree Standard × 0–2 = 22, Research max 24, tentativi 11/18 gen e 1 feb (slittati a lunedì il 27 dic, 23:00 UTC),
   sharing = blog dettagliato + link social per il 2/2).
 - [x] `pipeline/planner.py`: `motion_prompt` descrive ora il percorso
   keyframe (dish first frame → camera pull back → nonna entra e inchina in
@@ -629,7 +663,7 @@ GPU, 54 render giudicati, 2 crash reali assorbiti dal sistema receipts.
   (la tabella storica resta com'è).
 - [x] `README.md` repo: track Standard dichiarata con pointer reviewer
   (Quickstart, evidenze in `runs/`, rubrica), «chef dancing beside the dish»
-  → percorso keyframe, date corrette a attempt 0 (7 gen 2027).
+  → percorso keyframe, date corrette a attempt 0 (11 gen 2027 23:00 UTC; ulteriore slittamento a lunedì 27 dic).
 
 ## Prossimi passi (si sbloccano DOPO il Q&A di stasera, col «via»)
 
