@@ -11,12 +11,15 @@
 
 **Coda per domani, in ordine**:
 1. `nebius iam whoami` prima di qualsiasi cosa tocchi Nebius (regola del direttore).
-2. Campione di MISURA nuovo, etichettato alla cieca con la rubrica v2 davanti:
-   decisione aperta — solo le 42 immagini mai etichettate dei batch 21–22 dic
-   (041/053/095) oppure (consigliato) 15 still nuove su 5 ricette diverse x 3 semi
-   (`scripts/golden_stills.py --records … --seeds 1004,1005,1006 --live`, ~0,17 USD)
-   più un gruppo di quelle. Costruire con `golden_set.py` in una cartella separata
-   (il set dei 30 resta la TARATURA e non si ri-misura).
+2. Campione di MISURA nuovo, etichettato alla cieca con la rubrica v2 davanti.
+   DECISO dal direttore il 27 dic sera: 15 still nuove su 5 ricette diverse x 3 semi
+   PIÙ un gruppo delle 42 mai etichettate dei batch 21–22 dic (041/053/095).
+   Comando pronto: `uv run python scripts/golden_stills.py --records 002,021,045,050,091
+   --seeds 1004,1005,1006 --live` (~0,17 USD; ricette proposte da ZCode: cacio e
+   pepe, lasagne verdi, arancina, parmigiana di melanzane, seadas — corsi diversi,
+   nessuna delle 10 già nel set di taratura). Costruire con `golden_set.py` in una
+   cartella separata (il set dei 30 resta la TARATURA e non si ri-misura); lo
+   script va parametrizzato su cartella e casi (oggi ha fissi i 30).
 3. `judge --round v2` con GLM e Nemotron sui nuovi, `report`, e QUI la scelta
    finale del giudice (se Nemotron: `JUDGE_MODEL` in settings, `LLM_PRICE_PER_M`
    0,30/0,90, licenza in `licences.md`, README con la decisione).
