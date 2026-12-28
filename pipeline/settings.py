@@ -78,8 +78,11 @@ JUDGE_MODEL = "nvidia/Nemotron-3.5-Super-VL"
 # What a Token Factory model costs, USD per million tokens (input, output):
 # the model card's list price, verified on the Token Factory console
 # (2026-12-26/27). An estimate the batch's budget and cost per asset are
-# computed with, not an invoice.
-LLM_PRICE_PER_M = (0.30, 0.90)
+# computed with, not an invoice. TWO models, two price pairs: the judge is
+# Nemotron (2026-12-28 decision), the planner is still GLM-5.3-Flash
+# (nebius.com list price) — blending them would tax the planner at 3x.
+LLM_PRICE_PER_M = (0.30, 0.90)  # the judge
+PLANNER_PRICE_PER_M = (0.15, 0.50)  # the planner (GLM-5.3-Flash)
 
 # --- GPU images (course Module 1/2) --------------------------------------------
 SANA_ENDPOINT_IMAGE = "cr.eu-north1.nebius.cloud/e00gw2b7v3pxetvpy7/sana-serve:d315ae1"

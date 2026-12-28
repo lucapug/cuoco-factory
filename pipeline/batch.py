@@ -349,8 +349,10 @@ class Batch:
         return spent
 
     def llm_usd(self) -> float:
-        return llm_cost(self.state["judge"]["tokens"][0] + self.state["planner"]["tokens"][0],
-                        self.state["judge"]["tokens"][1] + self.state["planner"]["tokens"][1])
+        """Two models, two price pairs: the judge (Nemotron) and the planner (GLM)."""
+        jt, pt = self.state["judge"]["tokens"], self.state["planner"]["tokens"]
+        return (round((jt[0] * settings.LLM_PRICE_PER_M[0] + jt[1] * settings.LLM_PRICE_PER_M[1]) / 1e6, 4)
+                + round((pt[0] * settings.PLANNER_PRICE_PER_M[0] + pt[1] * settings.PLANNER_PRICE_PER_M[1]) / 1e6, 4))
 
     def limit_hit(self) -> str:
         limits = self.state["limits"]
