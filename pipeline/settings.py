@@ -67,12 +67,19 @@ KOKORO_MODEL = "hexgrad/Kokoro-82M"
 KOKORO_VOICE = "im_nicola"
 KOKORO_LANG_CODE = "i"
 
-# --- the judge (the 2.2 model, pinned: no fallback) ----------------------------
-JUDGE_MODEL = "zai-org/GLM-5.3-Flash"
+# --- the judge (pinned: no fallback) --------------------------------------------
+# The judge was chosen on data, not on habit: the director labelled 30 cases
+# blind (2026-12-27) and a fresh hold-out of 27 (2026-12-28, docs/plan.md
+# "The golden set"); GLM-5.3-Flash agreed 48.1% with the labels, Nemotron
+# 74.1% — declared as "about 3 in 4" (the director's rounding of 2026-12-28).
+# Nemotron is also ~5x faster and rides no 529 windows. GLM stays the PLANNER
+# (pipeline/agent_utils.py). Licence: OpenMDW-1.1 (the model card).
+JUDGE_MODEL = "nvidia/Nemotron-3.5-Super-VL"
 # What a Token Factory model costs, USD per million tokens (input, output):
-# the course's figure for its judge (lesson 3.3). An estimate the batch's
-# budget and cost per asset are computed with, not an invoice.
-LLM_PRICE_PER_M = (0.10, 0.30)
+# the model card's list price, verified on the Token Factory console
+# (2026-12-26/27). An estimate the batch's budget and cost per asset are
+# computed with, not an invoice.
+LLM_PRICE_PER_M = (0.30, 0.90)
 
 # --- GPU images (course Module 1/2) --------------------------------------------
 SANA_ENDPOINT_IMAGE = "cr.eu-north1.nebius.cloud/e00gw2b7v3pxetvpy7/sana-serve:d315ae1"

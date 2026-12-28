@@ -29,3 +29,13 @@ casting/runs/**/*.png
 # the PNGs are media (local + bucket), like runs/*/media/.
 /casting/runs/*-style/*.png
 /casting/runs/*-tune-v*/*.png
+
+# Golden set (docs/plan.md, "The golden set"): the 30 images stay local, the evidence is tracked
+/runs/golden-set-30/images/
+!/runs/golden-set-30/*.json
+!/runs/golden-set-30/index.html
+
+# Hold-out sample (the judge choice of 2026-12-28): images local, evidence tracked
+/runs/golden-holdout-27/images/
+!/runs/golden-holdout-27/*.json
+!/runs/golden-holdout-27/index.html

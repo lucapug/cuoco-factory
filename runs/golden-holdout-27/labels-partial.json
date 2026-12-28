@@ -1,0 +1,46 @@
+{
+ "G01": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G02": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "lagane not nice but passable as for the brief text"
+ },
+ "G03": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ }
+}

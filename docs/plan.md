@@ -126,6 +126,52 @@ flowchart LR
      are validated against a human-labeled golden set (target: judge–human
      agreement ≥ 80% on a 30-record golden sample).
 
+### The golden set: 30 cases outside the run, and 21 extra stills (2026-12-27)
+
+The judge's agreement with human labels is measured on a golden set that
+is **not** the run. The golden set measures the judge; the run of 100
+measures the system. A case in both would be the test's own reference, so
+every golden image comes from outside the run: images already rendered in
+the 21–22 December batches, or stills rendered at seeds 1001 and up while
+the run draws from seed 7 in batches of 8. The recipes are the same 100 —
+a golden case and a run record sharing a recipe are two different images.
+
+Why the size is 30: with 15 cases one image is worth 6.7 points, and an
+80% agreement hides anything between roughly 48% and 99%; at 30 the lower
+bound is about 63%. The labels are the director's, written blind — before
+any judge verdict — with three separate checks (brief, content, style).
+
+Why 21 stills were generated (`scripts/golden_stills.py`). The existing
+pool held 48 usable images, but 32 of them were one recipe (095 lagane e
+ceci, the clip pilot) and the rest two more (041, 053); on top of that
+only 4–5 of the 23 judged ones are true PASSes. A golden set drawn from
+that pool would have measured the judge on one dish, and on failures only:
+the exercise of course lesson 4.1 showed that a golden set where every
+case shares the same defect yields a high agreement that measures the
+generator, not the judge. So seven recipes from seven different courses
+(001, 004, 009, 027, 047, 064, 077) were rendered at the production pin
+(1024×1024, 20 steps, guidance 4.5, same style prefix and scene suffix),
+three seeds each. They are never judged in the run, voiced or composited.
+One declared difference from the run: they carry only the global negative
+prompt, because the recipe-specific negatives are written by the planner
+at run time and do not exist yet.
+
+### The judge: chosen on the golden-set agreement (2026-12-28)
+
+Two candidate judges reviewed the same blind-labelled samples — the 30-case
+tuning set, then a fresh 27-case hold-out labelled blind under the final
+rubric (`scripts/golden_set.py`, results in `runs/golden-holdout-27/`).
+On the hold-out, GLM-5.3-Flash agreed with the director's labels on 48.1%
+(14 false retries, mostly real defining-component defects the director
+accepted) and `nvidia/Nemotron-3.5-Super-VL` on 74.1% (2 false passes, 5
+false retries), at one fifth of the latency and no 529 windows. The
+director accepted Nemotron, the agreement declared as **about 75%** —
+"3 in 4" — below the 80% target of the rubric criterion, honestly stated.
+The known risk is the false passes: subtle visual defects (a chocolate-brown
+ragù core, unreadable skewers) can slip through; the acceptance rate of the
+run and the garnish notes are the counterweight. GLM-5.3-Flash stays the
+planner. Licence: Nemotron is OpenMDW-1.1 (model card).
+
 ### The clip: composition method (proven on record 095, 2026-12-23/24)
 
 The 5-second clip is assembled from generated pieces and deterministic

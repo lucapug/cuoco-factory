@@ -1,0 +1,86 @@
+[
+ {
+  "img": "095_b1_s10_202",
+  "model": "zai-org/GLM-5.3-Flash",
+  "in_tok": 1960,
+  "out_tok": 2444,
+  "details": {
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 1960,
+   "reasoning_tokens": 2055
+  },
+  "seconds": 16.8,
+  "verdict": "RETRY",
+  "n_prob": 3,
+  "first": "Defining component wrong \u2014 pasta shape: the ribbons are long, continuous, coiled loops forming a nest, like ta"
+ },
+ {
+  "img": "095_b1_s10_202",
+  "model": "nvidia/Nemotron-3.5-Super-VL",
+  "in_tok": 1789,
+  "out_tok": 1202,
+  "details": {
+   "reasoning_tokens": 1000
+  },
+  "seconds": 5.5,
+  "verdict": "RETRY",
+  "n_prob": 1,
+  "first": "Readable text (a watermark/signature) is visible in the bottom-left corner of the image. The brief prohibits r"
+ },
+ {
+  "img": "095_b1_s11_202",
+  "model": "zai-org/GLM-5.3-Flash",
+  "in_tok": 1960,
+  "out_tok": 1574,
+  "details": {
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 1960,
+   "reasoning_tokens": 1165
+  },
+  "seconds": 20.3,
+  "verdict": "RETRY",
+  "n_prob": 3,
+  "first": "The lagane are not flat and open: the ribbons are curled and folded into upright, petal-like spirals that stan"
+ },
+ {
+  "img": "095_b1_s11_202",
+  "model": "nvidia/Nemotron-3.5-Super-VL",
+  "in_tok": 1789,
+  "out_tok": 1007,
+  "details": {
+   "reasoning_tokens": 924
+  },
+  "seconds": 4.5,
+  "verdict": "PASS",
+  "n_prob": 0,
+  "first": ""
+ },
+ {
+  "img": "041_b1_s10_202",
+  "model": "zai-org/GLM-5.3-Flash",
+  "in_tok": 1929,
+  "out_tok": 8453,
+  "details": {
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 1929,
+   "reasoning_tokens": 8103
+  },
+  "seconds": 107.0,
+  "verdict": "RETRY",
+  "n_prob": 2,
+  "first": "Icing sugar is not dusted over the lid \u2014 the golden-brown crust top is essentially bare. The only visible suga"
+ },
+ {
+  "img": "041_b1_s10_202",
+  "model": "nvidia/Nemotron-3.5-Super-VL",
+  "in_tok": 1758,
+  "out_tok": 2252,
+  "details": {
+   "reasoning_tokens": 2054
+  },
+  "seconds": 7.4,
+  "verdict": "RETRY",
+  "n_prob": 1,
+  "first": "Loose icing sugar is scattered on the plate around and beneath the tart, which is a 'Must not show' violation "
+ }
+]

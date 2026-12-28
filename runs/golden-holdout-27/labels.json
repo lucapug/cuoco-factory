@@ -1,0 +1,377 @@
+{
+ "G01": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G02": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "lagane not nice but passable as for the brief text"
+ },
+ "G03": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G04": {
+  "defining": [
+   false,
+   false
+  ],
+  "garnish": [],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "fallito a causa di mancanza di flat  nel disco. Cotinuano a vedersi bordi rialzati apparentemente di una pasta da dolce."
+ },
+ "G05": {
+  "defining": [
+   false,
+   false,
+   true
+  ],
+  "garnish": [
+   "present",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": ""
+ },
+ "G06": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G07": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G08": {
+  "defining": [
+   false,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "lasagne bianche, mentre dovrebbero essere verdi (perché nell'impasto ci sono spinaci)"
+ },
+ "G09": {
+  "defining": [
+   false,
+   false,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": ""
+ },
+ "G10": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G11": {
+  "defining": [
+   false,
+   false
+  ],
+  "garnish": [],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "sempre problema di bordo rialzato del disco e non cut side"
+ },
+ "G12": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G13": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G14": {
+  "defining": [
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": ""
+ },
+ "G15": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G16": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G17": {
+  "defining": [
+   false,
+   false,
+   false
+  ],
+  "garnish": [
+   "",
+   ""
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "niente chickpeas, solo ribbons che sembrano più tagliatelle non molto spesse che vere lagane. "
+ },
+ "G18": {
+  "defining": [
+   true,
+   true,
+   true,
+   false
+  ],
+  "garnish": [],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": ""
+ },
+ "G19": {
+  "defining": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "garnish": [],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": ""
+ },
+ "G20": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G21": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G22": {
+  "defining": [
+   false,
+   false
+  ],
+  "garnish": [],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "non viene capita mai la crosta sopra che sono semplicemente spaghetti abbrustoliti. Mente viene sempre mostrato uno strato che sembra fatto di formaggio abbrustolito. Viene sempre creata una crosticina di materiale diverso dagli spaghetti stessi che non esiste nella ricetta"
+ },
+ "G23": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G24": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G25": {
+  "defining": [],
+  "garnish": [],
+  "mustnot": [],
+  "style": "",
+  "verdict": "FAIL",
+  "note": "[direttore, 28 dic] Il cuore di ragù marrone scuro sembra cioccolata; manca la presenza di riso inzuppato nel sugo al cuore dell'arancino. Il brief non spiega bene il colore/la trama attesa."
+ },
+ "G26": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "Lagane bruttissime da vedere, per niente verosimili. So che ci sono i criteri di PASS del brief ma non posso farlo passare, non sia mai arriva questo obbrobbrio al cliente finale!"
+ },
+ "G27": {
+  "defining": [
+   false,
+   false,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": ""
+ }
+}

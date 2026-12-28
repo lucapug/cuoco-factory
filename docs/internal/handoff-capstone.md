@@ -7,6 +7,43 @@
 > `handoff-module2.md`. Modulo 3 / HW3: `handoff-module3.md`.
 > Chat in italiano; artefatti pubblici e prompt in inglese.
 
+## 28 dic — GIUDICE SCELTO SUI DATI: Nemotron, accordo dichiarato ~75%
+
+La catena completa: 15 still nuove su 002/021/045/050/014 x semi 1004-1006
+(`runs/20261228T070313Z-golden-stills/`, 0,175 USD) + 12 casi vecchi mai
+etichettati = campione di misura di 27 in `runs/golden-holdout-27/` (spec:
+`runs/golden-set-30/holdout-spec.json`; le 3 scammaro RIGENERATE il 28 dic col
+canone corretto, brief congelati nel manifest, ID stabili — la v1 del campione
+con i brief «cake» è in `golden-holdout-27-v1-brief/` senza immagini). Il
+direttore ha etichettato alla cieca: **14 PASS / 13 FAIL** (G02 recuperato dalle
+etichette parziali, G25 dato a voce: FAIL per il ragù «cioccolato» senza riso
+inzuppato).
+
+| Giudice (rubrica v2, 27 casi) | Accordo | Falsi PASS | Falsi RETRY | Tempo | USD |
+|---|---|---|---|---|---|
+| GLM-5.3-Flash | 48,1% | 0 | **14** | 34 s | 0,0013 |
+| **Nemotron-3.5-Super-VL** | **74,1%** | 2 (G19, G27) | 5 | 6,3 s | 0,0021 |
+
+**Diagnosi dei 14 falsi RETRY di GLM**: 10 sono lamentele su componenti definitivi
+VERI rispetto al brief (melanzane bruciate, orecchiette indistinte, lagane a
+ricciolo, ceci a sfere lucide) — il giudice non hallucina, l'umano è generoso sui
+defining; 4 must-not (2 con erbe = artefatto dei negativi solo-globali del
+campione, dichiarato). GLM 83% di ieri vs 48% di oggi: la soglia dell'umano si
+sposta; la rubrica severa misura quello.
+
+**DECISIONE del direttore (28 dic)**: Nemotron giudice della run, accordo
+dichiarato **~75%** («arrotonda… così si può contare su 3 volte su 4»), sotto
+l'80 del criterio ma dichiarato. Rischio noto e annotato: i 2 falsi PASS (G19
+arancina ragù-cioccolato, G27 lagane) — il costo non è la GPU ma i difetti
+sottili che passano; il contrappeso è il tasso di accettazione misurato nella
+run e le garnish_notes. Applicato: `JUDGE_MODEL = nvidia/Nemotron-3.5-Super-VL`,
+`LLM_PRICE_PER_M = (0.30, 0.90)` (console, verificato), GLM resta PLANNER,
+`pipeline/README.md` e `docs/plan.md` (sezione «The judge») allineati. Canone
+045 alleggerito («dark red-brown» → «red-brown», da G25; il «riso inzuppato» del
+cuore NON è in canone: da riprendere se la run lo mostrerà). Suite 113 verdi.
+Contatore del form fixato (/30 fisso → totale del campione). Pendente: licenze
+(`licences.md` da creare in readiness con Nemotron OpenMDW-1.1), poi SLO e run.
+
 ## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
 
 **Coda per domani, in ordine**:

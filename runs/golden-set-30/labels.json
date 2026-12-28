@@ -1,0 +1,447 @@
+{
+ "G01": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "No dish, no tray. The cake is placed directly on the table."
+ },
+ "G02": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "a tray is visible but cocoa powder is all over the table."
+ },
+ "G03": {
+  "defining": [
+   true,
+   true,
+   false
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "litteraly present a crown of guanciale, not in a figurative way, as it was intended"
+ },
+ "G04": {
+  "defining": [
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "geometric problems. no separate slice visible"
+ },
+ "G05": {
+  "defining": [
+   false,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "bone note present"
+ },
+ "G06": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "[direttore, 27 dic, a posteriori] FAIL: ceci e pasta non mescolati (montagnola di ceci, lagane sul fondo, deboli) e garnish deboli; i defining erano spuntati per singolo componente."
+ },
+ "G07": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "not a plate but a wooden tray, but it is ok."
+ },
+ "G08": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "even if the powder is outside there is a real plate under the cake"
+ },
+ "G09": {
+  "defining": [
+   false,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "the tube does not resemle to the real fried one with bubbles."
+ },
+ "G10": {
+  "defining": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "garnish": [
+   "faint"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "not cut in two halves"
+ },
+ "G11": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "as usual there is some powder (cheese?) outside the plate but I accept it"
+ },
+ "G12": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "there is a fork on the table, "
+ },
+ "G13": {
+  "defining": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "garnish": [
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "not two halves. And the heart of ragu is literal (a heart shaped form! ragu is not realistic,seems ketchup sauce (bias of a model that is US originated?)"
+ },
+ "G14": {
+  "defining": [
+   false,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "no rib bone"
+ },
+ "G15": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "too much regular cubes of meat (but it was in the brief!)"
+ },
+ "G16": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G17": {
+  "defining": [
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "geomteric problems. no separate slice."
+ },
+ "G18": {
+  "defining": [
+   true,
+   false,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "too few chickpeas in respect to the pasta. Lagen too much long"
+ },
+ "G19": {
+  "defining": [
+   false,
+   true,
+   false
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "confuse image. no clear sticks (no wooden skewers)"
+ },
+ "G20": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "too much regula cubes of meat (but it is a fault of the brief)"
+ },
+ "G21": {
+  "defining": [
+   true,
+   false,
+   false,
+   false
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "not the two halves. no heart visible. ragu in ketchup style."
+ },
+ "G22": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [
+   "herbs"
+  ],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "the herb on the top should have been crispy guanciale instead."
+ },
+ "G23": {
+  "defining": [
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "faint"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "off",
+  "verdict": "FAIL",
+  "note": ""
+ },
+ "G24": {
+  "defining": [
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "faint"
+  ],
+  "mustnot": [
+   "scattered"
+  ],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "poor representation of theexternal fried tube"
+ },
+ "G25": {
+  "defining": [
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G26": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G27": {
+  "defining": [
+   true,
+   true
+  ],
+  "garnish": [
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "no bone"
+ },
+ "G28": {
+  "defining": [
+   true,
+   true
+  ],
+  "garnish": [
+   "present",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": "slice is not present but for the rest is a good representation of the dish"
+ },
+ "G29": {
+  "defining": [
+   true,
+   true,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "present"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "PASS",
+  "note": ""
+ },
+ "G30": {
+  "defining": [
+   false,
+   false,
+   true
+  ],
+  "garnish": [
+   "faint",
+   "faint"
+  ],
+  "mustnot": [],
+  "style": "ok",
+  "verdict": "FAIL",
+  "note": "lagane are not present"
+ }
+}

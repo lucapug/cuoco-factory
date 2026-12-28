@@ -36,7 +36,7 @@ commands in the repository's [README](../README.md).
 | Dish render | 1024x1024, 20 steps, guidance 4.5. One batch = 8 options: the same prompt at seeds 7–14 (`DISH_SEED` + the option's index); at most 3 batches per record |
 | Dish style | The series language in `settings.py`: an illustrated scene with the dish rendered in photographic materials (the director's verdict of 2026-12-20, "deep") |
 | Voice model | Chatterbox Multilingual, cloned from the committed synthetic reference `assets/voice/nonna-ref.wav` (exaggeration 0.8, tail-trimmed); Kokoro `im_nicola` as the fallback — see [docs/voice-selection.md](../docs/voice-selection.md) |
-| Judge | `zai-org/GLM-5.3-Flash` on Nebius Token Factory, pinned, no fallback |
+| Judge | `nvidia/Nemotron-3.5-Super-VL` on Nebius Token Factory, pinned, no fallback — chosen on the golden-set agreement (74%, declared ~75%); GLM-5.3-Flash stays the planner |
 | Dish GPU | H100 spot (Endpoint) · Voice GPU: H100 spot (Job, `santa-worker` image). The plan targets L40S, which had no spot capacity on 2026-12-09: the substitution is in the trace's `gpu_events` |
 | Bucket layout | `cuoco/runs/<run_id>/` — trace.json + assets |
 

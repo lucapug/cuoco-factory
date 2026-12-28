@@ -1,0 +1,48 @@
+{
+ "run_id": "20261228T073355Z-golden-stills",
+ "purpose": "golden set stills, never in the run: seeds from 1001",
+ "pin": {
+  "size": "1024x1024",
+  "steps": 20,
+  "guidance": 4.5,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc"
+ },
+ "negative_prompt": "text, letters, numbers, signatures, watermarks, artist marks, logo, people, scattered food on the table, ingredients outside the plate",
+ "platform": "gpu-h100-sxm",
+ "gpu_costs": [
+  {
+   "item": "sana endpoint [gpu-h100-sxm]",
+   "seconds": 263.02022058400007,
+   "gen_s": null,
+   "usd_per_hour": 2.189,
+   "usd": 0.15993090634954896
+  }
+ ],
+ "prompts": {
+  "014": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round frittata di scammaro, a low flat disc of pan-fried spaghetti, about two fingers thick, with a crisp golden-brown crust on both flat faces; the cut side showing glossy spaghetti strands packed and set into a firm disc by the pan-frying, studded with the lean condiment \u2014 black Gaeta olives, capers, raisins and pine nuts visible among the strands. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light"
+ },
+ "stills": [
+  {
+   "record": "014",
+   "recipe": "frittata di scammaro",
+   "seed": 1004,
+   "path": "014_g_s1004_20261228-083736_m9w.png",
+   "gen_s": 5.66
+  },
+  {
+   "record": "014",
+   "recipe": "frittata di scammaro",
+   "seed": 1005,
+   "path": "014_g_s1005_20261228-083738_s0x.png",
+   "gen_s": 2.01
+  },
+  {
+   "record": "014",
+   "recipe": "frittata di scammaro",
+   "seed": 1006,
+   "path": "014_g_s1006_20261228-083740_qxe.png",
+   "gen_s": 2.1
+  }
+ ]
+}

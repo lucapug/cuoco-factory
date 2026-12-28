@@ -1,0 +1,58 @@
+[
+ {
+  "model": "zai-org/GLM-5.3-Flash",
+  "labelled": 27,
+  "judged": 27,
+  "agree": 13,
+  "agreement": 48.1,
+  "human_pass": 14,
+  "false_pass": [],
+  "false_retry": [
+   "G01 (002)",
+   "G02 (095)",
+   "G03 (050)",
+   "G06 (002)",
+   "G07 (095)",
+   "G10 (053)",
+   "G12 (050)",
+   "G13 (050)",
+   "G15 (002)",
+   "G16 (095)",
+   "G20 (021)",
+   "G21 (095)",
+   "G23 (053)",
+   "G24 (021)"
+  ],
+  "tokens_in_out": [
+   55432,
+   55413
+  ],
+  "usd": 0.036,
+  "seconds_per_judgement": 34.0
+ },
+ {
+  "model": "nvidia/Nemotron-3.5-Super-VL",
+  "labelled": 27,
+  "judged": 27,
+  "agree": 20,
+  "agreement": 74.1,
+  "human_pass": 14,
+  "false_pass": [
+   "G19 (045)",
+   "G27 (095)"
+  ],
+  "false_retry": [
+   "G06 (002)",
+   "G07 (095)",
+   "G10 (053)",
+   "G20 (021)",
+   "G23 (053)"
+  ],
+  "tokens_in_out": [
+   51025,
+   45946
+  ],
+  "usd": 0.0567,
+  "seconds_per_judgement": 6.3
+ }
+]

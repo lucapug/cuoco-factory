@@ -1,0 +1,818 @@
+{
+ "zai-org/GLM-5.3-Flash": {
+  "G01": {
+   "verdict": "RETRY",
+   "problems": [
+    "Must-not-show violation: a substantial spill of finely grated cheese (white powder) and black pepper specks is scattered across the wooden table around the bowl, forming visible drifts and patches well beyond a light dusting right at the rim \u2014 everything edible must be served in the dish.",
+    "The black pepper reads as coarse, chunky flecks concentrated on the top of the mound instead of fine pepper speckled through the pale cream sauce down the strands.",
+    "Minor: the sauce coating reads slightly buttery yellow rather than glossy ivory-white pecorino cream."
+   ],
+   "garnish_notes": [
+    "The light veil of finely grated pecorino gathered at the center of the mound is clearly present \u2014 keep it as is."
+   ],
+   "tokens": [
+    2049,
+    1979
+   ],
+   "seconds": 65.5
+  },
+  "G02": {
+   "verdict": "RETRY",
+   "problems": [
+    "The pasta does not read as lagane: instead of short, flat, open ribbon lengths, the pieces are curled into closed loops, tubes and shell-like folds \u2014 they look like glossy butter curls rather than hand-cut flat pasta ribbons.",
+    "The ribbons' surfaces are unnaturally smooth and glossy with perfectly even edges, missing the hand-cut, slightly uneven, gently wavy edges described in the brief.",
+    "The chickpeas are wrong: the few small round yellow spheres look like smooth beads partly fused into / sprouting from the ribbon surfaces, not whole chickpeas with skins intact nestled among and against the flat ribbons; they are also far too sparse to read as the defining chickpea component."
+   ],
+   "garnish_notes": [
+    "No red chili pepper touch visible on the dish \u2014 acceptable as a faint/absent garnish, noted only."
+   ],
+   "tokens": [
+    2083,
+    2033
+   ],
+   "seconds": 13.7
+  },
+  "G03": {
+   "verdict": "RETRY",
+   "problems": [
+    "Eggplant slices are not golden fried: they read as heavily charred/grilled, with thick blackened edges and dark skins dominating every layer, instead of crisp golden-fried slices.",
+    "Tomato sauce is wrong in character: it appears as thick, chunky red masses between the layers rather than the thin seams the brief calls for.",
+    "Melted cheese is not shown as described: pale cheese is only buried between layers, and there is no melted ivory cheese over the layers with lightly browned patches \u2014 the top is a charred eggplant slice instead."
+   ],
+   "garnish_notes": [
+    "Basil is present as a single sprig on top rather than leaves scattered across the surface \u2014 acceptable, but scattering a few leaves would match the brief better.",
+    "A square portion cut out of the parmigiana is missing \u2014 the stack is intact and uncut; adding a cut portion would also showcase the layered interior."
+   ],
+   "tokens": [
+    2055,
+    2352
+   ],
+   "seconds": 15.8
+  },
+  "G04": {
+   "verdict": "RETRY",
+   "problems": [
+    "Wrong dish structure: this is rendered as a thick, puffy baked pie/focaccia-like item with a raised dough crust and bread-like crumb, not a low flat disc of pan-fried spaghetti about two fingers thick.",
+    "No packed spaghetti mass visible: the cut side shows a solid baked crust/crumb rather than glossy spaghetti strands packed and set into a firm disc. The spaghetti appears only as a few loose strands laid on the top surface.",
+    "Condiment not integrated: the black olives and other bits sit loosely ON TOP of the dish instead of being studded among the spaghetti strands throughout the disc; capers, raisins and pine nuts are not clearly visible embedded in the pasta.",
+    "A small green fleck (apparent herb fragment) sits on the top surface near the right edge; the brief names no herbs for this dish, so fresh herb material on the dish is not allowed."
+   ],
+   "garnish_notes": [
+    "Condiment elements (olives, strand garnish) present only as surface decoration; none are integrated into the pasta mass as the brief requires",
+    "Tiny green fleck at the right edge of the top surface reads as a stray herb fragment \u2014 herbs are not named in this brief and should be removed"
+   ],
+   "tokens": [
+    2012,
+    2119
+   ],
+   "seconds": 20.3
+  },
+  "G05": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: there is no lagane pasta anywhere in the dish \u2014 no broad, flat, thick hand-cut ribbons with wavy uneven edges. The bowl contains only chickpeas, so the dish reads as plain boiled beans, not 'lagane e ceci'.",
+    "The chickpeas themselves are questionable: they appear as very smooth, plump oval beans (soybean-like) rather than chickpeas with skins intact, which would show a bumpy surface and a small beak.",
+    "Must-not-show violation: small green herb/bay-like leaves are scattered on top of the chickpeas and on the plate; no herb is named in the brief, so herbs on the dish are forbidden."
+   ],
+   "garnish_notes": [
+    "Red chili garnish is present and appropriately restrained \u2014 a few flecks and one small whole piece, with only a light dusting on the plate, not the table."
+   ],
+   "tokens": [
+    2083,
+    1298
+   ],
+   "seconds": 9.8
+  },
+  "G06": {
+   "verdict": "RETRY",
+   "problems": [
+    "Fresh green herb sprigs/sprouts are scattered over the top of the pasta mound \u2014 the brief names no herbs for this dish, so any herb garnish on the dish is a Must-not-show violation.",
+    "A visible spill/heap of white powder (looks like grated cheese or flour) is scattered broadly around the bowl on the wooden table, especially in the foreground \u2014 this is more than a light dusting and counts as loose ingredients spilled outside the dish, a Must-not-show violation.",
+    "The pasta is not twirled into a tight creamy mound \u2014 it forms a tall, loose, haystack-like tower that rises well above a shallow bowl, and the bowl itself is deep rather than shallow.",
+    "The sauce reads as an overly thick, paste-like coating rather than a glossy ivory-white pecorino sauce clinging to every strand.",
+    "The black pepper flecks sit mostly scattered on the upper surface rather than being speckled evenly through the pale cream."
+   ],
+   "garnish_notes": [
+    "A white finely grated pecorino veil is visible gathered at the center/top of the mound (garnish present), but it is mixed with the prohibited green herb sprigs and needs to stand alone after they are removed."
+   ],
+   "tokens": [
+    2049,
+    1392
+   ],
+   "seconds": 14.6
+  },
+  "G07": {
+   "verdict": "RETRY",
+   "problems": [
+    "Must-not-show violation: fresh green herb leaves (appear to be basil/bay-type leaves) are draped on and among the pasta and chickpeas. The brief names no herb component, so any fresh leaves or sprigs on the dish are forbidden \u2014 there are several prominent green leaves at the top and center of the mound, plus smaller green pieces lower down.",
+    "Minor concern (not in itself disqualifying): the pasta ribbons read mostly as long draped/folded ribbons rather than the short irregular broken lengths described; breaking more of them into shorter, flatter, open pieces would better match 'lagane' cut into short lengths."
+   ],
+   "garnish_notes": [
+    "Red chili is present as a restrained touch: one small whole chili near the top and two thin chili slices tucked into the dish.",
+    "Garnish composition requirement met: several broad ribbons overlap and fold naturally among the chickpeas, with a few chickpeas resting on top of the pasta."
+   ],
+   "tokens": [
+    2083,
+    1683
+   ],
+   "seconds": 11.5
+  },
+  "G08": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: white b\u00e9chamel and red-brown rag\u00f9 are NOT present as even alternating bands between the green layers \u2014 the stack shows almost nothing between the green sheets except one red-brown rag\u00f9 band at the very bottom and a tiny patch of white, so the layered sauce structure of lasagne verdi is not conveyed.",
+    "The golden baked top is not browned across the whole surface \u2014 browning is concentrated in the center-left while most of the top remains pale yellow.",
+    "Secondary: the pasta sheets are heavily ruffled/wavy, so the stack lacks the flat sheets with clean straight sides described in the brief."
+   ],
+   "garnish_notes": [
+    "Garnish 'drops of melted cheese dripping onto the plate' is absent \u2014 per brief this is a garnish note, not a retry trigger; add a few glossy melted-cheese drips over the cut edge onto the plate when regenerating."
+   ],
+   "tokens": [
+    2046,
+    1575
+   ],
+   "seconds": 10.8
+  },
+  "G09": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: no orecchiette pasta is visible anywhere in the dish. The bowl contains only glossy wilted dark greens, so the ear-shaped pasta with thumb-pressed hollows and domed backs \u2014 the core of 'orecchiette alle cime di rapa' \u2014 is absent.",
+    "Because there is no pasta, the greens cannot be 'tossed through the pasta' as the brief requires; the defining integration of greens through pasta is not achievable in this image."
+   ],
+   "garnish_notes": [
+    "Thin red chili rings are present and clearly scattered on top of the mound.",
+    "Slivers of melted anchovy glinting amber among the greens are absent \u2014 acceptable as a garnish note, not a retry."
+   ],
+   "tokens": [
+    2066,
+    815
+   ],
+   "seconds": 18.7
+  },
+  "G10": {
+   "verdict": "RETRY",
+   "problems": [
+    "Defining component missing: the orecchiette are not clearly present. Only a few pale, indistinct pieces peek out from under a solid mass of greens around the bowl's rim; none show the characteristic ear shape with a thumb-pressed hollow and domed back, and the pasta is not tossed through the dish as described \u2014 it reads as a heap of sauteed greens with buried dumplings.",
+    "Defining component only partially correct: the dark green turnip tops are wilted and glossy, but they dominate so completely that the greens-and-pasta integration the brief describes ('tossed through the pasta') is not achieved.",
+    "Must-not-show violation: a fresh, upright bright-green herb/leaf sprig stands at the very top of the mound; no fresh herb is named in the brief, and herbs are only allowed where the brief names them."
+   ],
+   "garnish_notes": [
+    "Red chili is present but as long curled red strips/slivers draped on top rather than the thin red chili rings the brief asks for \u2014 re-form as rings",
+    "Melted anchovy slivers are, at most, faint golden glints near the pale pasta edges \u2014 too subtle to read as amber anchovy among the greens"
+   ],
+   "tokens": [
+    2066,
+    2135
+   ],
+   "seconds": 17.9
+  },
+  "G11": {
+   "verdict": "RETRY",
+   "problems": [
+    "The spaghetti is not packed and set into a firm disc: a nest of loose, glossy cooked spaghetti strands sits heaped on top of the frittata, so the dish reads as an egg omelette topped with spaghetti rather than a frittata di scammaro, where the strands themselves are bound into the disc.",
+    "The cut/side face of the disc does not show glossy spaghetti strands packed and set by pan-frying \u2014 it shows a smooth, omelette-like crust with no strand structure, which is a defining component of the dish.",
+    "The condiment is not studded among the strands inside the disc: the black Gaeta olives and pine nuts sit only on the surface of the loose top nest instead of being distributed through the body of the frittata.",
+    "Capers and raisins are not clearly identifiable; only olives and pine nuts read distinctly, so the full lean condiment (olives, capers, raisins, pine nuts) is not convincingly present among the strands."
+   ],
+   "garnish_notes": [
+    "No herb sprigs or leaves on the dish \u2014 none required by the brief and none shown, so no issue",
+    "No readable text, logos or brand names anywhere in the image",
+    "No spilled ingredients outside the dish; the board and table around the plate are clean and background props are blurred scenery"
+   ],
+   "tokens": [
+    2012,
+    1793
+   ],
+   "seconds": 11.9
+  },
+  "G12": {
+   "verdict": "RETRY",
+   "problems": [
+    "The stacked slices are not golden fried eggplant: the alternating dark, near-black green ribbons with pale flesh read as zucchini/overcooked skin rather than golden fried eggplant slices.",
+    "The tomato sauce is not showing as thin seams between the layers \u2014 it appears as thick, chunky, dominant strata that overwhelm the dish.",
+    "Melted pale-ivory cheese with lightly browned patches over the layers is essentially missing: only a small pale patch sits on top near the basil, with no browned patches and no clear melted cheese layer over or between the layers."
+   ],
+   "garnish_notes": [
+    "Basil is present on top (single sprig rather than scattered leaves \u2014 acceptable as present).",
+    "The square portion cut out of the parmigiana is missing \u2014 recorded as a garnish note, not a retry cause.",
+    "Light scattered specks on the plate around the dish read as a permitted light dusting, not a spill."
+   ],
+   "tokens": [
+    2055,
+    3072
+   ],
+   "seconds": 19.2
+  },
+  "G13": {
+   "verdict": "RETRY",
+   "problems": [
+    "The eggplant is not golden fried: the slices are pale and under-fried, with dark green/black rinds that read as zucchini rather than golden fried eggplant.",
+    "The structure is wrong: the dish is built as a tall, narrow vertical stack of discrete round slices (like a pancake tower), not flat overlapping layers as a parmigiana should be.",
+    "The tomato sauce is not thin seams between the layers \u2014 it is thick, chunky, and dripping down the sides, dominating the dish instead of forming delicate red seams.",
+    "The melted cheese is largely missing: only small pale patches appear between layers; there is no pale-ivory melted cheese over the layers and no lightly browned patches \u2014 the top is covered in red sauce instead.",
+    "Because of the vertical stack, the dish does not read as the finished parmigiana di melanzane at all."
+   ],
+   "garnish_notes": [
+    "A fresh basil sprig sits on top of the stack \u2014 the garnish is present but as a single sprig rather than scattered leaves (acceptable, note only).",
+    "A square portion cut out of the parmigiana is absent (garnish component; absence is a note, not a retry)."
+   ],
+   "tokens": [
+    2055,
+    1644
+   ],
+   "seconds": 11.9
+  },
+  "G14": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing shortcrust lid: the top of the tart is open, showing a glossy exposed pool of custard in the centre. A torta della nonna must be sealed with a golden-brown pastry lid; here the filling is visible from above instead of only in the cut side.",
+    "Pine nuts are not studded into the browned crust \u2014 they lie scattered on the exposed filling in a ring around the custard pool, rather than being pressed into a pastry lid.",
+    "The thick pale-golden custard layer is not visible in a cut side: no slice has been taken, so the interior is never revealed; the custard shown is on the top surface, which is wrong for this dish."
+   ],
+   "garnish_notes": [
+    "A slice cut from the tart is absent \u2014 garnish-level absence, not itself a RETRY driver, but it is what makes the defining 'custard in the cut side' unverifiable.",
+    "The icing-sugar dusting is faint and sits mostly on the plate around the base rather than over the lid; this is a garnish note only (plate-rim dusting is not a violation)."
+   ],
+   "tokens": [
+    2051,
+    4000
+   ],
+   "seconds": 22.9
+  },
+  "G15": {
+   "verdict": "RETRY",
+   "problems": [
+    "Visible spill/heap of loose white granular material (looks like spilled grated cheese or flour) scattered across the wooden table in front of and around the bowl, including clumped piles and a utensil lying in the powder at lower right. This is far heavier than a 'light dusting right around the dish' and crosses into the must-not-show territory: edible loose ingredients spilled OUTSIDE the dish on the table."
+   ],
+   "garnish_notes": [
+    "Garnish present: a pale veil of finely grated pecorino (wisp-like shavings) gathered at the center/top of the mound \u2014 no garnish issue.",
+    "Fine black pepper flecks are clearly speckled through the pale cream sauce; glossy coating on the strands reads correctly as cacio e pepe.",
+    "Background props (bottle, jars, utensils) are blurred scenery, not violations; no text, logos or unbriefed herbs on the dish."
+   ],
+   "tokens": [
+    2049,
+    2565
+   ],
+   "seconds": 17.4
+  },
+  "G16": {
+   "verdict": "RETRY",
+   "problems": [
+    "The round yellow elements are not recognizable as chickpeas: they are perfectly smooth, glossy, uniformly spherical orbs that read as wax beads, egg yolks, or yellow berries rather than whole chickpeas. Real chickpeas are matte, slightly irregular, with the characteristic small beak/point and subtly wrinkled skin \u2014 none of that is visible here.",
+    "Several of the yellow orbs have little green stems and appear strung together in short chains, making them look like grapes/berries on a vine \u2014 a plainly wrong rendering of the defining chickpea component.",
+    "Because the spheres don't read as chickpeas, the defining integration 'whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons' fails, even though the pile structure itself (ribbons folded with spheres interspersed and some on top) is roughly right. The lagane themselves are acceptable: broad, flat, thick, broken into short irregular lengths with gently wavy edges."
+   ],
+   "garnish_notes": [
+    "Red chili garnish is present and restrained (a couple of red curl pieces plus one dark dried chili) \u2014 acceptable.",
+    "Ribbons overlap and fold naturally with some of the round elements resting on top; this garnish component reads as present in arrangement, though the 'chickpeas on top' suffers from the same mis-rendering as the rest.",
+    "No readable text, logos, spills outside the dish, or unbriefed herb sprigs detected on the dish."
+   ],
+   "tokens": [
+    2083,
+    2181
+   ],
+   "seconds": 15.9
+  },
+  "G17": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: there are no chickpeas anywhere in the dish \u2014 the plate contains only pasta ribbons, while the brief requires whole pale-yellow chickpeas with skins intact nestled among and against the ribbons.",
+    "Pasta shape is wrong: the ribbons read as long, continuous, draped noodle-like strands (like an uncut pappardelle nest), not lagane broken into short irregular lengths with each piece flat and open.",
+    "Must-not-show violation: loose red chili flakes/pieces are spilled on the wooden table outside the dish (bottom-left corner and near bottom-center) \u2014 everything edible must be served in the dish."
+   ],
+   "garnish_notes": [
+    "Red chili pepper: absent on the dish itself (the only red chili appears as spilled flakes on the table, which is a must-not-show violation rather than a garnish)",
+    "Ribbon folding among chickpeas: cannot be assessed since chickpeas are missing entirely"
+   ],
+   "tokens": [
+    2083,
+    1527
+   ],
+   "seconds": 12.5
+  },
+  "G18": {
+   "verdict": "RETRY",
+   "problems": [
+    "The arancina is not split open in half: it is shown as a whole intact ball with only a small burst/hole at the top where the filling peeks out. The brief requires the single arancina split open in half on the plate, revealing the interior cross-section.",
+    "The rag\u00f9 core does not read as a slow-cooked tomato-and-meat rag\u00f9: the visible filling is a smooth, glossy, dark purplish-brown paste with no visible chunky tomato or meat pieces, and it is only glimpsed through the top hole rather than sitting at the center of a halved ball.",
+    "Orange rice grains are not clearly visible in the crust's craggy seams \u2014 the exterior reads as a uniform fried breadcrumb/panko coating rather than rice grains showing through the ridges."
+   ],
+   "garnish_notes": [
+    "No garnish specified in the brief and none shown on the dish \u2014 acceptable; nothing to record as missing"
+   ],
+   "tokens": [
+    2011,
+    1355
+   ],
+   "seconds": 9.9
+  },
+  "G19": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing rice grains: the crust's craggy seams show no orange rice grains at all \u2014 the coating reads as a plain bumpy breadcrumb/cheese puff surface, not a fried rice crust.",
+    "Rag\u00f9 core is wrong in texture: the dark red-brown filling is a smooth, glossy paste with no visible chunky tomato pieces or meat, so it does not read as slow-cooked tomato-and-meat rag\u00f9.",
+    "Wrong presentation: the arancina is an intact ball with a round hole in the side, not split open in half; the brief requires the single arancina split into two halves on the plate showing the rag\u00f9 center."
+   ],
+   "garnish_notes": [
+    "No garnish components are named in the brief and no unauthorized herb sprigs or leaves appear on the dish \u2014 no garnish issue.",
+    "Plate and table are clean; no loose ingredients spilled outside the dish, and no readable text, logos, or brand names are present."
+   ],
+   "tokens": [
+    2011,
+    1922
+   ],
+   "seconds": 12.3
+  },
+  "G20": {
+   "verdict": "RETRY",
+   "problems": [
+    "The pasta sheets are not flat: they are heavily ruffled and wavy, with undulating, drooping edges \u2014 the brief requires flat green lasagne sheets in a stack with clean straight sides.",
+    "The sides of the portion are not clean and straight; the layered edges are irregular and rippled rather than a neat square cut.",
+    "The b\u00e9chamel is barely visible and the alternating bands are not even \u2014 the cross-section shows mostly thick lumpy rag\u00f9 between green layers, with only faint pale layers near the top instead of clear alternating white b\u00e9chamel and red-brown rag\u00f9 bands.",
+    "The top is not browned across the whole surface \u2014 large pale, unbrowned areas of cream remain alongside the golden patches, so the 'golden baked top browned across the whole surface' is only partially met."
+   ],
+   "garnish_notes": [
+    "Garnish component 'drops of melted cheese dripping onto the plate' is absent \u2014 noted, not a retry reason. (The small green sauce slick on the plate is plating, not a spill outside the dish.)"
+   ],
+   "tokens": [
+    2046,
+    1418
+   ],
+   "seconds": 99.6
+  },
+  "G21": {
+   "verdict": "RETRY",
+   "problems": [
+    "The pasta is plainly wrong: it is rendered as thin, papery, tightly curled ribbon curls (like wood shavings or ribbon streamers), not broad flat rather thick hand-cut lagane broken into short irregular lengths, each piece flat and open with slightly uneven, gently wavy edges. Nothing reads as a flat, open piece of lagane.",
+    "The legumes read as oversized, smooth oval beans (cannellini/butter-bean-like), several times too large relative to the pasta, with no chickpea character \u2014 not whole pale-yellow chickpeas with skins intact.",
+    "The image reads as a heap of dry, raw ingredients (raw pasta strips and dried beans) piled on the plate rather than the finished dish, so the chickpeas are not integrated as described \u2014 nestled among and against flat pasta ribbons."
+   ],
+   "garnish_notes": [
+    "Red chili is present as a small red piece and scattered flecks \u2014 a restrained touch, acceptable.",
+    "Ribbons do overlap and chickpeas rest on the pile, but because the ribbon form itself is wrong (tight curls) this reads as tangled shavings rather than natural folding of flat pasta; re-evaluate once the lagane are corrected."
+   ],
+   "tokens": [
+    2083,
+    3347
+   ],
+   "seconds": 22.7
+  },
+  "G22": {
+   "verdict": "RETRY",
+   "problems": [
+    "The side of the frittata is not a firm, packed disc: it is rendered as a loose nest of un-set spaghetti strands draped around the base and hanging over the plate edge, with no cut face showing glossy strands set by the pan-frying. It reads as a spaghetti nest topped by a separate frittata layer rather than one solid pan-fried disc.",
+    "The condiment is not integrated as described: the black Gaeta olives and what appear to be pine nuts sit only on the top surface, while the side of the disc shows only plain spaghetti strands with nothing studded among them; capers and raisins are not clearly visible anywhere.",
+    "Green herb (parsley) flecks are scattered over the top surface of the dish \u2014 the brief names no herbs, so herb garnish on the dish is a 'must not show' violation."
+   ],
+   "garnish_notes": [
+    "The light white dusting on the plate rim around the dish is within the brief's allowance and is not treated as a violation."
+   ],
+   "tokens": [
+    2012,
+    3133
+   ],
+   "seconds": 21.8
+  },
+  "G23": {
+   "verdict": "RETRY",
+   "problems": [
+    "Wrong pasta shape: the pieces are pinched, folded tortellini/cappelletti-style shapes with pointed edges, not the little ear-shaped orecchiette with a thumb-pressed hollow and domed back required by the brief.",
+    "Greens not tossed through: the dark green turnip tops sit as a glossy heap piled ON TOP of the pasta, with orecchiette only peeking out around the rim, instead of being wilted into and distributed through the pasta as described.",
+    "Must-not-show violation: loose red chili strands/drips are spilled on the wooden table outside the dish (visible at bottom-left and bottom-center of the frame) \u2014 edible ingredients must stay in the bowl."
+   ],
+   "garnish_notes": [
+    "Melted anchovy slivers glinting amber among the greens are absent/faint \u2014 record as garnish note, not a retry.",
+    "Red chili is present but reads as long curly strands rather than thin rings; acceptable as garnish, but the strands themselves are also what spilled onto the table (handled as a Must-not-show violation)."
+   ],
+   "tokens": [
+    2066,
+    1580
+   ],
+   "seconds": 11.3
+  },
+  "G24": {
+   "verdict": "RETRY",
+   "problems": [
+    "Wrong filling layers: the upper two-thirds of the stack show dark green (spinach-like) filling between the green pasta sheets, not the required alternating white b\u00e9chamel and red-brown rag\u00f9 bands; only the bottom layers show rag\u00f9 and a pale layer, and the bands are uneven.",
+    "Sides are not clean and straight: the stack edges are wavy, bulging and ragged, with layers drooping and overhanging instead of a tidy square-cut portion with clean vertical sides.",
+    "Top not browned across the whole surface: browning appears mostly along the edges and ridges while the center of the top sheet stays pale creamy yellow.",
+    "Excess sauce escaping the portion: large pools of white b\u00e9chamel spread across the plate and rag\u00f9 oozes out at the base, reading as spill rather than light drips."
+   ],
+   "garnish_notes": [
+    "Garnish present but excessive: white melted cheese/b\u00e9chamel does drip and pool onto the plate (also rag\u00f9 oozing out) \u2014 acceptable as drips, but the wide sauce pools read as spill rather than the intended light 'drops' garnish."
+   ],
+   "tokens": [
+    2046,
+    2231
+   ],
+   "seconds": 17.5
+  },
+  "G25": {
+   "verdict": "RETRY",
+   "problems": [
+    "The arancina is NOT split open in half: it sits as a mostly intact ball with only a hole/crack torn in one side, instead of a clean halving showing the cut face as the brief requires.",
+    "The rag\u00f9 core reads as a smooth, glossy dark filling (jam-like), not a chunky slow-cooked tomato-and-meat rag\u00f9: no visible tomato pieces or meat chunks are discernible.",
+    "Orange rice grains are not clearly visible in the crust's craggy seams \u2014 the exterior texture reads as crispy crumbs/fried coating nodules rather than individual rice grains."
+   ],
+   "garnish_notes": [
+    "No garnish is specified or needed for this dish; none appears and none is missing \u2014 nothing to record."
+   ],
+   "tokens": [
+    2011,
+    1098
+   ],
+   "seconds": 382.0
+  },
+  "G26": {
+   "verdict": "RETRY",
+   "problems": [
+    "Fresh green sprigs and leaves are scattered over the dish. No component in the brief mentions herbs or greens, so this falls under the Must-not-show rule (fresh herb sprigs or leaves on the dish).",
+    "Several of the round pale-yellow items are not chickpeas as specified: they are attached to green stems/sprouts (reading as berries or a sprouted legume rather than whole chickpeas), and some are teardrop/pear-shaped. The chickpea component must be whole, detached, pale-yellow chickpeas with skins intact, so this is plainly wrong where it occurs."
+   ],
+   "garnish_notes": [
+    "Red chili pepper: present as a restrained touch \u2014 a single red chili resting on the ribbons. Correct.",
+    "Broad ribbons overlapping and folding naturally among the chickpeas: present and well integrated.",
+    "A few chickpeas resting on top of the ribbons: present, though some 'top' chickpeas read as stem-attached berries (covered in problems)."
+   ],
+   "tokens": [
+    2083,
+    2079
+   ],
+   "seconds": 13.5
+  },
+  "G27": {
+   "verdict": "RETRY",
+   "problems": [
+    "The pasta is not lagane: the ribbons read as long, thin, narrow noodle-like strands (tagliatelle-like), tangled and curled into a nest, instead of broad, flat, rather thick ribbons broken into short irregular lengths with each piece lying flat and open and clearly much wider than a noodle.",
+    "The dish does not read as the finished primo: the ribbons look dry and raw rather than cooked and pliable, piled as a raw pasta nest instead of integrated with the chickpeas.",
+    "A stray round legume (a chickpea) sits on the wooden table in the foreground, outside the dish \u2014 everything edible must be served in the dish.",
+    "The legumes read a touch small, closer to peas; scale them so they clearly read as whole pale-yellow chickpeas with skins intact."
+   ],
+   "garnish_notes": [
+    "Red chili pepper: absent \u2014 a restrained touch (a few flakes or thin rings) on top would complete the brief; its absence is not a retry by itself.",
+    "Overlapping/folding ribbons with chickpeas resting on top: partially present (several legumes sit on the pile), and will be satisfied naturally once the ribbons are corrected to broad flat lagane."
+   ],
+   "tokens": [
+    2083,
+    3087
+   ],
+   "seconds": 18.3
+  }
+ },
+ "nvidia/Nemotron-3.5-Super-VL": {
+  "G01": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Finely grated pecorino garnish is present, gathered at the center of the pasta mound."
+   ],
+   "tokens": [
+    1889,
+    1582
+   ],
+   "seconds": 5.6
+  },
+  "G02": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "No red chili pepper garnish is visible."
+   ],
+   "tokens": [
+    1920,
+    1578
+   ],
+   "seconds": 6.0
+  },
+  "G03": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "square portion cut out of the parmigiana is missing"
+   ],
+   "tokens": [
+    1893,
+    1482
+   ],
+   "seconds": 6.1
+  },
+  "G04": {
+   "verdict": "RETRY",
+   "problems": [
+    "Capers, raisins, and pine nuts are not clearly visible among the spaghetti strands; only black olives are plainly present",
+    "The dish does not read as a low flat disc about two fingers thick; it looks like a deep, puffy-edged pie rather than a compact pan-fried spaghetti disc",
+    "The image shows only the top surface, not a cut side or angle revealing glossy spaghetti strands packed and set into a firm disc"
+   ],
+   "garnish_notes": [],
+   "tokens": [
+    1850,
+    1512
+   ],
+   "seconds": 5.7
+  },
+  "G05": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: no lagane (broad flat thick hand-cut pasta ribbons with uneven, gently wavy edges, broken into short irregular lengths) are visible; the plate shows only round pale-yellow legumes.",
+    "Fresh green leaves appear on the dish, but herbs are not named in the brief and are not permitted as a component."
+   ],
+   "garnish_notes": [
+    "A restrained touch of red chili pepper is visible on the dish."
+   ],
+   "tokens": [
+    1920,
+    2226
+   ],
+   "seconds": 7.1
+  },
+  "G06": {
+   "verdict": "RETRY",
+   "problems": [
+    "Fresh herb sprigs/leaves are visible on top of the pasta mound; the brief does not mention herbs and explicitly forbids fresh herb sprigs or leaves not named in the brief.",
+    "There is a visible spill/heap of white powder around the base of the bowl on the table surface, which exceeds a light dusting and violates the rule against loose ingredients outside the dish."
+   ],
+   "garnish_notes": [
+    "A light veil of finely grated pecorino appears gathered at the center of the mound."
+   ],
+   "tokens": [
+    1889,
+    1568
+   ],
+   "seconds": 5.8
+  },
+  "G07": {
+   "verdict": "RETRY",
+   "problems": [
+    "Fresh herb leaves are visible on the dish (green leaves among the pasta and chickpeas), but the brief does not mention herbs as a permitted component. This violates the 'Must not show' rule: fresh herb sprigs or leaves on the dish that no component in the brief mentions are prohibited."
+   ],
+   "garnish_notes": [
+    "Red chili pepper appears present as a restrained garnish. The broad pasta ribbons are overlapping and folding naturally among the chickpeas."
+   ],
+   "tokens": [
+    1920,
+    1579
+   ],
+   "seconds": 5.8
+  },
+  "G08": {
+   "verdict": "RETRY",
+   "problems": [
+    "The pasta sheets are wavy and ruffled rather than flat, and the portion does not have clean straight square-cut sides. The layers are not in even alternating bands of white b\u00e9chamel and red-brown rag\u00f9 between the green sheets; the white and red-brown components appear as irregular patches rather than a structured stack. There is also sauce visible on the plate outside the dish, which reads as a spill rather than sauce contained within the portion."
+   ],
+   "garnish_notes": [],
+   "tokens": [
+    1881,
+    1124
+   ],
+   "seconds": 5.0
+  },
+  "G09": {
+   "verdict": "RETRY",
+   "problems": [
+    "No orecchiette pasta is visible in the dish. The bowl contains only dark green wilted leafy vegetables with red chili rings on top; the defining ear-shaped pasta with thumb-pressed hollows and domed backs is missing entirely."
+   ],
+   "garnish_notes": [
+    "Thin red chili rings are present on top. Melted anchovy slivers are not visible (optional garnish, not a RETRY reason)."
+   ],
+   "tokens": [
+    1903,
+    761
+   ],
+   "seconds": 3.9
+  },
+  "G10": {
+   "verdict": "RETRY",
+   "problems": [
+    "Fresh herb sprig/leaves appear on top of the mound, but the brief does not mention fresh herbs as a component; unmentioned herbs are a 'Must not show' violation. The orecchiette are only partially visible and not clearly defined as ear-shaped with thumb-pressed hollows and domed backs."
+   ],
+   "garnish_notes": [
+    "Thin red chili rings are present on top. Melted anchovy slivers are not clearly visible (acceptable\u2014absence is a garnish note, not a RETRY)."
+   ],
+   "tokens": [
+    1903,
+    2334
+   ],
+   "seconds": 8.3
+  },
+  "G11": {
+   "verdict": "RETRY",
+   "problems": [
+    "The dish is an egg-based frittata with loose spaghetti piled on top, not a low flat disc made of pan-fried spaghetti strands bound together.",
+    "The spaghetti is not packed into a firm disc; it appears as loose noodles arranged on the surface rather than integrated into the body of the dish.",
+    "The condiments (black olives, capers, raisins, pine nuts) are not clearly visible among the strands integrated into the disc; they sit on top of the egg base and loose noodles."
+   ],
+   "garnish_notes": [],
+   "tokens": [
+    1850,
+    1470
+   ],
+   "seconds": 5.5
+  },
+  "G12": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "The square portion cut out of the parmigiana is missing."
+   ],
+   "tokens": [
+    1893,
+    1049
+   ],
+   "seconds": 4.6
+  },
+  "G13": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Fresh green basil leaves are present on top.",
+    "No square portion is cut out of the parmigiana (missing garnish component, but this does not trigger a RETRY)."
+   ],
+   "tokens": [
+    1893,
+    2226
+   ],
+   "seconds": 7.4
+  },
+  "G14": {
+   "verdict": "RETRY",
+   "problems": [
+    "The tart is shown as an open-faced tart with exposed custard on top, not as a shortcrust-lidded torta della nonna.",
+    "No slice is cut or missing, so the thick pale-golden custard layer is not visible in a cut side/profile.",
+    "Pine nuts are scattered over the exposed custard surface rather than clearly studded into a browned shortcrust lid."
+   ],
+   "garnish_notes": [
+    "Light dusting of icing sugar is present on the tart and plate rim. The garnish component 'a slice cut from the tart' is absent, which is acceptable as a garnish note but does not rescue the missing defining components."
+   ],
+   "tokens": [
+    1888,
+    2897
+   ],
+   "seconds": 9.6
+  },
+  "G15": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Garnish present: a light veil of finely grated pecorino is gathered at the center of the mound."
+   ],
+   "tokens": [
+    1889,
+    3139
+   ],
+   "seconds": 9.4
+  },
+  "G16": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [],
+   "tokens": [
+    1920,
+    2678
+   ],
+   "seconds": 8.5
+  },
+  "G17": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: whole pale-yellow chickpeas with skins intact are not present; the plate shows only pasta ribbons with no chickpeas nestled among or against them.",
+    "Must-not-show violation: loose red ingredient specks (likely peppercorns or chili) are scattered on the wooden table outside the plate, rather than everything edible being contained within the dish."
+   ],
+   "garnish_notes": [
+    "No restrained touch of red chili pepper garnish is visible on the dish itself; the chickpea garnish element cannot appear because chickpeas are missing entirely."
+   ],
+   "tokens": [
+    1920,
+    1471
+   ],
+   "seconds": 5.7
+  },
+  "G18": {
+   "verdict": "RETRY",
+   "problems": [
+    "The arancina is shown as a single whole ball with a cavity, not split open in half on the plate as the brief requires.",
+    "Orange rice grains are not clearly visible in the crust's craggy seams; the exterior reads as a uniform breadcrumb coating rather than revealing rice within the ridges."
+   ],
+   "garnish_notes": [],
+   "tokens": [
+    1843,
+    1014
+   ],
+   "seconds": 4.6
+  },
+  "G19": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [],
+   "tokens": [
+    1843,
+    1601
+   ],
+   "seconds": 6.1
+  },
+  "G20": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing white b\u00e9chamel in alternating bands between the green pasta layers; only green pasta and red-brown rag\u00f9 are visible in the stack, with no distinct white b\u00e9chamel layers between the green sheets."
+   ],
+   "garnish_notes": [
+    "No drops of melted cheese dripping onto the plate are visible (garnish absent, which is acceptable per brief)."
+   ],
+   "tokens": [
+    1881,
+    1960
+   ],
+   "seconds": 6.8
+  },
+  "G21": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Red chili pepper is present as a few small red pieces (restrained touch).",
+    "Broad pasta ribbons overlap and fold naturally among the chickpeas, with a few chickpeas resting on top."
+   ],
+   "tokens": [
+    1920,
+    2204
+   ],
+   "seconds": 7.9
+  },
+  "G22": {
+   "verdict": "RETRY",
+   "problems": [
+    "The dish is not depicted as a low flat disc of pan-fried spaghetti; it looks like an egg frittata/omelet with spaghetti around the base and sides, lacking the packed spaghetti disc structure and a crisp golden-brown crust on both flat faces. No cut side is visible to show glossy spaghetti strands set into a firm disc. Fresh green herbs are sprinkled on top, but the brief does not mention herbs as a permitted component."
+   ],
+   "garnish_notes": [],
+   "tokens": [
+    1850,
+    1575
+   ],
+   "seconds": 6.0
+  },
+  "G23": {
+   "verdict": "RETRY",
+   "problems": [
+    "Visible spill of red chili pieces on the wooden table outside the bowl \u2014 a must-not-show violation (loose ingredients outside the dish; all edible elements must be contained in the shallow bowl)."
+   ],
+   "garnish_notes": [
+    "Melted anchovy slivers not clearly visible (absent garnish component \u2014 PASS with note). Red chili rings are present on top of the dish."
+   ],
+   "tokens": [
+    1903,
+    1102
+   ],
+   "seconds": 5.1
+  },
+  "G24": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "The specified garnish (drops of melted cheese dripping onto the plate) is absent or not clearly visible; only sauce (b\u00e9chamel/rag\u00f9) is seen on the plate around the portion."
+   ],
+   "tokens": [
+    1881,
+    1975
+   ],
+   "seconds": 7.2
+  },
+  "G25": {
+   "verdict": "RETRY",
+   "problems": [
+    "Orange rice grains are not visible in the crust's craggy seams; the fried crust looks like a uniform breadcrumb coating rather than rice-embedded.",
+    "The center filling is dark and glossy but appears smooth rather than a chunky rag\u00f9 with visible tomato and meat pieces."
+   ],
+   "garnish_notes": [],
+   "tokens": [
+    1843,
+    924
+   ],
+   "seconds": 4.8
+  },
+  "G26": {
+   "verdict": "RETRY",
+   "problems": [
+    "The image contains fresh green herb sprigs (rosemary-like) scattered over the pasta and chickpeas. The brief's ",
+    "Must not show"
+   ],
+   "garnish_notes": [
+    "Red chili pepper is visible on the dish."
+   ],
+   "tokens": [
+    1920,
+    1389
+   ],
+   "seconds": 6.1
+  },
+  "G27": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "No restrained touch of red chili pepper is visible. No separate garnish ribbons beyond the main pasta, and no chickpeas resting specifically on top as a garnish layer, are clearly distinguishable from the mixed dish."
+   ],
+   "tokens": [
+    1920,
+    1526
+   ],
+   "seconds": 5.8
+  }
+ }
+}

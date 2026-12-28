@@ -6,6 +6,12 @@ brief built from the recipe record. It is pinned to one model with no
 fallback — a fallback would switch judges on a busy minute, and you'd get
 verdicts from a model you didn't test.
 
+Rubric v2 (director's decision of 2026-12-27, after the golden set of 30: judge–human
+agreement 66.7% GLM / 76.7% Nemotron, and most of the gap on this rule): "scattered
+outside the dish" means a visible spill or heap on the table — a light dusting
+around the dish and the blurred background are not violations — and defining
+components must be integrated as the brief says, not just present.
+
 Two levels (director's decision of 2026-12-20): with a record's canon tiers
 the brief splits the dish into DEFINING and GARNISH components. A missing or
 wrong defining component is a RETRY; a missing garnish is a PASS with a note
@@ -77,12 +83,15 @@ def dish_brief(record: dict, tiers: dict | None = None) -> str:
     data, it no longer drives the judge.
     """
     must_not = (
-        "readable text or letters, logos or brand names, loose ingredients "
-        "scattered on the table, board or cloth outside the dish — even "
-        "ingredients the dish itself uses (flour, icing sugar, chili flakes): "
-        "everything edible is served in the dish; fresh herb sprigs or leaves "
-        "on the dish that no component in this brief mentions (herbs are "
-        "allowed only where the brief names them)"
+        "readable text or letters, logos or brand names; loose ingredients "
+        "spilled OUTSIDE the dish on the table, board or cloth — a visible spill "
+        "or heap (flour, icing sugar, chili flakes), even an ingredient the dish "
+        "itself uses: everything edible is served in the dish. A light dusting on "
+        "the plate rim or on the table right around the dish is NOT a violation, "
+        "and neither is anything in the blurred background (props on the counter "
+        "are scenery, not the dish); fresh herb sprigs or leaves on the dish that "
+        "no component in this brief mentions (herbs are allowed only where the "
+        "brief names them)"
     )
     idea = (
         f"Idea: the finished dish \"{record['recipe']}\" "
@@ -99,8 +108,9 @@ def dish_brief(record: dict, tiers: dict | None = None) -> str:
             lines += [
                 "",
                 "Garnish components — their absence or faintness is a PASS with a garnish "
-                "note, never a RETRY. Garnish sits on the dish; anything scattered "
-                "around or beside it is a Must-not-show violation, not a garnish note:",
+                "note, never a RETRY. Garnish sits on the dish; a spill or heap "
+                "around or beside it is a Must-not-show violation, not a garnish "
+                "note (a light dusting is neither):",
                 "; ".join(tiers["garnish"]),
             ]
         lines += ["", f"Must not show: {must_not}"]
@@ -114,13 +124,16 @@ Must not show: {must_not}
 """.strip()
 
 
-def image_judge_for(record: dict, tiers: dict | None = None) -> Agent:
-    """The judge agent for one record: its brief in the instructions, one pinned model."""
+def image_judge_for(record: dict, tiers: dict | None = None, model: str | None = None) -> Agent:
+    """The judge agent for one record: its brief in the instructions, one pinned model.
+    `model` (scripts/golden_set.py) judges the same brief with another candidate."""
     rules = (
         """PASS only if every DEFINING component is clearly present and correct and
-nothing from "Must not show" is in the image. A missing or faint GARNISH
-component is NOT a RETRY: PASS and record it in garnish_notes. Otherwise
-RETRY: list the problems and say how to change the image prompt to fix them."""
+integrated as the brief describes (tossed through, nestled among, resting on),
+not merely present somewhere in the dish, and nothing from "Must not show" is in
+the image. A missing or faint GARNISH component is NOT a RETRY: PASS and record
+it in garnish_notes. Otherwise RETRY: list the problems and say how to change
+the image prompt to fix them."""
         if tiers
         else """PASS only if everything in "Must show" is clearly visible and nothing
 from "Must not show" is in the image. Otherwise RETRY: list the problems
@@ -135,7 +148,7 @@ and say how to change the image prompt to fix them."""
     {rules}
     """.strip()
     return Agent(
-        model=token_factory_model(settings.JUDGE_MODEL),
+        model=token_factory_model(model or settings.JUDGE_MODEL),
         name="dish_judge",
         output_type=Review,
         instructions=instructions,

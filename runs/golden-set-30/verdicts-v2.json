@@ -1,0 +1,888 @@
+{
+ "zai-org/GLM-5.3-Flash": {
+  "G01": {
+   "verdict": "RETRY",
+   "problems": [
+    "Must-not-show violation: a large spill/heap of cocoa powder is spread across the table surface all around and beside the slice \u2014 the brief explicitly states everything edible is served in the dish, and a visible cocoa spill around the dish is a violation, not a garnish note.",
+    "The coffee-soaked layers do not read as dark brown and moist \u2014 they look like fairly dry, light-brown sponge cake layers with a crumbly texture, rather than espresso-saturated, moist bands.",
+    "The mascarpone cream, while thick and white, appears as piped whipped-cream dollops rather than the smooth, pale mascarpone cream the brief describes."
+   ],
+   "garnish_notes": [
+    "Cocoa dusting over the top is present but very heavy \u2014 reads more like a thick cocoa crust than a dark dusting; fine to keep once the spill on the table is removed."
+   ],
+   "tokens": [
+    2024,
+    1457
+   ],
+   "seconds": 10.3
+  },
+  "G02": {
+   "verdict": "RETRY",
+   "problems": [
+    "Must-not-show violation: a large heap/spill of cocoa powder covers the serving board and piles onto the table in front of the dish. It is a thick, messy spill \u2014 far beyond a light dusting on the rim \u2014 of an ingredient the dish itself uses, and everything edible must be served in the dish.",
+    "Defining component wrong: the coffee-soaked layers do not run as even bands through the slice \u2014 the soaked sponge layers are thick, irregular and wavy instead of thin, even horizontal bands.",
+    "Defining component wrong: the mascarpone cream is not smooth and pale filling the bands \u2014 it is applied in thick, lumpy, billowing dollops that sag and bulge rather than forming smooth, even cream layers between the soaked layers.",
+    "Minor: the bottom layer of the slice shows a distinctly greenish hue instead of the dark coffee-brown of soaked savoiardi, introducing an unmentioned element."
+   ],
+   "garnish_notes": [
+    "Cocoa powder dusting over the top is present and clearly visible \u2014 garnish requirement satisfied (though very heavy; a lighter, even dusting would better match 'dark dusting')"
+   ],
+   "tokens": [
+    2024,
+    1596
+   ],
+   "seconds": 10.7
+  },
+  "G03": {
+   "verdict": "RETRY",
+   "problems": [
+    "Defining component wrong/missing: the 'crown' was rendered literally as a jeweled metal crown sitting on the pasta instead of a crown of crisp guanciale; no guanciale pieces are visible anywhere on the dish",
+    "Defining component wrong: a thick white cream layer is poured over the mound \u2014 carbonara sauce is a glossy yellow egg-yolk and pecorino coating on the strands, not a white cream topping; it misrepresents the dish",
+    "Must-not-show violation: fresh green herb/parsley sprigs are sitting on the dish (under and beside the crown), and no component in the brief names herbs",
+    "Sauce integration: while strands are yellow, the glossy yolk-and-pecorino sheen is partly obscured by the white cream, so it does not read as sheening every strand"
+   ],
+   "garnish_notes": [
+    "Black pepper dusting is present, but it sits mostly on the white cream topping rather than evenly over the yellow pasta surface; after the fix, dust it over the yellow sauce."
+   ],
+   "tokens": [
+    2010,
+    1383
+   ],
+   "seconds": 10.7
+  },
+  "G04": {
+   "verdict": "RETRY",
+   "problems": [
+    "The tart's side wall is rendered as vertical fluted, glossy pale-cream ridges \u2014 it reads as a molded custard dessert (panna cotta / Charlotte style) rather than a shortcrust pastry tart. A torta della nonna must show a shortcrust pastry side wall, so a defining component is plainly wrong.",
+    "The top center reads as browned baked-custard surface rather than a golden-brown shortcrust lid; only the raised rim looks like pastry. The layered structure (pastry lid over custard) is not legible.",
+    "The cut face does not clearly show a distinct thick pale-golden custard layer beneath a pastry lid \u2014 the interior appears as uniform pale cream, so the custard layer is not convincingly visible in the cut side.",
+    "Slim ivory pine nuts studded into the browned crust are not clearly present \u2014 the scattered dark blotches on top read as caramelized/burnt spots, and the thick patch of sugar in the center obscures the lid where pine nuts would be."
+   ],
+   "garnish_notes": [
+    "Icing sugar dusting is present but applied too heavily in the center, partially obscuring the lid and any pine nuts beneath it \u2014 it should be a light, even veil.",
+    "A narrow slice has been cut from the tart, but the removed slice is not shown anywhere on the plate or table, so the 'slice cut from the tart' garnish reads only faintly through the gap.",
+    "The icing sugar on the plate around the tart is a light dusting, which is acceptable under the brief and not a spill violation."
+   ],
+   "tokens": [
+    2020,
+    3411
+   ],
+   "seconds": 25.8
+  },
+  "G05": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing rib bone: the cutlet is shown as a boneless, uniformly round patty. A defining component of cotoletta alla milanese is the rib bone protruding from the thin oval cutlet, and no bone is visible anywhere on the dish.",
+    "Wrong shape/proportions: the cutlet is a thick, perfectly round disc (more like a fried patty or fritter) rather than a thin, oval breaded cutlet lying flat.",
+    "Crust is not an even golden breadcrumb crust: the surface shows a coarse, irregular, batter-like coating with blotchy dark-brown patches and pale areas, rather than a crisp, finely crumbed, evenly golden breading across its whole surface."
+   ],
+   "garnish_notes": [
+    "Lemon garnish is present beside the cutlet, though rendered as a cut lemon half rather than a small wedge \u2014 acceptable as garnish, could be specified as a wedge in the prompt."
+   ],
+   "tokens": [
+    2004,
+    1108
+   ],
+   "seconds": 8.2
+  },
+  "G06": {
+   "verdict": "RETRY",
+   "problems": [
+    "The legumes do not read as chickpeas: they are perfectly round, smooth, glossy spheres that look like soybeans. Cooked chickpeas should be slightly irregular, plump, with a faint beak/point and a matte, papery skins-on texture.",
+    "Integration fails the brief: the chickpeas form one distinct heap piled in the center on top of the pasta, while the ribbons ring the outside like a bed. The brief requires chickpeas nestled among and against the ribbons \u2014 tossed through, tucked between folds, some partially covered.",
+    "The pasta is not lagane as described: the ribbons are long, continuous draped/folded lengths rather than broken into short irregular pieces lying flat and open; some look droopy and glossy instead of thick, matte, hand-cut ribbons with uneven wavy edges."
+   ],
+   "garnish_notes": [
+    "Red chili pepper garnish is absent \u2014 acceptable omission for PASS, but note it on the card.",
+    "Garnish idea of 'a few chickpeas resting on top' is inverted here: essentially all the chickpeas sit on top as a heap; the intended look is most beans mixed in with only a few on the surface.",
+    "Broad ribbons overlapping and folding naturally among the chickpeas is only faintly present \u2014 ribbons fold around the mound's edge but not among the beans."
+   ],
+   "tokens": [
+    1459,
+    4160
+   ],
+   "seconds": 24.9
+  },
+  "G07": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Green basil leaves are clearly present on top \u2014 a small central sprig plus several leaves scattered across the sauce \u2014 matching the garnish description.",
+    "A light dusting of flour on the wooden board around the pizza is subtle and within the allowed 'light dusting right around the dish' allowance; it is not a spill or heap."
+   ],
+   "tokens": [
+    2005,
+    634
+   ],
+   "seconds": 5.4
+  },
+  "G08": {
+   "verdict": "RETRY",
+   "problems": [
+    "Must-not-show violation: cocoa powder is not confined to the dish \u2014 it is scattered in visible patches and small piles across the plate rim and the table surface around the dish (heavy at the lower corners and front edge), reading as a spill rather than the allowed light dusting.",
+    "Defining component only partly met: the coffee-soaked layers do not run as even, dark brown, moist bands \u2014 the cut shows irregular, chunky ladyfinger lumps, wavy uneven cream layers and dark loose chunks, so the stratified 'even bands' look the brief calls for is missing.",
+    "The cocoa on top is a thick, mounded layer covering the whole surface rather than the 'dark dusting' the brief specifies, which contributes to the messy spill around the plate."
+   ],
+   "garnish_notes": [
+    "Cocoa garnish present but overdone: a thick mound on top instead of a light dusting, with the excess scattered onto the plate and table"
+   ],
+   "tokens": [
+    2024,
+    2200
+   ],
+   "seconds": 15.8
+  },
+  "G09": {
+   "verdict": "RETRY",
+   "problems": [
+    "Ricotta cream peeks from only ONE end: the right end of the roll is closed/tapered to a point, so the defining 'smooth white ricotta cream peeking from both open ends' is not met",
+    "The shape reads as a thick, solid rolled pastry (like a strudel or filled roll) rather than a slender crisp fried cannolo tube \u2014 the cream shows as a large heaped blob at one end instead of filling visible inside an open tube"
+   ],
+   "garnish_notes": [
+    "Pistachio crumbs appear as a heavy, herb-like green dusting across the pastry shell instead of a pale-green dusting on the exposed ricotta; dark crumbly specks (chocolate-like) are also scattered on the shell and are not in the brief",
+    "Two stemmed glossy red cherries on the plate instead of the single candied cherry specified"
+   ],
+   "tokens": [
+    2012,
+    2969
+   ],
+   "seconds": 18.9
+  },
+  "G10": {
+   "verdict": "RETRY",
+   "problems": [
+    "Defining component missing/wrong: the croquette is NOT cut in half \u2014 the image shows two whole, uncut suppl\u00ec. The brief requires two halves resting apart on the plate.",
+    "Defining component missing: there is no long thread of melted white mozzarella stretching between the two halves. The cheese instead oozes from a hole in the top of the left whole croquette and drips down its side onto the plate.",
+    "Defining component missing: no red tomato rag\u00f9 heart is visible at the center of each half, since no half exists. Instead a pool of tomato sauce sits on the plate between the croquettes \u2014 served sauce rather than the rag\u00f9 core inside each half.",
+    "Must-not-show violation: a visible spill/heap of breading crumbs lies on the wooden table beside and below the plate (bottom-right patch and bottom-left streak), i.e., an edible ingredient spilled OUTSIDE the dish. The plate itself has no garnish at all."
+   ],
+   "garnish_notes": [
+    "The brief's garnish (a few golden breading crumbs on the plate beside the halves) is entirely absent from the plate \u2014 the only crumbs present have spilled onto the table, which is handled as a Must-not-show violation above. In the corrected image, place the crumbs ON the plate beside the two halves."
+   ],
+   "tokens": [
+    2036,
+    1862
+   ],
+   "seconds": 15.1
+  },
+  "G11": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Fine dusting of black pepper is clearly present speckled across the top of the mound \u2014 garnish requirement met, no note needed for absence.",
+    "The white specks scattered on the wooden table around the bowl read as a light dusting right around the dish rather than a spill or heap \u2014 permitted under the dusting carve-out, but keep it even sparser in future renders so it cannot be mistaken for spilled flour.",
+    "White powder also dusted over the pasta top is served in the dish (reads as grated pecorino), so it is in-bounds, though making it look more like cheese and less like flour would better match the brief."
+   ],
+   "tokens": [
+    2010,
+    4814
+   ],
+   "seconds": 30.9
+  },
+  "G12": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Red chili is present on top but reads as one thin curling strip plus a couple of small red pieces rather than clearly scattered thin rings \u2014 acceptable, slightly sparse.",
+    "Melted anchovy slivers glinting amber are not clearly discernible among the greens; at most a few indistinct brown glints \u2014 treat as faint/absent, a garnish note not a retry."
+   ],
+   "tokens": [
+    2033,
+    1418
+   ],
+   "seconds": 10.9
+  },
+  "G13": {
+   "verdict": "RETRY",
+   "problems": [
+    "Only ONE croquette is cut: the left croquette is intact/whole, so the brief's 'croquette cut in half, the two halves resting apart on the plate' is not satisfied \u2014 we have one whole suppl\u00ec plus one half, not two halves.",
+    "The red tomato rag\u00f9 heart is visible only in the cut piece; the whole croquette shows no heart, so 'a red tomato rag\u00f9 heart visible at the center of each half' fails.",
+    "The mozzarella is not a long thread stretching between the two halves \u2014 it renders as a thick white blob/ooze around the heart that drips down and pools on the plate, more like spilled cream than a melted-mozzarella cheese pull.",
+    "A large red rag\u00f9 pool sits on the plate between/beside the pieces \u2014 not part of the described presentation (halves resting apart with a cheese thread between them) and it reads as a mess rather than the dish as specified."
+   ],
+   "garnish_notes": [
+    "Golden breading crumbs are present but very sparse and faint \u2014 only two or three specks near the sauce pool; a slightly more generous scattering beside the halves would match the brief better (garnish-level, not a failure)"
+   ],
+   "tokens": [
+    2036,
+    2220
+   ],
+   "seconds": 14.7
+  },
+  "G14": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing rib bone: the cutlet shown is a boneless oval escalope (schnitzel shape). A cotoletta alla milanese must show the rib bone protruding from the cutlet \u2014 a defining component of the brief.",
+    "The breadcrumb crust reads slightly uneven, with darker brown blotches rather than a single even golden tone, though this is a minor issue compared with the missing bone."
+   ],
+   "garnish_notes": [
+    "Lemon garnish is present beside the cutlet, though rendered as a cut lemon half rather than a wedge \u2014 acceptable but a wedge would match the brief more literally."
+   ],
+   "tokens": [
+    2004,
+    1207
+   ],
+   "seconds": 8.7
+  },
+  "G15": {
+   "verdict": "RETRY",
+   "problems": [
+    "Meat pieces are large kebab-style chunks (2\u20134 big cubes per skewer), not the tiny dense cubes arrosticini require \u2014 the cubes should be small (~1\u20132 cm) and packed many-per-skewer in a dense column",
+    "Skewers are glossy black sticks that read as metal, not the slim wooden skewers specified in the brief",
+    "Charring is only partial: some cubes show grill marks, but the defining 'seared black edges around each meat cube' is not present on most pieces, which look simply browned and glossy"
+   ],
+   "garnish_notes": [
+    "Fresh rosemary sprigs are present and correctly laid along the back edge of the wooden board."
+   ],
+   "tokens": [
+    2013,
+    1497
+   ],
+   "seconds": 10.2
+  },
+  "G16": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Green basil leaves are clearly present, scattered on top of the sauce and mozzarella \u2014 garnish fully satisfied."
+   ],
+   "tokens": [
+    2005,
+    418
+   ],
+   "seconds": 4.5
+  },
+  "G17": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: there is no golden-brown shortcrust lid. The top of the tart is a smooth, pale creamy surface (exposed custard look) with only a fluted crust rim around the edge; the brief requires a baked golden-brown pastry lid covering the top.",
+    "Wrong defining component: the nuts are flat slivered almond flakes scattered loosely on the pale surface, not slim ivory whole pine nuts studded into a browned crust \u2014 and since no browned lid exists, they cannot be studded into it.",
+    "Minor: the custard in the cut side reads very pale/whitish rather than the pale-golden custard the brief describes; deepen it slightly toward pale gold.",
+    "Minor: a white custard blob drips down over the crust edge at the cut \u2014 keep the filling contained within the tart (it is on the dish, not the table, so not a Must-not-show violation, but tidy it up)."
+   ],
+   "garnish_notes": [
+    "A slice cut from the tart is present (wedge removed, cut faces visible) \u2014 garnish satisfied.",
+    "No dusting of icing sugar over the lid \u2014 absent; note for the regenerating prompt (its absence alone would be a garnish note, not a retry)."
+   ],
+   "tokens": [
+    2020,
+    1637
+   ],
+   "seconds": 10.8
+  },
+  "G18": {
+   "verdict": "RETRY",
+   "problems": [
+    "Readable text/lettering: a white signature/watermark-like scribble is visible in the lower-left corner on the wooden table \u2014 a Must-not-show violation.",
+    "Pasta form is wrong: the ribbons are long, continuous, folded and draped over one another like a pappardelle nest, whereas lagane must be broken into short irregular lengths, each piece flat and open \u2014 no ribbon here lies flat and open.",
+    "Ribbon texture reads thin, glossy and translucent (like raw silk pasta sheets) rather than the rather thick, matte ribbons specified.",
+    "The legumes read as small, perfectly round soybeans rather than whole chickpeas \u2014 too small relative to the ribbons, lacking the larger, irregular, dimpled chickpea shape."
+   ],
+   "garnish_notes": [
+    "No red chili pepper visible anywhere on the dish \u2014 the restrained chili garnish is absent (garnish absence is noted, not a retry cause on its own)."
+   ],
+   "tokens": [
+    2051,
+    1856
+   ],
+   "seconds": 12.8
+  },
+  "G19": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: no slim wooden skewers are visible. The meat cubes sit directly stacked on the board; the only dark sticks present are loose charred twigs/strips lying underneath the meat, which read as burnt debris rather than skewers threaded through the cubes. Arrosticini must show thin skewers clearly strung through the meat (tips protruding).",
+    "Wrong scale for the meat: the cubes are large, chunky steak-kebab pieces instead of the tiny, dense ~1.5\u20132 cm cubes that define arrosticini.",
+    "The meat is heaped in loose clumps rather than thin skewers laid in a neat row, so the arrangement does not match the brief's composition."
+   ],
+   "garnish_notes": [
+    "Rosemary garnish is present and correctly placed as fresh sprigs laid along the board edge \u2014 no garnish note needed"
+   ],
+   "tokens": [
+    2013,
+    2308
+   ],
+   "seconds": 15.3
+  },
+  "G20": {
+   "verdict": "RETRY",
+   "problems": [
+    "The meat cubes are far too large: they are chunky steak-bite-sized cubes (roughly 3\u20134 cm) with only a few per stick, whereas arrosticini are defined by tiny dense cubes (about 1.5\u20132 cm) packed tightly and closely strung along the skewer. As shown, this reads as generic beef kebabs, not arrosticini.",
+    "Only two skewers appear in the image; arrosticini are traditionally served as a set of many slim skewers, and the brief calls for them 'laid in a neat row'.",
+    "The two skewers are not laid in a neat row: they lie at scattered diagonal angles, one overlapping the other, strewn across the board rather than arranged parallel."
+   ],
+   "garnish_notes": [
+    "Rosemary is present but it is laid over/behind the meat cubes and skewers, not along the edge of the wooden board as the brief describes; reposition in the next render.",
+    "Small green herb flecks sit on top of the meat cubes; since rosemary is the herb named in the brief these read as rosemary bits and are acceptable, but avoid other unnamed herbs."
+   ],
+   "tokens": [
+    2013,
+    1836
+   ],
+   "seconds": 12.6
+  },
+  "G21": {
+   "verdict": "RETRY",
+   "problems": [
+    "The croquettes are shown WHOLE, not cut in half: there is no cut face, no rice interior, and no red tomato rag\u00f9 heart at the center of each half. The rag\u00f9 appears only as a sauce pool on the plate under the croquettes.",
+    "The cheese is wrong: instead of a long melted mozzarella thread stretching BETWEEN the two halves, white cream/aioli-like drizzle runs down the sides of each whole croquette and pools on the plate; only a faint thin strand between the balls, not a proper mozzarella pull.",
+    "Fresh green herb/parsley flecks are scattered on top of the croquettes and a sprig sits behind them \u2014 herbs are not named in the brief (Must-not-show).",
+    "Breadcrumbs are spilled in a visible heap on the wooden table outside the dish (bottom right foreground) \u2014 loose ingredient spilled outside the dish (Must-not-show); garnish crumbs belong only on the plate.",
+    "The croquettes are nearly spherical rather than the ovoid egg shape of a suppl\u00ec (secondary issue, fix alongside the cut)."
+   ],
+   "garnish_notes": [
+    "A few golden breading crumbs do appear on the plate (in/around the sauce), but the garnish is faint; the more prominent crumb pile has spilled onto the table, which is handled as a Must-not-show violation rather than a garnish note."
+   ],
+   "tokens": [
+    2036,
+    1398
+   ],
+   "seconds": 9.5
+  },
+  "G22": {
+   "verdict": "RETRY",
+   "problems": [
+    "A fresh green herb sprig (rosemary/chive-like) is planted on top of the pasta \u2014 the brief names no herbs, so this is a Must-not-show violation",
+    "A small green herb fragment is also nestled among the strands on the right side of the mound",
+    "A pale white cream dollop is pooled over the top of the mound, reading as a separate white cream sauce rather than the glossy yellow egg-yolk and pecorino sauce the brief describes"
+   ],
+   "garnish_notes": [
+    "Black pepper is clearly present but concentrated on the pale cream topping rather than dusting the yellow surface \u2014 acceptable as a garnish note once the topping is yellow sauce",
+    "Light scattering of white specks on the table right around the dish reads as a light dusting, not a spill \u2014 not a violation"
+   ],
+   "tokens": [
+    2010,
+    2445
+   ],
+   "seconds": 15.7
+  },
+  "G23": {
+   "verdict": "RETRY",
+   "problems": [
+    "Pine nuts are only loosely scattered on top of the icing sugar (about half a dozen, off-centre); they are not slim ivory pine nuts studded/embedded into the browned crust as the brief requires \u2014 wrong placement and too faint",
+    "Loose pine nuts (and small crumbs) are spilled outside the dish: two nut shapes lie on the wooden table to the right of the plate and one sits loose on the plate beside the cut \u2014 a Must-not-show violation since everything edible must be served in the dish",
+    "The tart's side wall is drawn as stacked flaky laminated layers (puff-pastry style), which reads as a layered/flaky cake rather than the smooth shortcrust shell a torta della nonna should have; the crust should be a uniform golden-brown shortcrust"
+   ],
+   "garnish_notes": [
+    "Icing sugar dusting present over the lid, though somewhat heavy/concentrated in the centre \u2014 acceptable as a dusting",
+    "Slice cut from the tart is present, exposing the cut side of the filling"
+   ],
+   "tokens": [
+    2020,
+    2451
+   ],
+   "seconds": 16.1
+  },
+  "G24": {
+   "verdict": "RETRY",
+   "problems": [
+    "Green flecks are chopped fresh herbs (chive/parsley-like), not pale-green pistachio crumbs \u2014 and they sit on the shells, on a cream dollop and scattered on the plate, not as a dusting on the exposed ricotta. Herbs on the dish are a must-not-show item for this brief, and the pistachio dusting on the exposed ricotta is missing (the ricotta ends are bare white).",
+    "The glossy red candied cherry is sitting on the wooden table beside the plate instead of on the dish \u2014 an edible element served outside the dish (must-not-show).",
+    "Ricotta cream peeks from only one end of each tube; the visible far end of the front cannolo is closed/dark with no cream showing \u2014 the brief requires smooth white ricotta peeking from both open ends.",
+    "A white cream dollop topped with green flecks on the right side of the plate reads as a savory sour-cream-and-chives dip \u2014 an extra element that does not belong to this dolce and reinforces the herb garnish error."
+   ],
+   "garnish_notes": [
+    "Pistachio crumb dusting absent from the exposed ricotta \u2014 replaced by herb-like flecks on shells/plate (treated as must-not-show herbs, hence RETRY).",
+    "Candied cherry is present but misplaced on the table beside the plate rather than on the dish \u2014 counts as edible item outside the dish, not a garnish note."
+   ],
+   "tokens": [
+    2012,
+    4578
+   ],
+   "seconds": 26.3
+  },
+  "G25": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Pistachio crumbs are present on the exposed ricotta, but applied as a fairly generous sprinkle rather than the light pale-green dusting the brief describes; still compliant, just heavier than specified. A few crumbs also fall onto the plate rim, which is allowed.",
+    "One glossy red candied cherry with stem sits on top of the tube \u2014 present and correct.",
+    "A second candied cherry appears in the blurred background on the counter \u2014 scenery, not a violation."
+   ],
+   "tokens": [
+    2012,
+    3156
+   ],
+   "seconds": 22.1
+  },
+  "G26": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Basil is present but reads as a single central sprig/cluster of leaves rather than a scattering across the top \u2014 acceptable as-is, but a more even scatter of leaves would better match the brief.",
+    "A tiny pale smudge on the board's front edge appears to be a light flour dusting \u2014 not a spill or heap, so not a violation."
+   ],
+   "tokens": [
+    2005,
+    831
+   ],
+   "seconds": 6.9
+  },
+  "G27": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing defining component: there is no rib bone \u2014 the item is a thick, puffy, domed fried mass with no bone visible, so it cannot read as a whole thin cotoletta alla milanese lying flat.",
+    "The shape and height are plainly wrong: it looks like a loaf of fried bread or a thick focaccia sitting high on the plate, not a thin cutlet resting flat.",
+    "The crust is wrong for the brief: it reads as a smooth bread-like crust with uneven dark brown splotches, not an even, crisp, finely crumbed breadcrumb coating across the whole surface."
+   ],
+   "garnish_notes": [
+    "A yellow lemon wedge is present but tucked underneath the front edge of the cutlet rather than resting beside it \u2014 reposition it flat on the plate next to the cutlet."
+   ],
+   "tokens": [
+    2004,
+    1026
+   ],
+   "seconds": 7.8
+  },
+  "G28": {
+   "verdict": "RETRY",
+   "problems": [
+    "The golden-brown shortcrust lid is not clearly visible: the top of the tart is coated in a thick white layer of icing sugar, so the lid reads as white/pale with only a thin golden rim at the edges, contradicting the defining 'golden-brown shortcrust lid'",
+    "The pine nuts are not integrated as described: they sit as a loose cluster/pile lying on top of the sugared surface rather than being studded into the browned crust, and they read plump and tan rather than slim and ivory",
+    "The icing-sugar dusting is far heavier than the 'light dry dusting' specified, which is what masks the lid color"
+   ],
+   "garnish_notes": [
+    "A slice is correctly cut from the tart (wedge removed, both cut faces expose the custard) \u2014 preserve this in the fix",
+    "The light icing-sugar dusting on the plate rim is acceptable and not a violation"
+   ],
+   "tokens": [
+    2020,
+    6463
+   ],
+   "seconds": 38.6
+  },
+  "G29": {
+   "verdict": "RETRY",
+   "problems": [
+    "Lagane form is wrong: the ribbons are long, tightly curled, twisted and tangled like pappardelle/tagliatelle nests (or glossy silk ribbon curls) instead of broken short irregular lengths; hardly any piece lies flat and open as the brief requires.",
+    "Pasta texture is too thin, papery and glossy/satin-like rather than 'rather thick' with a matte pasta surface; the edges read as smooth curls rather than hand-cut, slightly uneven, gently wavy edges.",
+    "Chickpea integration is weak: the pale-yellow chickpeas are mostly pooled around the base and outer edge of the pasta mound, with the center of the dish being a pure pasta pile \u2014 they are not tossed through and nestled among the ribbons, and virtually none rest on top."
+   ],
+   "garnish_notes": [
+    "Red chili garnish: absent on the dish itself \u2014 the only chili visible is a sparse sprinkle of flakes on the wooden tabletop in front of the plate (a light dusting, not a violation), so the restrained red-chili touch ON the dish is missing and should be added in the next render.",
+    "Ribbons overlapping and folding naturally among the chickpeas: only partially present \u2014 the ribbons overlap each other but the chickpeas sit mostly around the edges, so the 'among the chickpeas' folding is weak; a few chickpeas resting on top is also barely met (perhaps one)."
+   ],
+   "tokens": [
+    2051,
+    3629
+   ],
+   "seconds": 22.3
+  },
+  "G30": {
+   "verdict": "RETRY",
+   "problems": [
+    "Defining component missing: the lagane pasta is completely absent \u2014 there are no broad, flat, hand-cut pasta ribbons anywhere in the dish; it reads as a plate of whole yellow ovoids only.",
+    "The yellow pieces are plainly wrong for chickpeas: they are oversized (relative to the plate they read as whole boiled baby potatoes, some with little stem ends) rather than small, round, pale-yellow chickpeas with skins intact.",
+    "Must-not-show violation: fresh green herb leaves (basil/bay-like sprigs) sit on the dish; the brief names no herbs, so any herb foliage on the dish is forbidden.",
+    "Because the pasta is missing, the required integration cannot exist: nothing is 'nestled among and against the flat pasta ribbons' and no ribbons overlap or fold among the chickpeas."
+   ],
+   "garnish_notes": [
+    "Red chili is present but very restrained \u2014 only a few tiny flecks among the chickpeas and a couple of specks on the plate rim; acceptable as a garnish (absence/faintness would not be a retry anyway)."
+   ],
+   "tokens": [
+    2051,
+    1487
+   ],
+   "seconds": 9.9
+  }
+ },
+ "nvidia/Nemotron-3.5-Super-VL": {
+  "G01": {
+   "verdict": "RETRY",
+   "problems": [
+    "There is a visible spill/heap of cocoa powder on the table surface around the base of the tiramis\u00f9 slice. The brief prohibits loose ingredients spilled outside the dish; only a light dusting on the plate rim or table right around the dish is allowed, and this exceeds that."
+   ],
+   "garnish_notes": [
+    "Cocoa powder dusting is present on top of the tiramis\u00f9."
+   ],
+   "tokens": [
+    1855,
+    857
+   ],
+   "seconds": 4.2
+  },
+  "G02": {
+   "verdict": "RETRY",
+   "problems": [
+    "Heavy cocoa powder spilled and heaped on the serving board and table outside the tiramis\u00f9 slice. The brief prohibits loose ingredients spilled outside the dish on the table, board, or cloth; a light dusting on the rim is allowed, but this is a visible spill/heap, not a light dusting."
+   ],
+   "garnish_notes": [
+    "Cocoa powder is dusted over the top of the slice, satisfying the garnish component."
+   ],
+   "tokens": [
+    1855,
+    871
+   ],
+   "seconds": 4.4
+  },
+  "G03": {
+   "verdict": "RETRY",
+   "problems": [
+    "The defining 'crown of crisp guanciale' is missing; instead a decorative metal crown and green leaves sit on the pasta, so the required meat topping is not present as described.",
+    "Fresh green herb leaves are visible under the crown, but herbs are not named in the brief and are not allowed on the dish.",
+    "A white powdery spill/heap is visible on the wooden surface outside the bowl, which is a loose ingredient outside the dish."
+   ],
+   "garnish_notes": [
+    "Fine black pepper dusting appears present over the yellow surface."
+   ],
+   "tokens": [
+    1841,
+    1318
+   ],
+   "seconds": 5.6
+  },
+  "G04": {
+   "verdict": "RETRY",
+   "problems": [
+    "The defining component 'slim ivory pine nuts studded into the browned crust' is missing or not visible. The golden lid shows dark baked spots, but no distinct slim ivory-colored pine nuts are embedded in the shortcrust as required."
+   ],
+   "garnish_notes": [
+    "Light dry dusting of white icing sugar over the lid is present. A slice is cut from the tart, revealing the custard interior. Light icing sugar on the plate rim and table around the dish is permitted and not a violation."
+   ],
+   "tokens": [
+    1852,
+    1139
+   ],
+   "seconds": 5.1
+  },
+  "G05": {
+   "verdict": "RETRY",
+   "problems": [
+    "The defining component 'with the rib bone' is missing: the image shows a breaded cutlet, but no rib bone is visible on the cotoletta alla milanese."
+   ],
+   "garnish_notes": [
+    "A yellow lemon wedge is present and correctly resting beside the cutlet on the plate."
+   ],
+   "tokens": [
+    1834,
+    1023
+   ],
+   "seconds": 4.8
+  },
+  "G06": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "red chili pepper garnish is absent or not visible"
+   ],
+   "tokens": [
+    1435,
+    640
+   ],
+   "seconds": 3.3
+  },
+  "G07": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Green basil leaves are present on top of the pizza, scattered across the surface."
+   ],
+   "tokens": [
+    1838,
+    549
+   ],
+   "seconds": 3.8
+  },
+  "G08": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [],
+   "tokens": [
+    1855,
+    2047
+   ],
+   "seconds": 7.2
+  },
+  "G09": {
+   "verdict": "RETRY",
+   "problems": [
+    "The defining component 'smooth white ricotta cream peeking from both open ends' is not met: white ricotta is clearly visible at only one end of the fried tube, while the other end does not show exposed cream."
+   ],
+   "garnish_notes": [
+    "Pistachio crumbs are present on top. There are two glossy red cherries on the plate rather than one, and they rest on the plate surface rather than on the cannolo itself."
+   ],
+   "tokens": [
+    1842,
+    2265
+   ],
+   "seconds": 7.4
+  },
+  "G10": {
+   "verdict": "RETRY",
+   "problems": [
+    "The croquettes are shown as whole balls, not cut in half with the two halves resting apart on the plate.",
+    "There is no visible red tomato rag\u00f9 heart at the center of each half because the interior is not exposed.",
+    "Breadcrumbs are spilled in a visible heap on the wooden table outside the plate, violating the 'must not show loose ingredients spilled outside the dish' rule."
+   ],
+   "garnish_notes": [],
+   "tokens": [
+    1870,
+    1430
+   ],
+   "seconds": 5.5
+  },
+  "G11": {
+   "verdict": "RETRY",
+   "problems": [
+    "Visible white powder (likely flour or grated cheese) spilled on the wooden table surface outside the bowl. The brief prohibits loose ingredients spilled outside the dish on the table, board, or cloth."
+   ],
+   "garnish_notes": [
+    "Fine black pepper dusting is present over the yellow pasta surface."
+   ],
+   "tokens": [
+    1841,
+    1958
+   ],
+   "seconds": 6.7
+  },
+  "G12": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "No visible slivers of melted anchovy glinting amber among the greens.",
+    "Red chili is present on top but appears as strips/slivers rather than distinct thin rings; garnish is faint or not matching the brief exactly."
+   ],
+   "tokens": [
+    1865,
+    953
+   ],
+   "seconds": 4.8
+  },
+  "G13": {
+   "verdict": "RETRY",
+   "problems": [
+    "The left croquette half does not show a red tomato rag\u00f9 heart at its center; it appears whole or closed, so the rag\u00f9 center is not visible in each half as required. Only the right half reveals the interior rag\u00f9 and mozzarella."
+   ],
+   "garnish_notes": [
+    "No distinct golden breading crumbs are visibly scattered on the plate beside the halves; this is a garnish omission only and does not trigger a RETRY."
+   ],
+   "tokens": [
+    1870,
+    1751
+   ],
+   "seconds": 6.3
+  },
+  "G14": {
+   "verdict": "RETRY",
+   "problems": [
+    "The defining component 'rib bone' is not clearly visible on the cotoletta. The image shows a breaded cutlet lying flat with an even golden crust, but the bone-in rib characteristic of cotoletta alla milanese is missing or obscured."
+   ],
+   "garnish_notes": [
+    "A yellow lemon wedge/slice is present resting on the plate beside the cutlet."
+   ],
+   "tokens": [
+    1834,
+    3536
+   ],
+   "seconds": 10.4
+  },
+  "G15": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Fresh rosemary sprigs are present, laid along the edge/back of the wooden board behind the skewers."
+   ],
+   "tokens": [
+    1847,
+    1537
+   ],
+   "seconds": 6.0
+  },
+  "G16": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Green basil leaves are scattered on top of the pizza as garnish."
+   ],
+   "tokens": [
+    1838,
+    351
+   ],
+   "seconds": 3.2
+  },
+  "G17": {
+   "verdict": "RETRY",
+   "problems": [
+    "Missing golden-brown shortcrust lid \u2014 the top surface is exposed pale custard rather than a pastry lid.",
+    "Pine nuts are scattered on the custard surface instead of being studded into the browned crust as specified."
+   ],
+   "garnish_notes": [
+    "No visible light dry dusting of white icing sugar over the lid."
+   ],
+   "tokens": [
+    1852,
+    1641
+   ],
+   "seconds": 5.7
+  },
+  "G18": {
+   "verdict": "RETRY",
+   "problems": [
+    "Readable text (a signature/watermark in cursive letters) is visible in the bottom-left corner of the image, which violates the 'must not show readable text or letters' rule."
+   ],
+   "garnish_notes": [
+    "Red chili pepper garnish is absent (acceptable per brief \u2014 garnish absence is a pass with a note). Broad pasta ribbons overlap and fold naturally among the chickpeas, and several chickpeas rest on top of the pasta."
+   ],
+   "tokens": [
+    1883,
+    1156
+   ],
+   "seconds": 5.1
+  },
+  "G19": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "fresh rosemary sprigs are present on the wooden board"
+   ],
+   "tokens": [
+    1847,
+    2308
+   ],
+   "seconds": 7.7
+  },
+  "G20": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Fresh rosemary sprigs are present on the wooden board alongside the skewers."
+   ],
+   "tokens": [
+    1847,
+    1421
+   ],
+   "seconds": 5.5
+  },
+  "G21": {
+   "verdict": "RETRY",
+   "problems": [
+    "The image shows two whole round croquettes, not one croquette cut in half into two halves resting apart on the plate.",
+    "Because the croquettes are whole, the red tomato rag\u00f9 heart is not visible at the center of each half.",
+    "Fresh green herbs appear on top of the croquettes, but herbs are not named in the brief and are prohibited on the dish.",
+    "Bread crumbs are spilled in a visible heap on the wooden table outside the plate, which violates the no-loose-ingredients-outside-the-dish rule."
+   ],
+   "garnish_notes": [
+    "The brief's garnish (golden breading crumbs on the plate beside the halves) is not correctly shown; instead, crumbs are spilled on the table outside the dish."
+   ],
+   "tokens": [
+    1870,
+    2134
+   ],
+   "seconds": 7.0
+  },
+  "G22": {
+   "verdict": "RETRY",
+   "problems": [
+    "A fresh green herb sprig is placed on top of the dish; the brief does not name any herbs and explicitly prohibits fresh herb sprigs or leaves not mentioned in the brief.",
+    "There is a large white creamy dollop in the center that is not part of the described glossy yellow egg-yolk and pecorino sauce or the crown of guanciale; the pork topping is scattered around this dollop rather than presented as a clear crown of crisp guanciale rosy-red flecked with gold."
+   ],
+   "garnish_notes": [
+    "Fine black pepper dusting is present over the yellow surface (matches the brief's garnish)."
+   ],
+   "tokens": [
+    1841,
+    2911
+   ],
+   "seconds": 8.9
+  },
+  "G23": {
+   "verdict": "RETRY",
+   "problems": [
+    "The pine nuts are scattered on top of the icing sugar rather than studded into the browned crust as required.",
+    "Loose pine nuts are spilled on the plate and table outside the tart, which violates the 'must not show loose ingredients outside the dish' rule."
+   ],
+   "garnish_notes": [],
+   "tokens": [
+    1852,
+    2036
+   ],
+   "seconds": 6.8
+  },
+  "G24": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Pistachio crumbs are present but mostly on the shell rather than clearly on the exposed ricotta ends; the glossy red candied cherry appears in the background on the table rather than on the dish as garnish."
+   ],
+   "tokens": [
+    1842,
+    4984
+   ],
+   "seconds": 13.9
+  },
+  "G25": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [],
+   "tokens": [
+    1842,
+    2787
+   ],
+   "seconds": 9.2
+  },
+  "G26": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Green basil leaves are present on top of the pizza."
+   ],
+   "tokens": [
+    1838,
+    883
+   ],
+   "seconds": 4.6
+  },
+  "G27": {
+   "verdict": "RETRY",
+   "problems": [
+    "The defining component 'with the rib bone' is missing \u2014 no rib bone is visible on the cotoletta. The cutlet also appears thicker than the 'thin' specification in the brief."
+   ],
+   "garnish_notes": [
+    "A yellow lemon wedge is present, partially tucked beneath the cutlet on the plate."
+   ],
+   "tokens": [
+    1834,
+    1053
+   ],
+   "seconds": 4.8
+  },
+  "G28": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Light dusting of white icing sugar is present over the lid.",
+    "A slice has been cut from the tart."
+   ],
+   "tokens": [
+    1852,
+    1448
+   ],
+   "seconds": 5.4
+  },
+  "G29": {
+   "verdict": "PASS",
+   "problems": [],
+   "garnish_notes": [
+    "Red chili pepper garnish is absent or not clearly visible on the dish. Scattered red specks on the wooden table around the plate appear to be a light dusting right around the dish, which is permitted."
+   ],
+   "tokens": [
+    1883,
+    2869
+   ],
+   "seconds": 8.8
+  },
+  "G30": {
+   "verdict": "RETRY",
+   "problems": [
+    "The defining component lagane is completely missing. The image shows only whole pale-yellow chickpeas on a plate; there are no broad, flat, thick hand-cut pasta ribbons with slightly uneven, gently wavy edges, broken into short irregular lengths. The chickpeas are not nestled among or against flat pasta ribbons as required."
+   ],
+   "garnish_notes": [
+    "Red chili pieces are visible; green leaves are also present but are not named in the brief, so herbs should not appear if strictly following the brief."
+   ],
+   "tokens": [
+    1883,
+    1806
+   ],
+   "seconds": 6.4
+  }
+ }
+}

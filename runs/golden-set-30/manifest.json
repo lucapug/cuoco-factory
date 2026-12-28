@@ -1,0 +1,186 @@
+{
+ "built": "2026-12-27",
+ "shuffle_seed": 20261227,
+ "cases": [
+  {
+   "id": "G01",
+   "record": "064",
+   "origin": "golden still, seed 1002",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/064_g_s1002_20261227-084244_typ.png"
+  },
+  {
+   "id": "G02",
+   "record": "064",
+   "origin": "golden still, seed 1001",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/064_g_s1001_20261227-084230_s45.png"
+  },
+  {
+   "id": "G03",
+   "record": "001",
+   "origin": "golden still, seed 1001",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/001_g_s1001_20261227-084220_2zw.png"
+  },
+  {
+   "id": "G04",
+   "record": "041",
+   "origin": "batch 20261221T153616Z-batch, seed 14",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261221T153616Z-batch/041/media/041_b1_s14_20261221-164035_97u.png"
+  },
+  {
+   "id": "G05",
+   "record": "027",
+   "origin": "golden still, seed 1002",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/027_g_s1002_20261227-084240_yx5.png"
+  },
+  {
+   "id": "G06",
+   "record": "095",
+   "origin": "labelled 2026-12-23 (mid-field keyframe r3, s11)",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/keyframe-midfield-095-r3/key_s11_20261223-131141_3od.png"
+  },
+  {
+   "id": "G07",
+   "record": "009",
+   "origin": "golden still, seed 1003",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/009_g_s1003_20261227-084252_lfh.png"
+  },
+  {
+   "id": "G08",
+   "record": "064",
+   "origin": "golden still, seed 1003",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/064_g_s1003_20261227-084258_i5k.png"
+  },
+  {
+   "id": "G09",
+   "record": "047",
+   "origin": "golden still, seed 1001",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/047_g_s1001_20261227-084228_67y.png"
+  },
+  {
+   "id": "G10",
+   "record": "004",
+   "origin": "golden still, seed 1001",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/004_g_s1001_20261227-084222_nkx.png"
+  },
+  {
+   "id": "G11",
+   "record": "001",
+   "origin": "golden still, seed 1003",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/001_g_s1003_20261227-084248_t95.png"
+  },
+  {
+   "id": "G12",
+   "record": "053",
+   "origin": "batch 20261221T153616Z-batch, seed 11",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261221T153616Z-batch/053/media/053_b1_s11_20261221-164721_a6q.png"
+  },
+  {
+   "id": "G13",
+   "record": "004",
+   "origin": "golden still, seed 1003",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/004_g_s1003_20261227-084250_rnp.png"
+  },
+  {
+   "id": "G14",
+   "record": "027",
+   "origin": "golden still, seed 1003",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/027_g_s1003_20261227-084254_lja.png"
+  },
+  {
+   "id": "G15",
+   "record": "077",
+   "origin": "golden still, seed 1001",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/077_g_s1001_20261227-084232_3bx.png"
+  },
+  {
+   "id": "G16",
+   "record": "009",
+   "origin": "golden still, seed 1002",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/009_g_s1002_20261227-084238_7sx.png"
+  },
+  {
+   "id": "G17",
+   "record": "041",
+   "origin": "batch 20261221T153616Z-batch, seed 11",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261221T153616Z-batch/041/media/041_b1_s11_20261221-164029_kfd.png"
+  },
+  {
+   "id": "G18",
+   "record": "095",
+   "origin": "batch 20261222T141101Z-batch, seed 11",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261222T141101Z-batch/095/media/095_b1_s11_20261222-151520_5co.png"
+  },
+  {
+   "id": "G19",
+   "record": "077",
+   "origin": "golden still, seed 1003",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/077_g_s1003_20261227-084301_06e.png"
+  },
+  {
+   "id": "G20",
+   "record": "077",
+   "origin": "golden still, seed 1002",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/077_g_s1002_20261227-084246_cwg.png"
+  },
+  {
+   "id": "G21",
+   "record": "004",
+   "origin": "golden still, seed 1002",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/004_g_s1002_20261227-084236_utr.png"
+  },
+  {
+   "id": "G22",
+   "record": "001",
+   "origin": "golden still, seed 1002",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/001_g_s1002_20261227-084234_im2.png"
+  },
+  {
+   "id": "G23",
+   "record": "041",
+   "origin": "labelled 2026-12-11 (seed 9, the planner-prompt era)",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261211T155006Z/media/dish_seed9_20261211-165357_x36.png"
+  },
+  {
+   "id": "G24",
+   "record": "047",
+   "origin": "golden still, seed 1002",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/047_g_s1002_20261227-084242_29n.png"
+  },
+  {
+   "id": "G25",
+   "record": "047",
+   "origin": "golden still, seed 1003",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/047_g_s1003_20261227-084256_i7l.png"
+  },
+  {
+   "id": "G26",
+   "record": "009",
+   "origin": "golden still, seed 1001",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/009_g_s1001_20261227-084224_qj9.png"
+  },
+  {
+   "id": "G27",
+   "record": "027",
+   "origin": "golden still, seed 1001",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261227T073851Z-golden-stills/media/027_g_s1001_20261227-084226_ldr.png"
+  },
+  {
+   "id": "G28",
+   "record": "041",
+   "origin": "batch 20261221T153616Z-batch, seed 12",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261221T153616Z-batch/041/media/041_b1_s12_20261221-164031_j7y.png"
+  },
+  {
+   "id": "G29",
+   "record": "095",
+   "origin": "batch 20261222T114930Z-batch, seed 14",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261222T114930Z-batch/095/media/095_b1_s14_20261222-125340_vpb.png"
+  },
+  {
+   "id": "G30",
+   "record": "095",
+   "origin": "batch 20261222T111846Z-batch, seed 8",
+   "path": "/Users/lucapug/coding/cuoco-factory/runs/20261222T111846Z-batch/095/media/095_b1_s8_20261222-122246_jv7.png"
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "run_id": "20261228T070313Z-golden-stills",
+ "purpose": "golden set stills, never in the run: seeds from 1001",
+ "pin": {
+  "size": "1024x1024",
+  "steps": 20,
+  "guidance": 4.5,
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc"
+ },
+ "negative_prompt": "text, letters, numbers, signatures, watermarks, artist marks, logo, people, scattered food on the table, ingredients outside the plate",
+ "platform": "gpu-h100-sxm",
+ "gpu_costs": [
+  {
+   "item": "sana endpoint [gpu-h100-sxm]",
+   "seconds": 287.520794625,
+   "gen_s": null,
+   "usd_per_hour": 2.189,
+   "usd": 0.17482861650947917
+  }
+ ],
+ "prompts": {
+  "002": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: cacio e pepe, pasta strands twirled into a tight creamy mound in a shallow bowl; a glossy ivory-white pecorino sauce clinging to every strand; fine black pepper flecks speckled through the pale cream; a light veil of finely grated pecorino gathered at the center of the mound. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+  "014": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round frittata di scammaro, a thick fried spaghetti cake with a crisp golden-brown crust; glossy spaghetti strands bound in pale melted pecorino, visible in the cut side; a single wedge cut from the cake; specks of cracked black pepper scattered over the crust. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+  "021": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: lasagne verdi, a square-cut portion of flat green pasta sheets layered in a stack with clean straight sides; white b\u00e9chamel and red-brown rag\u00f9 in even alternating bands between the green layers; a golden baked top browned across the whole surface; drops of melted cheese dripping onto the plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+  "045": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round arancina with a craggy deep-golden fried crust, rough and ridged; orange rice grains visible in the crust's craggy seams; a dark red-brown rag\u00f9 heart at the center of the ball; the single arancina split open in half on the plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+  "050": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a parmigiana di melanzane of golden fried eggplant slices stacked in flat overlapping layers; red tomato sauce showing as thin seams between the eggplant layers; melted cheese, pale ivory with lightly browned patches, over the layers; fresh green basil leaves scattered on top; a square portion cut out of the parmigiana. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light"
+ },
+ "stills": [
+  {
+   "record": "002",
+   "recipe": "cacio e pepe",
+   "seed": 1004,
+   "path": "002_g_s1004_20261228-080655_qq5.png",
+   "gen_s": 5.71
+  },
+  {
+   "record": "014",
+   "recipe": "frittata di scammaro",
+   "seed": 1004,
+   "path": "014_g_s1004_20261228-080657_039.png",
+   "gen_s": 2.05
+  },
+  {
+   "record": "021",
+   "recipe": "lasagne verdi",
+   "seed": 1004,
+   "path": "021_g_s1004_20261228-080659_y10.png",
+   "gen_s": 2.07
+  },
+  {
+   "record": "045",
+   "recipe": "arancina",
+   "seed": 1004,
+   "path": "045_g_s1004_20261228-080701_wgh.png",
+   "gen_s": 1.98
+  },
+  {
+   "record": "050",
+   "recipe": "parmigiana di melanzane",
+   "seed": 1004,
+   "path": "050_g_s1004_20261228-080703_zwo.png",
+   "gen_s": 2.03
+  },
+  {
+   "record": "002",
+   "recipe": "cacio e pepe",
+   "seed": 1005,
+   "path": "002_g_s1005_20261228-080705_i7c.png",
+   "gen_s": 2.06
+  },
+  {
+   "record": "014",
+   "recipe": "frittata di scammaro",
+   "seed": 1005,
+   "path": "014_g_s1005_20261228-080707_fto.png",
+   "gen_s": 2.02
+  },
+  {
+   "record": "021",
+   "recipe": "lasagne verdi",
+   "seed": 1005,
+   "path": "021_g_s1005_20261228-080709_fd3.png",
+   "gen_s": 1.99
+  },
+  {
+   "record": "045",
+   "recipe": "arancina",
+   "seed": 1005,
+   "path": "045_g_s1005_20261228-080711_n5z.png",
+   "gen_s": 1.99
+  },
+  {
+   "record": "050",
+   "recipe": "parmigiana di melanzane",
+   "seed": 1005,
+   "path": "050_g_s1005_20261228-080713_rls.png",
+   "gen_s": 2.08
+  },
+  {
+   "record": "002",
+   "recipe": "cacio e pepe",
+   "seed": 1006,
+   "path": "002_g_s1006_20261228-080715_f1s.png",
+   "gen_s": 2.13
+  },
+  {
+   "record": "014",
+   "recipe": "frittata di scammaro",
+   "seed": 1006,
+   "path": "014_g_s1006_20261228-080717_xb4.png",
+   "gen_s": 2.1
+  },
+  {
+   "record": "021",
+   "recipe": "lasagne verdi",
+   "seed": 1006,
+   "path": "021_g_s1006_20261228-080723_wjq.png",
+   "gen_s": 5.31
+  },
+  {
+   "record": "045",
+   "recipe": "arancina",
+   "seed": 1006,
+   "path": "045_g_s1006_20261228-080725_t32.png",
+   "gen_s": 2.04
+  },
+  {
+   "record": "050",
+   "recipe": "parmigiana di melanzane",
+   "seed": 1006,
+   "path": "050_g_s1006_20261228-080727_ckv.png",
+   "gen_s": 2.12
+  }
+ ]
+}

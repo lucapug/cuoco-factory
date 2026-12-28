@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><title>Golden set — etichette alla cieca</title>
+<style>
+ body{font-family:system-ui;margin:0;background:#f6f3ee;color:#222}
+ .case{display:flex;gap:24px;padding:24px;border-bottom:3px solid #c9b;align-items:flex-start}
+ .case img{width:1024px;max-width:60vw;height:auto;border:1px solid #999;cursor:zoom-in;image-rendering:auto}
+ .case img.zoom{cursor:zoom-out}
+ form{flex:1;min-width:360px;font-size:15px}
+ h2{margin:0 0 6px} .brief{background:#fff;border:1px solid #ccc;padding:10px;margin:8px 0 12px;font-size:14px}
+ .brief b{display:block;margin-top:6px} label{display:block;margin:6px 0}
+ .verdict label{display:inline-block;margin-right:18px;font-weight:bold;font-size:17px}
+ textarea{width:100%;height:44px} .done{background:#e4efe4}
+ #bar{position:sticky;top:0;background:#333;color:#fff;padding:10px 24px}
+ button{font-size:16px;padding:8px 16px}
+</style></head><body>
+<div id="bar"><b>Golden set — 30 casi</b> · per ogni caso: componenti definitivi, garnish, must-not-show, stile, poi il verdetto.
+ Etichetta <u>prima</u> di pensare a cosa direbbe un giudice. <button onclick="save()">Scarica labels.json</button>
+ <span id="n"></span></div>
+
+<section class="case" id="G01"><img src="images/G01.png" alt="">
+<form>
+ <h2>G01 · tiramisù <small>(veneto, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a square portion of tiramisù cut from the tray, its layered sides clearly visible in the cut; coffee-soaked layers, dark brown and moist, running in even bands through the slice; thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers
+ <b>Garnish</b>a dark dusting of cocoa powder over the top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a square portion of tiramisù cut from the tray, its layered sides clearly visible in the cut</label><label><input type="checkbox"> coffee-soaked layers, dark brown and moist, running in even bands through the slice</label><label><input type="checkbox"> thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a dark dusting of cocoa powder over the top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G02"><img src="images/G02.png" alt="">
+<form>
+ <h2>G02 · tiramisù <small>(veneto, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a square portion of tiramisù cut from the tray, its layered sides clearly visible in the cut; coffee-soaked layers, dark brown and moist, running in even bands through the slice; thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers
+ <b>Garnish</b>a dark dusting of cocoa powder over the top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a square portion of tiramisù cut from the tray, its layered sides clearly visible in the cut</label><label><input type="checkbox"> coffee-soaked layers, dark brown and moist, running in even bands through the slice</label><label><input type="checkbox"> thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a dark dusting of cocoa powder over the top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G03"><img src="images/G03.png" alt="">
+<form>
+ <h2>G03 · carbonara <small>(lazio, primo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a twirled mound of carbonara pasta strands; a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand; a crown of crisp guanciale on top, rosy-red flecked with gold
+ <b>Garnish</b>a fine dusting of black pepper over the yellow surface
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a twirled mound of carbonara pasta strands</label><label><input type="checkbox"> a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand</label><label><input type="checkbox"> a crown of crisp guanciale on top, rosy-red flecked with gold</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a fine dusting of black pepper over the yellow surface <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G04"><img src="images/G04.png" alt="">
+<form>
+ <h2>G04 · torta della nonna <small>(toscana, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side; slim ivory pine nuts studded into the browned crust
+ <b>Garnish</b>a light dry dusting of white icing sugar over the lid; a slice cut from the tart
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side</label><label><input type="checkbox"> slim ivory pine nuts studded into the browned crust</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a light dry dusting of white icing sugar over the lid <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>a slice cut from the tart <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G05"><img src="images/G05.png" alt="">
+<form>
+ <h2>G05 · cotoletta alla milanese <small>(lombardia, secondo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate; an even golden breadcrumb crust, crisp and finely crumbed across its whole surface
+ <b>Garnish</b>a yellow lemon wedge resting beside the cutlet
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate</label><label><input type="checkbox"> an even golden breadcrumb crust, crisp and finely crumbed across its whole surface</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a yellow lemon wedge resting beside the cutlet <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G06"><img src="images/G06.png" alt="">
+<form>
+ <h2>G06 · lagane e ceci <small>(basilicata, primo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons
+ <b>Garnish</b>a restrained touch of red chili pepper; several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges</label><label><input type="checkbox"> the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle</label><label><input type="checkbox"> whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a restrained touch of red chili pepper <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G07"><img src="images/G07.png" alt="">
+<form>
+ <h2>G07 · pizza margherita <small>(campania, lievitato)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a whole round pizza margherita with a puffy charred crust rim; a layer of bright red tomato sauce spread across the base; white pools of melted mozzarella scattered over the red sauce
+ <b>Garnish</b>a scattering of green basil leaves on top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a whole round pizza margherita with a puffy charred crust rim</label><label><input type="checkbox"> a layer of bright red tomato sauce spread across the base</label><label><input type="checkbox"> white pools of melted mozzarella scattered over the red sauce</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a scattering of green basil leaves on top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G08"><img src="images/G08.png" alt="">
+<form>
+ <h2>G08 · tiramisù <small>(veneto, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a square portion of tiramisù cut from the tray, its layered sides clearly visible in the cut; coffee-soaked layers, dark brown and moist, running in even bands through the slice; thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers
+ <b>Garnish</b>a dark dusting of cocoa powder over the top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a square portion of tiramisù cut from the tray, its layered sides clearly visible in the cut</label><label><input type="checkbox"> coffee-soaked layers, dark brown and moist, running in even bands through the slice</label><label><input type="checkbox"> thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a dark dusting of cocoa powder over the top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G09"><img src="images/G09.png" alt="">
+<form>
+ <h2>G09 · cannolo siciliano <small>(sicilia, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate; smooth white ricotta cream peeking from both open ends
+ <b>Garnish</b>a pale-green dusting of pistachio crumbs on the exposed ricotta; one glossy red candied cherry
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate</label><label><input type="checkbox"> smooth white ricotta cream peeking from both open ends</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a pale-green dusting of pistachio crumbs on the exposed ricotta <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>one glossy red candied cherry <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G10"><img src="images/G10.png" alt="">
+<form>
+ <h2>G10 · supplì al telefono <small>(lazio, antipasto)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a golden-fried supplì, an ovoid rice croquette with a crisp crumbed crust; the croquette cut in half, the two halves resting apart on the plate; a long thread of melted white mozzarella stretching between the two halves; a red tomato ragù heart visible at the center of each half
+ <b>Garnish</b>a few golden crumbs of breading scattered on the plate beside the two halves
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a golden-fried supplì, an ovoid rice croquette with a crisp crumbed crust</label><label><input type="checkbox"> the croquette cut in half, the two halves resting apart on the plate</label><label><input type="checkbox"> a long thread of melted white mozzarella stretching between the two halves</label><label><input type="checkbox"> a red tomato ragù heart visible at the center of each half</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a few golden crumbs of breading scattered on the plate beside the two halves <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G11"><img src="images/G11.png" alt="">
+<form>
+ <h2>G11 · carbonara <small>(lazio, primo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a twirled mound of carbonara pasta strands; a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand; a crown of crisp guanciale on top, rosy-red flecked with gold
+ <b>Garnish</b>a fine dusting of black pepper over the yellow surface
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a twirled mound of carbonara pasta strands</label><label><input type="checkbox"> a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand</label><label><input type="checkbox"> a crown of crisp guanciale on top, rosy-red flecked with gold</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a fine dusting of black pepper over the yellow surface <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G12"><img src="images/G12.png" alt="">
+<form>
+ <h2>G12 · orecchiette alle cime di rapa <small>(puglia, primo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; a mounded toss served in a shallow bowl
+ <b>Garnish</b>slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back</label><label><input type="checkbox"> dark green turnip tops, wilted and glossy, tossed through the pasta</label><label><input type="checkbox"> a mounded toss served in a shallow bowl</label></div>
+ <div class="gar"><b>2. Garnish</b><label>slivers of melted anchovy glinting amber among the greens <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>thin red chili rings scattered on top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G13"><img src="images/G13.png" alt="">
+<form>
+ <h2>G13 · supplì al telefono <small>(lazio, antipasto)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a golden-fried supplì, an ovoid rice croquette with a crisp crumbed crust; the croquette cut in half, the two halves resting apart on the plate; a long thread of melted white mozzarella stretching between the two halves; a red tomato ragù heart visible at the center of each half
+ <b>Garnish</b>a few golden crumbs of breading scattered on the plate beside the two halves
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a golden-fried supplì, an ovoid rice croquette with a crisp crumbed crust</label><label><input type="checkbox"> the croquette cut in half, the two halves resting apart on the plate</label><label><input type="checkbox"> a long thread of melted white mozzarella stretching between the two halves</label><label><input type="checkbox"> a red tomato ragù heart visible at the center of each half</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a few golden crumbs of breading scattered on the plate beside the two halves <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G14"><img src="images/G14.png" alt="">
+<form>
+ <h2>G14 · cotoletta alla milanese <small>(lombardia, secondo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate; an even golden breadcrumb crust, crisp and finely crumbed across its whole surface
+ <b>Garnish</b>a yellow lemon wedge resting beside the cutlet
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate</label><label><input type="checkbox"> an even golden breadcrumb crust, crisp and finely crumbed across its whole surface</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a yellow lemon wedge resting beside the cutlet <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G15"><img src="images/G15.png" alt="">
+<form>
+ <h2>G15 · arrosticini <small>(abruzzo, secondo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat; charred dark edges seared black around each meat cube; thin skewers laid in a neat row on a rustic wooden board
+ <b>Garnish</b>fresh rosemary sprigs laid along the edge of the wooden board
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat</label><label><input type="checkbox"> charred dark edges seared black around each meat cube</label><label><input type="checkbox"> thin skewers laid in a neat row on a rustic wooden board</label></div>
+ <div class="gar"><b>2. Garnish</b><label>fresh rosemary sprigs laid along the edge of the wooden board <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G16"><img src="images/G16.png" alt="">
+<form>
+ <h2>G16 · pizza margherita <small>(campania, lievitato)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a whole round pizza margherita with a puffy charred crust rim; a layer of bright red tomato sauce spread across the base; white pools of melted mozzarella scattered over the red sauce
+ <b>Garnish</b>a scattering of green basil leaves on top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a whole round pizza margherita with a puffy charred crust rim</label><label><input type="checkbox"> a layer of bright red tomato sauce spread across the base</label><label><input type="checkbox"> white pools of melted mozzarella scattered over the red sauce</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a scattering of green basil leaves on top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G17"><img src="images/G17.png" alt="">
+<form>
+ <h2>G17 · torta della nonna <small>(toscana, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side; slim ivory pine nuts studded into the browned crust
+ <b>Garnish</b>a light dry dusting of white icing sugar over the lid; a slice cut from the tart
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side</label><label><input type="checkbox"> slim ivory pine nuts studded into the browned crust</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a light dry dusting of white icing sugar over the lid <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>a slice cut from the tart <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G18"><img src="images/G18.png" alt="">
+<form>
+ <h2>G18 · lagane e ceci <small>(basilicata, primo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons
+ <b>Garnish</b>a restrained touch of red chili pepper; several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges</label><label><input type="checkbox"> the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle</label><label><input type="checkbox"> whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a restrained touch of red chili pepper <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G19"><img src="images/G19.png" alt="">
+<form>
+ <h2>G19 · arrosticini <small>(abruzzo, secondo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat; charred dark edges seared black around each meat cube; thin skewers laid in a neat row on a rustic wooden board
+ <b>Garnish</b>fresh rosemary sprigs laid along the edge of the wooden board
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat</label><label><input type="checkbox"> charred dark edges seared black around each meat cube</label><label><input type="checkbox"> thin skewers laid in a neat row on a rustic wooden board</label></div>
+ <div class="gar"><b>2. Garnish</b><label>fresh rosemary sprigs laid along the edge of the wooden board <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G20"><img src="images/G20.png" alt="">
+<form>
+ <h2>G20 · arrosticini <small>(abruzzo, secondo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat; charred dark edges seared black around each meat cube; thin skewers laid in a neat row on a rustic wooden board
+ <b>Garnish</b>fresh rosemary sprigs laid along the edge of the wooden board
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat</label><label><input type="checkbox"> charred dark edges seared black around each meat cube</label><label><input type="checkbox"> thin skewers laid in a neat row on a rustic wooden board</label></div>
+ <div class="gar"><b>2. Garnish</b><label>fresh rosemary sprigs laid along the edge of the wooden board <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G21"><img src="images/G21.png" alt="">
+<form>
+ <h2>G21 · supplì al telefono <small>(lazio, antipasto)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a golden-fried supplì, an ovoid rice croquette with a crisp crumbed crust; the croquette cut in half, the two halves resting apart on the plate; a long thread of melted white mozzarella stretching between the two halves; a red tomato ragù heart visible at the center of each half
+ <b>Garnish</b>a few golden crumbs of breading scattered on the plate beside the two halves
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a golden-fried supplì, an ovoid rice croquette with a crisp crumbed crust</label><label><input type="checkbox"> the croquette cut in half, the two halves resting apart on the plate</label><label><input type="checkbox"> a long thread of melted white mozzarella stretching between the two halves</label><label><input type="checkbox"> a red tomato ragù heart visible at the center of each half</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a few golden crumbs of breading scattered on the plate beside the two halves <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G22"><img src="images/G22.png" alt="">
+<form>
+ <h2>G22 · carbonara <small>(lazio, primo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a twirled mound of carbonara pasta strands; a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand; a crown of crisp guanciale on top, rosy-red flecked with gold
+ <b>Garnish</b>a fine dusting of black pepper over the yellow surface
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a twirled mound of carbonara pasta strands</label><label><input type="checkbox"> a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand</label><label><input type="checkbox"> a crown of crisp guanciale on top, rosy-red flecked with gold</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a fine dusting of black pepper over the yellow surface <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G23"><img src="images/G23.png" alt="">
+<form>
+ <h2>G23 · torta della nonna <small>(toscana, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side; slim ivory pine nuts studded into the browned crust
+ <b>Garnish</b>a light dry dusting of white icing sugar over the lid; a slice cut from the tart
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side</label><label><input type="checkbox"> slim ivory pine nuts studded into the browned crust</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a light dry dusting of white icing sugar over the lid <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>a slice cut from the tart <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G24"><img src="images/G24.png" alt="">
+<form>
+ <h2>G24 · cannolo siciliano <small>(sicilia, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate; smooth white ricotta cream peeking from both open ends
+ <b>Garnish</b>a pale-green dusting of pistachio crumbs on the exposed ricotta; one glossy red candied cherry
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate</label><label><input type="checkbox"> smooth white ricotta cream peeking from both open ends</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a pale-green dusting of pistachio crumbs on the exposed ricotta <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>one glossy red candied cherry <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G25"><img src="images/G25.png" alt="">
+<form>
+ <h2>G25 · cannolo siciliano <small>(sicilia, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate; smooth white ricotta cream peeking from both open ends
+ <b>Garnish</b>a pale-green dusting of pistachio crumbs on the exposed ricotta; one glossy red candied cherry
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate</label><label><input type="checkbox"> smooth white ricotta cream peeking from both open ends</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a pale-green dusting of pistachio crumbs on the exposed ricotta <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>one glossy red candied cherry <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G26"><img src="images/G26.png" alt="">
+<form>
+ <h2>G26 · pizza margherita <small>(campania, lievitato)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a whole round pizza margherita with a puffy charred crust rim; a layer of bright red tomato sauce spread across the base; white pools of melted mozzarella scattered over the red sauce
+ <b>Garnish</b>a scattering of green basil leaves on top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a whole round pizza margherita with a puffy charred crust rim</label><label><input type="checkbox"> a layer of bright red tomato sauce spread across the base</label><label><input type="checkbox"> white pools of melted mozzarella scattered over the red sauce</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a scattering of green basil leaves on top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G27"><img src="images/G27.png" alt="">
+<form>
+ <h2>G27 · cotoletta alla milanese <small>(lombardia, secondo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate; an even golden breadcrumb crust, crisp and finely crumbed across its whole surface
+ <b>Garnish</b>a yellow lemon wedge resting beside the cutlet
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate</label><label><input type="checkbox"> an even golden breadcrumb crust, crisp and finely crumbed across its whole surface</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a yellow lemon wedge resting beside the cutlet <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G28"><img src="images/G28.png" alt="">
+<form>
+ <h2>G28 · torta della nonna <small>(toscana, dolce)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side; slim ivory pine nuts studded into the browned crust
+ <b>Garnish</b>a light dry dusting of white icing sugar over the lid; a slice cut from the tart
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side</label><label><input type="checkbox"> slim ivory pine nuts studded into the browned crust</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a light dry dusting of white icing sugar over the lid <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>a slice cut from the tart <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G29"><img src="images/G29.png" alt="">
+<form>
+ <h2>G29 · lagane e ceci <small>(basilicata, primo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons
+ <b>Garnish</b>a restrained touch of red chili pepper; several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges</label><label><input type="checkbox"> the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle</label><label><input type="checkbox"> whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a restrained touch of red chili pepper <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+
+<section class="case" id="G30"><img src="images/G30.png" alt="">
+<form>
+ <h2>G30 · lagane e ceci <small>(basilicata, primo)</small></h2>
+ <div class="brief">Brief del giudice (per riferimento, in inglese):<b>Defining</b>lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons
+ <b>Garnish</b>a restrained touch of red chili pepper; several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top
+ <b>Must not show</b> testo o lettere leggibili, loghi, firma o watermark; ingredienti sparsi fuori dal piatto; erbe sul piatto non nominate nel brief.</div>
+ <div class="def"><b>1. Componenti definitivi</b> — presenti e corretti?<label><input type="checkbox"> lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges</label><label><input type="checkbox"> the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle</label><label><input type="checkbox"> whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons</label></div>
+ <div class="gar"><b>2. Garnish</b><label>a restrained touch of red chili pepper <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label><label>several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top <select><option value="">—</option><option value="present">presente</option><option value="faint">debole o assente</option></select></label></div>
+ <div class="must"><b>3. Must-not-show</b> — cosa vedi?
+  <label><input type="checkbox" value="text"> testo, lettere, firma o watermark</label>
+  <label><input type="checkbox" value="scattered"> ingredienti sparsi fuori dal piatto</label>
+  <label><input type="checkbox" value="herbs"> erbe sul piatto non nominate</label></div>
+ <div class="style"><b>4. Stile</b> — fotografico e coerente con la serie?
+  <select><option value="">—</option><option value="ok">sì</option><option value="off">no</option></select></div>
+ <div class="verdict"><b>5. Lo metteresti sulla scheda della ricetta?</b>
+  <select><option value="">—</option><option value="PASS">PASS</option><option value="FAIL">FAIL</option></select></div>
+ <textarea placeholder="nota libera (facoltativa)"></textarea>
+</form></section>
+<script>
+let labels={};
+function save(){const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(labels,null,1)],{type:'application/json'}));
+ a.download='labels.json';a.click();}
+function count(){const n=Object.keys(labels).length;document.getElementById('n').textContent=' · etichettati '+n+' / 30';}
+function read(id){const c=document.getElementById(id);
+ const d={defining:[...c.querySelectorAll('.def input')].map(x=>x.checked),
+  garnish:[...c.querySelectorAll('.gar select')].map(x=>x.value),
+  mustnot:[...c.querySelectorAll('.must input:checked')].map(x=>x.value),
+  style:c.querySelector('.style select').value,
+  verdict:c.querySelector('.verdict select').value,
+  note:c.querySelector('textarea').value};
+ labels[id]=d;c.classList.toggle('done',d.verdict!=='');count();}
+document.addEventListener('change',e=>{const c=e.target.closest('.case');if(c)read(c.id)});
+document.addEventListener('input',e=>{const c=e.target.closest('.case');if(c)read(c.id)});
+document.addEventListener('click',e=>{if(e.target.tagName==='IMG'){e.target.classList.toggle('zoom');
+ e.target.style.width=e.target.classList.contains('zoom')?'2048px':'1024px';}});
+count();
+</script></body></html>
