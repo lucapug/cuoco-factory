@@ -305,6 +305,8 @@ def main(argv=None) -> None:
     parser.add_argument("--voice-group-size", type=int, default=25,
                         help="lines per voice Job: one model load for the whole group")
     parser.add_argument("--voice-parallel", type=int, default=2, help="voice Jobs at a time")
+    parser.add_argument("--mlflow", action="store_true",
+                        help="trace every model call live into a local MLflow server (http://127.0.0.1:5050, store runs/mlflow/)")
     args = parser.parse_args(argv)
 
     if args.steps is not None or args.guidance is not None or args.style_prefix is not None:
@@ -333,6 +335,19 @@ def main(argv=None) -> None:
         return
 
     settings.require_env("NEBIUS_API_KEY", "BUCKET")
+    if args.mlflow:
+        import mlflow
+
+        mlflow.set_tracking_uri("http://127.0.0.1:5050")  # 5000 is AirPlay on this Mac (2026-12-26)
+        mlflow.set_experiment("cuoco-factory")
+        # Every model call (planner, judge) becomes a span with its messages and tokens,
+        # written live while the run works — the dashboard the rubric's observability
+        # row asks for. silent=True hides the integration's per-call deprecation warnings.
+        mlflow.pydantic_ai.autolog(silent=True)
+        mlflow.set_tags({"mlflow.runName": state["run_id"], "judge_model": settings.JUDGE_MODEL,
+                         "min_acceptance": state["limits"]["min_acceptance"],
+                         "budget_usd": args.budget_usd})
+        print(f"MLflow live tracing on http://127.0.0.1:5050 (experiment cuoco-factory, run {state['run_id']})", flush=True)
     gpu_tools.refresh_prices()
     state["prices"] = dict(gpu_tools.PRICES)
     if args.resume:
