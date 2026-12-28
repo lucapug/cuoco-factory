@@ -88,7 +88,11 @@ nessuno.
 modello insufficiente per questo tipo di immagini. Troppo complesse per lui. Ho
 visto tutti i semi delle prime 20 ricette. Qualità scadente della somiglianza
 degli ingredienti. Effetto plastica dappertutto. Grossa difficoltà a mescolare
-ingredienti diversi». Va nella decisione go/no-go come riga rossa (qualità sotto
+ingredienti diversi». **Seconda annotazione (28 dic)**: «Sana non è brillante per
+il fotorealismo, e d'altra parte nello stile storybook, per cui è più valido, ha
+il maledetto difetto di firmare dappertutto» — la firma è il difetto più
+documentato della serie (i golden set la contano tra i must-not-show; la firma
+nell'angolo era emersa già nel settembre dello stile). Va nella decisione go/no-go come riga rossa (qualità sotto
 la barra del direttore, owner = il sistema di generazione) — NON è un cambio di
 modello a run in corsa: modello e rubrica sono pinnati prima del via, cambiare
 adesso invaliderebbe la misura (lezione 4.1). Il percorso per il modello giusto
