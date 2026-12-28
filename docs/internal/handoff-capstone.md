@@ -44,6 +44,21 @@ cuore NON è in canone: da riprendere se la run lo mostrerà). Suite 113 verdi.
 Contatore del form fixato (/30 fisso → totale del campione). Pendente: licenze
 (`licences.md` da creare in readiness con Nemotron OpenMDW-1.1), poi SLO e run.
 
+**SLO scritti PRIMA della run (28 dic, direttore d'accordo sui numeri)**: `slo.yaml`
+alla radice del repo — accettazione min 0.90 (ALLINEATA al gate della run:
+`--min-acceptance` default portato 0.8→0.9), p95 ≤ 60 s per asset accettato,
+costo ≤ 0.05 USD per accettato; ogni `why` cita le ancore misurate (golden set,
+batch di dicembre, HW3). Chiarimenti passati al direttore: il 75% di accordo del
+giudice e lo 0,90 di accettazione misurano cose diverse (qualità dello strumento
+vs autonomia del sistema: un record passa se UNA delle sue ~24 immagini passa);
+il parallelismo già nel rig = onda giudici a 8 semafori con ride_out_overloads
+(il giudizio difficile non blocca gli altri), render seriale su un endpoint caldo
+(doppio endpoint = fisso raddoppiato per ~15 min: non conviene), voce a gruppi;
+il costo 0,05 È la divisione spesa_totale÷accettate (il budget 5 USD è il tetto,
+lo SLO è il costo unitario). PENDENTE prima del via: portare `slo.py --check`
+sui nostri tracce (nel corso legge trace_metrics.json di 4.3) e decidere il
+tracciamento MLflow (autolog o loader alla trace_run.py).
+
 ## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
 
 **Coda per domani, in ordine**:
