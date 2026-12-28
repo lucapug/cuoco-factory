@@ -75,6 +75,8 @@ OpenAIChatModel.request), state OK; UI su http://127.0.0.1:5050 (smoke
 finito. **Stima 10–20 USD RITIRATA** (era dominata dal giudice GLM): con le
 misure di oggi la run costa ~4,5–5,5 USD in tutto, e il tetto `--budget-usd 5`
 resta TENERE (il direttore: il tetto che ferma la fuga È la dimostrazione).
+Costo a due modelli: il batch stima separatamente giudice (Nemotron 0,30/0,90) e
+planner (GLM 0,15/0,50) — le coppie miste tassavano il planner al 3x (`4b7c2bb`).
 **RUNBOOK del via**: 1) `nebius iam whoami`; 2) avvia il server MLflow (comando
 sopra); 3) `uv run python -u scripts/batch_100.py --live --mlflow
 --interrupt-after 9` (l'interruzione vera) → 4) rilancio stesso comando senza
