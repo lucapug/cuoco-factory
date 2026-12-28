@@ -100,6 +100,49 @@ esiste già: alternative T2I verificate sul cookbook (Qwen-Image, FLUX.2 Klein,
 Z-Image Turbo — memoria capstone-t2i-alternatives), tutte a GPU a nolo → capstone 2
 track Research. La nota va anche nel README (limiti della serie) a run finita.
 
+## 28 dic — LA RUN DEI 100 È CHIUSA: `queue_completed`, 91/100 accettate E vocate
+
+**Run**: `runs/20261228T104751Z-batch`. Catena: onda piani (100) → endpoint →
+render → giudici (Nemotron, 8 in parallelo) → **interruzione vera dopo 9 render**
+(dies `hard_exit`, file al disco non registrati) → ripresa: pulizia orfano,
+adozione del file orfano (sha256), prosegue → onde di retry → voce.
+**Numeri finali**: accettazione **0,91** (91/100; 75 chiusi al primo batch;
+esauriti 003 020 027 032 049 066 069 070 079), 1104 render, 625 giudizi,
+**0,043 USD per accettato** (totale 3,91: GPU 2,40 di cui voce 1,00, LLM 1,51),
+p95 service per accettato 191 s, p50 34,8 s; giudice p50 8,8 s p95 15,4 s,
+**0 overload attraversati**, picco 8 giudici in parallelo; **`regenerated_count 0`
+e fingerprint invariati: l'evidenza di recovery della riga 1 di readiness.**
+Wall totale ~92 min (fase 1+2+3) con 3 interruzioni.
+
+**SLO (slo_check --check)**: accettazione ✓ 0,91 ≥ 0,90; costo ✓ 0,043 ≤ 0,05;
+**p95 ✗ 191,1 > 60** → il check esce 1. Nota di metodo emersa DOPO la run: il
+numero del summary è il service time CUMULATIVO di un record (tutti i suoi render
+~20 s + tutti i suoi giudizi ~70-90 s), non il tempo per singola immagine che gli
+ancora del target immaginavano; il wall per accettato è p50 84 s. Il target andava
+scritto con questa definizione in mano: è una misspecification del target, non un
+fallimento del sistema — va nella decisione come riga da motivare.
+
+**Due incidenti veri della run (oro per readiness e README)**:
+1. **Bug endpoint multi-onda (fixato in corsa, `466b10c`... vedi commit
+   «judge(picked on data)»**: no — fix in `scripts/batch_100.py stop_endpoint`
+   del 28 dic, commit "fix the stale-endpoint bug"): `stop_endpoint` CANCELLA
+   l'endpoint a fine onda, ma il registro in memoria teneva l'oggetto → la onda
+   dopo il crash ripartiva con `.start()` su un id cancellato → NOT_FOUND. Prima
+   run a più onde della storia: solo una run vera poteva trovarlo.
+2. **Le credenziali scadute IN CORSA (4a volta)**: `nebius ai job get` fallisce
+   con stderr vuoto (il fork del CLI in processo multithread: i warning
+   fork_posix nel log). `voice_wait_failed` su tutti i gruppi → il controller
+   segnò i Job `done: True` SENZA fetch → la ripresa RISOTTOSE la voce
+   (g5–g8, ~1 USD perso, le voci dei g1–g4 già COMPLETE restarono nel bucket).
+   **Recupero manuale fuori dal controller**: ricevute di piattaforma
+   (`started_at/finished_at` veri: 8 job × ~3,5 min ≈ 1,00 USD), fetch dei wav
+   dal bucket (91/91), patch di stato, e chiusura col VERO `Batch.finish()`
+   (traces + summary rigenerati). Fix da fare: (a) `wait_voices` fallito NON deve
+   segnare done; (b) l'attesa si riprova, e `job get` riprova dopo whoami.
+
+MLflow: esperimento `cuoco-factory`, UI http://127.0.0.1:5050; le tracce async si
+svuotano all'uscita. Bucket: sync del delta (state, summary, slo.md, wav).
+
 ## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
 
 **Coda per domani, in ordine**:

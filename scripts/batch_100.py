@@ -86,7 +86,10 @@ def live_ops(state: dict, run_dir: Path) -> Ops:
 
     async def stop_endpoint() -> dict | None:
         """The Endpoint down and deleted, whatever it takes: its session is
-        billed even if the stop fails half way."""
+        billed even if the stop fails half way. Deleted, not just stopped — so
+        the next wave must CREATE again: the registry forgets the object it
+        holds, or start_dish_endpoint restarts an id that no longer exists
+        (NOT_FOUND — hit live on 2026-12-28, first multi-wave run)."""
         mark = len(gpu_utils.costs)
         try:
             await asyncio.to_thread(gpu_tools.stop_endpoints)
@@ -94,6 +97,7 @@ def live_ops(state: dict, run_dir: Path) -> Ops:
         finally:
             if "sana" in gpu_tools.running_since:
                 gpu_tools.record_cost("sana")
+            gpu_tools.endpoints.pop("sana", None)  # the id is gone: a stale object would .start() into NOT_FOUND
         new = gpu_utils.costs[mark:]
         return new[0] if new else None
 

@@ -39,3 +39,6 @@ casting/runs/**/*.png
 /runs/golden-holdout-27/images/
 !/runs/golden-holdout-27/*.json
 !/runs/golden-holdout-27/index.html
+
+# The run's SLO check is evidence, like trace and summary
+!/runs/**/slo.md
