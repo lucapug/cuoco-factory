@@ -62,8 +62,25 @@ possono discostarsi — e scrive tabella + blocco go/no-go nel `slo.md` della ru
 (le parti scritte fuori dal blocco generato si conservano ai re-run). Un numero
 mancante = fallito. Provato sulla run del 22 dic: accettazione ✓ 1.0, p95 ✗ 148 s
 e costo ✗ 0,187 (una run di 1 record col giudice freddo GLM: fallimenti attesi,
-giusta risposta 1). PENDENTE prima del via: portare `slo.py --check`
-e decidere il tracciamento MLflow (autolog o loader alla trace_run.py).
+giusta risposta 1). **Tracciamento MLflow DECISO (28 dic, direttore): autolog in
+vivo + server locale.** `batch_100.py --mlflow` (opt-in): tracking
+`http://127.0.0.1:5050` (5000 = AirPlay), experiment `cuoco-factory`, tag
+(run_id, judge, min_acceptance, budget) e `mlflow.pydantic_ai.autolog(silent=True)`.
+Server: `uv run --with mlflow mlflow server --host 127.0.0.1 --port 5050
+--backend-store-uri sqlite:///$PWD/runs/mlflow/mlflow.db
+--default-artifact-root $PWD/runs/mlflow/artifacts`. PROVATO con un giudizio
+reale (002 G01, ~0,002 USD): 1 traccia, 2 span (Agent.run →
+OpenAIChatModel.request), state OK; UI su http://127.0.0.1:5050 (smoke
+`autolog-smoke`). Le tracce si svuotano async all'uscita: contale a processo
+finito. **Stima 10–20 USD RITIRATA** (era dominata dal giudice GLM): con le
+misure di oggi la run costa ~4,5–5,5 USD in tutto, e il tetto `--budget-usd 5`
+resta TENERE (il direttore: il tetto che ferma la fuga È la dimostrazione).
+**RUNBOOK del via**: 1) `nebius iam whoami`; 2) avvia il server MLflow (comando
+sopra); 3) `uv run python -u scripts/batch_100.py --live --mlflow
+--interrupt-after 9` (l'interruzione vera) → 4) rilancio stesso comando senza
+`--interrupt-after --resume runs/<run_id>` → 5) a run finita
+`slo_check.py --run ... --check` + dashboard MLflow. PENDENTE prima del via:
+nessuno.
 
 ## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
 
