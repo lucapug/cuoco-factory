@@ -1,0 +1,189 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/024",
+  "record": {
+    "id": "024",
+    "recipe": "zuppa inglese",
+    "region": "emilia",
+    "course": "dolce",
+    "key_ingredients": "red liqueur-soaked sponge; yellow custard; cocoa dust",
+    "plating": "served in a glass; red sponge layer under yellow custard; cocoa dust on top",
+    "hot": "cold",
+    "voice_line": "Rossa fuori, crema dentro!",
+    "components": "D: zuppa inglese served in a clear glass, red sponge beneath yellow custard in two neat layers; D: the lower layer of liqueur-soaked sponge, a deep ruby red; D: the upper layer of smooth yellow custard, set level above the sponge; G: a light dusting of brown cocoa across the custard surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: zuppa inglese served in a clear glass, red sponge beneath yellow custard in two neat layers; the lower layer of liqueur-soaked sponge, a deep ruby red; the upper layer of smooth yellow custard, set level above the sponge; a light dusting of brown cocoa across the custard surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "zuppa inglese served in a clear glass, red sponge beneath yellow custard in two neat layers",
+      "the lower layer of liqueur-soaked sponge, a deep ruby red",
+      "the upper layer of smooth yellow custard, set level above the sponge"
+    ],
+    "garnish": [
+      "a light dusting of brown cocoa across the custard surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "soup, broth, soup bowl, Union Jack, teacups, tiramisu, coffee-soaked sponge, whipped cream, berries",
+    "motion_prompt": "The camera glides back from a close-up of the cold dessert glass: red liqueur-soaked sponge glowing beneath the smooth yellow custard, a faint whisper of cocoa dust drifting down and settling on top, a soft cool gleam sliding along the glass. A flat paper-cutout nonna pads into frame from the right on a light two-step walk, apron and sleeves swinging like cut paper. She stops beside the glass, rocks her weight once on her heels, then folds into a small, warm bow \u2014 head, shoulders and elbows dipping together with a gentle bob \u2014 and settles there, still softly swaying. Flat, illustrated motion throughout: silhouettes shift like cut paper, edges ripple slightly, no volumetric depth, no second camera move.",
+    "caption_en": "Red outside, cream inside!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "024_b1_s7_20261228-121447_6d3.png",
+      "sha256": "2197bce448f2410b2f3802b741109b51059a1d2e5c6b7f966b2660ae55447a70",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining layer structure is incorrect. The brief requires two neat layers: a deep ruby red liqueur-soaked sponge on the bottom and a smooth yellow custard layer on top. The image shows yellow custard beneath the red layer, creating three layers (yellow-red-yellow) instead of the specified red-below-yellow architecture."
+      ],
+      "fix": "Change the image prompt to specify a clear glass with exactly two layers: a deep ruby red liqueur-soaked sponge base, topped by a single smooth, level layer of yellow custard reaching the rim, with brown cocoa dusted across the custard surface.",
+      "garnish_notes": [
+        "Brown cocoa dusting is present on the custard surface (garnish requirement met). Cocoa visible on the table around the base is permitted under the brief's allowance for light dusting around the dish."
+      ],
+      "judge_ms": 13224,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "024_b1_s8_20261228-121449_qcj.png",
+      "sha256": "47a6003c1e8d56b22868effa421ab82a74c273b8e40f6fe869cd0c95408d9d38",
+      "gen_s": 2.09,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Brown cocoa dusting is present across the custard surface."
+      ],
+      "judge_ms": 9991,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "024_b1_s9_20261228-121451_lks.png",
+      "sha256": "eaf4a7d96f82cc9b772a6afdbed604d6f79031c1e11cab6e66b80f540f4a10cf",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "024_b1_s10_20261228-121453_rma.png",
+      "sha256": "9e018cc9afd5aa6e52fd590a85a88a0b604565ec2197330d430ee4c6785d29b6",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "024_b1_s11_20261228-121456_a0n.png",
+      "sha256": "5c2ff58fa0c354282ed8b0c1b1fe530933d4843eaa170a53604b7e9f06a68923",
+      "gen_s": 3.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "024_b1_s12_20261228-121458_nqp.png",
+      "sha256": "7e67bc44c466d707df70810aea7a3d181d3235b133740c3b81eac4c6e524e405",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "024_b1_s13_20261228-121500_8eq.png",
+      "sha256": "17a4abd5774e59f420f7f87df4fdf13e079f6060bf3d919ddafb3795ac196d65",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "024_b1_s14_20261228-121502_p8m.png",
+      "sha256": "868261b867807b9e624577ce13ce8a219dc2e100ce4b66d99f2362aab1afc4cb",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Rossa fuori, crema dentro!",
+    "en": "Red outside, cream inside!",
+    "duration_s": 1.8,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,800\nRossa fuori, crema dentro!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,800\nRed outside, cream inside!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 17.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0073
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0124,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "024/media/024_b1_s8_20261228-121449_qcj.png"
+    },
+    "batches": 1
+  }
+}

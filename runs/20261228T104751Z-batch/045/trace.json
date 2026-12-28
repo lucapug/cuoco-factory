@@ -1,0 +1,197 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/045",
+  "record": {
+    "id": "045",
+    "recipe": "arancina",
+    "region": "sicilia",
+    "course": "antipasto",
+    "key_ingredients": "orange rice ball; golden fried; rag\u00f9 center",
+    "plating": "served whole; craggy deep-golden crust; intact on a small plate",
+    "hot": "hot",
+    "voice_line": "Tonda o a cono, sempre buona!",
+    "components": "D: a round arancina with a craggy deep-golden fried crust, rough and ridged; D: orange rice grains visible in the crust's craggy seams; D: a red-brown rag\u00f9 core \u2014 a slow-cooked tomato-and-meat sauce, glossy and chunky with visible tomato and meat pieces \u2014 at the center of the ball; D: the single arancina split open in half on the plate"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round arancina with a craggy deep-golden fried crust, rough and ridged; orange rice grains visible in the crust's craggy seams; a red-brown rag\u00f9 core \u2014 a slow-cooked tomato-and-meat sauce, glossy and chunky with visible tomato and meat pieces \u2014 at the center of the ball; the single arancina split open in half on the plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round arancina with a craggy deep-golden fried crust, rough and ridged",
+      "orange rice grains visible in the crust's craggy seams",
+      "a red-brown rag\u00f9 core \u2014 a slow-cooked tomato-and-meat sauce, glossy and chunky with visible tomato and meat pieces \u2014 at the center of the ball",
+      "the single arancina split open in half on the plate"
+    ],
+    "garnish": []
+  },
+  "plan": {
+    "negative_prompt": "oranges, orange slices, citrus fruit, onigiri, sushi, coconut-coated balls, croquettes, scotch egg",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the craggy deep-golden arancina on its small plate, thin steam curling up off the hot crust the whole time. Once the plate sits small in the frame, a flat 2d nonna shuffles in from the side on one simple path, her apron and sleeves swinging with paper-cutout stiffness, lively little steps. She settles beside the dish and gives a light, living bow \u2014 a soft forward lean with a gentle bob that never quite holds still, easing back up at the end. Flat moves, cut-out animation energy, softly painted storybook world; the dish keeps its true craggy golden material while the nonna stays flat 2d. Five seconds: one pull-back, one walk-in, one bow.",
+    "caption_en": "Round or cone, always good!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "045_b1_s7_20261228-122033_kjj.png",
+      "sha256": "69f879e57b44aa7add90627d789813a5c79c4f0f595600c8528768f51ef33f1c",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'orange rice grains visible in the crust's craggy seams' is not clearly present. The fried crust is golden and textured, but distinct orange rice grains embedded in the craggy seams/ridges are not visibly evident."
+      ],
+      "fix": "Adjust the image prompt to explicitly require the deep-golden fried crust to show visible orange rice grains embedded in its rough, ridged seams and craggy surface, so the rice composition of the arancina shell is unmistakable.",
+      "garnish_notes": [],
+      "judge_ms": 7628,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "045_b1_s8_20261228-122035_6et.png",
+      "sha256": "26a246e528190d338568414d94b927e53ab32469cbe600457e1f2e6a857c5700",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The crust is a smooth, uniform breadcrumb-style coating rather than a craggy, rough-and-ridged deep-golden fried rice crust with visible orange rice grains in the seams. The defining rice-grain texture in the crust is missing."
+      ],
+      "fix": "Change the image prompt to specify an arancina with a craggy, ridged, deep-golden fried rice crust where individual orange rice grains are visible in the crust's seams, instead of a plain breadcrumb coating.",
+      "garnish_notes": [],
+      "judge_ms": 7297,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "045_b1_s9_20261228-122037_kkx.png",
+      "sha256": "a41a3f736a48a5fdc16c48f66d577a0f66da84423cd4759c82da1973e08eef97",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Orange rice grains are not clearly visible in the crust's craggy seams; the exterior reads as a uniform golden fried breadcrumb coating rather than exposing individual orange rice grains."
+      ],
+      "fix": "Revise the image prompt to explicitly require the deep-golden fried crust to be craggy and ridged with visible orange rice grains showing in the seams, so the rice composition of the arancina is apparent rather than hidden under a smooth coating.",
+      "garnish_notes": [],
+      "judge_ms": 9013,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "045_b1_s10_20261228-122041_qyi.png",
+      "sha256": "9be3348b11b7cdb53304b25457f8fd65c93fb300fb760800e0e160a186457a9f",
+      "gen_s": 4.4,
+      "verdict": "RETRY",
+      "problems": [
+        "Orange rice grains are not visible in the crust's craggy seams. The crust appears to have a general golden fried texture, but the brief specifically requires individual orange rice grains to be visible within the craggy seams of the crust."
+      ],
+      "fix": "Adjust the image prompt to explicitly render visible orange rice grains embedded in and protruding from the craggy, ridged, deep-golden fried crust of the arancina, especially along the seams where the ball is split open.",
+      "garnish_notes": [],
+      "judge_ms": 4733,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "045_b1_s11_20261228-122043_0xk.png",
+      "sha256": "2fca5c3ec99842294031a67e047ded00f95fd014c69a74db62281cf9ed5281dc",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "The arancina is not clearly split open in half on the plate; it appears mostly whole with a crack and sauce leaking from one side rather than presented as two exposed halves. Orange rice grains are not clearly visible in the crust's craggy seams\u2014the crust reads as breadcrumb-textured rather than showing embedded rice grains."
+      ],
+      "fix": "Adjust the image prompt to specify a single arancina cleanly split into two halves resting side by side on the plate, exposing the red-brown rag\u00f9 core at the center. Also require visible orange rice grains embedded in the craggy, deep-golden fried crust seams.",
+      "garnish_notes": [],
+      "judge_ms": 12085,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "045_b1_s12_20261228-122045_e1m.png",
+      "sha256": "32a12e82f64eba37d95e2db3c4d02dc90366ddfda756f087605f205cbcb24a0b",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "The crust does not clearly show orange rice grains visible in the craggy seams; it appears to be plain breadcrumb texture without distinct rice grains.",
+        "The arancina is not split open into two halves on the plate; it remains essentially one round ball with a large cavity/opening rather than being halved."
+      ],
+      "fix": "Revise the image prompt to specify: (1) visible orange rice grains embedded in the deep-golden, craggy fried crust seams; and (2) the single arancina cleanly split into two halves, resting side by side or slightly separated on the plate to reveal the rag\u00f9 core.",
+      "garnish_notes": [],
+      "judge_ms": 10196,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "045_b1_s13_20261228-122047_fcr.png",
+      "sha256": "9c95d7b05ec1852b714de15c818b4463cb84cf62a50eef5f820731eefb9b5ade",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not show visible orange rice grains in the crust's craggy seams or in the structure of the arancina. The exterior appears to be a smooth, breadcrumb-like fried coating without the specified rice texture, and the exposed interior shows only rag\u00f9 with no visible rice."
+      ],
+      "fix": "Adjust the image prompt to require that the deep-golden fried crust has visible orange rice grains embedded in its craggy, ridged seams, and that the rice is apparent as part of the ball's structure, not just a plain fried shell.",
+      "garnish_notes": [],
+      "judge_ms": 19579,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "045_b1_s14_20261228-122049_cg0.png",
+      "sha256": "cc12e81b1e20489b14af3561822935e6281423157d2ffcd18bf355d5bdc6fb7c",
+      "gen_s": 2.09,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [],
+      "judge_ms": 12389,
+      "cached": false
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Tonda o a cono, sempre buona!",
+    "en": "Round or cone, always good!",
+    "duration_s": 2.2,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,200\nTonda o a cono, sempre buona!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,200\nRound or cone, always good!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 18.5,
+      "usd_per_hour": 1.5,
+      "usd": 0.0077
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0131,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 14,
+      "path": "045/media/045_b1_s14_20261228-122049_cg0.png"
+    },
+    "batches": 1
+  }
+}

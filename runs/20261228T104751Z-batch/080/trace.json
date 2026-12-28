@@ -1,0 +1,216 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/080",
+  "record": {
+    "id": "080",
+    "recipe": "sagne e fagioli",
+    "region": "abruzzo",
+    "course": "primo",
+    "key_ingredients": "flat pasta ribbons; white beans; red chili",
+    "plating": "short flat ribbons draped over whole white beans; rustic clay bowl",
+    "hot": "hot",
+    "voice_line": "Fagioli e peperoncino, forza del pastore!",
+    "components": "D: sagne, short flat pasta ribbons with lightly rippled edges, draped over the beans; D: whole white beans with skins intact, cradled beneath the ribbons; G: a whisper of red chili; G: the dish served in a rustic clay bowl"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: sagne, short flat pasta ribbons with lightly rippled edges, draped over the beans; whole white beans with skins intact, cradled beneath the ribbons; a whisper of red chili; the dish served in a rustic clay bowl. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "sagne, short flat pasta ribbons with lightly rippled edges, draped over the beans",
+      "whole white beans with skins intact, cradled beneath the ribbons"
+    ],
+    "garnish": [
+      "a whisper of red chili",
+      "the dish served in a rustic clay bowl"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "green beans, kidney beans, bell peppers, baked lasagna, tomato sauce",
+    "motion_prompt": "Softly painted storybook scene, flat 2d paper-cutout animation. The camera pulls back slowly from the close-up of the rustic clay bowl \u2014 short flat pasta ribbons draped over whole white beans \u2014 as thin steam curls rise flatly from the hot dish. A flat 2d nonna, shawl and apron swaying with simple cutout steps, walks in from the side of the frame toward the bowl. She stops beside the dish, turns to it, and gives one light, living bow at the waist, hands folded, head tilting gently, her shawl still drifting as she holds the bow into the last frame. One simple path, flat lateral motion, no depth rotation, gentle movement through every second, nothing theatrical.",
+    "caption_en": "Beans and chili, the shepherd's strength!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "080_b1_s7_20261228-123018_4x9.png",
+      "sha256": "1dd7043d3ef196b65450ee6beab14c5d2bf5e9913e597165930c840472c0d9d4",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: whole white beans with skins intact are not visible cradled beneath the sagne pasta ribbons. The image shows pasta ribbons in a clay bowl but no beans are evident."
+      ],
+      "fix": "Add whole white beans with skins intact visible beneath and among the sagne pasta ribbons in the rustic clay bowl so the beans are cradled under the ribbons as specified.",
+      "garnish_notes": [
+        "Rustic clay bowl present. A red chili-like element appears on top of the pasta, though it is more prominent than a 'whisper'."
+      ],
+      "judge_ms": 7713,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "080_b1_s8_20261228-123021_xq6.png",
+      "sha256": "49b323841f0850ec8c418bda7197c7030a2f57bbcb36ef268677c2148b970797",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves/sprigs are placed on top of the dish, but the brief does not list herbs as an allowed component or garnish. This violates the 'Must not show' rule: fresh herb sprigs or leaves on the dish are prohibited unless named in the brief."
+      ],
+      "fix": "Remove the fresh green herb leaves and sprigs from the image prompt. Keep only the whisper of red chili (small red specks) and serve the dish in the rustic clay bowl as specified.",
+      "garnish_notes": [
+        "A whisper of red chili appears present as small red specks on the dish.",
+        "The dish is served in a rustic clay bowl."
+      ],
+      "judge_ms": 12698,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "080_b1_s9_20261228-123023_e5d.png",
+      "sha256": "4997390d3a3de8509a270ad207bba1105e7f2c4a715ab615cfdcb88508d498e1",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves/sprigs are on the dish, but the brief does not mention herbs as a permitted component; this is a must-not-show violation.",
+        "The pasta appears to be long, smooth flat ribbons rather than short flat ribbons with lightly rippled edges as required for sagne."
+      ],
+      "fix": "Remove all herb sprigs/leaves from the dish. Change the pasta to short, flat, lightly rippled-edged ribbons draped over the whole white beans.",
+      "garnish_notes": [
+        "A whisper of red chili is visible on the pasta.",
+        "The dish is served in a rustic clay bowl."
+      ],
+      "judge_ms": 9402,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "080_b1_s10_20261228-123025_bov.png",
+      "sha256": "406f9e29f3240e07085510bd7cb58f60d143e5e6ae34254928bfdfce067c7419",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: whole white beans with skins intact are not visible beneath the pasta ribbons; the bowl contains only pasta.",
+        "Unallowed element: a fresh herb sprig sits on the pasta, but herbs are not a named component in this brief.",
+        "Pasta does not clearly match the brief: the ribbons appear long and smooth-edged rather than short, flat, and lightly rippled."
+      ],
+      "fix": "Regenerate the image showing short flat pasta ribbons with lightly rippled edges draped over whole white beans with skins intact, all served in a rustic clay bowl. Remove the unmentioned herb sprig. Optional garnish: a whisper of red chili.",
+      "garnish_notes": [
+        "Rustic clay bowl is present and correct.",
+        "Red chili whisper is absent (acceptable garnish omission; note only, not a RETRY reason)."
+      ],
+      "judge_ms": 5914,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "080_b1_s11_20261228-123027_026.png",
+      "sha256": "e14605c86a6fe7bc90f5d3e64badde4e192e32db0b1305d3d2a5617c1de605f3",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole white beans with skins intact, cradled beneath the ribbons' is missing \u2014 the image shows only pasta ribbons in the bowl with no visible beans. The pasta ribbons also appear to have smooth edges rather than the specified lightly rippled edges."
+      ],
+      "fix": "Regenerate the image so that short flat pasta ribbons with lightly rippled edges are draped over visible whole white beans with skins intact, all served together in the rustic clay bowl.",
+      "garnish_notes": [
+        "A whisper of red chili is present on top of the pasta. The dish is served in a rustic clay bowl."
+      ],
+      "judge_ms": 7161,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "080_b1_s12_20261228-123029_y2k.png",
+      "sha256": "a8a2986d91dd6b71499d50f551475cfe3724d0a6a2689ebd7c03b203116a829b",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: whole white beans with skins intact are not visible beneath or among the pasta ribbons. The bowl contains only pasta; the beans required by the brief are absent."
+      ],
+      "fix": "Add whole white beans with skins intact, cradled beneath and visible among the short flat pasta ribbons with lightly rippled edges, so both defining components are clearly present and integrated.",
+      "garnish_notes": [
+        "Red chili whisper absent (acceptable\u2014garnish absence is a pass with note). Rustic clay bowl is present and correct."
+      ],
+      "judge_ms": 9303,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "080_b1_s13_20261228-123031_alt.png",
+      "sha256": "1cf033e5b8bbbac58a48149407ae4db33fd58e043df4f06292b04396e9c5a47e",
+      "gen_s": 2.09,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "A whisper of red chili is visible on the dish.",
+        "The dish is served in a rustic clay bowl."
+      ],
+      "judge_ms": 11791,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "080_b1_s14_20261228-123033_41a.png",
+      "sha256": "3b4dd7bebf859d60517418abbb4c72b90ea8f1b3414d5412557fa0a2714a710e",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Fagioli e peperoncino, forza del pastore!",
+    "en": "Beans and chili, the shepherd's strength!",
+    "duration_s": 2.95,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,950\nFagioli e peperoncino, forza del pastore!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,950\nBeans and chili, the shepherd's strength!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.6,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 13,
+      "path": "080/media/080_b1_s13_20261228-123031_alt.png"
+    },
+    "batches": 1
+  }
+}

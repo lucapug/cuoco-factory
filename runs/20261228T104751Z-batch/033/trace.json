@@ -1,0 +1,187 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/033",
+  "record": {
+    "id": "033",
+    "recipe": "agnolotti del plin",
+    "region": "piemonte",
+    "course": "primo",
+    "key_ingredients": "small pinched pasta; meat filling; sage butter",
+    "plating": "small pinched pillows in a shallow dish; glossy sage butter pooling",
+    "hot": "hot",
+    "voice_line": "Un pizzico per ogni plin!",
+    "components": "D: agnolotti del plin, small rectangular pasta pillows, each sealed with a pinched pleated seam; D: the pillows plump and taut with their meat filling; D: glossy golden sage butter pooling around the pillows in a shallow dish; G: small green sage leaves scattered on top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: agnolotti del plin, small rectangular pasta pillows, each sealed with a pinched pleated seam; the pillows plump and taut with their meat filling; glossy golden sage butter pooling around the pillows in a shallow dish; small green sage leaves scattered on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "agnolotti del plin, small rectangular pasta pillows, each sealed with a pinched pleated seam",
+      "the pillows plump and taut with their meat filling",
+      "glossy golden sage butter pooling around the pillows in a shallow dish"
+    ],
+    "garnish": [
+      "small green sage leaves scattered on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "tortellini, large square ravioli, tomato sauce, rag\u00f9, broth, soup, bed pillows, cushions, grated parmesan",
+    "motion_prompt": "The clip opens on the close-up of the small pinched agnolotti pillows in their shallow dish, glossy sage butter pooling and shimmering. The camera pulls back in one smooth flat move as thin steam rises and drifts off the hot dish and faint ripples settle through the butter. A flat 2d nonna enters from the side with a light paper-cutout walk \u2014 small steps, apron and sleeves swaying \u2014 until she stands beside the dish. She leans into a quick, living bow, a soft dip that springs and settles with a gentle bounce, hands folding at her waist, then keeps a small breathing sway in her shoulders as she straightens to rest beside the dish. Movement runs through all five seconds \u2014 drifting steam, shimmering butter, her cutout steps and bounce-back bow \u2014 never a held pose. Softly painted storybook scene: the dish stays true to its real materials while the nonna stays flat 2d. One simple path: pull back, enter, bow.",
+    "caption_en": "A pinch for every plin!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "033_b1_s7_20261228-121715_f60.png",
+      "sha256": "4642f3461bf196b1f06368c9ce942ab6e02bec254305054dff6f55f6a0f8a63e",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta pillows are not small, rectangular, or sealed with pinched pleated seams; they appear irregular, triangular, and flattened rather than plump and taut with meat filling. The sauce is not glossy golden sage butter pooling around the pillows; the liquid in the bowl looks clear and watery. Several green leaves are spilled on the wooden surface outside the dish, which violates the 'Must not show' rule about loose ingredients outside the dish."
+      ],
+      "fix": "Regenerate with small rectangular pasta pillows featuring pinched pleated seams, plump and taut with visible meat filling, nestled in glossy golden sage butter in a shallow dish. Ensure no sage leaves or other ingredients appear on the table or surface outside the bowl.",
+      "garnish_notes": [],
+      "judge_ms": 5889,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "033_b1_s8_20261228-121717_asq.png",
+      "sha256": "98cdfad6446355c60ab78e0b4128568c51fef9412ee30042b8b51441b076221f",
+      "gen_s": 1.99,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Small green sage leaves are scattered on top of the pillows as specified."
+      ],
+      "judge_ms": 11725,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "033_b1_s9_20261228-121719_hzm.png",
+      "sha256": "30d342b1a695d094fdb049442d215016441f85e5ac719547d5bd7fcdc0151fef",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "033_b1_s10_20261228-121721_3a1.png",
+      "sha256": "9cdcd68e809b1daf20e69828de6d4bd0456223626ecf7858fb882a681b4a9b25",
+      "gen_s": 2.15,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "033_b1_s11_20261228-121723_vl0.png",
+      "sha256": "1c6ef5a2619086709c628a1355b2f380bee14acaaf9f3cb5a5692236e37150fe",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "033_b1_s12_20261228-121725_mk7.png",
+      "sha256": "105d6f32a9d62893e6f4dd3b2afcdf06efb365d5f5dd6daefc81b1c63711fb25",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "033_b1_s13_20261228-121727_9wn.png",
+      "sha256": "e9264451e1238c7aaa89895fecd434258347e5ea24d74815c4b7bea98b55a553",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "033_b1_s14_20261228-121729_vnu.png",
+      "sha256": "685eac231233d23105ebf838ca8a419699ee579ace2057e2b9b505c126ba06bf",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Un pizzico per ogni plin!",
+    "en": "A pinch for every plin!",
+    "duration_s": 1.65,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,650\nUn pizzico per ogni plin!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,650\nA pinch for every plin!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0122,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "033/media/033_b1_s8_20261228-121717_asq.png"
+    },
+    "batches": 1
+  }
+}

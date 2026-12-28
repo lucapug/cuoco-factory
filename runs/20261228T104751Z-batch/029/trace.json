@@ -1,0 +1,182 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/029",
+  "record": {
+    "id": "029",
+    "recipe": "risotto ai funghi porcini",
+    "region": "lombardia",
+    "course": "primo",
+    "key_ingredients": "porcini mushrooms brown; creamy rice",
+    "plating": "creamy risotto mound topped with brown porcini slices arranged openly",
+    "hot": "hot",
+    "voice_line": "Il bosco nel piatto!",
+    "components": "D: risotto ai funghi porcini, a soft round mound of creamy rice, grains glossy and just holding together; D: broad brown porcini mushroom slices, flat and meaty, arranged openly across the top; G: the rice flowing in thick soft waves, a pale creamy sheen at the mound's edges"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: risotto ai funghi porcini, a soft round mound of creamy rice, grains glossy and just holding together; broad brown porcini mushroom slices, flat and meaty, arranged openly across the top; the rice flowing in thick soft waves, a pale creamy sheen at the mound's edges. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "risotto ai funghi porcini, a soft round mound of creamy rice, grains glossy and just holding together",
+      "broad brown porcini mushroom slices, flat and meaty, arranged openly across the top"
+    ],
+    "garnish": [
+      "the rice flowing in thick soft waves, a pale creamy sheen at the mound's edges"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "saffron yellow rice, truffle shavings, seared beef strips, whole portobello steaks, pine cones, mossy forest floor backdrop",
+    "motion_prompt": "The clip opens on the creamy risotto mound close up, steam curling gently upward off the hot dish as the brown porcini slices glisten and settle almost imperceptibly. The camera pulls back in one smooth, unhurried move along a single simple path. As the frame widens, a flat 2d nonna enters from the side with a light paper-cutout shuffle, her apron hem swaying softly. She folds into a gentle, living bow beside the dish \u2014 a small dip at the waist, shoulders easing down and rising like a breath, one slight nod \u2014 then half-straightens, still faintly swaying as the shot settles on her beside the risotto. Softly painted storybook flatness throughout: everything moves a little all the way through, nothing holds a frozen pose, nothing theatrical. Five seconds, no cuts, no depth tricks.",
+    "caption_en": "The forest on a plate!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "029_b1_s7_20261228-121610_d12.png",
+      "sha256": "fc0950828641418ccfa55e445ca350a80832de36a3ed6594348b0d8aaadd52ba",
+      "gen_s": 2.01,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "None needed",
+      "garnish_notes": [],
+      "judge_ms": 9695,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "029_b1_s8_20261228-121612_41o.png",
+      "sha256": "7f4fc25cc8baa8665c731f7232c78d203052a246e0637ebb3796df534151d690",
+      "gen_s": 1.95,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "029_b1_s9_20261228-121614_98q.png",
+      "sha256": "a2c59169e8dd3c1aeffd876a6e213fa4efcd4ab5984599281a1f2f92ac0208af",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "029_b1_s10_20261228-121616_zq8.png",
+      "sha256": "84afc9d30089ec98b28da1a67c94851fc4ab5b0ce6dac22af50de96b57edac9f",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "029_b1_s11_20261228-121618_qq5.png",
+      "sha256": "4543f6e5d6e9dfd210ce354d8156127ee634831cbf3c0a789a14bef248ef7004",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "029_b1_s12_20261228-121620_asy.png",
+      "sha256": "18f2f235cc50d852ddd27c06c87514adf652edb5a764d889e7b767d95fa3a2e0",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "029_b1_s13_20261228-121622_vo0.png",
+      "sha256": "e552abbfade7fca83deebc72e145b574aa2f5041dd23a2662f187a3baee4cd88",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "029_b1_s14_20261228-121624_v8t.png",
+      "sha256": "f5a4f34f36ebb56c75d829aed8c54b1abac56cea5b966703b0d15b346731ebca",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il bosco nel piatto!",
+    "en": "The forest on a plate!",
+    "duration_s": 1.45,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,450\nIl bosco nel piatto!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,450\nThe forest on a plate!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0122,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "029/media/029_b1_s7_20261228-121610_d12.png"
+    },
+    "batches": 1
+  }
+}

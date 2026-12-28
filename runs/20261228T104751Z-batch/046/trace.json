@@ -1,0 +1,190 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/046",
+  "record": {
+    "id": "046",
+    "recipe": "pasta alla Norma",
+    "region": "sicilia",
+    "course": "primo",
+    "key_ingredients": "fried eggplant; red tomato sauce; salted ricotta; basil",
+    "plating": "red pasta mound; golden fried eggplant slices laid on top; grated ricotta snow",
+    "hot": "hot",
+    "voice_line": "Un'opera di Bellini, commestibile!",
+    "components": "D: a mound of pasta alla Norma, each piece glossy with bright red tomato sauce; D: golden-brown fried eggplant slices laid over the top; G: a snow of grated white salted ricotta over the slices; G: fresh green basil leaves scattered on top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a mound of pasta alla Norma, each piece glossy with bright red tomato sauce; golden-brown fried eggplant slices laid over the top; a snow of grated white salted ricotta over the slices; fresh green basil leaves scattered on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a mound of pasta alla Norma, each piece glossy with bright red tomato sauce",
+      "golden-brown fried eggplant slices laid over the top"
+    ],
+    "garnish": [
+      "a snow of grated white salted ricotta over the slices",
+      "fresh green basil leaves scattered on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "melted mozzarella, ground meat, meatballs, powdered sugar, opera stage, theater curtains",
+    "motion_prompt": "In a softly painted 2D storybook world, the camera pulls back in one smooth move from the close-up of the hot pasta mound. Thin curls of steam keep rising through the whole clip, and a few flakes of grated ricotta snow drift down over the golden eggplant slices. A flat, paper-cutout nonna slides into frame from the right in two or three light steps, her shawl edge fluttering, then she hinges gently at the waist into a small, everyday bow toward the dish \u2014 bobbing softly at the bottom of the bow, never freezing into a static pose. The dish stays put; steam, drifting snow, and her warm, hand-drawn flat motion carry the five seconds.",
+    "caption_en": "A Bellini opera \u2014 and it's edible!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "046_b1_s7_20261228-122051_ytx.png",
+      "sha256": "e485894ec1b6d81acb08d2b3d17e922db51a3acd7760a8658b7df04cc45da370",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component of golden-brown fried eggplant slices laid over the top is missing or not clearly visible in the image."
+      ],
+      "fix": "Add visible golden-brown fried eggplant slices laid over the top of the pasta mound, beneath or alongside the sauce, cheese, and basil.",
+      "garnish_notes": [
+        "Grated white salted ricotta and fresh green basil leaves are present as garnish."
+      ],
+      "judge_ms": 7513,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "046_b1_s8_20261228-122053_f9r.png",
+      "sha256": "a8011518d3347da718f2a6de08e4986f2dd24ce9fd9540fba0ddb51936e30e0c",
+      "gen_s": 2.03,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "grated white ricotta present over the eggplant slices",
+        "fresh green basil leaves scattered on top"
+      ],
+      "judge_ms": 9287,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "046_b1_s9_20261228-122055_k8y.png",
+      "sha256": "9c2fb01bd1f33458cd898316e04453198ab2757c9ee8f688446c9921b8b69ac4",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "046_b1_s10_20261228-122057_y0f.png",
+      "sha256": "09139ed57802259cfa8e95318d85bb55e71aa4f97d1fab8081336f5167a61ae8",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "046_b1_s11_20261228-122059_hh8.png",
+      "sha256": "2e22540a6984057e5c2479a99ece3923596906b872ddd3c17a78277a8220700d",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "046_b1_s12_20261228-122101_z9b.png",
+      "sha256": "a6d9b1040808c3f94f278c660e25391d44247b0ca5c28bf975fa4a3170bbbfeb",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "046_b1_s13_20261228-122103_lrc.png",
+      "sha256": "39d28aa2cf84b27061e202e0a287ad11678c82317f0c5adea98d1ee2b82f9446",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "046_b1_s14_20261228-122106_aof.png",
+      "sha256": "8dc5ababc68569f0b2abbbc4a2057faf61311c91c1d27f530386c850b5106e82",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Un'opera di Bellini, commestibile!",
+    "en": "A Bellini opera \u2014 and it's edible!",
+    "duration_s": 2.0,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,000\nUn'opera di Bellini, commestibile!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,000\nA Bellini opera \u2014 and it's edible!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "046/media/046_b1_s8_20261228-122053_f9r.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/089",
+  "record": {
+    "id": "089",
+    "recipe": "malloreddus alla campidanese",
+    "region": "sardegna",
+    "course": "primo",
+    "key_ingredients": "saffron gnocchetti yellow; red sausage sauce",
+    "plating": "ridged saffron-yellow shells in a shallow bowl; red sausage rag\u00f9 coating",
+    "hot": "hot",
+    "voice_line": "Piccoli, gialli e testardi!",
+    "components": "D: malloreddus, small saffron-yellow gnocchetti shells with ridged sides; D: a glossy deep-red sausage rag\u00f9 coating every piece; D: a mounded serving in a shallow bowl; G: crumbled sausage pieces showing through the red sauce"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: malloreddus, small saffron-yellow gnocchetti shells with ridged sides; a glossy deep-red sausage rag\u00f9 coating every piece; a mounded serving in a shallow bowl; crumbled sausage pieces showing through the red sauce. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "malloreddus, small saffron-yellow gnocchetti shells with ridged sides",
+      "a glossy deep-red sausage rag\u00f9 coating every piece",
+      "a mounded serving in a shallow bowl"
+    ],
+    "garnish": [
+      "crumbled sausage pieces showing through the red sauce"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "potato gnocchi, risotto, crocus flowers, fusilli",
+    "motion_prompt": "Soft 2D paper-cutout animation, five seconds, one simple path. The shot opens tight on the hot dish: ridged saffron-yellow malloreddus in a shallow bowl, glossy red sausage rag\u00f9, thin steam rising. The camera pulls back slowly and steadily. A flat 2D nonna, a painted storybook figure with cutout-paper energy, enters the frame in a few light steps, her skirt and apron swaying with simple flat motion. She settles beside the bowl and eases into a gentle, living bow, hands folding, shoulders and head bobbing softly, holding the bow with a faint sway so the motion never stops. Steam keeps drifting off the dish the whole time; nothing freezes, nothing theatrical.",
+    "caption_en": "Little, yellow and stubborn!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "089_b1_s7_20261228-123246_02v.png",
+      "sha256": "99c32df85eadbeb1883f7ac80fd60c4b1bf787d4465ce8fdfbfe2b8935c97dd6",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The glossy deep-red sausage rag\u00f9 is not coating every piece of malloreddus. Instead, it is piled in a central mound while the ridged yellow gnocchetti shells form an exposed, largely unsauced ring around the edge of the bowl. The brief requires the sauce to be tossed through or coat every piece, not merely sit on top of a bed of plain pasta."
+      ],
+      "fix": "\"Regenerate so the malloreddus are thoroughly tossed in and coated by the glossy deep-red sausage rag\u00f9, with no large ring of exposed unsauced pasta visible around the bowl's edge.\"",
+      "garnish_notes": [
+        "Crumbled sausage pieces showing through the red sauce are not clearly visible (faint/absent). This is a garnish component only, so it does not force a RETRY by itself."
+      ],
+      "judge_ms": 7899,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "089_b1_s8_20261228-123248_98p.png",
+      "sha256": "5fae3bc98397358e3eb6ef986801272b393f76b6bef42cbb53d79b5efc1910ea",
+      "gen_s": 1.94,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Crumbled sausage pieces showing through the red sauce are not clearly distinguishable; garnish is faint or absent, which is acceptable per brief."
+      ],
+      "judge_ms": 13990,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "089_b1_s9_20261228-123250_v5s.png",
+      "sha256": "6a0cdb72ff113b9ef2d49dc758c96f2ef6420521c5973ae8462856811ac31cd7",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "089_b1_s10_20261228-123252_0y1.png",
+      "sha256": "eaebb1ee7490cd500f9feeb49f58365e6268c45e41abc41e767a49e6cd758cd7",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "089_b1_s11_20261228-123254_7kl.png",
+      "sha256": "2ad9e90985308381695188edb164ffc646659eb19a4ee8dd9dc736b096cdb1d5",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "089_b1_s12_20261228-123256_qyj.png",
+      "sha256": "86eb04dcbe7ca4097b8efa6683ba1608596b2327098abf6d32f6a681a5e40640",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "089_b1_s13_20261228-123258_52x.png",
+      "sha256": "3673aa566c18245145eb1ff80b6c90d2a68ebbeab935eda302c58f60abd0b8ad",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "089_b1_s14_20261228-123300_kgj.png",
+      "sha256": "fc9a52e0dfc17489477f95d7e3f04d3ebb804b353519dfa183acdd60b8252f29",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Piccoli, gialli e testardi!",
+    "en": "Little, yellow and stubborn!",
+    "duration_s": 4.0,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,000\nPiccoli, gialli e testardi!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,000\nLittle, yellow and stubborn!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0138,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "089/media/089_b1_s8_20261228-123248_98p.png"
+    },
+    "batches": 1
+  }
+}

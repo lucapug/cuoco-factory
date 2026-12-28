@@ -1,0 +1,359 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/050",
+  "record": {
+    "id": "050",
+    "recipe": "parmigiana di melanzane",
+    "region": "sicilia",
+    "course": "secondo",
+    "key_ingredients": "fried eggplant layers; red tomato; melted cheese; basil",
+    "plating": "square portion cut out; layered golden eggplant slices with red sauce between",
+    "hot": "hot",
+    "voice_line": "La melanzana comanda, il formaggio obbedisce!",
+    "components": "D: a parmigiana di melanzane of golden fried eggplant slices stacked in flat overlapping layers; D: red tomato sauce showing as thin seams between the eggplant layers; D: melted cheese, pale ivory with lightly browned patches, over the layers; G: fresh green basil leaves scattered on top; G: a square portion cut out of the parmigiana"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a parmigiana di melanzane of golden fried eggplant slices stacked in flat overlapping layers; red tomato sauce showing as thin seams between the eggplant layers; melted cheese, pale ivory with lightly browned patches, over the layers; fresh green basil leaves scattered on top; a square portion cut out of the parmigiana. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a parmigiana di melanzane of golden fried eggplant slices stacked in flat overlapping layers",
+      "red tomato sauce showing as thin seams between the eggplant layers",
+      "melted cheese, pale ivory with lightly browned patches, over the layers"
+    ],
+    "garnish": [
+      "fresh green basil leaves scattered on top",
+      "a square portion cut out of the parmigiana"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "chicken cutlets, lasagna pasta sheets, white bechamel layers, zucchini slices, potato slices, meat sauce",
+    "motion_prompt": "Five-second first-to-last-frame clip in flat 2D auteur animation. The camera pulls straight back from the close-up of the square-cut parmigiana portion, its layered golden fried eggplant slices and red tomato sauce kept true to material as they settle into a softly painted storybook table; a thin ribbon of steam keeps curling upward the whole time. A flat, paper-cutout Sicilian nonna enters from the side on a simple two-beat bobbing walk, headscarf and apron swaying in cutout rhythm, then stops beside the dish and folds into a light, living bow \u2014 a small hinge at the waist, a gentle bob in her shoulders and head, never a stiff or theatrical curtsy. All movement is flat and lateral, like paper figures sliding across the scene; no camera rotation, no 3D depth, and something always moving through the final frame.",
+    "caption_en": "The eggplant rules, the cheese obeys!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "050_b1_s7_20261228-122202_rx0.png",
+      "sha256": "4b6a50c6926a0bc61b0d5707fdc343ea78159f20a2b266e74fe60f844c6e6af9",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Eggplant slices are dark/blackened rather than golden fried",
+        "Melted cheese (pale ivory with lightly browned patches) is not clearly visible over the layers",
+        "Tomato sauce appears as thick pools/layers rather than thin seams between eggplant layers, and sauce pools on the wooden board around the dish"
+      ],
+      "fix": "Regenerate with golden-brown fried eggplant slices stacked in flat overlapping layers; add distinct pale ivory melted cheese with lightly browned patches over the layers; show red tomato sauce only as thin seams between the eggplant layers, not pooling on the serving board; keep fresh basil on top as garnish; no square cut portion needed (garnish absence is acceptable)",
+      "garnish_notes": [
+        "Fresh green basil leaves are present on top; square portion cut out is absent"
+      ],
+      "judge_ms": 13124,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "050_b1_s8_20261228-122204_gsd.png",
+      "sha256": "fdc684d24bafddec02a318a82f209c8ebde240759f2df0571a11760afd2d84b6",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The eggplant slices appear dark and charred rather than golden fried.",
+        "No melted cheese layer is visible; the top is dark brown/blackened instead of pale ivory with lightly browned patches.",
+        "The tomato sauce forms thick, dark seams rather than thin red seams between the eggplant layers."
+      ],
+      "fix": "Regenerate with golden-brown fried eggplant slices in flat overlapping layers, thin red tomato sauce seams between the layers, and a visible top layer of melted pale ivory cheese with lightly browned patches. Keep the fresh basil on top; optionally include a square portion cut out to reveal the interior layers.",
+      "garnish_notes": [
+        "A fresh basil sprig is present on top, though not scattered leaves.",
+        "No square portion is cut out of the parmigiana."
+      ],
+      "judge_ms": 8951,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "050_b1_s9_20261228-122206_pnc.png",
+      "sha256": "e3fba47f621584fa1ad964278878ab620ad26fa8db69c65cfb991c1b3181ce8b",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "No melted cheese (pale ivory with lightly browned patches) is visible over the layers \u2014 a defining component is missing.",
+        "The slices are not golden fried eggplant; they are bright red with dark/blackened edges, resembling roasted peppers or tomatoes rather than golden fried eggplant.",
+        "A loose basil leaf sits on the board outside the dish stack, which is a spill/heap outside the dish (must-not-show violation)."
+      ],
+      "fix": "Change the image prompt to show golden-brown fried eggplant slices stacked in flat overlapping layers with thin red tomato sauce seams between them, topped with melted pale ivory cheese that has lightly browned patches. Remove any loose basil leaves or other ingredients from the board/table around the dish.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on top of the dish.",
+        "No square portion is cut out of the parmigiana (acceptable as a garnish note, not a RETRY)."
+      ],
+      "judge_ms": 7619,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "050_b1_s10_20261228-122208_jtf.png",
+      "sha256": "d30d61a464ddc64b278dcb86b05434838d88f5ead3418923eeb2b838c64c7c21",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "No melted cheese (pale ivory with lightly browned patches) is visible over the layers; this defining component is entirely missing.",
+        "The red tomato appears as thick red layers rather than thin seams between the eggplant layers.",
+        "The eggplant slices are very dark/charred rather than golden fried.",
+        "A square portion is not cut out of the parmigiana (garnish note: missing square cut-out and only faint basil on board)."
+      ],
+      "fix": "Generate an image of parmigiana di melanzane with flat overlapping layers of golden fried eggplant slices, thin seams of red tomato sauce between the layers, and melted pale ivory cheese with lightly browned patches on top. Include fresh green basil leaves scattered on top and a square portion cut out to reveal the layered interior. Avoid any readable text, logos, or loose spilled ingredients outside the dish.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present on top.",
+        "No square portion is cut out of the parmigiana."
+      ],
+      "judge_ms": 6603,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "050_b1_s11_20261228-122210_pzu.png",
+      "sha256": "eecf3fab296f2f262c144d4e9b4806e22bb4333a75b3500a5717e4ad8b68de0a",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Eggplant slices appear dark and charred rather than golden fried",
+        "Tomato sauce is thick and voluminous rather than thin seams between layers",
+        "Melted cheese is not visible over the top of the layers with lightly browned patches",
+        "Readable text/watermark visible in the bottom left corner"
+      ],
+      "fix": "Regenerate with golden-brown fried eggplant slices stacked in flat overlapping layers, red tomato sauce as thin seams between the layers, melted pale ivory cheese with lightly browned patches over the layers, fresh basil on top, a square portion cut out of the parmigiana, and no readable text, logos, or watermarks anywhere in the image.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present on top",
+        "A square portion cut out of the parmigiana is missing"
+      ],
+      "judge_ms": 13061,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "050_b1_s12_20261228-122212_gve.png",
+      "sha256": "80070cb2616016bfadc03741408ae9515aa0abb91067338457c2d8070f9b3380",
+      "gen_s": 2.22,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'melted cheese, pale ivory with lightly browned patches, over the layers' is missing; no cheese is visible on the stack.",
+        "The eggplant slices appear dark or charred rather than golden fried as specified."
+      ],
+      "fix": "Add pale ivory melted cheese with lightly browned patches over the eggplant layers, and render the fried eggplant slices golden instead of dark or charred.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present on top.",
+        "No square portion is cut out of the parmigiana (garnish absence is acceptable and noted)."
+      ],
+      "judge_ms": 11282,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "050_b1_s13_20261228-122215_d3p.png",
+      "sha256": "0bb35b54cac55098bdcf34f924251deb8f6ef125aeebdc4528356ee4328ca565",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "Melted cheese (pale ivory with lightly browned patches) is missing from the layers and top \u2014 a required defining component.",
+        "The eggplant slices are very dark/charred rather than golden fried.",
+        "The red tomato sauce appears as thick, generous layers rather than thin seams between the eggplant layers."
+      ],
+      "fix": "Regenerate the image showing golden-brown fried eggplant slices stacked in flat overlapping layers, with red tomato sauce visible only as thin seams between the layers, and melted pale ivory cheese with lightly browned patches over the layers. Keep the fresh basil on top as garnish.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present on top.",
+        "No square portion appears to be cut out of the parmigiana."
+      ],
+      "judge_ms": 8240,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "050_b1_s14_20261228-122217_p1h.png",
+      "sha256": "315e615118c4e6d20539b2131fd2437d89ecce71d54d9a30005b7bb8522bb9a0",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "Eggplant slices appear dark/charred rather than golden fried",
+        "Tomato sauce appears as thick layers and pools on the board rather than thin seams between eggplant layers",
+        "Melted pale ivory cheese with lightly browned patches is not clearly visible over the layers",
+        "Red sauce is spilled and pooling on the wooden board outside the dish (must-not-show violation)"
+      ],
+      "fix": "Generate an image of a stack of golden-brown fried eggplant slices in flat overlapping layers, with thin red tomato sauce seams between the layers and melted pale ivory cheese with lightly browned patches over the top. Keep fresh basil on top. Ensure no sauce or ingredients spill onto the serving board. A square cut portion is optional.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present on top; a square portion cut out of the parmigiana is absent."
+      ],
+      "judge_ms": 8812,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "050_b2_s15_20261228-125547_oo4.png",
+      "sha256": "0864a60d529facff04e6ce8fa2168b63308c0425e313084e085d8c088fe5cc90",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'melted cheese, pale ivory with lightly browned patches, over the layers' is missing; no cheese is visible. The eggplant slices appear dark/blackened rather than 'golden fried'."
+      ],
+      "fix": "Regenerate with visible pale ivory melted cheese showing lightly browned patches on top of and between the stacked layers, and render the eggplant slices as golden fried rather than dark roasted.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present on top. The square portion cut out of the parmigiana is missing."
+      ],
+      "judge_ms": 5964,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "050_b2_s16_20261228-125549_5nh.png",
+      "sha256": "2df9f357859a151b21f316c9f5f2a7a5a990772fe3e9a1c4932ed6b88a56e793",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Eggplant slices are dark/blackened rather than golden fried.",
+        "The dish is a tall vertical tower rather than flat overlapping layers.",
+        "Red tomato appears as thick slices between layers, not thin seams of sauce.",
+        "Melted pale ivory cheese with lightly browned patches over the layers is not visible; the top is capped with a tomato slice and basil."
+      ],
+      "fix": "Regenerate showing golden-brown fried eggplant slices stacked in flat overlapping layers, with thin red tomato sauce seams visible between the eggplant layers, topped with melted pale ivory cheese showing lightly browned patches. Include a square wedge cut out to reveal the interior layering, with fresh basil leaves as a garnish on top.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present on top (garnish component present).",
+        "A square portion cut out of the parmigiana is missing (garnish component absent, noted but not a RETRY trigger)."
+      ],
+      "judge_ms": 10977,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "050_b2_s17_20261228-125551_xv6.png",
+      "sha256": "511087b08fcdec4a0691e334662dbff24b493137f7a1771876bc969fbf5a45e1",
+      "gen_s": 2.14,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present and scattered on top of the dish.",
+        "A square portion cut out of the parmigiana is absent (garnish component missing \u2014 this is acceptable per brief and does not trigger RETRY)."
+      ],
+      "judge_ms": 19944,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "050_b2_s18_20261228-125553_qml.png",
+      "sha256": "616bcb6d69a5aa98e88901bb714314482d6f8df5481f0b079245c918f866c71a",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "050_b2_s19_20261228-125555_5od.png",
+      "sha256": "876e0c9ba612264a4317115750387082af185aabda523c072f0f92725d61a2ad",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "050_b2_s20_20261228-125557_420.png",
+      "sha256": "375111b2181ac5e581291ad249fd84e42b31c902f084b844e247b487b0b0204f",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "050_b2_s21_20261228-125559_63l.png",
+      "sha256": "e63cb5b191a945b9eadd4f036d8389883b9fda4b05570d1b9fe63e4e5f90e878",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "050_b2_s22_20261228-125601_udc.png",
+      "sha256": "3c1818ccccbbd404f5ee9eb92d207d465f14df085e95fad2fc51be824ae3c5d0",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "La melanzana comanda, il formaggio obbedisce!",
+    "en": "The eggplant rules, the cheese obeys!",
+    "duration_s": 2.8,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,800\nLa melanzana comanda, il formaggio obbedisce!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,800\nThe eggplant rules, the cheese obeys!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 33.1,
+      "usd_per_hour": 1.5,
+      "usd": 0.0138
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0191,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 17,
+      "path": "050/media/050_b2_s17_20261228-125551_xv6.png"
+    },
+    "batches": 2
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/078",
+  "record": {
+    "id": "078",
+    "recipe": "pasta alla chitarra",
+    "region": "abruzzo",
+    "course": "primo",
+    "key_ingredients": "square-cut spaghetti; red lamb rag\u00f9",
+    "plating": "high nest of square-edged strands coated in red lamb rag\u00f9",
+    "hot": "hot",
+    "voice_line": "La chitarra suona, la pasta scende!",
+    "components": "D: pasta alla chitarra, long square-cut spaghetti strands with flat squared edges, pale golden; D: a thick red lamb rag\u00f9 coating every strand, glossy and deep red; D: a high nest of strands standing tall at the center of the plate; G: a light dusting of finely grated pecorino over the pasta nest"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: pasta alla chitarra, long square-cut spaghetti strands with flat squared edges, pale golden; a thick red lamb rag\u00f9 coating every strand, glossy and deep red; a high nest of strands standing tall at the center of the plate; a light dusting of finely grated pecorino over the pasta nest. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "pasta alla chitarra, long square-cut spaghetti strands with flat squared edges, pale golden",
+      "a thick red lamb rag\u00f9 coating every strand, glossy and deep red",
+      "a high nest of strands standing tall at the center of the plate"
+    ],
+    "garnish": [
+      "a light dusting of finely grated pecorino over the pasta nest"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "guitar, acoustic guitar, guitar strings, live lamb, sheep, meatballs, bird's nest",
+    "motion_prompt": "Five-second clip; the first frame is the close-up dish. The camera pulls back in one smooth, unhurried move, revealing the high nest of square-edged strands glossy with red lamb rag\u00f9, thin steam curling up off the hot sauce and drifting sideways. From the left edge a flat 2d nonna walks into frame with a light paper-cutout step, headscarf bobbing, arms swinging gently; she settles beside the dish and eases into a soft, living bow, one hand resting on her apron, then rises back up still swaying, her weight shifting on her feet. Flat auteur 2d motion, cutout energy, a softly painted storybook scene; nothing ever holds still \u2014 the steam keeps drifting, the nonna keeps a gentle sway. One simple path, no cuts, no camera spin.",
+    "caption_en": "The guitar plays, the pasta comes down!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "078_b1_s7_20261228-122946_gzh.png",
+      "sha256": "d9efe37e842f3ed96f83a041a2eb25896f974fdf6af2fdd6f78cf7a608f5a63b",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta strands appear to be round spaghetti rather than the required square-cut chitarra with flat squared edges.",
+        "The red rag\u00f9 does not coat every strand; it sits mainly on top while many lower strands remain bare.",
+        "Fresh green herb leaves are visible on the dish, which violates the 'must not show' rule because herbs are not mentioned in the brief."
+      ],
+      "fix": "Regenerate with long square-cut chitarra pasta strands showing flat squared edges, deep red glossy lamb rag\u00f9 thoroughly coating every strand in a high central nest, grated pecorino as the only garnish (no fresh herbs), and no loose spills outside the dish.",
+      "garnish_notes": [
+        "The image shows a heavy mound of grated cheese rather than a light dusting, and visible fresh green herb leaves that should be removed."
+      ],
+      "judge_ms": 10942,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "078_b1_s8_20261228-122948_jxz.png",
+      "sha256": "9fd1a79930941ab3c11610d26047c02431c4f393ca0efd8f6fe017188be475f8",
+      "gen_s": 2.0,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Finely grated pecorino is visible as a dusting over the top of the pasta nest."
+      ],
+      "judge_ms": 12658,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "078_b1_s9_20261228-122950_ptt.png",
+      "sha256": "5fa29fd7386d1b592fcddf5ee8b22a623a661f83eb215ab298ee1ade6f703dd4",
+      "gen_s": 2.14,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "078_b1_s10_20261228-122952_50z.png",
+      "sha256": "daa1e9a6dc4a461207c9ca4ab63e20d2d1e9c7d282f2bc0462919aefec3be28e",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "078_b1_s11_20261228-122954_vnw.png",
+      "sha256": "98717df204b2cba601643c5e3cf4856aa67eb891eefd1249c8ece8991b03bab3",
+      "gen_s": 1.95,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "078_b1_s12_20261228-122956_ka5.png",
+      "sha256": "cee9103f974fe893356d1cfecaf0b629fc3ad903b44518a1224e99313248c6c4",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "078_b1_s13_20261228-122958_i97.png",
+      "sha256": "ac4d3b6a628b17742e5b19426edc2b6e3cef328c643e3940fc9fd1c91cddd776",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "078_b1_s14_20261228-123000_nhm.png",
+      "sha256": "c1f09db1b8194c35154ef7705ce661e4ece4117a87d18a2c554f75d5f52cc9f0",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "La chitarra suona, la pasta scende!",
+    "en": "The guitar plays, the pasta comes down!",
+    "duration_s": 2.3,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,300\nLa chitarra suona, la pasta scende!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,300\nThe guitar plays, the pasta comes down!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0118,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "078/media/078_b1_s8_20261228-122948_jxz.png"
+    },
+    "batches": 1
+  }
+}

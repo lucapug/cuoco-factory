@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/067",
+  "record": {
+    "id": "067",
+    "recipe": "focaccia genovese",
+    "region": "liguria",
+    "course": "lievitato",
+    "key_ingredients": "golden olive-oil focaccia; salt crystals; dimples",
+    "plating": "rectangular dimpled golden sheet; glossy olive-oil shine; salt crystals sparkling",
+    "hot": "hot",
+    "voice_line": "Salata e unta, come piace a Genova!",
+    "components": "D: a rectangular golden focaccia genovese, a leavened olive-oil sheet dimpled across its whole top; D: the dimples pooling with glossy olive oil, a wet sheen over the surface; G: sparkling white salt crystals scattered over the crust"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a rectangular golden focaccia genovese, a leavened olive-oil sheet dimpled across its whole top; the dimples pooling with glossy olive oil, a wet sheen over the surface; sparkling white salt crystals scattered over the crust. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a rectangular golden focaccia genovese, a leavened olive-oil sheet dimpled across its whole top",
+      "the dimples pooling with glossy olive oil, a wet sheen over the surface"
+    ],
+    "garnish": [
+      "sparkling white salt crystals scattered over the crust"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "pizza toppings, tomato sauce, melted cheese, pesto, basil leaves, rosemary sprigs",
+    "motion_prompt": "The camera pulls back slowly from a close-up of the dimpled golden focaccia, its glossy olive-oil surface shimmering as thin steam curls rise from the hot bread. A flat 2d nonna steps into frame from the side with a light paper-cutout bounce and stops beside the tray. She folds into a soft, living bow \u2014 shoulders rounding, head dipping in a small bob \u2014 then eases partway back up, still in motion as the clip ends. Simple one-path movement, flat 2d animation energy, nothing holding a static pose.",
+    "caption_en": "Salty and oily, just the way Genoa likes it!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "067_b1_s7_20261228-122642_deh.png",
+      "sha256": "1b7eba6c43e0fedf1c91f73499c996649880c7fce6ceb6ffd8b8ae6359098067",
+      "gen_s": 2.02,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Sparkling white salt crystals are present and scattered over the crust."
+      ],
+      "judge_ms": 14079,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "067_b1_s8_20261228-122644_qf5.png",
+      "sha256": "f43f9f4452f28852ab219b03a662ddeb7ef40b722fc4b887358e85d23d78419a",
+      "gen_s": 1.91,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "067_b1_s9_20261228-122646_q9b.png",
+      "sha256": "a537a72647f83a32f934df053892be05899b2a9d36f399bce7a3d889cff4a58b",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "067_b1_s10_20261228-122648_tn7.png",
+      "sha256": "914855660ffb735a16d816db6d10c4ed0eaf4744f1ed93f0303bda73c478d69b",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "067_b1_s11_20261228-122650_iob.png",
+      "sha256": "3c1489cf73e591ccfec1093f76d6b9b81bfa0d3c832bab3d2263068eda8e407c",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "067_b1_s12_20261228-122652_k8t.png",
+      "sha256": "8b9406cdee10791162ca57a88af9f44c78308f09ff31ba2727ccd3ce3ec97d5c",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "067_b1_s13_20261228-122654_0t6.png",
+      "sha256": "73fb5bb0f932d535fe753a1d4ec6db3f1bc90148248ebaeea4876b8efc082b2b",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "067_b1_s14_20261228-122656_p2x.png",
+      "sha256": "659adaec4a0b8da9bccf6a26e463c6c0f005e5573d2df084fa2370172300c441",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Salata e unta, come piace a Genova!",
+    "en": "Salty and oily, just the way Genoa likes it!",
+    "duration_s": 2.15,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,150\nSalata e unta, come piace a Genova!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,150\nSalty and oily, just the way Genoa likes it!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0118,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "067/media/067_b1_s7_20261228-122642_deh.png"
+    },
+    "batches": 1
+  }
+}

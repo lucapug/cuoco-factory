@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/043",
+  "record": {
+    "id": "043",
+    "recipe": "peposo",
+    "region": "toscana",
+    "course": "secondo",
+    "key_ingredients": "peppery beef stew; dark red wine sauce",
+    "plating": "served in a small terracotta pot; glossy dark stew; peppercorns visible",
+    "hot": "hot",
+    "voice_line": "Il pepe nero parla, il vino tace!",
+    "components": "D: peposo, chunks of tender beef in a thick, glossy dark red-wine sauce; D: the sauce pooling dark red-brown around the meat; D: a small terracotta pot, its reddish earthenware rim around the stew; G: whole black peppercorns speckling the glossy surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: peposo, chunks of tender beef in a thick, glossy dark red-wine sauce; the sauce pooling dark red-brown around the meat; a small terracotta pot, its reddish earthenware rim around the stew; whole black peppercorns speckling the glossy surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "peposo, chunks of tender beef in a thick, glossy dark red-wine sauce",
+      "the sauce pooling dark red-brown around the meat",
+      "a small terracotta pot, its reddish earthenware rim around the stew"
+    ],
+    "garnish": [
+      "whole black peppercorns speckling the glossy surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "bell peppers, red chili flakes, tomato sauce, carrots, potatoes, flower pot, potted plant",
+    "motion_prompt": "Five-second flat 2D paper-cutout animation, one simple path. The camera pulls back slowly from a close-up of the glossy dark stew in its small terracotta pot: the surface ripples and blips softly, whole peppercorns drift and settle, thin steam ribbons curl upward in layered cut-paper motion. As the frame widens, a flat 2D illustrated nonna steps in from the side with small shuffling steps, sleeves and apron swaying like paper cutouts, and settles beside the pot into a light, living bow \u2014 head and shoulders dip once with a gentle bounce, one hand resting on her apron. Steam keeps drifting and the stew keeps shimmering through the whole clip; constant gentle movement, nothing static, nothing theatrical.",
+    "caption_en": "The black pepper speaks, the wine is silent!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "043_b1_s7_20261228-122000_nvl.png",
+      "sha256": "8091a5dd6618c01d2f2da7ce0c8e8e7c9125982a528d0e892c7fe8c1490517df",
+      "gen_s": 2.03,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Whole black peppercorns are not clearly visible speckling the glossy surface."
+      ],
+      "judge_ms": 10230,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "043_b1_s8_20261228-122002_hmo.png",
+      "sha256": "2d49c791ca22e3f1f56722160ee4754c758dd712a7fe851921e5618ed783cb0f",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "043_b1_s9_20261228-122004_vxs.png",
+      "sha256": "48b513a2456dd9b70dd37bbc6e3003fef8f7da371efbbe8e3b93ce067bb09ff1",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "043_b1_s10_20261228-122006_fmh.png",
+      "sha256": "f6bc14f0fa7fa59c8008f0814f0bc7665d0dbdd180dc6e0b9e717adae21177f5",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "043_b1_s11_20261228-122008_q0z.png",
+      "sha256": "882ac5c48d7de3ba6982a7502f53b42e1cc43cb88ce114f8706b898b94215057",
+      "gen_s": 2.58,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "043_b1_s12_20261228-122011_h6f.png",
+      "sha256": "35bd7ab5b0380693e97bfe8d0879a8b7fd2c4ef8f1398691b148afa6ba37b777",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "043_b1_s13_20261228-122013_4ur.png",
+      "sha256": "ab18e705b4b9a275a65c37afbbd3c6c5c62c21ef992b2003582f03f82b53fa11",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "043_b1_s14_20261228-122015_hcc.png",
+      "sha256": "d80d924a069687543286260ad392e0ace3a6299e4630ed3d283a66c08b94c858",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il pepe nero parla, il vino tace!",
+    "en": "The black pepper speaks, the wine is silent!",
+    "duration_s": 2.4,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,400\nIl pepe nero parla, il vino tace!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,400\nThe black pepper speaks, the wine is silent!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 17.0,
+      "usd_per_hour": 1.5,
+      "usd": 0.0071
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0124,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "043/media/043_b1_s7_20261228-122000_nvl.png"
+    },
+    "batches": 1
+  }
+}

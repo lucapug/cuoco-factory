@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/087",
+  "record": {
+    "id": "087",
+    "recipe": "fonduta valdostana",
+    "region": "valle d'aosta",
+    "course": "antipasto",
+    "key_ingredients": "melted fontina dip; golden; bread sticks",
+    "plating": "small copper pot in the center; bread spears standing around; long dipping fork",
+    "hot": "hot",
+    "voice_line": "Il formaggio fonde, il cuore scioglie!",
+    "components": "D: fonduta valdostana, a thick melted fontina dip in a small copper pot at the center; D: the dip's golden surface smooth and glossy, filling the pot; D: slender pale bread spears standing upright around the pot; G: a long thin dipping fork resting beside the pot"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: fonduta valdostana, a thick melted fontina dip in a small copper pot at the center; the dip's golden surface smooth and glossy, filling the pot; slender pale bread spears standing upright around the pot; a long thin dipping fork resting beside the pot. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "fonduta valdostana, a thick melted fontina dip in a small copper pot at the center",
+      "the dip's golden surface smooth and glossy, filling the pot",
+      "slender pale bread spears standing upright around the pot"
+    ],
+    "garnish": [
+      "a long thin dipping fork resting beside the pot"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "chocolate fondue, chocolate dip, strawberries, tortilla chips, nacho cheese, marshmallows, raclette wheel",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the small copper pot, molten fontina shimmering as flat paper-cutout steam ribbons curl upward and drift over the standing bread spears. A storybook nonna, drawn flat like a hand-painted cutout, enters from the left in a few simple hinged steps, her apron swinging stiffly like card stock. She leans into a light, breathing bow \u2014 a small sway through her whole body, never a held pose \u2014 then rises softly and keeps swaying as the steam continues to move. Flat 2d auteur animation, one simple path, five seconds, softly painted storybook scene.",
+    "caption_en": "The cheese melts, and so does the heart!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "087_b1_s7_20261228-123213_ox5.png",
+      "sha256": "4bfca04e882cd0b50bd5b26d8d80df6aaa758595de678d74a023d62208c47416",
+      "gen_s": 2.1,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "The long thin dipping fork resting beside the pot is missing (garnish component absent)."
+      ],
+      "judge_ms": 11802,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "087_b1_s8_20261228-123215_fml.png",
+      "sha256": "e31de2ded27f380c107b83eeede2f120c3073eab5f6faa836d79d08f09e6ddd6",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "087_b1_s9_20261228-123217_7jx.png",
+      "sha256": "b6f5de5defa0fa6e82f8c50163f01ab919b81a06841912858347c63a4e14567c",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "087_b1_s10_20261228-123219_t4k.png",
+      "sha256": "e84cfcee716e9986caac84f80283b51c4c3252a6460f7bed245da9f38af09023",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "087_b1_s11_20261228-123221_y37.png",
+      "sha256": "c32ba21d9ea74fb139fcd76b31cb2a6430fe1dc4d2e1bd767056a9c335e0830c",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "087_b1_s12_20261228-123223_qph.png",
+      "sha256": "ec605307636e955891a1bb739122ba99b48de60be444a8561634573ce9193787",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "087_b1_s13_20261228-123226_q7m.png",
+      "sha256": "7d574f5f4ee0384c747bc63acf39befe0ccefaf68d8424e3fa9e25bd44291121",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "087_b1_s14_20261228-123228_4ez.png",
+      "sha256": "604e11964c8dc8783186fbe558e95aa3c4c064841b176e7562a2d620aca71847",
+      "gen_s": 2.14,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il formaggio fonde, il cuore scioglie!",
+    "en": "The cheese melts, and so does the heart!",
+    "duration_s": 3.68,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,680\nIl formaggio fonde, il cuore scioglie!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,680\nThe cheese melts, and so does the heart!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0139,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "087/media/087_b1_s7_20261228-123213_ox5.png"
+    },
+    "batches": 1
+  }
+}

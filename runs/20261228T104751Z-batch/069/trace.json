@@ -1,0 +1,509 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/069",
+  "record": {
+    "id": "069",
+    "recipe": "torta pasqualina",
+    "region": "liguria",
+    "course": "antipasto",
+    "key_ingredients": "green pastry layers; chard and ricotta; whole eggs",
+    "plating": "round pie; cut slice revealing whole eggs and dark greens inside",
+    "hot": "hot",
+    "voice_line": "Trentatr\u00e9 strati e uova intere!",
+    "components": "D: a round torta pasqualina with a pale-green, thinly layered pastry crust; D: a cut wedge slice showing stacked green layers at its edge; D: whole set eggs with rounded yellow yolks revealed in the slice; D: a creamy pale filling of dark green wilted chard and white ricotta; G: a light golden sheen over the surface of the top crust"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round torta pasqualina with a pale-green, thinly layered pastry crust; a cut wedge slice showing stacked green layers at its edge; whole set eggs with rounded yellow yolks revealed in the slice; a creamy pale filling of dark green wilted chard and white ricotta; a light golden sheen over the surface of the top crust. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round torta pasqualina with a pale-green, thinly layered pastry crust",
+      "a cut wedge slice showing stacked green layers at its edge",
+      "whole set eggs with rounded yellow yolks revealed in the slice",
+      "a creamy pale filling of dark green wilted chard and white ricotta"
+    ],
+    "garnish": [
+      "a light golden sheen over the surface of the top crust"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "layer cake, green frosting, cheesecake, decorated Easter eggs, Easter bunny, fried egg on top, eggshells, puff pastry croissants",
+    "motion_prompt": "The camera pulls back slowly from the cut slice, the whole eggs and dark chard settling into a wider view of the round pie. A flat, paper-cutout nonna enters from the side in small steps, apron and sleeves moving in simple overlapping passes as she comes to stand beside the dish. She settles into a light, living bow \u2014 shoulders rounding, a soft nod that keeps breathing and swaying through the hold, never frozen, never theatrical. Thin steam rises from the warm pie in flat, hand-cut wisps. Everything moves with flat 2d auteur energy, shapes shifting like cut paper over a painted storybook backdrop. One simple path: pull back, she steps in, she bows.",
+    "caption_en": "Thirty-three layers and whole eggs!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "069_b1_s7_20261228-122715_wfx.png",
+      "sha256": "59bc5c759f66ccae19b7c4d364e90864b56d5c13c19737c5829b7d7d54dfd1d7",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut slice does not reveal any whole set eggs with rounded yellow yolks, which is a required defining component. The pastry crust appears golden rather than the specified pale-green, thinly layered crust."
+      ],
+      "fix": "Regenerate the image so the cut wedge slice clearly shows whole set eggs with rounded yellow yolks embedded in the filling, and render the pastry crust as pale-green and thinly layered rather than golden brown.",
+      "garnish_notes": [
+        "The top crust shows a light golden sheen, satisfying the garnish component."
+      ],
+      "judge_ms": 6367,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "069_b1_s8_20261228-122717_y8j.png",
+      "sha256": "036112cf1f4c66116482fafc360a1c900d783eb2f110a330fa3b4625f7e8d6bd",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: whole set eggs with rounded yellow yolks are not visible in the cut wedge slice",
+        "The crust appears yellow/golden and thick rather than pale-green and thinly layered as specified",
+        "The filling shows dark green layers but lacks the described creamy pale white ricotta component"
+      ],
+      "fix": "Regenerate the image with a pale-green, thinly layered pastry crust; include visible whole set eggs with rounded yellow yolks revealed in the cut wedge; and show a creamy pale filling with white ricotta mixed with or alongside the dark green wilted chard layers.",
+      "garnish_notes": [
+        "A light golden sheen appears present over the surface of the top crust."
+      ],
+      "judge_ms": 8196,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "069_b1_s9_20261228-122719_i3h.png",
+      "sha256": "3a1927bbf2db757a3afc4bcff11a5603b1ce028b267dfff72ccb87d77f9db8c6",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing whole set eggs with rounded yellow yolks in the cut wedge slice (a required defining component).",
+        "The pastry crust is golden/yellow rather than the specified pale-green.",
+        "The creamy pale ricotta filling is not clearly visible; the filling appears to be mostly dark green chard layers without distinct creamy pale layers."
+      ],
+      "fix": "Regenerate the image so the cut wedge reveals whole baked eggs with bright rounded yellow yolks, specify a pale-green thinly layered pastry crust, and show distinct alternating layers of creamy pale ricotta and dark green wilted chard.",
+      "garnish_notes": [
+        "The light golden sheen over the top crust appears present."
+      ],
+      "judge_ms": 15465,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "069_b1_s10_20261228-122721_w06.png",
+      "sha256": "7cd08ba5e194857547337b664f9e85ed0fb789694e10314ea841dc3299904264",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pastry crust is golden brown rather than pale-green as specified.",
+        "The cut wedge slice does not clearly reveal whole set eggs with rounded yellow yolks; only green chard and white ricotta filling are visible.",
+        "There appears to be tiny readable text in the bottom-left corner, which violates the no-readable-text rule."
+      ],
+      "fix": "Adjust the image prompt so the crust is pale-green and thinly layered, the exposed slice interior clearly includes whole set eggs with rounded yellow yolks nestled among the chard and ricotta, and no readable text, watermark, or signature appears anywhere in the frame.",
+      "garnish_notes": [
+        "The surface shows a golden sheen consistent with the brief's garnish component."
+      ],
+      "judge_ms": 8306,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "069_b1_s11_20261228-122723_bqt.png",
+      "sha256": "66fbad0d7f6681d7f9434b6c1e53fbfc2e785f341f366b23ce767b28e52001fa",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut wedge slice does not clearly reveal whole set eggs with rounded yellow yolks as required by the brief.",
+        "The pastry crust appears darker green rather than the specified pale-green."
+      ],
+      "fix": "Regenerate the image so the cross-section of the cut wedge clearly shows distinct whole set eggs with rounded yellow yolks embedded in the filling, and adjust the crust to a pale-green color while keeping the thinly layered structure.",
+      "garnish_notes": [
+        "No visible light golden sheen over the surface of the top crust (garnish component absent/faint)."
+      ],
+      "judge_ms": 7197,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "069_b1_s12_20261228-122725_iy4.png",
+      "sha256": "61df2c6a5687e6e66f79041abf3fd98134a1f854575af36b69083de368159b9d",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut slice does not reveal any whole set eggs with rounded yellow yolks.",
+        "The filling does not show a creamy pale ricotta component integrated with the dark green chard; only dark green layers are visible.",
+        "The top crust is golden-yellow rather than pale-green as specified."
+      ],
+      "fix": "Regenerate the image so the cut wedge shows whole set eggs with rounded yellow yolks, a visible creamy pale ricotta filling layered with dark green wilted chard, and a pale-green thinly layered pastry crust with a light golden sheen on top.",
+      "garnish_notes": [],
+      "judge_ms": 6499,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "069_b1_s13_20261228-122728_3i6.png",
+      "sha256": "7608383833883a888d777ddba8e50c689083c85bad1da48b0ba41e87ce85d70f",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut slice does not reveal whole set eggs with rounded yellow yolks; only green chard and pale filling are visible in the cross-section.",
+        "The pastry crust appears golden-brown rather than pale-green, and thin distinct layers are not clearly visible."
+      ],
+      "fix": "Regenerate the image so the cut wedge slice clearly shows whole baked eggs with rounded yellow yolks nestled in the filling, and adjust the crust to be pale-green with visibly thin, layered pastry.",
+      "garnish_notes": [
+        "A light golden sheen over the surface of the top crust is present."
+      ],
+      "judge_ms": 6720,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "069_b1_s14_20261228-122730_l4h.png",
+      "sha256": "a11b5038875ddfe3724ae5db1689498586ae521231c505f16ddfed3ee367f713",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: whole set eggs with rounded yellow yolks revealed in the cut slice \u2014 the slice shows only stacked green layers with no eggs.",
+        "Incorrect crust: the brief specifies a pale-green pastry crust, but the crust in the image is golden-yellow/baked.",
+        "Incorrect filling: the brief requires a creamy pale filling of dark green wilted chard and white ricotta, but the image shows distinct stacked dark green layers without visible creamy pale ricotta integration."
+      ],
+      "fix": "Regenerate the image so the cut wedge reveals whole set eggs with bright yellow yolks nestled in the filling. Change the crust color to pale-green and keep it thinly layered. Adjust the cross-section to show a creamy pale ricotta base mixed with dark green wilted chard rather than only stacked green sheets. Keep the light golden sheen on the top crust and ensure no loose ingredients or herbs appear outside the dish.",
+      "garnish_notes": [
+        "Light golden sheen over the surface of the top crust is present."
+      ],
+      "judge_ms": 8162,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "069_b2_s15_20261228-125728_xya.png",
+      "sha256": "f194e7eda658eaaad0d8f924166d4b3bfbf7858b7436ca5c1f9aac76a47ac1e7",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The pastry crust is golden brown rather than the specified pale-green, thinly layered crust.",
+        "The cut slice does not reveal whole set eggs with rounded yellow yolks, which is a required defining component."
+      ],
+      "fix": "Change the image prompt to require a round torta pasqualina with a pale-green, thinly layered pastry crust, and explicitly include whole set eggs with visible rounded yellow yolks revealed within the cut wedge slice, nestled among the dark green wilted chard and white ricotta filling.",
+      "garnish_notes": [
+        "A light golden sheen over the top crust appears to be present."
+      ],
+      "judge_ms": 5496,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "069_b2_s16_20261228-125730_4e6.png",
+      "sha256": "51d448a114127bec6f1591409f645f2ffdca6f4d992bb5019b6e2d3ce950c200",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: whole set eggs with rounded yellow yolks are not visible in the cut slice. The image shows dark green layered filling but no eggs or yolks.",
+        "The pastry crust appears golden-brown rather than the specified pale-green color.",
+        "The filling does not clearly show a creamy pale ricotta component; it appears as dark green/black layers without visible white creamy filling."
+      ],
+      "fix": "Regenerate the image with a round torta pasqualina on a plate, featuring a pale-green thinly layered pastry crust. Ensure the cut wedge reveals stacked green layers at the edge and, crucially, includes whole set eggs with visible rounded yellow yolks within the slice. The filling should show creamy pale ricotta mixed with dark green wilted chard. Keep the light golden sheen on the top crust. No text, logos, spilled ingredients outside the dish, or unmentioned fresh herbs.",
+      "garnish_notes": [
+        "Light golden sheen over the surface of the top crust is present."
+      ],
+      "judge_ms": 7808,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "069_b2_s17_20261228-125732_ow5.png",
+      "sha256": "fa0661266e71cef6b5b016a962ea835b957f9ae1490e9a6d013dbde6dd06a0ed",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: whole set eggs with rounded yellow yolks revealed in the slice \u2014 no eggs or yolks are visible in the exposed layers.",
+        "Missing defining component: creamy pale filling of white ricotta is not clearly visible alongside the dark green chard layers.",
+        "The side exposure does not clearly read as a 'cut wedge slice'; it is more of a partial side cut rather than a removed wedge showing the interior cross-section."
+      ],
+      "fix": "Adjust the image prompt to explicitly require: a round torta pasqualina with a pale-green thin layered crust; a removed wedge slice exposing stacked green chard layers at the edge; whole set eggs with rounded bright yellow yolks nestled in the pale creamy ricotta filling within the slice; and a light golden sheen on the top crust. Ensure the ricotta appears as a creamy pale layer or matrix mixed with the dark green wilted chard.",
+      "garnish_notes": [
+        "The light golden sheen on the top crust is present but faint."
+      ],
+      "judge_ms": 7012,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "069_b2_s18_20261228-125735_qfy.png",
+      "sha256": "9938d2dff51fda6c74229ecbbf30c563d519b3d7b7b1b5af780d379d30c309f2",
+      "gen_s": 2.16,
+      "verdict": "RETRY",
+      "problems": [
+        "No whole set eggs with rounded yellow yolks are visible in the cut wedge slice \u2014 a required defining component is missing.",
+        "The exposed filling appears to be mostly dark green strands; a distinct creamy pale ricotta component mixed with the chard is not clearly shown.",
+        "The pastry crust looks golden rather than the specified pale-green, thinly layered crust."
+      ],
+      "fix": "Regenerate the image so the cut wedge clearly reveals whole baked eggs with bright rounded yellow yolks nestled in the filling, with visible creamy pale ricotta mixed through the dark green wilted chard, and a pale-green thinly layered pastry crust around the edge.",
+      "garnish_notes": [
+        "A light golden sheen over the top crust is present."
+      ],
+      "judge_ms": 6910,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "069_b2_s19_20261228-125737_pve.png",
+      "sha256": "2435e08d2463eb3e8948694a150a5baad20b44fd0ce5cfbafb48bd9f8d01c9ce",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The filling is predominantly dark green and does not show the required creamy pale ricotta base; the white creamy ricotta component is missing or not visible.",
+        "The crust appears pale yellow/cream rather than pale-green.",
+        "Only one yellow yolk is partially visible at the bottom of the cut; whole set eggs with rounded yellow yolks are not clearly revealed in the slice."
+      ],
+      "fix": "Regenerate with a pale-green thinly layered pastry crust, a creamy pale ricotta-and-chard filling where the white creamy base is visible among the dark green wilted chard, and whole baked eggs with bright rounded yellow yolks clearly exposed in the cut wedge slice.",
+      "garnish_notes": [
+        "No clear light golden sheen is visible over the top crust surface."
+      ],
+      "judge_ms": 16737,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "069_b2_s20_20261228-125739_10u.png",
+      "sha256": "d1eac03f42f72caa18a82c431bbb578f5647acb24a760ec169a52a642bbed3bb",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing whole set eggs with rounded yellow yolks in the cut wedge slice. The brief requires this as a defining component, but no eggs or yolks are visible in the exposed section of the torta."
+      ],
+      "fix": "\"Regenerate the image so the cut wedge of the torta pasqualina reveals whole set eggs with rounded yellow yolks nestled among the green chard and pale ricotta filling layers.\"",
+      "garnish_notes": [
+        "Light golden sheen over the top crust is faint or not clearly visible; this is an optional garnish and does not block a pass if the defining components are present."
+      ],
+      "judge_ms": 9100,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "069_b2_s21_20261228-125741_zxn.png",
+      "sha256": "8cb6fc1aad09feff0838ac52704739909e4a1d2f1366a7808cef47dddfa837bb",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole set eggs with rounded yellow yolks revealed in the slice' is missing. No eggs are visible in the cut wedge; the interior shows only dark green chard layers and creamy filling."
+      ],
+      "fix": "Add whole baked eggs with clearly visible rounded yellow yolks to the exposed cut slice interior, and render the pastry crust as pale-green rather than golden brown to match the brief.",
+      "garnish_notes": [
+        "The light golden sheen over the surface of the top crust is present."
+      ],
+      "judge_ms": 8345,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "069_b2_s22_20261228-125743_wvc.png",
+      "sha256": "e0f663cbfeefe032a59eea198edaea53995e5d1e66ede0057d80a2025e62b65e",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing cut wedge slice: the image shows a whole intact tart, but the brief requires a cut wedge revealing the interior edge. Missing whole set eggs with rounded yellow yolks revealed in the slice. The top crust appears more golden/yellow than the specified pale-green, thinly layered pastry crust."
+      ],
+      "fix": "Regenerate the image showing a round torta pasqualina with a cut wedge removed or a slice cut out, revealing stacked dark green wilted chard layers at the edge, whole set eggs with visible rounded yellow yolks, and a creamy pale ricotta filling. The pastry crust should be pale-green and thinly layered. Keep the light golden sheen on the top crust as garnish, and avoid any readable text, logos, or loose ingredients spilled outside the dish.",
+      "garnish_notes": [
+        "Light golden sheen over the surface of the top crust is present."
+      ],
+      "judge_ms": 5266,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "069_b3_s23_20261228-131111_edn.png",
+      "sha256": "4dae23965c0a2a7dc57b2a0ac9ba02852a95354c605f1727ff6eb797fbf368c3",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "The pastry crust is golden-brown rather than pale-green and thinly layered.",
+        "No whole set eggs with rounded yellow yolks are revealed in the cut wedge slice.",
+        "The filling does not clearly show a creamy pale ricotta component alongside the dark green wilted chard; it appears as mostly dark green layers."
+      ],
+      "fix": "Adjust the image prompt to specify a pale-green thinly layered pastry crust, a cut wedge that reveals whole set eggs with rounded yellow yolks, and a clearly visible creamy pale ricotta filling layered with or mixed into the dark green wilted chard.",
+      "garnish_notes": [
+        "The top crust has some golden coloration but no distinct light golden sheen is clearly visible; this is a garnish component, so its absence does not trigger a retry."
+      ],
+      "judge_ms": 10009,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "069_b3_s24_20261228-131113_oaf.png",
+      "sha256": "8d6fce70315f32ed6f4045195d8fd5bb15505a503101ae5674db52ebde0e88df",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing whole set eggs with rounded yellow yolks in the cut slice \u2014 the interior shows only dark green layers with no eggs visible.",
+        "Crust is golden brown rather than the specified pale-green, thinly layered pastry crust.",
+        "Filling does not clearly show a creamy pale ricotta component; the cross-section appears to be mostly dark green wilted chard without visible white ricotta."
+      ],
+      "fix": "Regenerate with a pale-green thinly layered pastry crust, a cut wedge revealing stacked green layers AND whole set eggs with visible rounded yellow yolks, and a cross-section showing creamy pale ricotta mixed with dark green wilted chard.",
+      "garnish_notes": [
+        "The surface has a light golden sheen, so the garnish component is present."
+      ],
+      "judge_ms": 6526,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "069_b3_s25_20261228-131115_e0r.png",
+      "sha256": "cce0ace94a7ad7da8100cbb155a1d307d27c4ca9e07288d67e0f670a956449ba",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "No whole set eggs with rounded yellow yolks are visible in the cut slice",
+        "The pastry crust appears golden-brown rather than pale-green",
+        "The creamy pale ricotta filling is not clearly visible or integrated with the dark green chard layers"
+      ],
+      "fix": "Regenerate the image so the cut wedge reveals whole set eggs with rounded yellow yolks, ensure the thin pastry crust is pale-green rather than golden-brown, and show a creamy pale ricotta filling integrated with the dark green wilted chard layers.",
+      "garnish_notes": [
+        "A light golden sheen is present over the surface of the top crust."
+      ],
+      "judge_ms": 6407,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "069_b3_s26_20261228-131117_ctw.png",
+      "sha256": "4b1d5fc2914c4e2477d628383ab0ad2dfe93ae5dac0a7286c16f1661fbbf9069",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pastry crust is golden and thick, not pale-green and thinly layered as required.",
+        "No whole set eggs with rounded yellow yolks are visible in the cut slice.",
+        "The filling does not show creamy pale ricotta mixed with dark green wilted chard; it appears as a uniform dark green mass.",
+        "The cut wedge edge does not clearly show stacked green layers."
+      ],
+      "fix": "Regenerate the image with a round torta pasqualina featuring a pale-green, thinly layered pastry crust; a cut wedge slice revealing whole set eggs with rounded yellow yolks; and a creamy pale filling of dark green wilted chard and white ricotta with stacked green layers visible at the slice edge. Keep a light golden sheen on the top crust and ensure no loose ingredients or herbs appear outside the dish.",
+      "garnish_notes": [
+        "A light golden sheen appears over the surface of the top crust."
+      ],
+      "judge_ms": 7680,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "069_b3_s27_20261228-131119_2xz.png",
+      "sha256": "26ada97fb7f74a5e21437db07108bfd32aa5b1a9c231183bb0c0e2425d6ff1bc",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing whole set eggs with rounded yellow yolks revealed in the slice",
+        "Missing visible creamy pale ricotta filling layered with the chard",
+        "Not shown as a cut wedge slice revealing the interior with eggs; only stacked green chard layers are visible at the edge"
+      ],
+      "fix": "Adjust the image prompt to specify a cut wedge slice of torta pasqualina showing a cross-section with whole set eggs and rounded yellow yolks, a visible creamy pale ricotta filling mixed with dark green wilted chard, and a pale-green thinly layered pastry crust on top.",
+      "garnish_notes": [],
+      "judge_ms": 8818,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "069_b3_s28_20261228-131121_pxw.png",
+      "sha256": "364dc3f6e4a72b7acfe6e7ed7b2d98f101218c04d7cbe0b60bd5931ca287df98",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing whole set eggs with rounded yellow yolks in the cut wedge \u2014 this is a defining component and is absent.",
+        "The pastry crust is golden-yellow, not pale-green as specified.",
+        "The cut edge does not clearly show stacked alternating green layers; it appears mostly as dark green strands.",
+        "The filling lacks a visible creamy pale ricotta component; it looks predominantly dark green without distinct white creamy sections."
+      ],
+      "fix": "Regenerate with: a round torta pasqualina with a pale-green thinly layered pastry crust; a cut wedge slice revealing stacked green layers at the edge; whole set eggs with bright rounded yellow yolks visible in the slice; and a creamy pale filling of dark green wilted chard mixed with white ricotta. Keep the light golden sheen on top.",
+      "garnish_notes": [
+        "Light golden sheen over the top crust is present."
+      ],
+      "judge_ms": 8239,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "069_b3_s29_20261228-131123_zei.png",
+      "sha256": "ef59417afa0be29bca0d50a8747ecb9fe1d799dde6dcbe3617664df9c0bea459",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Whole eggs are placed on top of the crust instead of being baked inside the filling and revealed in the cut wedge slice.",
+        "The filling does not clearly show creamy pale ricotta; it appears as a uniform dark green mixture rather than pale creamy filling with dark green chard.",
+        "The pastry crust edge does not clearly show thin layers as specified."
+      ],
+      "fix": "Revise the image prompt so that whole set eggs with rounded yellow yolks are embedded in the filling and visible in the cut wedge cross-section (not sitting on top of the crust). Specify a creamy pale ricotta filling with visible dark green wilted chard. Specify a pale-green, thinly layered pastry crust.",
+      "garnish_notes": [
+        "The light golden sheen over the surface of the top crust is absent or not visible."
+      ],
+      "judge_ms": 9048,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "069_b3_s30_20261228-131125_oqz.png",
+      "sha256": "fb73ba1ed61848e635ee19d117f5fc02477230ad314633eb0c23089a218366f9",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut wedge shows only dark green layered chard; there are no whole set eggs with rounded yellow yolks revealed in the slice.",
+        "The filling lacks the creamy pale white ricotta component described in the brief.",
+        "The pastry crust appears golden-yellow rather than the specified pale-green."
+      ],
+      "fix": "Regenerate with a cut wedge revealing whole baked eggs with bright yellow yolks set in a creamy pale ricotta and dark green chard filling, and a thinly layered pale-green pastry crust.",
+      "garnish_notes": [],
+      "judge_ms": 6480,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Trentatr\u00e9 strati e uova intere!",
+    "en": "Thirty-three layers and whole eggs!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 49.1,
+      "usd_per_hour": 1.5,
+      "usd": 0.0204
+    }
+  ],
+  "gpu_total_usd": 0.0204,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}

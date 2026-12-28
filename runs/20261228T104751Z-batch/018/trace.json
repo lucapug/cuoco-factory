@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/018",
+  "record": {
+    "id": "018",
+    "recipe": "bab\u00e0 al rum",
+    "region": "campania",
+    "course": "dolce",
+    "key_ingredients": "rum-soaked sponge; golden glossy syrup",
+    "plating": "small dome on a saucer; glossy amber syrup shine all over",
+    "hot": "cold",
+    "voice_line": "Bagnato bene, mai asciutto!",
+    "components": "D: a small dome-shaped bab\u00e0, the rum-soaked sponge golden and moist; D: glossy amber syrup coating the dome, shining all over; G: the bab\u00e0 set on a small saucer"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a small dome-shaped bab\u00e0, the rum-soaked sponge golden and moist; glossy amber syrup coating the dome, shining all over; the bab\u00e0 set on a small saucer. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a small dome-shaped bab\u00e0, the rum-soaked sponge golden and moist",
+      "glossy amber syrup coating the dome, shining all over"
+    ],
+    "garnish": [
+      "the bab\u00e0 set on a small saucer"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "kitchen sponge, cleaning sponge, baba ganoush, rum bottle, pancakes, maple syrup bottle",
+    "motion_prompt": "One simple path, five seconds. The camera drifts slowly back from the close-up of the bab\u00e0's glossy amber dome on its saucer; tiny highlights keep sliding across the syrup glaze and one small bead creeps down the side, no steam, the glaze cool and settled. From the left edge the flat paper-cutout nonna steps in with quick little storybook steps, hinged elbows, swinging shawl and apron, every move flat 2d cutout motion like a living illustration. She stops beside the saucer and gives a light, living bow: knees dip, shoulders nod, head tilts with a soft bounce, hands folding and unfolding, gently bobbing, never a frozen pose, never theatrical. The slow pull-back continues through the whole clip over the softly painted storybook background, ending on her gentle bow beside the gleaming bab\u00e0.",
+    "caption_en": "Well soaked, never dry!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "018_b1_s7_20261228-121302_ja4.png",
+      "sha256": "b16f9fef20d0a4db889b7bda97897fda23cc3cfa16059dd603f48a66683a257d",
+      "gen_s": 1.94,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "The bab\u00e0 is set on a small saucer as specified."
+      ],
+      "judge_ms": 6425,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "018_b1_s8_20261228-121304_0cj.png",
+      "sha256": "2f2c210aecb06e88c99efe2dac8f25a87d7eab644f435377e88d668ed1c9cdbc",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "018_b1_s9_20261228-121306_htf.png",
+      "sha256": "64dd31f98873e9d8afaf2f2c147b4a2120ff099df4bb13de0b9a596b03e87e8a",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "018_b1_s10_20261228-121308_1ll.png",
+      "sha256": "144efbfb14ccbe9cac9b83efaa4184641050f0280598d1373dcb4ba52483daf4",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "018_b1_s11_20261228-121310_nap.png",
+      "sha256": "ec0723ef0cb3c6b401a1c2a15eedaba8122543e9aa723c3c05d27756027fddc4",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "018_b1_s12_20261228-121312_e6k.png",
+      "sha256": "b713da1a5e1d689d62d5242847e80fae56a942611812dfba5462ad7c991fe46f",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "018_b1_s13_20261228-121314_hdw.png",
+      "sha256": "2ad21774c6b3a6d2d104c29e69897e64ae7518fd06708ef195e3b127b8bd1d20",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "018_b1_s14_20261228-121316_b6f.png",
+      "sha256": "723f6c4b742a615eeaf78007291af531f3592688fe867fb0df0a6acb42e07122",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Bagnato bene, mai asciutto!",
+    "en": "Well soaked, never dry!",
+    "duration_s": 1.75,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,750\nBagnato bene, mai asciutto!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,750\nWell soaked, never dry!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "018/media/018_b1_s7_20261228-121302_ja4.png"
+    },
+    "batches": 1
+  }
+}

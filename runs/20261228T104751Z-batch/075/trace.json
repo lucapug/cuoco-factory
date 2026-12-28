@@ -1,0 +1,205 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/075",
+  "record": {
+    "id": "075",
+    "recipe": "vincisgrassi",
+    "region": "marche",
+    "course": "primo",
+    "key_ingredients": "layered pasta; rich rag\u00f9; b\u00e9chamel; golden top",
+    "plating": "tall portion from a round dish; many pale layers; thick golden crust cap",
+    "hot": "hot",
+    "voice_line": "Le lasagne povere mi chiedono consiglio!",
+    "components": "D: vincisgrassi, a tall portion of baked layered pasta from a round dish, thin pale sheets stacked; D: creamy ivory b\u00e9chamel in soft pale layers between the pasta sheets; D: rich red-brown meat rag\u00f9 seamed in thin dark lines between the layers; D: a thick golden-brown baked crust cap over the top; G: a light dusting of grated parmigiano over the top crust"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: vincisgrassi, a tall portion of baked layered pasta from a round dish, thin pale sheets stacked; creamy ivory b\u00e9chamel in soft pale layers between the pasta sheets; rich red-brown meat rag\u00f9 seamed in thin dark lines between the layers; a thick golden-brown baked crust cap over the top; a light dusting of grated parmigiano over the top crust. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "vincisgrassi, a tall portion of baked layered pasta from a round dish, thin pale sheets stacked",
+      "creamy ivory b\u00e9chamel in soft pale layers between the pasta sheets",
+      "rich red-brown meat rag\u00f9 seamed in thin dark lines between the layers",
+      "a thick golden-brown baked crust cap over the top"
+    ],
+    "garnish": [
+      "a light dusting of grated parmigiano over the top crust"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "grass blades, green spinach pasta sheets, pie crust lid, dry uncooked lasagna sheets",
+    "motion_prompt": "Softly painted storybook 2d animation, flat paper-cutout energy, five seconds, one simple path. First frame: close-up of the tall vincisgrassi portion, thin steam curling off its golden crust cap, rag\u00f9 glistening between the pale layers, b\u00e9chamel edges warm and soft. The camera pulls back in one smooth, steady move as a flat 2d nonna walks into frame from the side with small bobbing cutout steps, apron swinging gently. She settles beside the round dish, plants her feet, and folds into a light, living bow \u2014 a soft dip and rise, head nodding warmly, hands resting on her apron, still swaying faintly as she holds the greeting. Gentle continuous motion all the way through, nothing static, nothing theatrical.",
+    "caption_en": "The poor lasagnas ask me for advice!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "075_b1_s7_20261228-122853_cxt.png",
+      "sha256": "cb0708800db334311e43333f28958d94958ccf3295e8092de2c959f8a1af6d35",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing thick golden-brown baked crust cap over the top (top is covered in red sauce and cheese instead)",
+        "Meat rag\u00f9 appears in thick layers between pasta sheets rather than thin dark seams",
+        "Fresh herb sprig on top of the dish (herbs are not mentioned in the brief and are not permitted)",
+        "Meat sauce spilled onto the plate around the base of the stack (loose ingredient outside the dish)"
+      ],
+      "fix": "Adjust the prompt to show vincisgrassi with a thick golden-brown baked crust cap on top, thin pale pasta sheets with creamy ivory b\u00e9chamel layers, red-brown meat rag\u00f9 in thin seams between layers (not thick bands), no fresh herb sprigs, and all sauce contained within the stack with no spillage on the plate.",
+      "garnish_notes": [
+        "Light dusting of grated parmigiano over the top crust is present"
+      ],
+      "judge_ms": 12177,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "075_b1_s8_20261228-122855_xcf.png",
+      "sha256": "bff947d7b24efb417a91c5f42507c05515202a8f2911751ecbb2de61f25f8129",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "A fresh green herb sprig/microgreen appears on top of the dish. The brief lists fresh herb sprigs or leaves as a 'Must not show' violation unless named in the brief, and no herbs are named."
+      ],
+      "fix": "Remove the herb sprig from the image prompt. Keep the tall layered stack with thin pale pasta sheets, ivory b\u00e9chamel layers, red-brown rag\u00f9 seams, and a golden-brown baked top crust. The grated parmigiano dusting may remain as an optional garnish.",
+      "garnish_notes": [],
+      "judge_ms": 10941,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "075_b1_s9_20261228-122857_5ut.png",
+      "sha256": "7cee8a76b4c2e90b8840ecdddc7514a9dc7502d85ca92e46575746a7091b05f5",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The top of the dish is covered in red meat sauce and grated cheese rather than a thick golden-brown baked crust cap as specified in the brief.",
+        "Fresh green herbs are sprinkled on top, but the brief does not mention herbs and states fresh herbs must not appear unless named in the brief."
+      ],
+      "fix": "Adjust the image prompt to show a thick golden-brown baked crust cap over the top of the layered pasta, and remove any fresh green herbs from the garnish. Keep the grated parmigiano dusting if desired.",
+      "garnish_notes": [
+        "Grated parmigiano is visible on top (passes as garnish)."
+      ],
+      "judge_ms": 8205,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "075_b1_s10_20261228-122859_h69.png",
+      "sha256": "384258be13e43f547ab1bd50dad3167c4c56cfd6dfbef21ad805b5d4d7475dd7",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing thick golden-brown baked crust cap over the top \u2014 the top is covered with meat rag\u00f9 and grated cheese instead of a baked crust.",
+        "Creamy ivory b\u00e9chamel layers between the pasta sheets are not clearly visible or distinct; only pale pasta sheets and meat rag\u00f9 show."
+      ],
+      "fix": "Adjust the image prompt to require a tall layered portion with a thick golden-brown baked crust cap covering the top, and clearly visible creamy ivory b\u00e9chamel layers sandwiched between the thin pale pasta sheets, with rich red-brown meat rag\u00f9 seamed in thin dark lines between the layers (rather than covering the entire top).",
+      "garnish_notes": [
+        "Grated parmigiano is present on top (as a dusting over the meat topping)."
+      ],
+      "judge_ms": 7135,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "075_b1_s11_20261228-122901_4an.png",
+      "sha256": "7a30a0cd6af0de8268fa88d1f5baaeb530e0431329bb013917845a637e99642d",
+      "gen_s": 1.99,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "light dusting of grated parmigiano visible over the top crust"
+      ],
+      "judge_ms": 8112,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "075_b1_s12_20261228-122904_48x.png",
+      "sha256": "1bd745e43cbb7e72be184725f98a61f18f7840713ce75cc41ac8a625b49cf661",
+      "gen_s": 2.48,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "075_b1_s13_20261228-122906_64d.png",
+      "sha256": "2723c652f93865ea0a5804fec7c0f01482c00e00d5298ca0b216080cc627d5b1",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "075_b1_s14_20261228-122908_n9r.png",
+      "sha256": "a94c935a1f7aad0dee7b4761dcfd63c42168ca1c9ea568125bb411510f8c4e45",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Le lasagne povere mi chiedono consiglio!",
+    "en": "The poor lasagnas ask me for advice!",
+    "duration_s": 4.55,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,550\nLe lasagne povere mi chiedono consiglio!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,550\nThe poor lasagnas ask me for advice!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.8,
+      "usd_per_hour": 1.5,
+      "usd": 0.007
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 11,
+      "path": "075/media/075_b1_s11_20261228-122901_4an.png"
+    },
+    "batches": 1
+  }
+}

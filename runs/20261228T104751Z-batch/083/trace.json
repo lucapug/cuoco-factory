@@ -1,0 +1,183 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/083",
+  "record": {
+    "id": "083",
+    "recipe": "torta al testo",
+    "region": "umbria",
+    "course": "antipasto",
+    "key_ingredients": "flat griddle bread; greens or sausage filling",
+    "plating": "round flat bread folded in half; green filling spilling from the open side",
+    "hot": "hot",
+    "voice_line": "Sulla pietra, come una volta!",
+    "components": "D: a round torta al testo, the thin flat griddle bread with a pale golden, lightly blistered surface; D: the bread folded in half into a plump half-moon with crisp golden edges; D: dark green wilted greens filling, glossy, spilling from the open side; G: a few dark green filling leaves visible beside the bread on the plate"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round torta al testo, the thin flat griddle bread with a pale golden, lightly blistered surface; the bread folded in half into a plump half-moon with crisp golden edges; dark green wilted greens filling, glossy, spilling from the open side; a few dark green filling leaves visible beside the bread on the plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round torta al testo, the thin flat griddle bread with a pale golden, lightly blistered surface",
+      "the bread folded in half into a plump half-moon with crisp golden edges",
+      "dark green wilted greens filling, glossy, spilling from the open side"
+    ],
+    "garnish": [
+      "a few dark green filling leaves visible beside the bread on the plate"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "sweet cake, birthday cake, frosting, candles, layered dessert, pie crust, pancake",
+    "motion_prompt": "The clip opens on a close-up of the round flat griddle bread folded in half, green filling spilling from the open side, thin steam curling off the hot surface. The camera pulls back slowly and steadily across the five seconds. As it widens, the flat 2d nonna slides into frame from one side with light paper-cutout steps, her simple apron and shawl swaying softly with the walk. She stops beside the dish and gives a gentle, living bow: her head and shoulders dip down in a soft rocking arc, hands folded loosely at her waist, then rise partway again as if she is still breathing with the motion. Everything moves flat and hand-drawn, like cutout paper animation \u2014 no solid 3d volume, no theatrical flourish, the dish's steam and the nonna's slight sway keeping the whole frame alive. One simple path, five seconds, never a static pose.",
+    "caption_en": "On the stone, just like in the old days!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "083_b1_s7_20261228-123108_mto.png",
+      "sha256": "cf86bc74c6439ec9530b8312183bcf3b40ef8cc654ceb8d6b3938d6d12acb55b",
+      "gen_s": 2.05,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed; the image matches the brief.",
+      "garnish_notes": [],
+      "judge_ms": 9491,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "083_b1_s8_20261228-123110_p2w.png",
+      "sha256": "948fb8289fd8c5d168223324b8be260f353530defaf1d958e35f682e41cf98a9",
+      "gen_s": 1.96,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "083_b1_s9_20261228-123112_qld.png",
+      "sha256": "c249fef196e4b2650b41018091d3dc8b649946e9e033fee5312d189adcbbb2e0",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "083_b1_s10_20261228-123114_ruv.png",
+      "sha256": "fba5e37a24fe38458cef16365bcd92e50a7a362783a6ae6da8666f5957a380e4",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "083_b1_s11_20261228-123116_f8e.png",
+      "sha256": "afcea8b3cd56eac0e3cf547598d2323b944c5ba95f68d47d34e4828ee1e61395",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "083_b1_s12_20261228-123118_h48.png",
+      "sha256": "55b1d492f9e63ccd1d0f0b8f5cce6da55e3df4e07ecd047c797652aee548f43a",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "083_b1_s13_20261228-123120_6ib.png",
+      "sha256": "4ac1b25d094ae648830805aa8b34807e48b0f0da62f5608f605e5102df56e251",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "083_b1_s14_20261228-123122_mak.png",
+      "sha256": "e42b2dc92e676e53695684282a63159038775295baf7f8b9a06f45e8250cd135",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Sulla pietra, come una volta!",
+    "en": "On the stone, just like in the old days!",
+    "duration_s": 3.6,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,600\nSulla pietra, come una volta!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,600\nOn the stone, just like in the old days!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0118,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "083/media/083_b1_s7_20261228-123108_mto.png"
+    },
+    "batches": 1
+  }
+}

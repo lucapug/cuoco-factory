@@ -1,0 +1,196 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/076",
+  "record": {
+    "id": "076",
+    "recipe": "brodetto",
+    "region": "marche",
+    "course": "secondo",
+    "key_ingredients": "mixed fish stew; red tomato broth",
+    "plating": "wide deep bowl of red broth; mixed fish pieces and shells standing",
+    "hot": "hot",
+    "voice_line": "Pesce povero, sapore ricco!",
+    "components": "D: brodetto, a mixed fish stew served in a wide deep bowl; D: a red tomato broth with a glossy deep-red surface filling the bowl; D: chunks of mixed fish standing in the broth, their pale flesh against the red; D: shellfish shells standing upright among the fish, edges wet and glistening; G: fresh chopped parsley leaves scattered over the broth's surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: brodetto, a mixed fish stew served in a wide deep bowl; a red tomato broth with a glossy deep-red surface filling the bowl; chunks of mixed fish standing in the broth, their pale flesh against the red; shellfish shells standing upright among the fish, edges wet and glistening; fresh chopped parsley leaves scattered over the broth's surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "brodetto, a mixed fish stew served in a wide deep bowl",
+      "a red tomato broth with a glossy deep-red surface filling the bowl",
+      "chunks of mixed fish standing in the broth, their pale flesh against the red",
+      "shellfish shells standing upright among the fish, edges wet and glistening"
+    ],
+    "garnish": [
+      "fresh chopped parsley leaves scattered over the broth's surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "meat stew, beef chunks, potatoes, carrots, celery, noodles, rice, decorative seashells, starfish",
+    "motion_prompt": "2D paper-cutout animation, flat and hand-made. The camera pulls back slowly from the close-up of the deep red fish stew; the broth shimmers and ripples gently, the standing fish pieces and shells sway softly, thin steam curling upward. A flat, cut-out nonna steps into frame from the side with small light steps, sleeves and apron fluttering with the movement; she stops beside the bowl and eases into a gentle, living bow, weight still shifting softly as steam drifts up between her and the dish.",
+    "caption_en": "Humble fish, rich flavor!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "076_b1_s7_20261228-122910_u8i.png",
+      "sha256": "986e8f88ca22837a84adc433cd26807f2e577ef00b0d81d3c9f9a7da165298b7",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: shellfish shells standing upright among the fish are not visible in the bowl.",
+        "The fish appear to be whole small fish rather than chunks of mixed fish as specified in the brief.",
+        "There appear to be loose green herb flecks on the table surface outside the bowl, which risks violating the 'no loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Regenerate the image showing a wide deep bowl with glossy deep-red tomato broth. Include chunks of mixed fish (pale flesh visible) and shellfish shells standing upright among the fish with wet, glistening edges. Scatter fresh chopped parsley only over the broth surface inside the bowl, ensuring no garnish or ingredients are spilled onto the table or rim outside the dish.",
+      "garnish_notes": [
+        "Fresh chopped parsley is present on the broth surface inside the bowl."
+      ],
+      "judge_ms": 12786,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "076_b1_s8_20261228-122915_dj0.png",
+      "sha256": "e775ab01cfaad972522e8b804b6de33d928fe37540759bca7f1ad1e67bf2b9c1",
+      "gen_s": 5.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The fish shown are whole fish with heads and tails, not chunks of mixed fish as required. Shellfish shells standing upright among the fish with wet, glistening edges are missing from the dish."
+      ],
+      "fix": "Change the image prompt to show chunks of mixed fish (not whole fish) in the red broth, and add shellfish shells standing upright among the fish with wet, glistening edges.",
+      "garnish_notes": [
+        "Fresh chopped parsley is scattered over the broth's surface (garnish present)."
+      ],
+      "judge_ms": 8139,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "076_b1_s9_20261228-122917_wh7.png",
+      "sha256": "f759c57b7f009e0d81664667dad8db4b8a45cd2ed93e8b0ec511a60e57ba1264",
+      "gen_s": 1.97,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Fresh chopped parsley leaves are scattered over the broth's surface."
+      ],
+      "judge_ms": 12057,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "076_b1_s10_20261228-122919_nmk.png",
+      "sha256": "14b2d51899d6d620aa6ce2cee077c95a252bf19c0a87d091bcb32a08bf5f7deb",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "076_b1_s11_20261228-122921_95h.png",
+      "sha256": "02157f8eb6e49256e0060ba22e07da14b1bfca3ae15722c32ad64892e56afb76",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "076_b1_s12_20261228-122923_hs5.png",
+      "sha256": "3145a8e95f2c78058641482d3870713ee15c8b5777f6e9cef7630c95a15a4069",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "076_b1_s13_20261228-122925_e6g.png",
+      "sha256": "b20fb76e373fa6eb3a7ccd509488691d9e963ff6cfd12f83564ece17be039ff5",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "076_b1_s14_20261228-122927_3sy.png",
+      "sha256": "eb921c94a74aed0e5f5109c0970f1f313cf0033fd0243d7b4924c534a71a62f3",
+      "gen_s": 2.18,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Pesce povero, sapore ricco!",
+    "en": "Humble fish, rich flavor!",
+    "duration_s": 2.2,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,200\nPesce povero, sapore ricco!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,200\nHumble fish, rich flavor!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 19.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0081
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0131,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "076/media/076_b1_s9_20261228-122917_wh7.png"
+    },
+    "batches": 1
+  }
+}

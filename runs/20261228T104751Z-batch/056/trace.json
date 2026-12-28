@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/056",
+  "record": {
+    "id": "056",
+    "recipe": "focaccia barese",
+    "region": "puglia",
+    "course": "lievitato",
+    "key_ingredients": "thick golden focaccia; cherry tomatoes; olives; rosemary",
+    "plating": "thick golden slab; shiny cherry tomatoes pressed into the top; rosemary sprig",
+    "hot": "hot",
+    "voice_line": "Morbida dentro, croccante intorno!",
+    "components": "D: a thick golden slab of focaccia barese; D: shiny bright-red cherry tomatoes pressed into the top; D: glossy black olives studded across the top beside the tomatoes; G: a fresh green rosemary sprig laid on top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a thick golden slab of focaccia barese; shiny bright-red cherry tomatoes pressed into the top; glossy black olives studded across the top beside the tomatoes; a fresh green rosemary sprig laid on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a thick golden slab of focaccia barese",
+      "shiny bright-red cherry tomatoes pressed into the top",
+      "glossy black olives studded across the top beside the tomatoes"
+    ],
+    "garnish": [
+      "a fresh green rosemary sprig laid on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "pizza, melted mozzarella, pepperoni, olive branches, olive trees, tomato vine, sandwich bread",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the thick golden focaccia, warm steam curling off its shiny pressed cherry tomatoes, while a flat 2d nonna enters from the side with light, simple paper-cutout steps; she stops beside the slab and dips into a gentle bow, head and shoulders nodding softly, apron swaying, the movement alive and breathing to the very last frame. The focaccia keeps its true baked material while everything around it moves with flat 2d auteur, storybook paper-cutout energy \u2014 one simple path, five seconds, never a static pose.",
+    "caption_en": "Soft inside, crispy all around!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "056_b1_s7_20261228-122342_uu4.png",
+      "sha256": "592a3a2ebc23973697c72dbab9788dae423eefb821de39e58aa831289baf1684",
+      "gen_s": 2.06,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Fresh green rosemary sprig is laid on top of the focaccia and is clearly visible."
+      ],
+      "judge_ms": 7272,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "056_b1_s8_20261228-122344_02u.png",
+      "sha256": "82ee8113452c66faa724b48101dc4866d91470008f50136aa50dcbc6c97bc4ce",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "056_b1_s9_20261228-122346_jew.png",
+      "sha256": "30bbe777277efefbf94019bc024d194f062f370a6361fb60dd7bbb6f339c631f",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "056_b1_s10_20261228-122348_xrm.png",
+      "sha256": "2a07608bbea10bd579f29fcc25f1e370fe51cd9440b25169a2f047f11ad98cab",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "056_b1_s11_20261228-122350_er9.png",
+      "sha256": "7be02214b725eaffa92c999ff07d5affd01ea203593189ce23d3b73822ef201a",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "056_b1_s12_20261228-122352_amz.png",
+      "sha256": "b15baab6eae9e83c4f5082abaa238a1dcd605a3c325fa232f46c700eb79c8a99",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "056_b1_s13_20261228-122354_e25.png",
+      "sha256": "b67aa569759843757ab5e5d989525e97aca35e8615dd469d56f8b70676cb4373",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "056_b1_s14_20261228-122356_vt8.png",
+      "sha256": "97e593dd97435e327520eef2ab0640fb24d2d0e2f6e4362582a362d6683f983a",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Morbida dentro, croccante intorno!",
+    "en": "Soft inside, crispy all around!",
+    "duration_s": 2.1,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,100\nMorbida dentro, croccante intorno!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,100\nSoft inside, crispy all around!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0067
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0118,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "056/media/056_b1_s7_20261228-122342_uu4.png"
+    },
+    "batches": 1
+  }
+}

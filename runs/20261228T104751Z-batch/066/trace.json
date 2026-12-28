@@ -1,0 +1,540 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/066",
+  "record": {
+    "id": "066",
+    "recipe": "pesto genovese",
+    "region": "liguria",
+    "course": "primo",
+    "key_ingredients": "bright green basil sauce; trofie; potatoes; green beans",
+    "plating": "twisted trofie mound coated in bright green; potato and bean pieces mixed in",
+    "hot": "hot",
+    "voice_line": "Si spezza a mano, mai al coltello!",
+    "components": "D: trofie, small twisted pasta spirals with thin tapered ends; D: glossy bright-green basil pesto coating every twist thickly; D: tender pale-yellow potato pieces mixed through the pasta; D: short vivid-green bean segments tossed among the twists; G: a compact mounded heap of the pasta on the plate"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: trofie, small twisted pasta spirals with thin tapered ends; glossy bright-green basil pesto coating every twist thickly; tender pale-yellow potato pieces mixed through the pasta; short vivid-green bean segments tossed among the twists; a compact mounded heap of the pasta on the plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "trofie, small twisted pasta spirals with thin tapered ends",
+      "glossy bright-green basil pesto coating every twist thickly",
+      "tender pale-yellow potato pieces mixed through the pasta",
+      "short vivid-green bean segments tossed among the twists"
+    ],
+    "garnish": [
+      "a compact mounded heap of the pasta on the plate"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "spaghetti, fusilli, gnocchi, spinach sauce, dark green spinach pasta, brown onion rag\u00f9",
+    "motion_prompt": "Five-second flat 2D storybook clip with paper-cutout energy. The camera pulls back slowly from a close-up of the steaming bright-green trofie mound; wisps of steam keep curling off the hot pasta the whole time. As the frame widens, the flat 2D nonna glides in from the side with light cutout steps, her shawl and skirt swaying softly. She stops beside the dish and leans into a small, lively bow, a gentle bob in her shoulders as she settles into it, hands folded, eyes warm. Movement all the way through \u2014 rising steam, her soft sway \u2014 never a frozen pose, never theatrical: one simple pull-back, one simple bow, gentle and alive.",
+    "caption_en": "Broken by hand, never with a knife!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "066_b1_s7_20261228-122626_t5j.png",
+      "sha256": "49742d3b41241dab213495248cd4100c031643ac336d446d1a78e7f39fb0f45c",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide flat ribbon noodles (like pappardelle), not trofie \u2014 small twisted spirals with thin tapered ends are missing.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the twists.",
+        "The bright-green pesto is not thickly coating every twist; it appears as light green speckling rather than a glossy thick coating.",
+        "A fresh basil sprig sits on top, but fresh herb leaves are not a named component in the brief (only pesto is named), so this violates the must-not-show rule for unmentioned fresh herbs on the dish."
+      ],
+      "fix": "Regenerate the image showing trofie pasta (small twisted spirals with thin tapered ends), thickly and glossily coated in bright-green basil pesto, with tender pale-yellow potato pieces mixed through and short vivid-green green-bean segments tossed among the twists. Shape the pasta into a compact mound on the plate. Remove the loose fresh basil sprig garnish.",
+      "garnish_notes": [
+        "The pasta is arranged as a compact mounded heap on the plate, matching the garnish component."
+      ],
+      "judge_ms": 8230,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "066_b1_s8_20261228-122628_ys4.png",
+      "sha256": "d112930d743494a6deafca8465fc502d42f2d40eeca6e68078239635d54619a2",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not trofie: the image shows wide flat ribbon-shaped pasta (like pappardelle) instead of small twisted spirals with thin tapered ends. The pesto is not glossy, bright-green, or thickly coating every piece; it appears as a sparse, light scattering. Tender pale-yellow potato pieces are not clearly visible mixed through the pasta. Short vivid-green bean segments are not clearly tossed among the pasta twists."
+      ],
+      "fix": "Change the image prompt to specify trofie pasta (small twisted spirals with tapered ends), thick glossy bright-green basil pesto coating every twist, visible tender pale-yellow potato chunks mixed through, and short vivid-green bean segments tossed among the pasta, all mounded compactly on the plate.",
+      "garnish_notes": [
+        "The pasta is mounded in a compact heap on the plate, satisfying the garnish component. A fresh basil sprig sits on top; since basil is named in the brief, this is acceptable."
+      ],
+      "judge_ms": 6699,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "066_b1_s9_20261228-122630_nll.png",
+      "sha256": "0c81e2963f0b36d25d4b10a37c46f2facc58f2d94106b71d4857e30a5b22acb0",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide flat ribbon noodles (like pappardelle or fettuccine), not trofie \u2014 small twisted spirals with thin tapered ends are missing.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "The pesto is piled on top rather than thickly coating every twist."
+      ],
+      "fix": "Change the image prompt to show trofie pasta (small twisted spirals with tapered ends) coated thickly in glossy bright-green basil pesto, mixed with pale-yellow potato pieces and short vivid-green green bean segments, formed into a compact mounded heap on the plate.",
+      "garnish_notes": [
+        "The pasta is formed into a compact mounded heap on the plate, so the garnish component is present."
+      ],
+      "judge_ms": 8219,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "066_b1_s10_20261228-122632_c9r.png",
+      "sha256": "11f48e6fbdf2d69f907af2d75e20ba22cd6dde3a1a57008ef6c528298679d596",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not trofie: it appears as wide, flat ribbon shapes rather than small twisted spirals with thin tapered ends.",
+        "Short vivid-green bean segments are missing; none are visible tossed among the pasta.",
+        "A fresh basil leaf sits on top of the dish, but fresh herb leaves are not a named component in the brief (herbs are allowed only where the brief names them)."
+      ],
+      "fix": "Regenerate the image with trofie pasta (small twisted spirals with thin tapered ends), short vivid-green bean segments tossed through, and tender pale-yellow potato pieces mixed in, all thickly coated in glossy bright-green basil pesto. Keep the pasta in a compact mounded heap on the plate, and remove the fresh basil leaf garnish.",
+      "garnish_notes": [
+        "The pasta is arranged as a compact mounded heap on the plate (the named garnish component is present)."
+      ],
+      "judge_ms": 22737,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "066_b1_s11_20261228-122634_ox7.png",
+      "sha256": "a214696c7140d3cda44e9e7f7d8e481c628dddc02a4b7c1a5f4d255de48e5b43",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide flat ribbon pasta, not trofie (small twisted spirals with thin tapered ends).",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the twists.",
+        "The bright-green pesto is not thickly coating every twist; the pasta is mostly pale yellow with only a light green dusting on top.",
+        "Fresh basil leaves are placed on top of the dish, but the brief does not name basil leaves as an allowed garnish component (herbs are only allowed where the brief names them)."
+      ],
+      "fix": "Regenerate the image showing trofie pasta\u2014short twisted spirals with tapered ends\u2014thoroughly coated in thick glossy bright-green basil pesto. Mix in diced pale-yellow potato pieces and short vivid-green bean segments throughout the pasta. Mound the pasta compactly in the center of the plate. Do not add fresh basil leaves or other herb sprigs on top, and ensure no ingredients are spilled outside the dish.",
+      "garnish_notes": [
+        "The pasta is mounded in the bowl, but unauthorized fresh basil leaves sit on top of the dish; per the brief, herbs are allowed only where named, so these should be removed."
+      ],
+      "judge_ms": 14251,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "066_b1_s12_20261228-122636_o2b.png",
+      "sha256": "932a7da720f97dc42e8e90bee8ca1f6161d7d3f409aeba05d5ff0c5ba9961ab6",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is flat ribbon-shaped (like fettuccine or pappardelle), not trofie \u2014 small twisted spirals with thin tapered ends are missing.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "The dish is not coated thickly in glossy bright-green basil pesto; it appears pale with only light green flecks/strips rather than a thick bright-green coating.",
+        "A fresh basil sprig sits on top, but fresh herb sprigs are not a listed garnish component in the brief (herbs are allowed only where the brief names them)."
+      ],
+      "fix": "Regenerate the image showing trofie pasta (small twisted spirals with thin tapered ends) thickly coated in glossy bright-green basil pesto, with tender pale-yellow potato pieces and short vivid-green bean segments tossed through, arranged as a compact mounded heap on the plate. Remove the basil sprig and any readable text, logos, or spilled ingredients outside the dish.",
+      "garnish_notes": [
+        "The pasta is mounded compactly on the plate, which matches the listed garnish component."
+      ],
+      "judge_ms": 11459,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "066_b1_s13_20261228-122638_kox.png",
+      "sha256": "6d6d9649b86892a574c1d19b51e241421bb2f2e607f650c0592440e59508b833",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide flat ribbon noodles, not trofie (small twisted spirals with thin tapered ends).",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "The pesto is not thickly coating every piece; it appears as light green speckling rather than a thick glossy bright-green coating."
+      ],
+      "fix": "Change the image prompt to specify trofie pasta (small twisted spirals with thin tapered ends), coated thickly in glossy bright-green basil pesto, with diced tender pale-yellow potato pieces and short vivid-green green bean segments tossed throughout, all piled into a compact mound on the plate.",
+      "garnish_notes": [
+        "The pasta is formed into a compact mounded heap on the plate (garnish component present)."
+      ],
+      "judge_ms": 9472,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "066_b1_s14_20261228-122640_5v9.png",
+      "sha256": "b8c6651c3f86a3db389e20ef4cba847499fa4450cda757bae4365e0d08d329e5",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is flat, wide ribbon noodles, not trofie (small twisted spirals with thin tapered ends).",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are tossed among the pasta; the green strips appear to be long pasta ribbons rather than short bean pieces."
+      ],
+      "fix": "Regenerate with trofie pasta (small twisted spirals with thin tapered ends), thickly coated in glossy bright-green basil pesto, with tender pale-yellow potato pieces mixed through and short vivid-green bean segments tossed among the twists. Keep the pasta in a compact mounded heap on the plate.",
+      "garnish_notes": [
+        "The pasta is arranged as a compact mounded heap on the plate."
+      ],
+      "judge_ms": 5925,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "066_b2_s15_20261228-125712_8p9.png",
+      "sha256": "074803045888f013d6ca3973edddcb8d2726510efe55302e95e03981f7f0e0fc",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide flat ribbon pasta (like pappardelle), not trofie \u2014 brief requires small twisted pasta spirals with thin tapered ends.",
+        "No pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta."
+      ],
+      "fix": "Regenerate the dish using trofie (small twisted spirals with thin tapered ends), coated thickly with glossy bright-green basil pesto. Add tender pale-yellow potato pieces mixed through the pasta and short vivid-green bean segments tossed among the twists. Keep the pasta in a compact mounded heap on the plate. Remove the fresh basil leaf garnish unless the brief is updated to name it, as fresh herb leaves are not listed as a component.",
+      "garnish_notes": [
+        "Pasta is mounded compactly on the plate (garnish component present). Fresh basil leaves appear on top but are not named in the brief as a garnish component."
+      ],
+      "judge_ms": 8263,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "066_b2_s16_20261228-125714_10e.png",
+      "sha256": "fe82b9987ceb36f5ea2b474971544d49194b81d99a16faa78a04095d4c674831",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing tender pale-yellow potato pieces mixed through the pasta",
+        "Missing short vivid-green bean segments tossed among the twists",
+        "Pesto is not glossy bright-green nor thickly coating every twist; the pasta appears pale yellow with only light green flecks rather than a heavy bright-green coating",
+        "Fresh basil sprig/leaves on top are not a named garnish component in the brief (garnish is only the compact mounded heap)"
+      ],
+      "fix": "Regenerate the image showing trofie pasta in a compact mounded heap on the plate, thickly coated in glossy bright-green basil pesto, with visible tender pale-yellow potato pieces and short vivid-green bean segments tossed throughout the pasta. Remove the fresh basil leaf garnish and ensure no edible ingredients are spilled outside the dish.",
+      "garnish_notes": [
+        "The pasta is arranged as a compact mounded heap on the plate, which matches the garnish component. The fresh basil leaves on top are not a listed garnish component and should not be present."
+      ],
+      "judge_ms": 10208,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "066_b2_s17_20261228-125716_nd3.png",
+      "sha256": "d1ff12529de5775b335e56d952a680f36fa75536f959dc83d552315fff7d5bd7",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is flat wide ribbons (like pappardelle or fettuccine), not trofie \u2014 small twisted spirals with thin tapered ends are missing.",
+        "No tender pale-yellow potato pieces are visibly mixed through the pasta.",
+        "No short vivid-green bean segments are visibly tossed among the pasta."
+      ],
+      "fix": "Change the image prompt to specify trofie pasta (small twisted spirals with thin tapered ends) thickly coated in glossy bright-green basil pesto, with tender pale-yellow potato pieces and short vivid-green bean segments mixed through, arranged as a compact mounded heap on a plate.",
+      "garnish_notes": [
+        "The pasta is presented as a compact mounded heap on the plate, matching the garnish requirement."
+      ],
+      "judge_ms": 10876,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "066_b2_s18_20261228-125718_6x0.png",
+      "sha256": "77cb315a41e02541c535d5fb378e295d42a5f6b54089f5972dc103ca86107031",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide flat ribbon noodles (like pappardelle), not trofie \u2014 small twisted spirals with thin tapered ends.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "The pesto is only lightly dusted/sprinkled rather than glossy and thickly coating every twist.",
+        "Fresh basil leaves are placed on top as garnish, but the brief does not list fresh basil leaves as a permitted garnish component (only basil pesto inside the dish)."
+      ],
+      "fix": "Regenerate with trofie pasta (small twisted spirals with tapered ends) mounded compactly on the plate, thoroughly coated in thick glossy bright-green basil pesto, with tender pale-yellow potato pieces and short vivid-green bean segments tossed through. Remove the fresh basil leaf garnish. Ensure nothing edible is spilled outside the dish and no readable text or logos appear.",
+      "garnish_notes": [],
+      "judge_ms": 8595,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "066_b2_s19_20261228-125720_s4w.png",
+      "sha256": "17d5df944f5024da3e64fa3da53af606e3aaeffabff2d98261f4e58cfcb6d852",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is flat ribbon noodles (like tagliatelle or fettuccine), not trofie\u2014small twisted pasta spirals with thin tapered ends.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "The pesto does not appear to be coating every twist thickly, partly because the wrong pasta shape is used.",
+        "Fresh basil leaves are placed on top of the dish, but the brief does not list fresh herb leaves as a component (only basil pesto)."
+      ],
+      "fix": "Regenerate the image using trofie pasta (small twisted spirals with thin tapered ends), coated thickly with glossy bright-green basil pesto, with diced tender pale-yellow potato pieces mixed through and short vivid-green bean segments tossed among the twists. Do not add fresh herb leaf garnish on top. Keep the pasta in a compact mound on the plate, with no readable text, logos, or spilled ingredients outside the dish.",
+      "garnish_notes": [
+        "The pasta is piled on the plate but does not form a distinctly compact mounded heap."
+      ],
+      "judge_ms": 7426,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "066_b2_s20_20261228-125722_mrb.png",
+      "sha256": "617fdcf8e354242818e55bbc51950625e630b47181259809a128d3302942ef4d",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide flat ribbon pasta, not trofie (small twisted spirals with thin tapered ends).",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the twists."
+      ],
+      "fix": "Regenerate with trofie pasta\u2014small twisted spirals with thin tapered ends\u2014thickly coated in glossy bright-green basil pesto, with visible tender pale-yellow potato pieces and short vivid-green green bean segments mixed through, served as a compact mound on the plate.",
+      "garnish_notes": [
+        "A whole basil leaf sits on top; basil is named in the brief so this is acceptable, but the pasta mound is spread loosely across a wide plate rather than held as a compact heap."
+      ],
+      "judge_ms": 9430,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "066_b2_s21_20261228-125724_tpl.png",
+      "sha256": "c4d971eeac4b1d8e8706ec125fe756973a6d6e24b9569d0cac37252d15da5efa",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide flat ribbon noodles (like pappardelle), not trofie small twisted spirals with tapered ends.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "A fresh basil sprig is placed on top as a garnish, but the brief does not name fresh herb leaves as a component (only basil pesto)."
+      ],
+      "fix": "Change the image prompt to show trofie pasta (small twisted spirals with thin tapered ends) coated thickly in glossy bright-green basil pesto, mixed with tender pale-yellow potato pieces and short vivid-green bean segments, formed into a compact mounded heap on the plate. Remove the fresh basil sprig garnish.",
+      "garnish_notes": [
+        "The pasta is plated as a compact mounded heap on the plate."
+      ],
+      "judge_ms": 12126,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "066_b2_s22_20261228-125726_yvl.png",
+      "sha256": "a5123de3653a7b7262d2b33fa26c08c28bf142a36e34de495118e9b49c54f72e",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide flat ribbon noodles (like fettuccine/pappardelle), not trofie \u2014 trofie must be small twisted spirals with thin tapered ends.",
+        "No pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "A fresh basil sprig is placed on top as garnish, but the brief does not mention fresh herb leaves as a component; unmentioned fresh herbs fall under the must-not-show rule."
+      ],
+      "fix": "Change the image prompt to show trofie pasta (short, thin, twisted spirals with tapered ends) coated thickly in glossy bright-green basil pesto, with pale-yellow potato pieces and short vivid-green bean segments mixed/tossed through the twists. Keep the pasta in a compact mounded heap on the plate. Remove the fresh basil sprig garnish. Ensure no readable text, logos, or loose spilled ingredients appear outside the dish.",
+      "garnish_notes": [
+        "The pasta is mounded on the plate (garnish component present).",
+        "Fresh basil leaves on top are not requested in the brief and should be removed."
+      ],
+      "judge_ms": 14996,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "066_b3_s23_20261228-131055_ujb.png",
+      "sha256": "c642c4633e2a77b8406a6199eb9d47f89deba76b51556710a8536d8f493b67fd",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide flat ribbon pasta (like pappardelle or fettuccine), not trofie\u2014small twisted spirals with thin tapered ends.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "The pesto is not a glossy bright-green coating thickly covering every twist; the pasta appears mostly pale yellow with only light green flecks."
+      ],
+      "fix": "Generate an image of trofie pasta (small twisted spirals with tapered ends) mounded compactly on a plate, thickly coated in glossy bright-green basil pesto, with visible tender pale-yellow potato pieces and short vivid-green bean segments tossed through the twists.",
+      "garnish_notes": [
+        "The pasta is mounded on the plate as required. Fresh basil leaves are placed on top, but the brief does not list fresh herb leaves as a garnish component."
+      ],
+      "judge_ms": 12373,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "066_b3_s24_20261228-131057_822.png",
+      "sha256": "1be264efe843f1fac7bf04664ecc7f1476fe14d5425b5b27d692a72ac8e4e818",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Pasta is wide flat ribbon noodles, not trofie (small twisted spirals with thin tapered ends)",
+        "Pesto is not thickly coating every twist; only sparse green flecks are visible instead of a glossy bright-green coating",
+        "No tender pale-yellow potato pieces are mixed through the pasta",
+        "No short vivid-green bean segments are tossed among the pasta",
+        "A fresh basil sprig sits on top, but fresh herb leaves are not a named component in this brief"
+      ],
+      "fix": "Regenerate with trofie pasta (small twisted spirals with thin tapered ends), thickly coated in glossy bright-green basil pesto, mixed with tender pale-yellow potato pieces and short vivid-green bean segments, formed into a compact mounded heap on the plate; remove the fresh basil sprig garnish.",
+      "garnish_notes": [],
+      "judge_ms": 15967,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "066_b3_s25_20261228-131059_r3m.png",
+      "sha256": "2c66ac023680440ea821fc5da22e192b1053e2d639b3d89a92ec375e2ac0e0b1",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide flat ribbon noodles, not trofie (small twisted spirals with thin tapered ends).",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "The pesto appears as light green specks/drizzle rather than a glossy bright-green coating thickly covering every twist."
+      ],
+      "fix": "Regenerate with trofie pasta (small twisted spirals with tapered ends), thick glossy bright-green basil pesto coating every piece, diced pale-yellow potato pieces mixed through, and short vivid-green bean segments tossed among the twists, mounded on the plate. Remove the fresh basil sprig garnish if strictly following the brief's herb rule.",
+      "garnish_notes": [
+        "The pasta is mounded in a compact heap on the plate, satisfying the garnish component. Fresh basil leaves are present on top; since the brief names basil (in pesto) this is likely acceptable, though not required."
+      ],
+      "judge_ms": 10367,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "066_b3_s26_20261228-131101_q3f.png",
+      "sha256": "4e1e6734c92022a288829efcd58307f7f5baa6057983f1df1867f960f570a25f",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide flat ribbon noodles (like pappardelle), not trofie \u2014 small twisted spirals with thin tapered ends.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta."
+      ],
+      "fix": "Change the image prompt to specify trofie pasta (small twisted spirals with tapered ends), thickly coated in bright-green basil pesto, with diced pale-yellow potato pieces and short green bean segments tossed through the mound. Keep the pasta in a compact mounded heap on the plate.",
+      "garnish_notes": [
+        "The pasta is formed into a compact mounded heap on the plate, satisfying the garnish component. A basil leaf garnish sits on top; basil is named in the brief via pesto genovese, so this is acceptable."
+      ],
+      "judge_ms": 6704,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "066_b3_s27_20261228-131103_olt.png",
+      "sha256": "e161f7e98edbd9ac46d0265d46fbae775bef401cb5cd05d1e6454e6603bcb755",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is flat ribbon noodles, not trofie (small twisted spirals with thin tapered ends).",
+        "No short vivid-green bean segments are visible in the dish.",
+        "The pasta is not thickly coated in glossy bright-green pesto; it appears pale with only light green speckling rather than heavy coating.",
+        "A basil sprig is placed on top as garnish, but the brief does not name fresh herb sprigs as an allowed garnish component (must not show)."
+      ],
+      "fix": "Regenerate the image using trofie pasta (small twisted spirals with thin tapered ends), mixed with short vivid-green bean segments and tender pale-yellow potato pieces, all heavily coated in glossy bright-green basil pesto. Remove the basil sprig garnish. Keep the pasta in a compact mounded heap on the plate.",
+      "garnish_notes": [
+        "The pasta is mounded in a compact heap on the plate (garnish component present)."
+      ],
+      "judge_ms": 7494,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "066_b3_s28_20261228-131105_qao.png",
+      "sha256": "9b1f0cb2089d24f779d3edaa2106ac53a6d305de270fb5a9a0c827500f3f84bd",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide, flat ribbon pasta (like pappardelle), not trofie (small twisted spirals with thin tapered ends).",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "The green sauce looks like a light dusting or thin coating rather than a thick, glossy bright-green pesto coating every twist.",
+        "There appear to be loose green specks/spilled ingredients on the wooden table to the left of the bowl (outside the dish).",
+        "A fresh basil sprig is placed on top as garnish, but the brief does not name fresh herb leaves as a component."
+      ],
+      "fix": "Regenerate the image showing trofie pasta (small twisted spirals with thin tapered ends) in a compact mound in the bowl, coated thickly and evenly with glossy bright-green basil pesto. Mix in visible tender pale-yellow potato pieces and short vivid-green bean segments throughout the pasta. Remove any spilled ingredients from the table surface outside the bowl, and do not add fresh basil leaves or other unlisted herbs on the dish.",
+      "garnish_notes": [],
+      "judge_ms": 7707,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "066_b3_s29_20261228-131107_e22.png",
+      "sha256": "510fbb06d5e39bf397a8547c74a8ebf7c1ba2dd182befc1b2e9be95c9e453743",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide flat ribbon noodles (like fettuccine or tagliatelle), not trofie \u2014 small twisted spirals with thin tapered ends.",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "A fresh basil sprig sits on top of the dish, but fresh herb leaves are not named as a component in the brief (only basil pesto is mentioned)."
+      ],
+      "fix": "Regenerate with trofie pasta (small twisted spirals with thin tapered ends) thickly coated in glossy bright-green basil pesto, mixed with tender pale-yellow potato pieces and short vivid-green bean segments, served as a compact mound on the plate without unmentioned fresh herb garnish.",
+      "garnish_notes": [
+        "The pasta is plated as a compact mound on the plate."
+      ],
+      "judge_ms": 6684,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "066_b3_s30_20261228-131109_teh.png",
+      "sha256": "b3f6c4550d1fc3ca52a3beeda23cfb0df08183953481a9bafc7baf6199676fe7",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is flat ribbon noodles, not trofie (small twisted spirals with thin tapered ends).",
+        "No tender pale-yellow potato pieces are visible mixed through the pasta.",
+        "No short vivid-green bean segments are visible tossed among the pasta.",
+        "Fresh basil leaves are placed on top of the dish, but the brief does not list fresh herb leaves as a permitted garnish (only the compact mounded heap is named as garnish)."
+      ],
+      "fix": "Generate an image of trofie pasta (small twisted spirals with thin tapered ends) coated thickly in glossy bright-green basil pesto, with tender pale-yellow potato pieces mixed through and short vivid-green bean segments tossed among the twists, mounded compactly on the plate. Remove the fresh basil leaves from the top of the dish. Ensure no loose ingredients are spilled outside the dish and no readable text or logos appear.",
+      "garnish_notes": [
+        "The pasta is mounded compactly on the plate, satisfying the garnish component."
+      ],
+      "judge_ms": 10903,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Si spezza a mano, mai al coltello!",
+    "en": "Broken by hand, never with a knife!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 49.1,
+      "usd_per_hour": 1.5,
+      "usd": 0.0205
+    }
+  ],
+  "gpu_total_usd": 0.0205,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}

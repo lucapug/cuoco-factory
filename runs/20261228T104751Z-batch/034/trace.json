@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/034",
+  "record": {
+    "id": "034",
+    "recipe": "vitello tonnato",
+    "region": "piemonte",
+    "course": "secondo",
+    "key_ingredients": "thin veal slices; creamy tuna-caper sauce; capers",
+    "plating": "overlapping thin pink slices under pale creamy sauce; capers scattered on top",
+    "hot": "cold",
+    "voice_line": "Si serve freddo, senza discussioni!",
+    "components": "D: vitello tonnato, thin pink veal slices laid overlapping flat on the plate; D: a smooth pale creamy tuna-caper sauce coating the slices in a thin glossy layer; G: small green capers scattered over the sauce"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: vitello tonnato, thin pink veal slices laid overlapping flat on the plate; a smooth pale creamy tuna-caper sauce coating the slices in a thin glossy layer; small green capers scattered over the sauce. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "vitello tonnato, thin pink veal slices laid overlapping flat on the plate",
+      "a smooth pale creamy tuna-caper sauce coating the slices in a thin glossy layer"
+    ],
+    "garnish": [
+      "small green capers scattered over the sauce"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "beef carpaccio, raw red meat, prosciutto, smoked salmon, brown gravy, arugula, parmesan shavings, lemon wedges",
+    "motion_prompt": "Flat 2d cutout animation in a softly painted storybook world. The clip opens on the close-up of the overlapping thin pink veal slices under the pale creamy sauce; the camera pulls back smoothly and level, settling the plate into the middle of a warm dining table. The flat paper-cutout nonna enters from the side with small quick steps, head and arms bobbing gently, apron hem swinging; she stops beside the dish and gives one light, living bow \u2014 shoulders dipping, head nodding down and back up with a small bounce \u2014 then rises halfway, still softly swaying. The capers sit steady while the sauce surface shimmers faintly and painted light breathes across the table. One simple path, five seconds, gentle motion all the way through, never a frozen pose.",
+    "caption_en": "It's served cold \u2014 no arguments!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "034_b1_s7_20261228-121731_ldw.png",
+      "sha256": "27bafab4dac139e60040a2a6dd64fe0176cd039d59a1a9099bdba463799ce646",
+      "gen_s": 2.04,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Small green capers are present and scattered over the sauce as specified."
+      ],
+      "judge_ms": 5533,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "034_b1_s8_20261228-121733_qpd.png",
+      "sha256": "09be737258b8b783d534f062e80be349ffeecda1301c7898a514abeae311df67",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "034_b1_s9_20261228-121736_x5p.png",
+      "sha256": "865ba39c7f14c3dfcc051c6d4c7c8d8462df72df447fb8eb416fcff09f1dfc24",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "034_b1_s10_20261228-121738_u6i.png",
+      "sha256": "1a2b65605a3b074170a81b694dcc500dd890dbd74624317cc75dbf792f47c3a0",
+      "gen_s": 2.14,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "034_b1_s11_20261228-121740_1io.png",
+      "sha256": "c35647028a30c8978c2089db50c63459a11263215ca1f901eb0aea06d5d7dd3b",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "034_b1_s12_20261228-121742_jz8.png",
+      "sha256": "8c31cce82c9e3cccd3b6c49c8ce369176d1c74554defc7097855489277043ef3",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "034_b1_s13_20261228-121744_5wt.png",
+      "sha256": "31ba9e2b97392241ac795efec69f3eca8ccbf192063bb2cf49c000d8eabea2a9",
+      "gen_s": 2.15,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "034_b1_s14_20261228-121746_9eq.png",
+      "sha256": "b70d1588ba763f59d4ab5b9af91a4affd80dca016bcdcd5730ff3808eb24ffe2",
+      "gen_s": 2.17,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Si serve freddo, senza discussioni!",
+    "en": "It's served cold \u2014 no arguments!",
+    "duration_s": 6.48,
+    "srt_it": "1\n00:00:00,000 --> 00:00:06,480\nSi serve freddo, senza discussioni!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:06,480\nIt's served cold \u2014 no arguments!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.8,
+      "usd_per_hour": 1.5,
+      "usd": 0.007
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0123,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "034/media/034_b1_s7_20261228-121731_ldw.png"
+    },
+    "batches": 1
+  }
+}

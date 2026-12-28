@@ -1,0 +1,505 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/079",
+  "record": {
+    "id": "079",
+    "recipe": "pallotte cacio e uova",
+    "region": "abruzzo",
+    "course": "secondo",
+    "key_ingredients": "cheese and egg balls; golden fried; red tomato sauce; molten pale-yellow center",
+    "plating": "three balls in red sauce; one cut open; molten pale-yellow cheese center",
+    "hot": "hot",
+    "voice_line": "Polpette finte, gusto vero!",
+    "components": "D: three pallotte cacio e uova, each with a crisp deep-golden fried crust; D: glossy brick-red tomato sauce pooling around the balls; D: one ball cut open, revealing a molten pale-yellow cheese center; G: fresh basil leaves scattered over the tomato sauce"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: three pallotte cacio e uova, each with a crisp deep-golden fried crust; glossy brick-red tomato sauce pooling around the balls; one ball cut open, revealing a molten pale-yellow cheese center; fresh basil leaves scattered over the tomato sauce. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "three pallotte cacio e uova, each with a crisp deep-golden fried crust",
+      "glossy brick-red tomato sauce pooling around the balls",
+      "one ball cut open, revealing a molten pale-yellow cheese center"
+    ],
+    "garnish": [
+      "fresh basil leaves scattered over the tomato sauce"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "ground meat, minced meat, meat filling, sausage, brown meat center, breaded pork cutlet",
+    "motion_prompt": "5-second 2D cutout animation, storybook scene. Open on the close-up of the three golden fried cheese-and-egg balls resting in red tomato sauce, the cut one showing its molten pale-yellow cheese center, which glistens and settles with a slow, soft ooze while the sauce surface gently ripples. The camera pulls back in one smooth flat slide, like a paper cutout gliding on glass, revealing the table and the softly painted backdrop. A flat 2D nonna enters the frame beside the dish with a light papercraft waddle, shawl and apron swaying with each step, body tilting on a simple cutout hinge. She leans into a gentle bow, head and shoulders folding in one small living arc, apron hem drifting, then keeps a faint breathing sway through the bow as the clip ends \u2014 never a frozen pose, never theatrical, movement alive all the way through.",
+    "caption_en": "Fake meatballs, real flavor!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "079_b1_s7_20261228-123002_ye3.png",
+      "sha256": "e50b07d2ed3cceff16bed8aef2d6c505734017526de27ecf8a5a5c36fa6c6aff",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not show pallotte cacio e uova. Instead of three fried cheese balls, the dish contains whole eggs/tomatoes in a yellow custard-like sauce. Missing: three pallotte with a crisp deep-golden fried crust; glossy brick-red tomato sauce pooling around the balls; one ball cut open revealing a molten pale-yellow cheese center."
+      ],
+      "fix": "Regenerate the image to show three round fried cheese balls (pallotte) resting in glossy brick-red tomato sauce on a plate, with one ball sliced open to reveal a molten pale-yellow cheese interior. Keep the fresh basil leaves as garnish on top of the sauce.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish, matching the brief."
+      ],
+      "judge_ms": 8434,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "079_b1_s8_20261228-123004_8d6.png",
+      "sha256": "a2b4cbfffb7a4b12ea6ecbdcb0c22371c646bae89e96109ac246c032454efc5c",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "More than three pallotte are shown (the brief specifies exactly three); the balls appear soft and poached rather than having a crisp deep-golden fried crust; no ball is cut open to reveal a molten pale-yellow cheese center."
+      ],
+      "fix": "Adjust the image prompt to depict exactly three pallotte cacio e uova, each with a crisp deep-golden fried crust, resting in glossy brick-red tomato sauce, with one ball sliced open to expose a molten pale-yellow cheese center. Keep the fresh basil garnish as-is.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish, which matches the brief's garnish component."
+      ],
+      "judge_ms": 7924,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "079_b1_s9_20261228-123006_0d1.png",
+      "sha256": "1523c81061aa7c1490cb5ff04db54eae31fe0751f0a4cb7ff59ea04ff7e054f8",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows five round items instead of three pallotte cacio e uova.",
+        "The items have no crisp deep-golden fried crust; they appear smooth and soft.",
+        "There is no glossy brick-red tomato sauce; the surrounding liquid is pale yellow/clear, not red.",
+        "No ball is cut open to reveal a molten pale-yellow cheese center.",
+        "Basil leaves are scattered on the wooden table outside the dish, which is a loose-ingredients-outside violation."
+      ],
+      "fix": "Regenerate with exactly three pallotte cacio e uova, each with a crisp deep-golden fried crust, resting in glossy brick-red tomato sauce, with one ball cut open to reveal a molten pale-yellow cheese center. Keep fresh basil leaves only on the sauce/dish (none on the table), and ensure no readable text, logos, or spilled ingredients appear outside the dish.",
+      "garnish_notes": [],
+      "judge_ms": 14629,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "079_b1_s10_20261228-123008_yub.png",
+      "sha256": "9de26de0d6b507c1dff61cf8af8fac44b0d676279a6e593bc9794c21bbf10f7b",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "None of the three pallotte display a crisp deep-golden fried crust; they appear coated in sauce rather than fried.",
+        "No ball is cut open to reveal a molten pale-yellow cheese center.",
+        "Readable text/watermark appears in the bottom-left corner.",
+        "Loose dried herbs are scattered on the plate rim and table around the dish (spilled outside the dish)."
+      ],
+      "fix": "Regenerate with three pallotte showing visible deep-golden fried crusts, one ball cut open to expose a molten pale-yellow cheese interior, glossy brick-red tomato sauce pooling around them, fresh basil leaves only as garnish on the dish, no readable text or logos, and no loose ingredients spilled onto the plate rim or surrounding table.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish."
+      ],
+      "judge_ms": 9507,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "079_b1_s11_20261228-123010_9fb.png",
+      "sha256": "4759589f7296c6d887f8b7bd81813dadbfd3902f829e5ece924eaf4282b62555",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The three pallotte do not have the required crisp deep-golden fried crust; they appear smooth, pale, and glossy rather than fried and golden.",
+        "None of the balls is cut open to reveal the required molten pale-yellow cheese center."
+      ],
+      "fix": "Regenerate the image so the three balls have visibly crisp, deep-golden fried exteriors, with one ball sliced or broken open to show a molten pale-yellow cheese interior, all sitting in glossy brick-red tomato sauce.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on top of the balls/sauce."
+      ],
+      "judge_ms": 8132,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "079_b1_s12_20261228-123012_xic.png",
+      "sha256": "628ee270c0d82e8cc11af68386d9fb0289aadab9a81fdf978747f7583266cf92",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "No ball is cut open to reveal a molten pale-yellow cheese center; all three pallotte appear whole.",
+        "The balls do not clearly display a crisp deep-golden fried crust; they appear smooth and soft rather than fried."
+      ],
+      "fix": "Regenerate the image so that one of the three pallotte is sliced or broken open, exposing a molten pale-yellow cheese interior, and ensure all three have a visibly crisp, deep-golden fried exterior crust while sitting in glossy brick-red tomato sauce.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish, so the garnish component is satisfied."
+      ],
+      "judge_ms": 5558,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "079_b1_s13_20261228-123014_dw2.png",
+      "sha256": "9e15e030f8979484c9b25b5bdfbc08a4ffd13335ac3533a8c5a250ed3935959e",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "No ball is cut open to reveal a molten pale-yellow cheese center \u2014 all three pallotte are whole spheres.",
+        "The pooling sauce is yellow-orange rather than glossy brick-red tomato sauce.",
+        "The balls appear smooth and uniformly glazed rather than having a crisp deep-golden fried crust."
+      ],
+      "fix": "Regenerate with three deep-golden fried balls with a visible crisp crust, one sliced open to expose a molten pale-yellow cheese interior, sitting in glossy brick-red tomato sauce that pools around them.",
+      "garnish_notes": [
+        "Fresh basil is present as a sprig/cluster rather than scattered leaves over the sauce."
+      ],
+      "judge_ms": 10047,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "079_b1_s14_20261228-123016_ir0.png",
+      "sha256": "1694790698e991cfacf55aa6a6e420ac71a8fba7d913b8083ca87634c04d3620",
+      "gen_s": 2.15,
+      "verdict": "RETRY",
+      "problems": [
+        "There are five balls instead of three; no ball is cut open to reveal a molten pale-yellow cheese center"
+      ],
+      "fix": "Change the image prompt to show exactly three pallotte cacio e uova with deep-golden fried crusts, sitting in glossy brick-red tomato sauce, and cut one ball open so a molten pale-yellow cheese center is visible.",
+      "garnish_notes": [
+        "Fresh basil leaves are scattered over the tomato sauce."
+      ],
+      "judge_ms": 7544,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "079_b2_s15_20261228-125820_m8w.png",
+      "sha256": "3d5cd154e958e51240038c8b5b5ef34ac131a266145dcf5d6fb3493f2b653ee7",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Image shows approximately four round items, not exactly three pallotte. The balls lack a crisp deep-golden fried crust and instead appear poached or baked with smooth exteriors. The cut/open item reveals an egg-yolk-like center rather than a molten pale-yellow cheese center. The overall dish resembles eggs in tomato sauce rather than fried pallotte cacio e uova."
+      ],
+      "fix": "Regenerate with exactly three deep-fried pallotte cacio e uova, each with a crisp deep-golden fried crust, sitting in glossy brick-red tomato sauce; one ball should be cut open to reveal a molten pale-yellow cheese center inside.",
+      "garnish_notes": [
+        "Fresh basil leaves are scattered over the tomato sauce and on the plate rim."
+      ],
+      "judge_ms": 8823,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "079_b2_s16_20261228-125822_tw8.png",
+      "sha256": "64965e6b77b32bfbcd830f4e3ab1c05d63de3f6931de34bf03f2d6e3dec2a89d",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows eight pallotte instead of the required three.",
+        "No pallotta is cut open; none reveals a molten pale-yellow cheese center as required.",
+        "The balls do not clearly display a crisp deep-golden fried crust; they appear uniformly whole and coated in sauce."
+      ],
+      "fix": "Adjust the image prompt to specify exactly three pallotte cacio e uova with crisp deep-golden fried crusts, sitting in glossy brick-red tomato sauce, with one ball sliced or cut open to expose a molten pale-yellow cheese interior. Keep fresh basil leaves scattered over the sauce as garnish.",
+      "garnish_notes": [
+        "Fresh basil leaves are scattered over the tomato sauce."
+      ],
+      "judge_ms": 8662,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "079_b2_s17_20261228-125825_416.png",
+      "sha256": "331b266a2586d7fe95fb3b1ac8957802a7c8b0f7d5ba3ae7c76287a2e0ca8625",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not show pallotte cacio e uova. Instead of three deep-fried balls with a crisp deep-golden crust, it shows whole eggs (likely poached or baked) in tomato sauce with visible yolks. None of the balls is cut open to reveal a molten pale-yellow cheese center. The defining components of the dish are entirely missing or incorrect."
+      ],
+      "fix": "Regenerate the image to show three pallotte cacio e uova: round fried cheese-and-egg balls with a crisp deep-golden crust, resting in glossy brick-red tomato sauce, with one ball cut open to reveal a molten pale-yellow cheese interior. Keep fresh basil leaves scattered over the sauce as garnish, and ensure no readable text, logos, or loose ingredient spills outside the dish.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish (and one loose leaf on the table), so the basil garnish requirement is satisfied."
+      ],
+      "judge_ms": 5887,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "079_b2_s18_20261228-125827_snw.png",
+      "sha256": "b2bfb1efc1f6f654b2f150c668b39c354a81da7d387badf127f5808c80992bba",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not show three distinct pallotte cacio e uova with crisp deep-golden fried crusts; it depicts a melted cheese/egg topping over tomato sauce rather than three separate fried balls.",
+        "No pallotta is cut open to reveal a molten pale-yellow cheese center.",
+        "A basil leaf is visible outside the dish on the table surface (bottom right), which is a loose ingredient outside the dish and must not be shown."
+      ],
+      "fix": "Regenerate the image to show three separate round fried pallotte cacio e uova resting in glossy brick-red tomato sauce, with one ball sliced open to expose a molten pale-yellow cheese interior and crisp deep-golden exteriors. Keep basil leaves only on/in the dish, and ensure no leaves or other ingredients appear outside the bowl on the table or cloth.",
+      "garnish_notes": [
+        "Fresh basil leaves are scattered over the tomato sauce and on the dish."
+      ],
+      "judge_ms": 8045,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "079_b2_s19_20261228-125829_z09.png",
+      "sha256": "db2e1db3abf5ef684c4dd338b148c34d4c7f708124c4eacccb1c04a2f0a61a96",
+      "gen_s": 2.51,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows roughly 8\u20139 round yellow items resembling whole or poached eggs, not three pallotte cacio e uova. The items lack the required crisp deep-golden fried crust. None of the balls is cut open to reveal a molten pale-yellow cheese center. The overall dish does not match the brief for pallotte cacio e uova."
+      ],
+      "fix": "Regenerate with exactly three pallotte cacio e uova, each with a crisp deep-golden fried crust, sitting in glossy brick-red tomato sauce that pools around them. Cut one ball open so a molten pale-yellow cheese center is visible. Keep fresh basil leaves scattered over the sauce as the named garnish. Ensure no readable text, logos, or spilled ingredients outside the dish.",
+      "garnish_notes": [
+        "Fresh basil leaves are present and scattered over the sauce, matching the brief's named garnish."
+      ],
+      "judge_ms": 5835,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "079_b2_s20_20261228-125831_bm7.png",
+      "sha256": "c9fbf06257b0f20068507ca75bdb6623e1f1fc6daf5dc3ff7d39a49c3cb14b59",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not show pallotte cacio e uova. It depicts burrata or fresh mozzarella with cherry tomatoes, not three fried balls with a crisp deep-golden crust.",
+        "There is no cut-open pallotto revealing a molten pale-yellow cheese center; the visible white center is the interior of a fresh cheese/burrata, not a fried ball cut open.",
+        "The red liquid around the items looks like tomato juice or oil from roasted tomatoes rather than a glossy brick-red tomato sauce pooling around fried pallotte."
+      ],
+      "fix": "Change the image prompt to illustrate three round pallotte cacio e uova with a crisp deep-golden fried crust, nestled in glossy brick-red tomato sauce, with one ball cut open to reveal a molten pale-yellow cheese center. Fresh basil leaves may be scattered over the sauce as garnish.",
+      "garnish_notes": [
+        "Fresh basil leaves are present and scattered over the dish."
+      ],
+      "judge_ms": 8100,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "079_b2_s21_20261228-125833_zpt.png",
+      "sha256": "08cc32f0002f04cd9ff05a505bd2cd41875752c12087f67db3973e23a05e7766",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows five pallotte instead of the required three.",
+        "No ball is cut open; there is no visible molten pale-yellow cheese center.",
+        "The balls appear as smooth golden spheres rather than having a crisp deep-golden fried crust."
+      ],
+      "fix": "Change the image prompt to specify exactly three pallotte cacio e uova with a crisp deep-golden fried crust, one of them cut open to reveal a molten pale-yellow cheese interior, sitting in glossy brick-red tomato sauce. Keep fresh basil as the only garnish on the dish.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish."
+      ],
+      "judge_ms": 8472,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "079_b2_s22_20261228-125835_wge.png",
+      "sha256": "5c60a7c3bbc1919fa16ae5b583665a3a897b66b20270d02eecc293543889085b",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "Image shows four pallotte instead of the required three.",
+        "Balls do not have a crisp deep-golden fried crust; they appear smooth and shiny rather than fried.",
+        "No ball is cut open to reveal a molten pale-yellow cheese center."
+      ],
+      "fix": "Adjust the image prompt to depict exactly three pallotte cacio e uova with visibly crisp deep-golden fried crusts, sitting in glossy brick-red tomato sauce that pools around them, and ensure one ball is sliced open to expose a molten pale-yellow cheese interior. Keep the fresh basil leaves as garnish on the dish.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish, matching the brief's garnish component."
+      ],
+      "judge_ms": 6537,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "079_b3_s23_20261228-131144_6oy.png",
+      "sha256": "5d4b44aa8d5039136f9ffb4eb8becfa32dfb52a004698e29b952a0eee593bd29",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows approximately five balls instead of the required three pallotte.",
+        "The balls do not have a crisp deep-golden fried crust; they appear smooth and uniformly yellow.",
+        "None of the balls are cut open to reveal a molten pale-yellow cheese center."
+      ],
+      "fix": "Regenerate the image with exactly three pallotte cacio e uova. Ensure each has a crisp, deep-golden fried crust. Show one ball cut open to reveal a molten pale-yellow cheese interior. Keep the glossy brick-red tomato sauce pooling around the balls and include fresh basil leaves scattered over the sauce as garnish.",
+      "garnish_notes": [
+        "Fresh basil leaves are scattered over the tomato sauce."
+      ],
+      "judge_ms": 10543,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "079_b3_s24_20261228-131146_9ax.png",
+      "sha256": "227d6a71a08b4392f8479c30c40bd297a9bf28ff85b2b2fd01deee93250e4c68",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "Four pallotte are shown instead of three.",
+        "No ball is cut open to reveal a molten pale-yellow cheese center.",
+        "The crusts are not crisp deep-golden fried crusts; they appear as browned baked tops rather than uniformly deep-golden fried."
+      ],
+      "fix": "Regenerate with exactly three pallotte cacio e uova, each with a crisp deep-golden fried crust, sitting in glossy brick-red tomato sauce; cut one ball open to reveal a molten pale-yellow cheese center.",
+      "garnish_notes": [
+        "Fresh basil is present but appears as a large sprig on one ball rather than scattered leaves over the tomato sauce."
+      ],
+      "judge_ms": 6279,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "079_b3_s25_20261228-131148_vyg.png",
+      "sha256": "3b55b58b239ae3486b8bc1ad239c159fec6e7ea2f5957286ff16082c66d243a6",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows four pallotte instead of the required three.",
+        "No ball is cut open to reveal the molten pale-yellow cheese center; all appear whole.",
+        "The balls lack the specified crisp deep-golden fried crust; they appear smooth and pale yellow rather than fried and golden."
+      ],
+      "fix": "Adjust the image prompt to specify exactly three pallotte cacio e uova, ensure one is sliced or broken open to expose the interior cheese, and describe a deep-golden, crisp fried exterior texture rather than a smooth boiled appearance.",
+      "garnish_notes": [
+        "Fresh basil leaves are present in the image."
+      ],
+      "judge_ms": 8407,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "079_b3_s26_20261228-131150_w04.png",
+      "sha256": "23ac5b0975e96300be4b371a75fc69c96e112cbadf375c4a6fe8237059a7b072",
+      "gen_s": 2.15,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows four pallotte instead of the required three.",
+        "The pallotte do not have a crisp deep-golden fried crust; they appear smooth and pale yellow rather than fried and golden.",
+        "No ball is cut open to reveal a molten pale-yellow cheese center.",
+        "Fresh basil leaves are not visible scattered over the tomato sauce (garnish absence alone would not trigger a retry, but it is noted here given the other failures)."
+      ],
+      "fix": "Regenerate with exactly three pallotte cacio e uova, each with a crisp deep-golden fried crust, sitting in glossy brick-red tomato sauce. Cut one ball open to show a molten pale-yellow cheese center. Optionally add fresh basil leaves scattered over the sauce as garnish.",
+      "garnish_notes": [
+        "Fresh basil leaves are missing or not clearly visible scattered over the tomato sauce."
+      ],
+      "judge_ms": 6107,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "079_b3_s27_20261228-131152_o89.png",
+      "sha256": "9f29a8ff939eba6e078c670e56c9032c79e89e8ff9fbfb85bc6ca89aa57e8085",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows many pale yellow balls rather than three pallotte with crisp deep-golden fried crusts; no ball is cut open to reveal a molten pale-yellow cheese center; the sauce is yellow-orange mixed with liquid egg rather than glossy brick-red tomato sauce pooling around the balls."
+      ],
+      "fix": "Regenerate with exactly three pallotte cacio e uova, each having a crisp deep-golden fried crust; glossy brick-red tomato sauce pooling around them; and one ball cut open showing a molten pale-yellow cheese center. Keep fresh basil leaves as garnish on the dish.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish, matching the brief."
+      ],
+      "judge_ms": 5704,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "079_b3_s28_20261228-131154_xjb.png",
+      "sha256": "9d9dbb0369b9a09f9dff4e68c3a3688007ee4306258fa4af3399035b78859e06",
+      "gen_s": 2.13,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows five pallotte instead of the required three.",
+        "None of the balls are cut open to reveal the molten pale-yellow cheese center as specified in the defining components."
+      ],
+      "fix": "Regenerate the image with exactly three pallotte cacio e uova, ensuring one ball is cut open to display the molten pale-yellow cheese interior, while maintaining the crisp deep-golden fried crusts and glossy brick-red tomato sauce pooling around them.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish."
+      ],
+      "judge_ms": 5545,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "079_b3_s29_20261228-131156_h6k.png",
+      "sha256": "d7b11853477cf06dcfea60c642d4c38a6e485fd76446b564d710a1d7a04e5c7c",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "No ball is cut open; all three pallotte are whole, so the molten pale-yellow cheese center is not revealed.",
+        "The balls do not show a crisp deep-golden fried crust; they appear smooth and uniformly pale yellow/golden rather than textured and fried."
+      ],
+      "fix": "Change the image prompt to specify three pallotte with a textured, crisp deep-golden fried exterior, and have one ball sliced or broken open to expose a molten pale-yellow cheese interior, all resting in glossy brick-red tomato sauce.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on top of the center ball (brief describes them scattered over the sauce)."
+      ],
+      "judge_ms": 4699,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "079_b3_s30_20261228-131159_38j.png",
+      "sha256": "c5332bdef24bb9038ca58f4108d97ee09649b445b23d42cf176531660655cafb",
+      "gen_s": 2.13,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not show pallotte cacio e uova. Instead it depicts eggs (two sunny-side-up yolks) baked in tomato sauce. There are no three pallotte, no crisp deep-golden fried crusts, no glossy brick-red sauce pooling around balls, and no ball cut open revealing a molten pale-yellow cheese center."
+      ],
+      "fix": "Regenerate the image to show three pallotte cacio e uova: round fried cheese-and-egg balls with crisp deep-golden crusts, sitting in glossy brick-red tomato sauce, with one ball cut open to reveal a molten pale-yellow cheese center. Add fresh basil leaves scattered over the sauce as garnish. Ensure no readable text, logos, or loose spilled ingredients outside the dish.",
+      "garnish_notes": [
+        "Fresh basil leaves are present on the dish, matching the brief."
+      ],
+      "judge_ms": 5134,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Polpette finte, gusto vero!",
+    "en": "Fake meatballs, real flavor!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 50.1,
+      "usd_per_hour": 1.5,
+      "usd": 0.0209
+    }
+  ],
+  "gpu_total_usd": 0.0209,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}

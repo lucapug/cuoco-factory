@@ -1,0 +1,212 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/016",
+  "record": {
+    "id": "016",
+    "recipe": "mozzarella in carrozza",
+    "region": "campania",
+    "course": "antipasto",
+    "key_ingredients": "fried bread sandwich; golden crust; white mozzarella stretch",
+    "plating": "golden fried rectangle; long mozzarella pull from one corner",
+    "hot": "hot",
+    "voice_line": "Fritta si sdoppia, la mozzarella fila!",
+    "components": "D: mozzarella in carrozza, a fried bread sandwich cut into a neat golden rectangle; D: a crisp deep-gold fried crust sheathing each slice of bread; D: a long white mozzarella pull stretching in glossy strands from one corner; G: a few golden crumbs of breading on the plate beside the fried rectangle"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: mozzarella in carrozza, a fried bread sandwich cut into a neat golden rectangle; a crisp deep-gold fried crust sheathing each slice of bread; a long white mozzarella pull stretching in glossy strands from one corner; a few golden crumbs of breading on the plate beside the fried rectangle. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "mozzarella in carrozza, a fried bread sandwich cut into a neat golden rectangle",
+      "a crisp deep-gold fried crust sheathing each slice of bread",
+      "a long white mozzarella pull stretching in glossy strands from one corner"
+    ],
+    "garnish": [
+      "a few golden crumbs of breading on the plate beside the fried rectangle"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "horse-drawn carriage, carriage wheels, carrots, french toast, maple syrup, powdered sugar",
+    "motion_prompt": "Five-second flat 2d paper-cutout animation of a softly painted storybook scene. It opens on the golden fried rectangle in close-up: steam wisps curl upward and the long white mozzarella pull stretching from one corner keeps moving, strands slowly thinning and swaying. In one smooth move the camera pulls back from the close-up, the plate sliding lower into frame. A flat 2d nonna shuffles into frame from the right with a cutout walk \u2014 head bobbing, apron swinging in flat, layered moves \u2014 and stops beside the dish. She folds into a light, living bow, hands pressed together, nodding softly within it, apron swaying, paper edges quivering; small constant motion carries the clip to its end. One simple path, gentle rhythm, never a static pose, never theatrical.",
+    "caption_en": "Fried, it splits in two \u2014 the mozzarella pulls!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "016_b1_s7_20261228-121229_3yu.png",
+      "sha256": "ea0808cddf9fe0324d0f986d1ff277ddeb1af1183f6ccc72d33cde0e8172ce6b",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: there is no long white mozzarella pull stretching in glossy strands from one corner. The cheese simply bulges from the sides of the fried rectangle without any stringy cheese pull."
+      ],
+      "fix": "Change the image prompt to require a long, glossy mozzarella cheese pull with visible stringy strands stretching from one corner of the golden fried bread rectangle.",
+      "garnish_notes": [
+        "No golden breadcrumbs are visible on the plate beside the fried rectangle (optional garnish, not a blocker)."
+      ],
+      "judge_ms": 6351,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "016_b1_s8_20261228-121231_3bj.png",
+      "sha256": "8957550281591ed1abe34d0f807efc8586760e5d1cc96a5e6cc1390005b1c2e8",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'a long white mozzarella pull stretching in glossy strands from one corner' is not clearly present. The mozzarella is oozing from the sides, but there is no distinct long strand pulling away from one corner of the sandwich."
+      ],
+      "fix": "Adjust the image prompt to explicitly require a long, glossy mozzarella cheese pull stretching outward from one corner of the fried golden rectangle, while keeping the crisp deep-gold fried crust and neat rectangular shape.",
+      "garnish_notes": [
+        "No clear golden breading crumbs visible on the plate beside the fried rectangle."
+      ],
+      "judge_ms": 10957,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "016_b1_s9_20261228-121233_7vo.png",
+      "sha256": "9a1fdbdeb9af8eccd34fd23d9556fe966a1cc4551299267eb32a4a75c6a7032c",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'a long white mozzarella pull stretching in glossy strands from one corner' is not clearly present. The white mozzarella is oozing from the front edge as a thick melted layer rather than forming a distinct long pull or glossy strands stretching from a corner."
+      ],
+      "fix": "Adjust the image prompt to explicitly require a visible long, stretchy mozzarella cheese pull in glossy strands extending from one corner of the fried rectangular sandwich.",
+      "garnish_notes": [
+        "No visible golden crumbs of breading on the plate beside the fried rectangle (garnish absent, which is acceptable as a PASS with note)."
+      ],
+      "judge_ms": 8471,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "016_b1_s10_20261228-121235_642.png",
+      "sha256": "6a84538ec3ac6b33578f7815a4227162cad6741ce5965266a950d3252e3f8e3f",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: there is no long white mozzarella pull stretching in glossy strands from one corner; the cheese is simply bulging from the sides without any stretch or strands.",
+        "Must-not-show violation: fresh green herbs are sprinkled on the sandwich and plate, but the brief does not mention herbs as an allowed component."
+      ],
+      "fix": "Change the image prompt to show the fried golden rectangle with mozzarella actively stretching in glossy white strands from one corner, and remove all green herbs from the dish and plate (use only golden breading crumbs as garnish if desired).",
+      "garnish_notes": [],
+      "judge_ms": 7687,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "016_b1_s11_20261228-121237_9ac.png",
+      "sha256": "6db47f6a7ca288788b5c7ef9d529e1d5c4541d20f7872c7b78af8d019a2d7050",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining mozzarella component is incorrect: the brief requires a long white mozzarella pull stretching in glossy strands from one corner, but the image shows segmented mozzarella balls/slices rather than a continuous stretchy cheese pull."
+      ],
+      "fix": "Adjust the image prompt to show a continuous, glossy white mozzarella cheese pull stretching from one corner of the fried rectangle, rather than individual mozzarella balls or slices. Keep the golden rectangular fried bread and remove any non-specified garnishes or background elements if needed.",
+      "garnish_notes": [
+        "No golden crumbs of breading are visible on the plate beside the fried rectangle."
+      ],
+      "judge_ms": 5710,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "016_b1_s12_20261228-121239_vlx.png",
+      "sha256": "bb3cf9137670f4594a839ca322b55c44b7935f80cfe0e6489b4cf90e262efd62",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'a long white mozzarella pull stretching in glossy strands from one corner' is missing or not clearly depicted; the mozzarella appears as sliced layers at the sides rather than a glossy stretch."
+      ],
+      "fix": "Update the image prompt to show a clear, long mozzarella cheese pull with glossy strands stretching from one corner of the fried bread rectangle.",
+      "garnish_notes": [
+        "No distinct golden breading crumbs visible on the plate beside the fried rectangle."
+      ],
+      "judge_ms": 8731,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "016_b1_s13_20261228-121241_sxk.png",
+      "sha256": "ff4e17c69daf2e115445bd8b8b89f09ebb968554221202631a8d4e3facfdcec0",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: a long white mozzarella pull stretching in glossy strands from one corner. The cheese is oozing/bulging between the bread slices, but there is no distinct long pull or glossy strands extending from a corner as specified in the brief."
+      ],
+      "fix": "Adjust the image prompt to explicitly require a visible long mozzarella cheese pull stretching in glossy white strands from one corner of the fried sandwich, while keeping the golden fried crust and neat rectangular shape.",
+      "garnish_notes": [
+        "Golden crumbs of breading are visible on the plate beside the fried rectangle, so the garnish component is present."
+      ],
+      "judge_ms": 7727,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "016_b1_s14_20261228-121243_lk2.png",
+      "sha256": "06569a966b76744d786e709e6097fc8a9a4694a47f0df7c5b99a0202ea020ac3",
+      "gen_s": 2.08,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Golden breading crumbs are visible on the green plate beside the fried sandwich."
+      ],
+      "judge_ms": 10298,
+      "cached": false
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Fritta si sdoppia, la mozzarella fila!",
+    "en": "Fried, it splits in two \u2014 the mozzarella pulls!",
+    "duration_s": 2.35,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,350\nFritta si sdoppia, la mozzarella fila!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,350\nFried, it splits in two \u2014 the mozzarella pulls!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0067
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 14,
+      "path": "016/media/016_b1_s14_20261228-121243_lk2.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/040",
+  "record": {
+    "id": "040",
+    "recipe": "pappa al pomodoro",
+    "region": "toscana",
+    "course": "primo",
+    "key_ingredients": "bread and tomato; red; basil; olive oil",
+    "plating": "shallow bowl of bright red thick texture; fresh basil crown on top",
+    "hot": "hot",
+    "voice_line": "Pane e pomodoro, la fame \u00e8 finita!",
+    "components": "D: a shallow bowl of pappa al pomodoro, a thick bright-red bread-and-tomato porridge with a soft coarse texture; D: soft bread soaked into the tomato, giving a coarse, uneven porridge body; G: a fresh green basil crown set on top; G: a drizzle of golden olive oil on the surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a shallow bowl of pappa al pomodoro, a thick bright-red bread-and-tomato porridge with a soft coarse texture; soft bread soaked into the tomato, giving a coarse, uneven porridge body; a fresh green basil crown set on top; a drizzle of golden olive oil on the surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a shallow bowl of pappa al pomodoro, a thick bright-red bread-and-tomato porridge with a soft coarse texture",
+      "soft bread soaked into the tomato, giving a coarse, uneven porridge body"
+    ],
+    "garnish": [
+      "a fresh green basil crown set on top",
+      "a drizzle of golden olive oil on the surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "spaghetti, thin watery broth, sandwich, bruschetta, cold gazpacho, chunky tomato salad",
+    "motion_prompt": "The clip opens on the close-up of the thick bright red pappa al pomodoro in its shallow bowl, the surface quivering faintly, a thin ribbon of steam curling upward as the fresh basil crown nods gently. In one smooth flat pull-back, the camera widens to reveal the softly painted storybook kitchen in layered paper-cutout planes. A flat 2d nonna shuffles into frame beside the dish, apron and skirt swinging with each small step, one hand rising in a light wave. She settles next to the bowl and folds into a gentle living bow \u2014 shoulders rounding, head dipping with a soft continuous bob \u2014 while the steam keeps rising and her sleeves flutter to the end. Five seconds, one simple path; the scene breathes and moves the whole way, never a frozen pose.",
+    "caption_en": "Bread and tomato \u2014 no more hunger!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "040_b1_s7_20261228-121911_4y0.png",
+      "sha256": "cc26dd5dca28b603ef12bc74b365e865a0cde71a2c59546aa51f268d2b422358",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The dish appears to be a smooth tomato puree rather than a thick bread-and-tomato porridge; the defining coarse, uneven texture from soft bread soaked into the tomato is not clearly present."
+      ],
+      "fix": "Regenerate the image so the pappa al pomodoro has a visibly thick, coarse, uneven porridge body with soft bread pieces integrated and soaked into the bright-red tomato base, served in a shallow bowl.",
+      "garnish_notes": [
+        "A fresh green basil crown is present on top. A drizzle of golden olive oil on the surface is absent or not visible."
+      ],
+      "judge_ms": 14307,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "040_b1_s8_20261228-121913_wf8.png",
+      "sha256": "2fc865566bd4cfb93572de6e9d141778b5f88be8a207b9fc6fbe41e482a1b262",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The porridge texture appears smooth and homogenous like a pur\u00e9ed soup, not the thick, coarse, uneven bread-and-tomato porridge with visible soaked bread described in the brief.",
+        "The bowl is medium/deep rather than clearly shallow."
+      ],
+      "fix": "Change the image prompt to specify a shallow bowl and render the pappa al pomodoro as a thick, bright-red, coarse-textured porridge with visible soft bread pieces soaked into the tomato and an uneven, rustic surface, rather than a smooth soup-like pur\u00e9e.",
+      "garnish_notes": [
+        "Basil crown is present on top.",
+        "Drizzle of golden olive oil on the surface is missing or not visible."
+      ],
+      "judge_ms": 6863,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "040_b1_s9_20261228-121915_m5u.png",
+      "sha256": "804efb185c7bbab3cb18bc4cd7cc993de12341ced6e907c9d2c2ac4a3100bbb9",
+      "gen_s": 2.06,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Fresh green basil crown is present on top of the dish.",
+        "A drizzle/pool of golden olive oil is visible on the surface of the pappa al pomodoro."
+      ],
+      "judge_ms": 7249,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "040_b1_s10_20261228-121917_ov7.png",
+      "sha256": "221f9b86615f30d4d02eabb8fc22e9ceb153b4779172d65a90c4981d0396a900",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "040_b1_s11_20261228-121919_3hi.png",
+      "sha256": "e9cfe57d271bb1102207f9045a0829d6d01464ad958a23e895de60917cd613fa",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "040_b1_s12_20261228-121921_ssc.png",
+      "sha256": "4e3a97deaec92f50447bdb2f0f432b51498551416799ae280f58a9b566088f20",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "040_b1_s13_20261228-121923_q02.png",
+      "sha256": "04d725a13f9b3a66d0cbfabe0906d7986e214b0260be3751e47e95b719724a4d",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "040_b1_s14_20261228-121925_ehr.png",
+      "sha256": "af1ae5af50e94746076aac12e930438929d5806712916ce1d5c2ccfb9df51d02",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Pane e pomodoro, la fame \u00e8 finita!",
+    "en": "Bread and tomato \u2014 no more hunger!",
+    "duration_s": 1.25,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,250\nPane e pomodoro, la fame \u00e8 finita!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,250\nBread and tomato \u2014 no more hunger!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0122,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "040/media/040_b1_s9_20261228-121915_m5u.png"
+    },
+    "batches": 1
+  }
+}

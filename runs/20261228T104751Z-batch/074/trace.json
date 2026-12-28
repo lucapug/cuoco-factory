@@ -1,0 +1,201 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/074",
+  "record": {
+    "id": "074",
+    "recipe": "olive ascolane",
+    "region": "marche",
+    "course": "antipasto",
+    "key_ingredients": "stuffed olives; golden fried; meat filling",
+    "plating": "three golden fried ovals; one cut showing green olive ring around the filling",
+    "hot": "hot",
+    "voice_line": "Pazienza d'oro, olive ripiene!",
+    "components": "D: olive ascolane, three plump ovals with a crisp golden fried coating; D: one olive cut open, a green olive ring around the meat filling at its center; D: the two remaining ovals whole, their golden coating unbroken; G: a few golden crumbs of breading scattered around the olives on the plate"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: olive ascolane, three plump ovals with a crisp golden fried coating; one olive cut open, a green olive ring around the meat filling at its center; the two remaining ovals whole, their golden coating unbroken; a few golden crumbs of breading scattered around the olives on the plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "olive ascolane, three plump ovals with a crisp golden fried coating",
+      "one olive cut open, a green olive ring around the meat filling at its center",
+      "the two remaining ovals whole, their golden coating unbroken"
+    ],
+    "garnish": [
+      "a few golden crumbs of breading scattered around the olives on the plate"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "olive branches, olive tree, olive leaves, red pimento centers, cocktail picks, toothpicks",
+    "motion_prompt": "Softly painted storybook scene, flat 2d auteur animation, paper-cutout energy. The camera pulls back in one smooth move from the close-up of the three golden fried ovals, the cut one showing its green olive ring around the meat filling; a thin curl of steam keeps rising off the crisp breading the whole time. A flat 2d nonna enters from the side along a single simple path, waddling in small cut-out steps, her apron and shawl swaying gently, and settles beside the dish. She eases into a light, living bow \u2014 hands folding low, head tilting softly \u2014 never a held pose, never theatrical; she keeps breathing with tiny sway as the steam drifts, the clip settling on her quiet bow beside the plate. Five seconds, one simple path, everything moving in flat planes.",
+    "caption_en": "Golden patience, stuffed olives!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "074_b1_s7_20261228-122837_uvt.png",
+      "sha256": "160928cb6f3ea1bcb83833d1a7d2fe74970853459cd47b3a5cb334425ecc064f",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows five fried items instead of three. Three of them are ring-shaped with olive slices in the center hole, not plump ovals. The brief requires one olive cut open showing a green olive ring around meat filling at the center, and two whole plump ovals with unbroken golden coating. The current presentation does not match the defining components of olive ascolane."
+      ],
+      "fix": "Change the image prompt to show exactly three plump oval fried olives ascolane on the plate: one cut open to reveal the green olive ring around the meat filling at its center, and two remaining whole with unbroken crisp golden fried coating. Remove the ring-shaped fried items with olive slices in the center.",
+      "garnish_notes": [
+        "Some golden breading crumbs are visible on the plate around the olives."
+      ],
+      "judge_ms": 10091,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "074_b1_s8_20261228-122839_68v.png",
+      "sha256": "f5a7685f79d38814d3606f43f2a71a1517a5b97552dd0e886af0dadbf3a36a56",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "Only one oval clearly shows an unbroken golden coating (front right). The back oval exposes green olive on top, so its coating is not unbroken; this means the image does not clearly show one cut-open olive plus two whole olives with unbroken golden coatings as required."
+      ],
+      "fix": "Regenerate the image so that exactly one olive ascolana is sliced open to reveal the green olive ring around the meat filling at its center, while the other two are completely whole with intact, unbroken golden fried breading.",
+      "garnish_notes": [
+        "Golden breadcrumb crumbs are scattered on the plate around the olives, matching the brief's garnish component."
+      ],
+      "judge_ms": 17344,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "074_b1_s9_20261228-122841_khl.png",
+      "sha256": "8c821b6ee23bd39fc7db6198b0b6ac3790ecca90c63f0ab17f6513b4b2ac9e01",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows five fried items instead of three as specified in the brief (one cut open plus two whole). The items appear round/spherical rather than the required plump ovals. There are visible crumbs spilled on the wooden table outside the plate, which is a 'Must not show' violation (loose ingredients outside the dish)."
+      ],
+      "fix": "Adjust the image prompt to show exactly three plump oval-shaped fried olives on the plate: one cut open showing the green olive ring around the meat center, and two whole with unbroken golden coating. Remove any breading crumbs or spills from the table surface outside the dish.",
+      "garnish_notes": [
+        "Golden crumbs of breading are present on the plate around the olives."
+      ],
+      "judge_ms": 9447,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "074_b1_s10_20261228-122843_stu.png",
+      "sha256": "dbf336a74cf530e2f3ebddc74f2ea6eee04a62e7927019cb22526b53724c6dbc",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows approximately five golden-fried pieces instead of the required three (one cut open and two whole). The pieces are round/spherical rather than plump ovals. The cut-open piece shows a green olive center but does not clearly depict a green olive ring around meat filling at its center."
+      ],
+      "fix": "Regenerate with exactly three plump oval golden-fried olives on the plate; slice one open so a green olive ring surrounds visible meat filling at its center; keep the other two whole with unbroken golden coating.",
+      "garnish_notes": [
+        "Golden breading crumbs are scattered on the plate around the olives, matching the garnish component."
+      ],
+      "judge_ms": 12601,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "074_b1_s11_20261228-122845_46j.png",
+      "sha256": "05c6686be524c12cefdf85f071c2e6646ad8758d30ce50b2951626b70737a926",
+      "gen_s": 1.96,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Golden breading crumbs are scattered on the plate around the olives."
+      ],
+      "judge_ms": 6979,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "074_b1_s12_20261228-122847_7yn.png",
+      "sha256": "5929571c906872b5e9544996ea3a388a7072749e6a5feda6e9c54f71a0358f80",
+      "gen_s": 1.96,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "074_b1_s13_20261228-122849_2j0.png",
+      "sha256": "03e0e6e99e6767abf06434d270d13bccb185a7902c03f50fda2b942035fd1337",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "074_b1_s14_20261228-122851_naw.png",
+      "sha256": "0cad6d4ebc94eb377d144d7b0ca3759303a395d53159b9f374399f8a62f1f481",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Pazienza d'oro, olive ripiene!",
+    "en": "Golden patience, stuffed olives!",
+    "duration_s": 2.25,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,250\nPazienza d'oro, olive ripiene!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,250\nGolden patience, stuffed olives!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0067
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0118,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 11,
+      "path": "074/media/074_b1_s11_20261228-122845_46j.png"
+    },
+    "batches": 1
+  }
+}

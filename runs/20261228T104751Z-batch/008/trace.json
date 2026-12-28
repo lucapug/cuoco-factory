@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/008",
+  "record": {
+    "id": "008",
+    "recipe": "stracciatella alla romana",
+    "region": "lazio",
+    "course": "primo",
+    "key_ingredients": "golden broth; ribbons of whisked egg",
+    "plating": "fine golden egg ribbons swirling on the surface; clear golden broth",
+    "hot": "hot",
+    "voice_line": "L'uovo in brodo si fa seta!",
+    "components": "D: stracciatella alla romana, thin ribbons of whisked egg suspended through a clear golden broth; D: silky pale-yellow egg ribbons, fine and ruffled, swirling across the surface; D: a translucent golden broth, clear and glinting beneath the floating egg shreds; G: a very fine dusting of grated parmigiano over the broth's surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: stracciatella alla romana, thin ribbons of whisked egg suspended through a clear golden broth; silky pale-yellow egg ribbons, fine and ruffled, swirling across the surface; a translucent golden broth, clear and glinting beneath the floating egg shreds; a very fine dusting of grated parmigiano over the broth's surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "stracciatella alla romana, thin ribbons of whisked egg suspended through a clear golden broth",
+      "silky pale-yellow egg ribbons, fine and ruffled, swirling across the surface",
+      "a translucent golden broth, clear and glinting beneath the floating egg shreds"
+    ],
+    "garnish": [
+      "a very fine dusting of grated parmigiano over the broth's surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "gelato, ice cream, chocolate shavings, burrata, mozzarella, noodles, pasta strands, tortellini, matzo ball, chicken pieces, parsley",
+    "motion_prompt": "Hand-drawn 2D storybook animation, flat paper-cutout movement in a softly painted scene. The clip opens on the close-up of the clear golden broth, the fine egg ribbons slowly swirling and folding on the surface, faint steam curling upward, the whole image gently breathing. The camera pulls back in one smooth, flat move; as the frame widens, the nonna, a flat 2d cutout figure, steps quietly into frame beside the dish with small unhurried steps, her shawl swaying softly, and settles into a light, living bow toward the bowl \u2014 shoulders and head dipping gently, a small rise and settle at the end as steam drifts past her. Motion runs all the way through: ribbons turning, steam rising, her weight shifting; never a frozen pose, never theatrical. Five seconds, one simple path: pull back, step in, bow.",
+    "caption_en": "In the broth, the egg turns to silk!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "008_b1_s7_20261228-121018_e2e.png",
+      "sha256": "88c93ee394d14d326d2e39438f57137ca4686913eadb5fd89158cd5b0f611b24",
+      "gen_s": 2.11,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Fine dusting of grated parmigiano not clearly visible or faint on the broth surface."
+      ],
+      "judge_ms": 11876,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "008_b1_s8_20261228-121020_tve.png",
+      "sha256": "46ec8c0bfa231228aee0362b9b5cdf810b8897ce03d9109338e55ae278861d97",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "008_b1_s9_20261228-121022_phd.png",
+      "sha256": "6dfa483d8bb3518d740e71e9bdb5771adc4eccdc6a5a075fb99134979b544d97",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "008_b1_s10_20261228-121024_18j.png",
+      "sha256": "9453d382643da4a88c17c29233befe0ebeb9aca58c8f00464e1dc32fed776c2d",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "008_b1_s11_20261228-121026_exn.png",
+      "sha256": "5bd3f46f8a76fd19303c6e4b06af2c89e79cdef9a26ca216ac67a4b1567f1a35",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "008_b1_s12_20261228-121028_2l1.png",
+      "sha256": "0b17d6584cffcc37c286a47114fcdb42d8611319e612546aa1f01ecaf1c3e578",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "008_b1_s13_20261228-121030_v6c.png",
+      "sha256": "7738654ef8b486cfcc8c8a04f94dbd03ad3f6a8b24f713ebd217be2181518843",
+      "gen_s": 2.16,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "008_b1_s14_20261228-121032_nsf.png",
+      "sha256": "eb372badb76829184bc0ad1ab24f7f66b8a307af59d57c52576d61f4b95df3a6",
+      "gen_s": 2.16,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "L'uovo in brodo si fa seta!",
+    "en": "In the broth, the egg turns to silk!",
+    "duration_s": 2.05,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,050\nL'uovo in brodo si fa seta!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,050\nIn the broth, the egg turns to silk!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.8,
+      "usd_per_hour": 1.5,
+      "usd": 0.007
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "008/media/008_b1_s7_20261228-121018_e2e.png"
+    },
+    "batches": 1
+  }
+}

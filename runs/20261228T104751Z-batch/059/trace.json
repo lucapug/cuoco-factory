@@ -1,0 +1,226 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/059",
+  "record": {
+    "id": "059",
+    "recipe": "calzone fritto",
+    "region": "puglia",
+    "course": "lievitato",
+    "key_ingredients": "fried folded pizza; golden; tomato and mozzarella inside",
+    "plating": "one large puffed half-moon served whole on paper",
+    "hot": "hot",
+    "voice_line": "Mezzaluna d'oro, cuore rosso!",
+    "components": "D: a large puffed calzone fritto, golden fried dough folded into a half-moon; D: red tomato and white mozzarella folded and sealed inside the dough; G: a thick golden seam along the folded edge; G: the whole calzone resting on a sheet of paper"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a large puffed calzone fritto, golden fried dough folded into a half-moon; red tomato and white mozzarella folded and sealed inside the dough; a thick golden seam along the folded edge; the whole calzone resting on a sheet of paper. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a large puffed calzone fritto, golden fried dough folded into a half-moon",
+      "red tomato and white mozzarella folded and sealed inside the dough"
+    ],
+    "garnish": [
+      "a thick golden seam along the folded edge",
+      "the whole calzone resting on a sheet of paper"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "croissant, crescent moon in the sky, open pizza with toppings on top, folded pizza slice, pile of small fried pockets",
+    "motion_prompt": "Five-second first-to-last-frame animation in a softly painted storybook style, flat 2d paper-cutout motion, no solid 3d world. The camera pulls back slowly from the close-up of the golden puffed fried half-moon resting on its crumpled paper; thin steam curls off the hot crust and the paper corners lift and settle gently in the heat. A flat 2d nonna waddles into frame from the left with light cutout-style steps, apron and sleeves swaying with each step. She stops beside the dish, rests her hands on her apron and gives one light, living bow \u2014 a small forward dip with a nod and a soft bounce, hair and shawl bobbing \u2014 easing into the gentle bow she holds as the clip ends. Steam keeps curling and the paper keeps fluttering subtly throughout; one simple camera path, no cuts.",
+    "caption_en": "A golden crescent, a red heart!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "059_b1_s7_20261228-122431_ovu.png",
+      "sha256": "b9dbc0751cb602b8712daacdd62eb60170fee56b64331cbacc776c3c5a33bdf6",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The dough is not folded into a half-moon; it is a round/oval disk resembling an open-faced pizza or focaccia rather than a sealed calzone fritto. The defining folded crescent shape and sealed structure are missing."
+      ],
+      "fix": "Change the image prompt to show a puffed, golden fried dough clearly folded and sealed into a half-moon (crescent) shape, with the tomato and mozzarella enclosed inside, resting on a sheet of paper.",
+      "garnish_notes": [
+        "The thick golden seam along the folded edge is not visible because the item is not folded; the sheet of paper is present."
+      ],
+      "judge_ms": 7619,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "059_b1_s8_20261228-122433_cnr.png",
+      "sha256": "edd28278cad68984084ccefb22ab2f3b4ba12cac3c73cfbb7131996ca73320c7",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "The fried dough is round/oval rather than folded into a distinct half-moon (crescent) shape as required by the brief.",
+        "Fresh green herbs appear on top of the dish; the brief does not mention herbs, and unmentioned fresh herbs are a must-not-show violation."
+      ],
+      "fix": "Regenerate with a half-moon/crescent folded dough shape and remove all herbs or green garnish from the top of the calzone. Keep the tomato and mozzarella visible at the edges and the parchment paper underneath.",
+      "garnish_notes": [
+        "A thick golden seam along the folded edge is not clearly visible.",
+        "The calzone is resting on a sheet of paper (present)."
+      ],
+      "judge_ms": 10556,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "059_b1_s9_20261228-122435_v0i.png",
+      "sha256": "5c1cd5df435e795ba9a685e62f73146f13de3519f63ff676efed48115318dab9",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The fried dough is not folded into a half-moon shape; it appears as a round/oval disc.",
+        "The red tomato and white mozzarella are not clearly folded and sealed inside the dough; the filling appears to spill out or sit exposed rather than enclosed."
+      ],
+      "fix": "Regenerate the calzone as a sealed half-moon (crescent) shape with golden fried dough, ensuring the red tomato and white mozzarella filling is folded inside and enclosed by the dough, resting on a sheet of paper.",
+      "garnish_notes": [
+        "The calzone is resting on a sheet of paper (present). The thick golden seam along the folded edge is not clearly visible due to the incorrect half-moon shape."
+      ],
+      "judge_ms": 9449,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "059_b1_s10_20261228-122437_mx4.png",
+      "sha256": "9597e37d402ab132bb1da6b26574baddb466c4ae57d4436a1a88a1c1345df9ad",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The dish is not a calzone fritto: it is an open-faced round flatbread/pizza with toppings on top, not a puffed golden fried dough folded into a sealed half-moon with filling inside.",
+        "Tomato and mozzarella are placed on top of the dough rather than folded and sealed inside it.",
+        "Fresh herb sprigs appear on the dish, but the brief does not mention herbs for this dish.",
+        "Readable text/letters are visible in the bottom-left corner (watermark credit)."
+      ],
+      "fix": "Change the image prompt to depict a large puffed golden fried calzone folded into a half-moon, with red tomato and white mozzarella sealed inside the dough. Remove all fresh herbs. Ensure no readable text, logos, or watermarks appear. The calzone may rest on a sheet of paper.",
+      "garnish_notes": [
+        "The calzone is resting on a sheet of paper (matches the paper garnish component). A thick golden seam along the folded edge cannot be assessed because the dish is not a folded calzone."
+      ],
+      "judge_ms": 6780,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "059_b1_s11_20261228-122439_ax6.png",
+      "sha256": "c1e9616607aecc6b32b0ce8cbec78b52813ae69e730588fbf1a077ab8cb52de0",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The calzone is not folded into a half-moon; the dough is round and open like a pizza/pastry rather than sealed.",
+        "The red tomato and white mozzarella are not folded and sealed inside the dough; the mozzarella is exposed on top, and no tomato is visible inside.",
+        "There is no thick golden seam along a folded edge because the item is not folded/half-moon shaped."
+      ],
+      "fix": "Change the image prompt to specify: a sealed half-moon calzone fritto with puffed golden fried dough, red tomato and white mozzarella enclosed inside the folded dough (not exposed on top), a thick golden crimped seam along the folded edge, and the whole piece resting on a sheet of parchment paper.",
+      "garnish_notes": [
+        "The calzone is resting on a sheet of paper, which matches the brief."
+      ],
+      "judge_ms": 7479,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "059_b1_s12_20261228-122441_9cx.png",
+      "sha256": "6424f4fea9fe0e8c36c22d6986c8e607bd89f444c09429e5cddaad14e718ea39",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The item is not a sealed half-moon calzone fritto; it appears to be an open-faced pizza-like dish with exposed melted cheese in the center rather than dough folded over and enclosing the filling.",
+        "Red tomato is not visible or identifiable inside the dough as a defining component; the exposed center is white cheese only.",
+        "Green specks (likely herbs) are visible on the dish, but herbs are not mentioned in the brief and are prohibited unless named as a component."
+      ],
+      "fix": "Regenerate the image showing a large puffed, golden-fried calzone sealed into a clear half-moon shape, with the dough fully enclosing the filling. Add a slight translucency or small peek along the seam so red tomato and white mozzarella are suggested inside. Remove all green herb specks. Keep the calzone resting on a sheet of parchment paper with a thick golden seam along the folded edge. Ensure no readable text, logos, or spilled ingredients appear outside the dish.",
+      "garnish_notes": [
+        "The calzone is resting on a sheet of paper (garnish component present)."
+      ],
+      "judge_ms": 12176,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "059_b1_s13_20261228-122444_01d.png",
+      "sha256": "c823d0ba74a586c7c8793db7f9c3564fe2aceb13a6db823586df95078b188066",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The dough is round and open-faced rather than puffed and folded into a half-moon calzone shape.",
+        "The red tomato and white mozzarella are piled on top of the dough instead of being folded and sealed inside it.",
+        "No clear thick golden seam along a folded edge is visible because the item is not folded over."
+      ],
+      "fix": "Regenerate the image showing a large, puffed, golden-fried dough folded over into a distinct half-moon (calzone) shape, with red tomato and white mozzarella enclosed and sealed inside the dough, resting on a sheet of parchment paper, with a visible thick golden sealed seam along the folded edge.",
+      "garnish_notes": [
+        "The calzone is resting on a sheet of paper, which matches the brief's garnish component."
+      ],
+      "judge_ms": 5635,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "059_b1_s14_20261228-122446_db7.png",
+      "sha256": "8bab0e8bcc2ca513b986af480fc291f9d50a066305a20a295122d30dafd43457",
+      "gen_s": 2.1,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Thick golden seam along the folded edge is present.",
+        "The whole calzone is resting on a sheet of paper."
+      ],
+      "judge_ms": 8861,
+      "cached": false
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Mezzaluna d'oro, cuore rosso!",
+    "en": "A golden crescent, a red heart!",
+    "duration_s": 1.9,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,900\nMezzaluna d'oro, cuore rosso!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,900\nA golden crescent, a red heart!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 14,
+      "path": "059/media/059_b1_s14_20261228-122446_db7.png"
+    },
+    "batches": 1
+  }
+}

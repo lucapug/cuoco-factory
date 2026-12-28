@@ -1,0 +1,330 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/044",
+  "record": {
+    "id": "044",
+    "recipe": "pappardelle al cinghiale",
+    "region": "toscana",
+    "course": "primo",
+    "key_ingredients": "wide ribbons; wild boar rag\u00f9 dark red-brown",
+    "plating": "very wide ribbons draped in a high nest; dark rag\u00f9 clinging",
+    "hot": "hot",
+    "voice_line": "Il cinghiale vuole pappardelle larghe!",
+    "components": "D: pappardelle al cinghiale, very wide flat ribbons draped in a high nest; D: dark red-brown wild boar rag\u00f9 clinging to the ribbons; D: coarse flecks of boar meat through the sauce; G: a light dusting of finely grated pecorino over the ribbons"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: pappardelle al cinghiale, very wide flat ribbons draped in a high nest; dark red-brown wild boar rag\u00f9 clinging to the ribbons; coarse flecks of boar meat through the sauce; a light dusting of finely grated pecorino over the ribbons. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "pappardelle al cinghiale, very wide flat ribbons draped in a high nest",
+      "dark red-brown wild boar rag\u00f9 clinging to the ribbons",
+      "coarse flecks of boar meat through the sauce"
+    ],
+    "garnish": [
+      "a light dusting of finely grated pecorino over the ribbons"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "whole boar, boar head, tusks, spaghetti, fabric ribbon, cypress trees",
+    "motion_prompt": "The camera pulls back slowly from a close-up of the pappardelle nest: the wide flat ribbons settle a touch as they drape, the dark rag\u00f9 glistens, and a thin curl of steam rises and drifts off the hot dish. As the view widens, a flat 2D nonna enters the frame with a light paper-cutout walk, small steps, her apron swaying softly with each one. She stops beside the plate and bows gently \u2014 head and shoulders tipping forward in one easy, breathing bob, a warm hello rather than a deep curtsy \u2014 then holds the bow loosely, still swaying faintly while the steam keeps drifting past her. Flat, hand-cut storybook animation, one simple path, five seconds, everything in soft continuous motion.",
+    "caption_en": "The wild boar wants wide pappardelle!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "044_b1_s7_20261228-122017_rj6.png",
+      "sha256": "b1558b5c3d48b03ac066b884d2554bb66170cf8115e8ea8326c460ef51b09aa0",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herbs (green leafy sprigs/leaves) are present on the dish, but the brief does not mention herbs as a component. Only a light dusting of finely grated pecorino is specified as garnish."
+      ],
+      "fix": "Remove the fresh herbs from the image so that only the pecorino dusting remains as garnish on the ribbons.",
+      "garnish_notes": [
+        "Pecorino dusting is present over the ribbons."
+      ],
+      "judge_ms": 7681,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "044_b1_s8_20261228-122019_vdb.png",
+      "sha256": "3eefb3fb81a3c14061fb81f23b8316173ab62c1d2acd4ef88ace044486104ae9",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs appear on the dish as garnish, but the brief does not mention herbs and explicitly states herbs are allowed only where named."
+      ],
+      "fix": "Remove the fresh herbs from the image. Show only the very wide pappardelle ribbons draped in a high nest, coated with dark red-brown wild boar rag\u00f9 and coarse flecks of boar meat, with at most a light dusting of finely grated pecorino.",
+      "garnish_notes": [
+        "The image shows a heavy mound of grated cheese plus unmentioned green herbs rather than a light dusting of pecorino alone."
+      ],
+      "judge_ms": 23138,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "044_b1_s9_20261228-122021_fpg.png",
+      "sha256": "6339c6e783bbfe7e17322504e16d40bf480cc79d7f6fb99d39a734506648b787",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs (chopped leaves/sprigs) are sprinkled on top of the dish, but the brief only names finely grated pecorino as garnish and explicitly prohibits fresh herbs not mentioned in the brief."
+      ],
+      "fix": "Remove the green herbs from the image/prompt. Show only the wide pappardelle ribbons draped in a high nest, coated in dark red-brown wild boar rag\u00f9 with coarse flecks of boar meat visible, and topped with a light dusting of finely grated pecorino.",
+      "garnish_notes": [
+        "A light dusting of finely grated pecorino is present over the ribbons (partially mixed with the unauthorized green herbs)."
+      ],
+      "judge_ms": 12625,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "044_b1_s10_20261228-122023_wgg.png",
+      "sha256": "97b47df59c8113cd601725d179da8c9891959d74035c0f707a98439088fed0e1",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herb leaves are visible on top of the dish, but the brief does not mention herbs as an allowed component; only a light dusting of pecorino is specified as garnish."
+      ],
+      "fix": "Remove the fresh herb sprigs/leaves from the image. Keep the very wide flat pappardelle ribbons in a high nest, the dark red-brown wild boar rag\u00f9 clinging to the ribbons with coarse flecks of boar meat, and only a light dusting of finely grated pecorino over the ribbons.",
+      "garnish_notes": [
+        "Pecorino dusting is present on the ribbons."
+      ],
+      "judge_ms": 10403,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "044_b1_s11_20261228-122025_eqd.png",
+      "sha256": "44daa2ddef63b08bd2079e1633d2efb260197a440b0d05d119abd136b7b26a17",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs are visible on top of the dish, but the brief does not include herbs as a permitted component or garnish. The must-not-show list explicitly prohibits fresh herb sprigs or leaves on the dish when they are not named in the brief."
+      ],
+      "fix": "Remove the fresh herb garnish from the image/prompt. Keep the wide pappardelle ribbons arranged in a high nest, coated with dark red-brown wild boar rag\u00f9 with coarse flecks of boar meat, and optionally a light dusting of finely grated pecorino only.",
+      "garnish_notes": [
+        "Finely grated pecorino is visible over the ribbons (possibly heavier than a light dusting), but unpermitted fresh herbs are also present on the dish."
+      ],
+      "judge_ms": 9217,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "044_b1_s12_20261228-122027_a8h.png",
+      "sha256": "c9929d80263fe216f8335b3ac4d0d36c82c3fa6da1403313bc5819cb25c5b2d6",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs appear on the dish, but the brief does not mention herbs as a component (must-not-show violation).",
+        "There appears to be a visible spill of white powder/ingredient on the wooden table in the foreground, outside the dish."
+      ],
+      "fix": "Remove all fresh herbs from the dish so only the wide pappardelle ribbons, dark red-brown rag\u00f9 with coarse meat flecks, and a light dusting of pecorino remain. Clean up any spilled ingredients on the table so nothing edible appears outside the dish.",
+      "garnish_notes": [],
+      "judge_ms": 8621,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "044_b1_s13_20261228-122029_fnk.png",
+      "sha256": "5b70182d4a16e3b3a4c061aaf6f0ee4fe83a9b18cea08e44e7dba7abdf8dd344",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herb sprigs/leaves are visible on top of the dish, but the brief does not mention herbs as an allowed component. Herbs are permitted only where the brief names them."
+      ],
+      "fix": "Remove the fresh herb sprigs from the image prompt. Keep only the wide pappardelle ribbons in a high nest, the dark red-brown rag\u00f9 with coarse meat flecks clinging to the ribbons, and optionally a light dusting of finely grated pecorino. Do not add any unmentioned garnishes or herbs.",
+      "garnish_notes": [],
+      "judge_ms": 7484,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "044_b1_s14_20261228-122031_i59.png",
+      "sha256": "eecd7a93470c42b73fbc2b2f296331e7f61d5f083a7190f30b7104a55a38d80f",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows fresh green herb sprigs/leaves sprinkled on top of the pasta and cheese, but the brief does not mention any herbs as a defining component or permitted garnish. The brief only allows a light dusting of finely grated pecorino as garnish. Fresh herbs on the dish are a Must-not-show violation unless named in the brief."
+      ],
+      "fix": "Remove the fresh herbs from the image. Regenerate with only the wide flat pappardelle ribbons in a high nest, coated in dark red-brown wild boar rag\u00f9 with coarse flecks of boar meat, and a light dusting of finely grated pecorino over the ribbons. Ensure no chopped herb leaves or sprigs appear on the dish.",
+      "garnish_notes": [
+        "Pecorino dusting is present and correctly applied over the ribbons."
+      ],
+      "judge_ms": 9900,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "044_b2_s15_20261228-125514_q3h.png",
+      "sha256": "a4b4986a3ce27e1b7a67c3e3d7b39fcc529f9382626e454c3c2dc81bb0f87f8b",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "Unmentioned fresh green herbs are visible sprinkled on top of the dish as garnish; the brief does not name herbs and the 'Must not show' rules prohibit fresh herb sprigs or leaves on the dish that no component mentions."
+      ],
+      "fix": "Remove the fresh herb garnish from the image/prompt so only the light dusting of finely grated pecorino remains on the ribbons; keep the wide pappardelle nest, dark red-brown rag\u00f9 clinging to the ribbons, and coarse flecks of boar meat.",
+      "garnish_notes": [
+        "The light dusting of finely grated pecorino over the ribbons is present and correctly applied."
+      ],
+      "judge_ms": 16677,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "044_b2_s16_20261228-125516_nae.png",
+      "sha256": "f424f76ed3e5ce2e9eb03be8d336b0674cea745b1370c57442336e83be2567d7",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herb sprigs/leaves appear as garnish on top of the dish, but the brief does not mention herbs; only pecorino dusting is authorized. Unmentioned herbs on the dish are a Must-not-show violation."
+      ],
+      "fix": "\"Remove the green herb garnish from the image prompt. Specify only a light dusting of finely grated pecorino over the ribbons, with no other green leaves or herbs visible on the dish.\"",
+      "garnish_notes": [],
+      "judge_ms": 10959,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "044_b2_s17_20261228-125518_e99.png",
+      "sha256": "252875e45b3ff2c3b1b51455a7c40766a2c3c41babff4a3b921df1f0309c59ef",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs are visible on the dish (scattered over the cheese and ribbons), but the brief does not mention herbs as an allowed component. The brief states herbs are allowed only where it names them."
+      ],
+      "fix": "Remove the fresh herb garnish from the image. Keep the very wide flat pappardelle ribbons in a high nest, the dark red-brown rag\u00f9 clinging to them with coarse flecks of boar meat, and the pecorino dusting over the ribbons only.",
+      "garnish_notes": [],
+      "judge_ms": 13619,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "044_b2_s18_20261228-125520_c64.png",
+      "sha256": "2d3d104035de603270a471eac73f1386ef57942cf78322641f16c49503afa564",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves (likely basil) are visible on top of the dish, but the brief does not list any herbs as an allowed component. The brief only permits a light dusting of finely grated pecorino as garnish."
+      ],
+      "fix": "Remove the fresh herb sprig/leaves from the image prompt. Specify only the pecorino dusting as garnish, with no fresh herbs or greenery on the dish.",
+      "garnish_notes": [
+        "Finely grated pecorino is visible as a dusting over the ribbons."
+      ],
+      "judge_ms": 20639,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "044_b2_s19_20261228-125522_btm.png",
+      "sha256": "2240e646cc523f6a3ca5699b245ebb078ed6ed252f10867aa99199e3274fcba2",
+      "gen_s": 2.11,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Light dusting of finely grated pecorino over the ribbons is present."
+      ],
+      "judge_ms": 8083,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "044_b2_s20_20261228-125524_5mn.png",
+      "sha256": "0de473f697490b887ce10c4361348efbaf2039b10992b42abdfd38f074b9990d",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "044_b2_s21_20261228-125526_zjg.png",
+      "sha256": "27d79b6b6aca2004a1d27daca62c19b04a3dc1db446f38596fb2a65d9315c5f0",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "044_b2_s22_20261228-125528_clh.png",
+      "sha256": "17437a45e350a2031e9ff88ab63a41b60f071dda8c0b59ea4d69797639bf9b51",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il cinghiale vuole pappardelle larghe!",
+    "en": "The wild boar wants wide pappardelle!",
+    "duration_s": 2.05,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,050\nIl cinghiale vuole pappardelle larghe!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,050\nThe wild boar wants wide pappardelle!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.0,
+      "usd_per_hour": 1.5,
+      "usd": 0.0133
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0187,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 19,
+      "path": "044/media/044_b2_s19_20261228-125522_btm.png"
+    },
+    "batches": 2
+  }
+}

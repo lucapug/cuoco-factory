@@ -1,0 +1,183 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/064",
+  "record": {
+    "id": "064",
+    "recipe": "tiramis\u00f9",
+    "region": "veneto",
+    "course": "dolce",
+    "key_ingredients": "coffee-soaked layers; white mascarpone cream; cocoa",
+    "plating": "square portion cut from the tray; dark cocoa top; layered sides visible",
+    "hot": "cold",
+    "voice_line": "Tirami s\u00f9, che oggi si festeggia!",
+    "components": "D: a square portion of tiramis\u00f9 cut from the tray, its layered sides clearly visible in the cut; D: coffee-soaked layers, dark brown and moist, running in even bands through the slice; D: thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers; G: a dark dusting of cocoa powder over the top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a square portion of tiramis\u00f9 cut from the tray, its layered sides clearly visible in the cut; coffee-soaked layers, dark brown and moist, running in even bands through the slice; thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers; a dark dusting of cocoa powder over the top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a square portion of tiramis\u00f9 cut from the tray, its layered sides clearly visible in the cut",
+      "coffee-soaked layers, dark brown and moist, running in even bands through the slice",
+      "thick white mascarpone cream, smooth and pale, filling the bands between the soaked layers"
+    ],
+    "garnish": [
+      "a dark dusting of cocoa powder over the top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "lasagna, tomato sauce, trifle glass, ramekin, strawberries, berries, chocolate shavings, chocolate glaze, cinnamon, piped whipped cream, ice cream",
+    "motion_prompt": "The clip opens on a close-up of the square tiramis\u00f9 portion, dark cocoa top and layered sides filling the frame. The camera pulls back in one smooth, steady move to a wider view of the dish on the table. A faint drift of cocoa dust settles over the dark top; the mascarpone layers catch a soft, living shimmer. A flat 2D nonna, a paper-cutout figure with simple hinged joints, glides into frame from the side in a few light steps, shawl and skirt swaying like cut paper, and stops beside the dish. She dips into a small, warm bow and rises partway again \u2014 a light, living bow, head and shawl still swaying gently, never a held pose, never theatrical. The background breathes softly throughout while the dish stays true to its real materials, all motion in the flat, gently swinging register of 2D storybook auteur animation. Five seconds, one simple path from close-up to bow.",
+    "caption_en": "Tiramis\u00f9, because today we're celebrating!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "064_b1_s7_20261228-122553_m8k.png",
+      "sha256": "e2c355f133743a0a3344d0077c5fc5a7bee23461f93117cb1cfe76bdf1d62ae5",
+      "gen_s": 1.99,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [],
+      "judge_ms": 11511,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "064_b1_s8_20261228-122555_qtb.png",
+      "sha256": "869fd66168c7e122e28a6ebd94e5936c5a4c3404c4e64fc5fbe0ff50be86d5ae",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "064_b1_s9_20261228-122557_ke3.png",
+      "sha256": "7ef732466bf8107b8d21bcafce30cfc535bb50d97f19892019ab1b0d730b35a9",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "064_b1_s10_20261228-122559_obz.png",
+      "sha256": "861dc2a56b9a27fa90afd30e69fd674c17bb55f9b54126f28c67c33d7baa0421",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "064_b1_s11_20261228-122601_guj.png",
+      "sha256": "4a27738917c25215035510c0965b484673234012a636f885a57a9b81af2bfcee",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "064_b1_s12_20261228-122603_tim.png",
+      "sha256": "b1939de76ebb38fa438adc48c62e8bef1d3a9b7572ec4d3991d3ac12a0fa77df",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "064_b1_s13_20261228-122605_3wt.png",
+      "sha256": "3ded4ef8ca87614983cdd90f8ef03aaacd25f1e550b93f88c831e99c09106665",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "064_b1_s14_20261228-122607_xz6.png",
+      "sha256": "cd3b0824c805a2e5437a1ebf37098c41da8b940be910685e5bca553aa971ecae",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Tirami s\u00f9, che oggi si festeggia!",
+    "en": "Tiramis\u00f9, because today we're celebrating!",
+    "duration_s": 1.8,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,800\nTirami s\u00f9, che oggi si festeggia!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,800\nTiramis\u00f9, because today we're celebrating!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "064/media/064_b1_s7_20261228-122553_m8k.png"
+    },
+    "batches": 1
+  }
+}

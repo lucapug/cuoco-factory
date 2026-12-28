@@ -1,0 +1,183 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/025",
+  "record": {
+    "id": "025",
+    "recipe": "risotto alla milanese",
+    "region": "lombardia",
+    "course": "primo",
+    "key_ingredients": "saffron risotto; deep golden yellow",
+    "plating": "deep-yellow risotto spread in a flat glossy wave across a wide plate",
+    "hot": "hot",
+    "voice_line": "Lo zafferano \u00e8 oro vero!",
+    "components": "D: risotto alla milanese, plump rice grains bound in a soft creamy mass; D: a deep golden yellow saffron tint saturating every grain; D: the risotto spread in a flat glossy wave across a wide plate; G: a small knob of glossy melted butter at the center of the risotto wave"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: risotto alla milanese, plump rice grains bound in a soft creamy mass; a deep golden yellow saffron tint saturating every grain; the risotto spread in a flat glossy wave across a wide plate; a small knob of glossy melted butter at the center of the risotto wave. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "risotto alla milanese, plump rice grains bound in a soft creamy mass",
+      "a deep golden yellow saffron tint saturating every grain",
+      "the risotto spread in a flat glossy wave across a wide plate"
+    ],
+    "garnish": [
+      "a small knob of glossy melted butter at the center of the risotto wave"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "saffron crocus flowers, purple flower petals, paella, seafood, shrimp, polenta, curry, gold leaf, metallic gold paint",
+    "motion_prompt": "The camera pulls back in one smooth move from the close-up of the deep-golden risotto spreading in its flat glossy wave across the wide plate; faint steam rises from the hot dish and drifts sideways in slow paper-cutout loops. A flat 2d nonna steps into the frame beside the plate with a light shuffling walk, apron and sleeves swinging softly, then settles into a small living bow toward the dish \u2014 head and shoulders dipping once, twice, hands folding at her waist \u2014 breathing gently, never frozen, while the steam keeps curling past her. Softly painted storybook look, flat shapes, cutout energy, one simple path, five seconds.",
+    "caption_en": "Saffron is true gold!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "025_b1_s7_20261228-121504_hsp.png",
+      "sha256": "6d0accb9c00c537d75ece50851a6835d2bc9130712652ca4f6a497fece757356",
+      "gen_s": 2.11,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [],
+      "judge_ms": 5493,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "025_b1_s8_20261228-121506_uv3.png",
+      "sha256": "9dff6896642d684081bf7e0c250c0f1720ca06c5056786bf548cdda7c54aaa91",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "025_b1_s9_20261228-121508_nk8.png",
+      "sha256": "62d145971162b4a38b5d578ba067c88abf8ae247b265b0a40c0d29ce61b4210a",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "025_b1_s10_20261228-121510_g3t.png",
+      "sha256": "e81c8374d5da82cd40a2bf3db86b29d0d4ff64d217d79d0458725e2bb5b409af",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "025_b1_s11_20261228-121512_kgu.png",
+      "sha256": "f9fc1245c35c4a7f57c91fbb57fa8d2c5aa696a0ed823dcf58abd6cbaaab57a6",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "025_b1_s12_20261228-121515_r51.png",
+      "sha256": "e152803ba4b54a7e98240951fccca53b3923143bd2b8e2ba57ff17a36b996ebb",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "025_b1_s13_20261228-121517_hl7.png",
+      "sha256": "5326150e235fd854bfc9c136c99249edaf6a5c947c2b2f3abfe8c3b05cbad7f7",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "025_b1_s14_20261228-121519_rc8.png",
+      "sha256": "4ff14c8747e550cc9d94d2c1a139c68f140b95c66acbd984235d72bb30918905",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Lo zafferano \u00e8 oro vero!",
+    "en": "Saffron is true gold!",
+    "duration_s": 1.75,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,750\nLo zafferano \u00e8 oro vero!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,750\nSaffron is true gold!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.6,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "025/media/025_b1_s7_20261228-121504_hsp.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/027",
+  "record": {
+    "id": "027",
+    "recipe": "cotoletta alla milanese",
+    "region": "lombardia",
+    "course": "secondo",
+    "key_ingredients": "thin breaded cutlet; golden fried",
+    "plating": "whole thin breaded cutlet lying flat; even golden breading; lemon wedge beside",
+    "hot": "hot",
+    "voice_line": "Sottile e dorata, senza scorciatoie!",
+    "components": "D: a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate; D: an even golden breadcrumb crust, crisp and finely crumbed across its whole surface; G: a yellow lemon wedge resting beside the cutlet"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate; an even golden breadcrumb crust, crisp and finely crumbed across its whole surface; a yellow lemon wedge resting beside the cutlet. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a whole thin cotoletta alla milanese with the rib bone, lying flat on the plate",
+      "an even golden breadcrumb crust, crisp and finely crumbed across its whole surface"
+    ],
+    "garnish": [
+      "a yellow lemon wedge resting beside the cutlet"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "tomato sauce, melted cheese, mushroom gravy, saffron risotto, french fries, thick puffy beer batter",
+    "motion_prompt": "5-second 2D storybook animation with flat paper-cutout motion. The camera pulls slowly back from the close-up of the thin breaded cutlet lying flat, a wisp of steam curling off its even golden breading, the lemon wedge glinting softly beside it. A flat 2d nonna enters the frame from the side with small cutout-paper steps, arriving beside the dish; she settles into a gentle living bow \u2014 hands folded, apron swaying, a light nod as she rises, weight shifting subtly the whole time. Warm, small, everyday movement, never a held static pose, never theatrical. One simple path: pullback, step in, bow. Soft painted background, everything keeping a light hand-drawn life through to the final frame.",
+    "caption_en": "Thin and golden, no shortcuts!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "027_b1_s7_20261228-121537_5ps.png",
+      "sha256": "e0c72efb45dafdeaed135f5e0ae3046cc73c006285fc61fe95181b0a531156e8",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'with the rib bone' is missing: the image shows a boneless breaded cutlet rather than a whole thin cotoletta alla milanese with the rib bone attached."
+      ],
+      "fix": "Regenerate the image so the cotoletta is a bone-in veal cutlet with the rib bone clearly attached and lying flat on the plate, while keeping the even golden breadcrumb crust across the whole surface.",
+      "garnish_notes": [
+        "The image shows lemon slices beside the cutlet rather than a single lemon wedge, and there are multiple slices; this is a garnish variation only and does not trigger a RETRY."
+      ],
+      "judge_ms": 6067,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "027_b1_s8_20261228-121539_utu.png",
+      "sha256": "c07dec6d348986cf1603ea6b38b542231dab407114cea24d666297c3508695ea",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing rib bone \u2014 the defining component requires a whole thin cotoletta alla milanese with the rib bone visible, but no bone is shown in the image.",
+        "Fresh herb sprig present on the dish \u2014 the brief does not mention herbs, and the image shows a green herb sprig on top of the lemon slice, which is a must-not-show violation.",
+        "Lemon wedge is on top of the cutlet rather than resting beside it as specified in the brief."
+      ],
+      "fix": "Regenerate the image showing a whole thin cotoletta alla milanese with the rib bone clearly visible, lying flat on the plate, with an even golden breadcrumb crust across the whole surface. Remove the herb sprig entirely. Place a single yellow lemon wedge beside the cutlet on the plate (not on top of it). Ensure there are no loose spilled ingredients, readable text, logos, or brand names.",
+      "garnish_notes": [
+        "Lemon wedge is present but incorrectly placed on top of the cutlet instead of beside it."
+      ],
+      "judge_ms": 9632,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "027_b1_s9_20261228-121541_i8y.png",
+      "sha256": "628a31e8089fbe64dbbc5adb60df7b8cd97b9ec93b683a4db26170b8e006423e",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'with the rib bone' is missing: no rib bone is visible on the cutlet. The lemon wedge is resting on top of the cutlet instead of beside it. There appears to be a white dusting (like powdered sugar or flour) on the surface of the cutlet, which is not part of the brief."
+      ],
+      "fix": "Illustrate a whole, thin, bone-in veal cotoletta alla milanese lying flat on the plate with the rib bone clearly visible. Ensure an even golden breadcrumb crust across the whole surface without powdered sugar or flour dusting on the meat. Place the yellow lemon wedge beside the cutlet on the plate, not on top of it.",
+      "garnish_notes": [
+        "Lemon wedge is present but placed on top of the cutlet rather than beside it."
+      ],
+      "judge_ms": 11764,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "027_b1_s10_20261228-121543_t5w.png",
+      "sha256": "74f7e0e7a7bc142f4f7e661cf0894b59c49536891e1b5d33ed07ed92da6b57a2",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The cotoletta is missing the rib bone \u2014 the brief requires a whole thin cotoletta alla milanese with the rib bone visible, but the cutlet shown appears boneless with no bone extending from the meat.",
+        "There appears to be readable text or a watermark in the bottom-left corner of the image, which violates the 'must not show readable text or letters' rule."
+      ],
+      "fix": "Generate an image of a whole thin bone-in cotoletta alla milanese with the rib bone clearly visible, lying flat on the plate, with an even golden breadcrumb crust across its whole surface. Ensure no readable text, logos, or watermarks appear anywhere in the frame.",
+      "garnish_notes": [
+        "The lemon shown is whole rather than a wedge (garnish form differs from brief, but garnish issues are not a RETRY reason).",
+        "Green herbs appear on the table behind the plate, not on the dish itself."
+      ],
+      "judge_ms": 16124,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "027_b1_s11_20261228-121545_1df.png",
+      "sha256": "f5dab4be77a3601e1c895a09ec0b451e00866f4c8baeca3bbba90f6a8ac4d05b",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole thin cotoletta alla milanese with the rib bone' is missing \u2014 the image shows a boneless breaded cutlet with no visible rib bone, and it appears thicker than 'thin'."
+      ],
+      "fix": "Regenerate with a whole thin bone-in veal cutlet (rib bone clearly visible) lying flat on the plate, covered in an even golden finely crumbed breadcrumb crust. Keep the lemon wedge on the plate beside the cutlet, not on the table.",
+      "garnish_notes": [
+        "The yellow lemon wedge is present but sits on the table beside the plate rather than on the plate beside the cutlet."
+      ],
+      "judge_ms": 9303,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "027_b1_s12_20261228-121547_bau.png",
+      "sha256": "13011b7221673e021a12bbbac444149e727b67dfe05d39b4add1bcb9413f8793",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The cutlet shows no rib bone; the brief requires a whole cotoletta alla milanese with the rib bone visible."
+      ],
+      "fix": "Change the image prompt to specify a bone-in cotoletta alla milanese with the rib bone clearly attached and visible, lying flat on the plate.",
+      "garnish_notes": [
+        "A yellow lemon wedge is present on the wooden table beside the plate, but it is not resting on the dish beside the cutlet as the brief describes."
+      ],
+      "judge_ms": 8101,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "027_b1_s13_20261228-121549_2oc.png",
+      "sha256": "defbe6386e1c4b01b4081743551fbf07facafd88a44db445a842163e7ad1c3c1",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'with the rib bone' is missing or not visible. The image shows a breaded cutlet, but no rib bone is present on the cotoletta as required by the brief."
+      ],
+      "fix": "Regenerate the image showing a bone-in cotoletta alla milanese (costoletta) with the rib bone clearly visible attached to the meat, lying flat on the plate with an even golden breadcrumb crust.",
+      "garnish_notes": [
+        "The yellow lemon wedge is present and correctly resting beside the cutlet on the plate."
+      ],
+      "judge_ms": 8387,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "027_b1_s14_20261228-121552_auq.png",
+      "sha256": "3b3dc846dd3251994f46512da4fa64662dda3f541feed76cfad1fabb36740667",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'with the rib bone' is missing: the cutlet appears to be a boneless breaded escalope rather than a cotoletta alla milanese with the rib bone visible."
+      ],
+      "fix": "Change the image prompt to specify a bone-in veal cutlet (costoletta) with the rib bone clearly visible, lying flat on the plate, covered in an even golden breadcrumb crust.",
+      "garnish_notes": [
+        "Lemon is present on the plate beside the cutlet (a lemon half and a lemon slice/wedge), though the brief specifies a single yellow lemon wedge."
+      ],
+      "judge_ms": 8807,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "027_b2_s15_20261228-125425_0s5.png",
+      "sha256": "663855f792a0209d2299662bcd52b8971da3ad8ac94d9daaf19f3872bd1e468c",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole thin cotoletta alla milanese with the rib bone' is not met: no rib bone is visible on the cutlet, and the piece appears thick and rectangular rather than thin."
+      ],
+      "fix": "Change the image prompt to explicitly require a thin veal cotoletta with the rib bone clearly visible and lying flat on the plate, ensuring the bone is not obscured and the cutlet is not overly thick.",
+      "garnish_notes": [
+        "The yellow lemon wedge is present and correctly resting beside the cutlet on the plate."
+      ],
+      "judge_ms": 11414,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "027_b2_s16_20261228-125427_ocy.png",
+      "sha256": "cafff50ca365a863ac8afeac3628346bb88f05cb94e987099fa5a97da65a888a",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'with the rib bone' is missing or not visible \u2014 the cotoletta appears to be a boneless breaded cutlet rather than a bone-in veal chop with the rib bone showing."
+      ],
+      "fix": "Change the image prompt to specify a bone-in cotoletta with the rib bone clearly visible and lying flat on the plate (e.g., \"a whole thin bone-in veal cotoletta alla milanese with the rib bone showing, lying flat on the plate\").",
+      "garnish_notes": [
+        "A yellow lemon wedge is present and correctly resting on the plate beside the cutlet."
+      ],
+      "judge_ms": 8136,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "027_b2_s17_20261228-125429_hls.png",
+      "sha256": "f3c5b0aa3d0db6810831fe63b96fd4aba85d660caab385fdfa7d8f78cef24ff7",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "A lemon wedge is placed on the wooden surface outside the plate, which violates the requirement that all edible ingredients must be served in the dish with nothing spilled outside."
+      ],
+      "fix": "Remove the lemon wedge from the table surface so that only the lemon wedge on the plate beside the cutlet remains.",
+      "garnish_notes": [
+        "A lemon wedge is present on the plate beside the cutlet."
+      ],
+      "judge_ms": 15824,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "027_b2_s18_20261228-125431_os1.png",
+      "sha256": "ef47d620e7666f295f706eb95edd0d370e838017c115af105890402937843dac",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The cotoletta is missing the required rib bone (a defining component).",
+        "The cutlet appears thick rather than a whole thin cotoletta lying flat."
+      ],
+      "fix": "Change the image prompt to show a thin, whole bone-in cotoletta alla milanese lying flat on the plate with the rib bone clearly visible, an even golden breadcrumb crust across the whole surface, and a lemon wedge resting beside it on the plate.",
+      "garnish_notes": [
+        "The yellow lemon wedge is present on the plate beside the cutlet."
+      ],
+      "judge_ms": 7526,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "027_b2_s19_20261228-125433_003.png",
+      "sha256": "e8dd5a2264ee36622ad4732f38c7496cf4f1239d978053450ae3b12c1e20f934",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The cutlet is missing the rib bone; the image shows a boneless breaded cutlet, but the brief requires a whole thin cotoletta alla milanese with the rib bone attached, lying flat on the plate."
+      ],
+      "fix": "Regenerate the image so the cotoletta clearly includes the rib bone while keeping the even golden breadcrumb crust, the thin cutlet lying flat on the plate, and the lemon beside it.",
+      "garnish_notes": [
+        "The garnish is a whole lemon rather than a lemon wedge, but garnish issues are a PASS with a note, not a RETRY."
+      ],
+      "judge_ms": 5460,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "027_b2_s20_20261228-125435_i64.png",
+      "sha256": "592822a0831d567db0f821760dec0129b2b8500eab53df0fb4026d53d97f6efc",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole thin cotoletta alla milanese with the rib bone' is not satisfied: the cutlet shown appears boneless, and no rib bone is visible on or attached to the meat."
+      ],
+      "fix": "Change the image prompt to specify a bone-in cotoletta alla milanese (veal chop) with the rib bone clearly visible and intact, lying flat on the plate, keeping the even golden breadcrumb crust and the lemon wedge garnish on the plate beside the cutlet.",
+      "garnish_notes": [
+        "A yellow lemon wedge is present, resting on the plate beside the cutlet."
+      ],
+      "judge_ms": 7394,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "027_b2_s21_20261228-125437_8ib.png",
+      "sha256": "9b4c01d04549a4e001d5ad0225f9b1b4f63f850188b6e63d6d4ff172ba990e94",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole thin cotoletta alla milanese with the rib bone' is not met: the cutlet shown appears to be boneless, and no rib bone is visible on or protruding from the meat."
+      ],
+      "fix": "Change the image prompt to explicitly require a bone-in cotoletta (veal chop) with the rib bone clearly visible and lying flat alongside the breaded meat, while keeping the even golden breadcrumb crust and the lemon wedge beside it on the plate.",
+      "garnish_notes": [
+        "The yellow lemon wedge is present and correctly resting beside the cutlet on the plate."
+      ],
+      "judge_ms": 7208,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "027_b2_s22_20261228-125439_sgu.png",
+      "sha256": "8bb90ec3fa32f1dcf2230aef19d0ea3d4af2b711b0be49b6c770cdb003eb9173",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The cotoletta shows no visible rib bone; it appears to be a boneless cutlet or the bone is hidden, so the defining component 'whole thin cotoletta alla milanese with the rib bone' is missing.",
+        "Lemon wedges are sitting on the wooden table outside the plate. This violates the 'Must not show' rule: everything edible must be served in the dish, with no loose ingredients outside it."
+      ],
+      "fix": "Regenerate the image so the cotoletta alla milanese is whole and thin with the rib bone clearly visible, lying flat on the plate with an even golden breadcrumb crust. Place the yellow lemon wedge on the plate beside the cutlet (on the dish), and remove any lemon wedges or other edible items from the table surface outside the plate.",
+      "garnish_notes": [],
+      "judge_ms": 16488,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "027_b3_s23_20261228-131005_sa6.png",
+      "sha256": "5a35822d393cba91fba6c1b7ed570a0a881ab71b0f556aecb8d4ebb388b6c167",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows a slice of bread or toast, not a cotoletta alla milanese. There is no rib bone, and the item is not a whole thin veal cutlet lying flat on the plate. The golden surface is bread crust, not an even golden breadcrumb crust across a cutlet. The lemon wedge garnish is also absent."
+      ],
+      "fix": "\"Replace the bread slice with a whole thin cotoletta alla milanese (veal cutlet with the rib bone attached) lying flat on the plate, covered in an even golden, crisp, finely crumbed breadcrumb crust across its whole surface. Add a yellow lemon wedge resting beside the cutlet on the plate.\"",
+      "garnish_notes": [
+        "No lemon wedge is visible on or beside the dish."
+      ],
+      "judge_ms": 9670,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "027_b3_s24_20261228-131007_f65.png",
+      "sha256": "47899b9ec26ab20519f94edd81ce9051c68cbdf984964147fb462fc880bc6097",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole thin cotoletta alla milanese with the rib bone' is not satisfied: the cutlet is shown, but no rib bone is visible."
+      ],
+      "fix": "Adjust the image prompt to explicitly require a visible rib bone attached to and protruding from the cotoletta, lying flat on the plate with an even golden breadcrumb crust across its whole surface.",
+      "garnish_notes": [
+        "Yellow lemon wedge resting beside the cutlet is present and correctly placed as garnish."
+      ],
+      "judge_ms": 6167,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "027_b3_s25_20261228-131009_x9c.png",
+      "sha256": "ca04976668d6d1c6eb3acc0fe14b2bb86da712332a3337429e1571ede5d8d1a0",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The main item is not a cotoletta alla milanese with the rib bone; it appears to be a slice of toasted bread or French toast rather than a thin veal cutlet.",
+        "No rib bone is visible on the dish.",
+        "There is no even golden breadcrumb crust; the surface looks like toasted bread instead of a crisp, finely crumbed breading across the whole surface."
+      ],
+      "fix": "Regenerate the image showing a whole thin cotoletta alla milanese with the rib bone intact, lying flat on the plate, covered in an even golden, crisp, finely crumbed breadcrumb crust across its whole surface, with a yellow lemon wedge resting beside it.",
+      "garnish_notes": [
+        "The yellow lemon wedge is present and correctly positioned beside the cutlet."
+      ],
+      "judge_ms": 7605,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "027_b3_s26_20261228-131011_z30.png",
+      "sha256": "f5db318dc4b55d634010f145e2b7fd3fb6634087181a7ddf9f0db03c477fb870",
+      "gen_s": 2.27,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component is missing: the cotoletta has no visible rib bone. The brief requires a whole thin cutlet with the rib bone attached, lying flat on the plate."
+      ],
+      "fix": "Change the image prompt to specify a whole thin veal cotoletta with the rib bone clearly attached and visible, lying flat on the plate, with an even golden breadcrumb crust across its whole surface.",
+      "garnish_notes": [
+        "A yellow lemon wedge is present beside the cutlet on the plate, matching the garnish component."
+      ],
+      "judge_ms": 7577,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "027_b3_s27_20261228-131013_6ix.png",
+      "sha256": "9664c1aa1912296ce1c295d0e516c5e31715b4724571b7bca630bbe6848bdadc",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The cotoletta is missing the rib bone; the image shows a boneless breaded cutlet rather than a whole thin bone-in cotoletta alla milanese with the rib bone visible."
+      ],
+      "fix": "Regenerate with a whole thin bone-in cotoletta alla milanese lying flat on the plate, the rib bone clearly attached and visible, with an even golden breadcrumb crust across its whole surface.",
+      "garnish_notes": [],
+      "judge_ms": 10583,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "027_b3_s28_20261228-131015_4xx.png",
+      "sha256": "68c0571225e4bd58a80b38f8deb98f5639755ce2bcc8824343b3eccef0482ffd",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'with the rib bone' is missing or not clearly visible: the breaded cutlet appears to be boneless, whereas cotoletta alla milanese must show a rib bone."
+      ],
+      "fix": "Change the image prompt to specify a bone-in cotoletta with a clearly visible rib bone, characteristic of cotoletta alla milanese, lying flat on the plate with an even golden breadcrumb crust.",
+      "garnish_notes": [
+        "The yellow lemon wedge is present and correctly resting beside the cutlet on the plate."
+      ],
+      "judge_ms": 7925,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "027_b3_s29_20261228-131017_f1z.png",
+      "sha256": "0f24d0a215e876efd15a81831751034211095cd306ca0969d3bc0e167a0adfe2",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole thin cotoletta alla milanese with the rib bone' is not satisfied: the cutlet is shown without any visible rib bone."
+      ],
+      "fix": "Regenerate the image so the cotoletta alla milanese clearly includes the rib bone while lying flat on the plate, keeping the even golden breadcrumb crust and the lemon wedge garnish on the plate.",
+      "garnish_notes": [
+        "Lemon wedges are present on the plate beside the cutlet (garnish requirement met)."
+      ],
+      "judge_ms": 6910,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "027_b3_s30_20261228-131020_y5q.png",
+      "sha256": "e0f8ca7d7df0fd7cd9b4967d84dd8573e1ad3ab5fd8ee6c64c5945bb814bf86e",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The cotoletta shows no visible rib bone; the brief requires a whole cutlet with the rib bone attached."
+      ],
+      "fix": "Regenerate the image so the cotoletta alla milanese clearly includes the rib bone while lying flat on the plate, with an even golden breadcrumb crust across the whole surface.",
+      "garnish_notes": [
+        "A lemon wedge is present but is resting on top of the cutlet rather than beside it."
+      ],
+      "judge_ms": 9558,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Sottile e dorata, senza scorciatoie!",
+    "en": "Thin and golden, no shortcuts!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 49.1,
+      "usd_per_hour": 1.5,
+      "usd": 0.0205
+    }
+  ],
+  "gpu_total_usd": 0.0205,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}

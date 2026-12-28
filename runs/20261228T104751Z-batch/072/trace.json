@@ -1,0 +1,181 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/072",
+  "record": {
+    "id": "072",
+    "recipe": "goulasch friulano",
+    "region": "friuli",
+    "course": "secondo",
+    "key_ingredients": "paprika beef stew; deep red-brown; polenta",
+    "plating": "deep red stew; paprika sheen; polenta wedge beside",
+    "hot": "hot",
+    "voice_line": "La paprika arriva fino a Trieste!",
+    "components": "D: goulasch friulano, chunks of tender beef in a thick deep red-brown paprika stew; D: a red dust of paprika over the surface of the sauce; D: a golden polenta wedge set beside the stew"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: goulasch friulano, chunks of tender beef in a thick deep red-brown paprika stew; a red dust of paprika over the surface of the sauce; a golden polenta wedge set beside the stew. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "goulasch friulano, chunks of tender beef in a thick deep red-brown paprika stew",
+      "a red dust of paprika over the surface of the sauce",
+      "a golden polenta wedge set beside the stew"
+    ],
+    "garnish": []
+  },
+  "plan": {
+    "negative_prompt": "pasta, sausages, thin watery soup, mashed potatoes, corn on the cob, fresh red bell peppers",
+    "motion_prompt": "The camera pulls back slowly from a close-up of the deep red-brown paprika stew, its glossy paprika sheen glinting softly while thin wisps of steam rise in flat paper-cutout curls from the hot dish. As the view widens, a flat 2d nonna steps into the frame from one side along one simple path, her apron and skirt swinging lightly with each small cutout step, headscarf swaying gently. She stops beside the stew and leans into a light, living bow \u2014 a soft nod with shoulders and apron swaying together \u2014 then straightens with a small warm bounce, never settling into a still pose. Everything remains softly painted and two-dimensional, flat moves throughout, no solid 3d depth, one continuous five-second path from dish close-up to her gentle bow.",
+    "caption_en": "The paprika comes all the way to Trieste!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "072_b1_s7_20261228-122804_q4b.png",
+      "sha256": "68d868ade59fa156832e290232086ba128ae1919afb9ab0cf09d81dd80a4eb2b",
+      "gen_s": 2.15,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [],
+      "judge_ms": 9902,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "072_b1_s8_20261228-122806_pbz.png",
+      "sha256": "b018aa2d9fc85b9e245106366310e5d3136a903775db45230f8e9d1534df822a",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "072_b1_s9_20261228-122808_epl.png",
+      "sha256": "e87a818ca76b09d9da65d20762db03bd0bf881ba12de502c81322c3594511748",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "072_b1_s10_20261228-122810_iy7.png",
+      "sha256": "b6fff026e02cba972b906691d158860917dd359b89c5ca84af9fa1e575f88511",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "072_b1_s11_20261228-122812_3va.png",
+      "sha256": "c38e576f9eb25d71b7fb8d75ce90cc6a0544348c0c882a04e6344a2c8c6f5468",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "072_b1_s12_20261228-122814_3zg.png",
+      "sha256": "d2d9075e89905a3bf4c11acb01203a7541abde926debfbe3cc09bfe3ac12287a",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "072_b1_s13_20261228-122816_dra.png",
+      "sha256": "c0e963860edb1bc2344cb1d56a1a6c47da6dfd0c21df1b3356a392bce0709bb9",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "072_b1_s14_20261228-122819_a10.png",
+      "sha256": "3276b43c43b5c97bf96ba66074d8690f273b81828227079f42da50e3aa1fe791",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "La paprika arriva fino a Trieste!",
+    "en": "The paprika comes all the way to Trieste!",
+    "duration_s": 2.0,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,000\nLa paprika arriva fino a Trieste!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,000\nThe paprika comes all the way to Trieste!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "072/media/072_b1_s7_20261228-122804_q4b.png"
+    },
+    "batches": 1
+  }
+}

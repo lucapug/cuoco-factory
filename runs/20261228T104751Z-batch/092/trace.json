@@ -1,0 +1,499 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/092",
+  "record": {
+    "id": "092",
+    "recipe": "fregola con arselle",
+    "region": "sardegna",
+    "course": "primo",
+    "key_ingredients": "toasted pasta pearls; clams; saffron yellow",
+    "plating": "mound of toasted pasta pearls; open clams scattered through; saffron yellow",
+    "hot": "hot",
+    "voice_line": "Perle tostate, mare dentro!",
+    "components": "D: fregola, small round pasta pearls with a rough toasted surface, piled into a mound; D: open clam shells scattered through the pearls, their halves gaping to show the meat; D: saffron yellow suffusing the pearls, deep golden tones across the mound; G: chopped green parsley leaves scattered between the fregola pearls and the clams"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: fregola, small round pasta pearls with a rough toasted surface, piled into a mound; open clam shells scattered through the pearls, their halves gaping to show the meat; saffron yellow suffusing the pearls, deep golden tones across the mound; chopped green parsley leaves scattered between the fregola pearls and the clams. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "fregola, small round pasta pearls with a rough toasted surface, piled into a mound",
+      "open clam shells scattered through the pearls, their halves gaping to show the meat",
+      "saffron yellow suffusing the pearls, deep golden tones across the mound"
+    ],
+    "garnish": [
+      "chopped green parsley leaves scattered between the fregola pearls and the clams"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "jewelry pearls, pearl necklace, oysters, mussels, toast bread, decorative seashells, starfish, beach sand",
+    "motion_prompt": "The clip opens on a close-up of the saffron-yellow mound of toasted pasta pearls, open clams nestled through it, thin curls of steam rising and drifting. Over the five seconds the camera pulls back in one smooth, steady move. As the frame widens, the flat 2D nonna walks in from the side with a light paper-cutout step, shawl and apron swaying softly. She stops beside the dish, leans toward the steam with a small in-breath, then settles into a gentle living bow \u2014 a soft dip at the waist, shoulders breathing, hands folded \u2014 easing back up just slightly and holding the warm bow to the last frame. Everything keeps moving throughout: curling steam, cutout sway, no stiff freeze, no theatrical flourish.",
+    "caption_en": "Toasted pearls, the sea inside!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "092_b1_s7_20261228-123335_0nh.png",
+      "sha256": "0b1c84c76733927f9be41cbfd409f1870eb2b784e2b1e8cc61f808752572804f",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: open clam shells are not visible anywhere in the dish; the brief requires them scattered through the fregola pearls with gaping halves showing the meat.",
+        "Must-not-show violation: substantial bunches/heaps of loose fresh herbs are on the table surface around the dishes, not just a light dusting around the plate rim."
+      ],
+      "fix": "Regenerate with open clam shells scattered through the fregola mound, their halves gaping to reveal the meat. Keep the saffron-yellow fregola piled in a mound. Remove all loose herb piles from the table/board so that no edible ingredients appear outside the serving dish; chopped parsley may remain only as a light garnish on the dish itself.",
+      "garnish_notes": [
+        "Chopped green parsley is present on the dish."
+      ],
+      "judge_ms": 8391,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "092_b1_s8_20261228-123337_ixd.png",
+      "sha256": "9d26440804b0c77dc3d4ac0bb822d491b6b6f8098578e37f5a2bb2e7fd36ddf1",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clam shells are visible in the dish; the brief requires open clam shells with gaping halves showing the meat, scattered through the fregola pearls.",
+        "The pasta appears to be a ruffled/curly shape rather than small round toasted fregola pearls with a rough toasted surface.",
+        "There appear to be loose green herb pieces on the wooden table outside the bowl, which may constitute a spill violation unless it is only a light dusting.",
+        "A large whole herb sprig/leaf sits on top of the dish; the brief allows only chopped green parsley scattered between the pearls and clams, not whole sprigs."
+      ],
+      "fix": "Change the image prompt to show small round toasted fregola pearls with a rough surface piled into a mound, suffused with saffron yellow and deep golden tones. Add open clam shells scattered through the pearls, their halves gaping to show the meat. Use only chopped green parsley scattered between the fregola and clams as garnish (no whole sprigs). Ensure no loose ingredients are spilled on the table outside the bowl, and include no readable text or logos.",
+      "garnish_notes": [
+        "Chopped green parsley is present on the dish, but a large whole herb sprig also appears on top, which is not permitted by the brief."
+      ],
+      "judge_ms": 14385,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "092_b1_s9_20261228-123339_k7s.png",
+      "sha256": "365c692a76aa38be8b87f3320e6fc13c70093d582059c0f9feec9058e0ed3631",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not fregola \u2014 it appears to be a different small curved pasta shape rather than small round toasted pearls piled into a mound.",
+        "Open clam shells are missing entirely; there are no gaping shells showing clam meat scattered through the pasta."
+      ],
+      "fix": "Regenerate the dish using small round fregola pasta pearls with a rough toasted surface, piled into a mound, and add open clam shells scattered through the pearls with their halves gaping to show the meat. Keep the saffron yellow/golden tones across the mound. Keep chopped parsley inside the dish, and remove loose herb leaves from the table surface outside the bowl (only minimal rim dusting is acceptable).",
+      "garnish_notes": [
+        "Chopped green parsley is present inside the dish.",
+        "Loose parsley leaves also appear on the wooden surface outside the bowl, which risks violating the no-spill-outside rule."
+      ],
+      "judge_ms": 13230,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "092_b1_s10_20261228-123341_11a.png",
+      "sha256": "39ece671ea45af256509b2fe78dc736aa14dd87af2262c56656dab62604d0169",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clam shells or clam meat are visible in the fregola mound; the brief requires open clam shells scattered through the pearls with gaping halves showing the meat.",
+        "Must-not-show violation: loose fregola pearls and green herb leaves are scattered on the wooden surface outside the bowl; everything edible must be served in the dish."
+      ],
+      "fix": "Add open clam shells nestled among the fregola pearls with gaping halves showing the meat, and remove all loose pasta and herbs from the table so nothing edible appears outside the bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is present on the dish, scattered over the fregola pearls."
+      ],
+      "judge_ms": 7033,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "092_b1_s11_20261228-123343_6lf.png",
+      "sha256": "6badd3116361eca8d7ac30a2e4973ca57f56a8fb46bf5c06d7378c99ece8a934",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is spiral-shaped (fusilli-like) rather than small round toasted fregola pearls with a rough surface; no open clam shells are visible scattered through the pearls with gaping halves showing meat; the mound lacks the described saffron yellow and deep golden tones on fregola pearls; loose green herbs appear on the table outside the bowl in the bottom right, which is a must-not-show violation"
+      ],
+      "fix": "Change the pasta to small, round, rough-surfaced toasted fregola pearls piled into a mound; add open clam shells with gaping halves showing meat, scattered through the pearls; apply saffron yellow and deep golden tones across the mound; keep chopped green parsley scattered on the dish only; remove any loose ingredients from the table outside the bowl",
+      "garnish_notes": [
+        "Chopped green parsley is present on top of the dish"
+      ],
+      "judge_ms": 5194,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "092_b1_s12_20261228-123345_qtb.png",
+      "sha256": "d1b786b0c6e0d88c8c6007404a7af596896ebb2bd0b173ef6983368229061600",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is spiral/corkscrew-shaped (like fusilli), not small round toasted fregola pearls piled into a mound. The defining component 'fregola, small round pasta pearls with a rough toasted surface' is missing and plainly wrong.",
+        "The clam shells do not clearly appear as open halves gaping to show the meat scattered through the pasta; they look like whole shells rather than gaping open shells integrated through the mound."
+      ],
+      "fix": "Change the image prompt to specify small round toasted fregola pasta pearls (bead-like, not spiral), piled into a mound, with open clam shells scattered throughout showing gaping halves and visible meat, suffused with saffron yellow and deep golden tones. Keep chopped green parsley as garnish scattered between the pearls and clams.",
+      "garnish_notes": [
+        "Chopped green parsley is present on top of the dish, though it appears more as a heap on top than scattered between the pearls and clams."
+      ],
+      "judge_ms": 6265,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "092_b1_s13_20261228-123348_1xs.png",
+      "sha256": "7b278e99402b339970b16c82b516618eaed72cff92ee6755bc0705eb0224ed3d",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is spiral-shaped fusilli, not small round toasted fregola pearls piled into a mound.",
+        "No open clam shells are visible in the dish; the brief requires scattered open clam shells with gaping halves showing the meat."
+      ],
+      "fix": "Regenerate with small round toasted pasta pearls (fregola) piled in a mound, open clam shells scattered through the pearls with gaping halves showing meat, and saffron-yellow deep golden tones across the mound. Keep chopped parsley as garnish scattered through the dish.",
+      "garnish_notes": [
+        "Chopped green parsley is present and scattered through the dish."
+      ],
+      "judge_ms": 4363,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "092_b1_s14_20261228-123350_9k6.png",
+      "sha256": "6b43a5b1c345a80dfa53c9822c5c71fa3fe0741d046c980154ba7446a9680bb5",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is small spiral/tubular shapes, not fregola (small round toasted pearls piled into a mound)",
+        "No open clam shells are visible in the dish; the brief requires scattered shells with gaping halves showing the meat",
+        "Chopped herbs are spilled in a small heap on the wooden table outside the dish at the bottom left, which violates the 'nothing spilled outside the dish' rule"
+      ],
+      "fix": "Regenerate with fregola\u2014small round toasted Sardinian pasta pearls piled in a mound\u2014mixed through with open clam shells whose gaping halves reveal the meat, all suffused with saffron yellow and deep golden tones. Keep the chopped parsley inside the dish only and remove any herb spill from the table surface.",
+      "garnish_notes": [
+        "Chopped green parsley is scattered on the dish, but because defining components are missing, this remains a RETRY regardless of garnish status."
+      ],
+      "judge_ms": 7818,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "092_b2_s15_20261228-125910_dpf.png",
+      "sha256": "7271c991313de90c447f00688fc6db2612c14e25a6b2c9ca306b3028fd2fd7e0",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is spiral-shaped (fusilli/rotini), not small round toasted fregola pearls piled into a mound.",
+        "No open clam shells are visible; there are no gaping shell halves showing clam meat scattered through the pasta.",
+        "There are loose parsley sprigs and leaves on the wooden table outside the bowl, which violates the 'no loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Change the image prompt to specify small round toasted fregola pearls piled in a mound, with open clam shells scattered through the pearls (halves gaping to show meat), saffron yellow and deep golden tones suffusing the mound, and chopped parsley scattered inside the dish only\u2014with no loose herbs or ingredients on the table surface outside the bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is present on the dish, but the defining components (fregola and clams) are missing or incorrect, so this is a RETRY regardless of garnish."
+      ],
+      "judge_ms": 6495,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "092_b2_s16_20261228-125912_871.png",
+      "sha256": "d4866d8681b9728c9c07c97154b83b3fa35e02233e536c06456a3bd9c02f9a64",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "No open clam shells are visible anywhere in the dish; the defining requirement for clam shells scattered through the fregola is missing entirely.",
+        "The pasta does not appear to be small round fregola pearls with a rough toasted surface; the shapes look like a different pasta form.",
+        "There appear to be loose dark specks (possible spilled herbs or spices) on the wooden table outside the bowl in the bottom-left corner, which violates the no-spill-outside-the-dish rule."
+      ],
+      "fix": "Regenerate the image showing a mound of small round toasted fregola pearls with open clam shells scattered through them, gaping to show the meat, suffused with saffron yellow and deep golden tones. Ensure no loose ingredients are spilled on the table surface outside the bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is present and scattered through the dish, matching the brief."
+      ],
+      "judge_ms": 10598,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "092_b2_s17_20261228-125914_tlh.png",
+      "sha256": "fe773a47ee3c4f8315524fa833af3fd259b7d18e72ff0cfdd680f686512c3e2c",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: open clam shells with gaping halves showing the meat are not visible anywhere in the dish. The image shows fregola pearls and chopped green herbs, but no clams at all."
+      ],
+      "fix": "Add open clam shells scattered through the fregola pearls, with their halves gaping to show the clam meat, integrated into the mound rather than placed beside it.",
+      "garnish_notes": [
+        "Chopped green parsley leaves are present and scattered through the fregola pearls on the dish."
+      ],
+      "judge_ms": 6663,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "092_b2_s18_20261228-125916_f6w.png",
+      "sha256": "d2d1f5481888944390f57d4deb7d69bb4deecbb36b1220e9ebb3ac27716c900b",
+      "gen_s": 2.16,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is spiral-shaped (fusilli-like), not small round toasted fregola pearls piled into a mound.",
+        "No open clam shells are visible; the defining component of gaping clam halves showing meat is missing entirely.",
+        "Loose green herb leaves are scattered on the wooden table outside the dish, which violates the 'must not show loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Regenerate with small round, rough-textured toasted fregola pearls piled in a mound, mixed with open gaping clam shells showing the meat, suffused with saffron yellow and deep golden tones. Keep chopped parsley only within the dish as garnish, and remove all loose leaves or ingredients from the table surface around the bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is present on top of and scattered through the dish, matching the brief's garnish component."
+      ],
+      "judge_ms": 5298,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "092_b2_s19_20261228-125919_hvd.png",
+      "sha256": "6f9d89077e6c090374a514880fa44706e8accb44ef527e579869d4c63e667b7f",
+      "gen_s": 2.48,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: open clam shells with gaping halves showing meat are not scattered through the fregola pearls inside the dish. The visible clam shells are outside the bowl on the table.",
+        "Must not show: loose clam shells and parsley leaves are spilled on the wooden table around the bowl (edible ingredients outside the dish).",
+        "Garnish issue: large parsley sprigs/leaves appear around and outside the bowl; brief specifies chopped leaves scattered between the pearls and clams inside the dish."
+      ],
+      "fix": "Regenerate the image so that open clam shells (halves gaping to show the meat) are tossed through and nestled among the fregola pearls inside the bowl. Remove all loose shells and herb leaves from the table surface; keep all edible components inside the dish. Keep chopped green parsley scattered within the mound, not as sprigs outside the bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is present on the dish, but large parsley leaves are also spilled outside the bowl on the table."
+      ],
+      "judge_ms": 7657,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "092_b2_s20_20261228-125921_rnl.png",
+      "sha256": "2f2ca43860a66298865a40a4fc262f8e9a2ff240010906b381b58a314102f222",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is spiral-shaped (fusilli/rotini), not small round toasted fregola pearls piled into a mound.",
+        "Open clam shells with gaping halves showing the meat are completely absent from the dish."
+      ],
+      "fix": "Regenerate the image with small round, rough-textured toasted fregola pasta pearls piled into a mound in the bowl. Scatter open clam shells through the fregola with their halves gaping to reveal the meat. Keep the saffron yellow/golden coloring and the bowl on the wooden table setting.",
+      "garnish_notes": [
+        "Chopped green parsley is present on top of the dish."
+      ],
+      "judge_ms": 6078,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "092_b2_s21_20261228-125923_5u8.png",
+      "sha256": "64957dea9a831dd3c2690b08fe143bbce073bb986c8a90ea5f2f8b0e4c0a60bf",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is spiral-shaped (fusilli-like), not small round toasted fregola pearls piled into a mound.",
+        "No open clam shells are present in the dish; the brief requires gaping clam halves showing the meat scattered through the fregola."
+      ],
+      "fix": "Change the image prompt to specify small round toasted fregola pasta pearls heaped in a mound, with open clam shells scattered through the pearls and their halves gaping to reveal the meat. Add saffron yellow coloring suffusing the pearls with deep golden tones across the mound. Keep chopped green parsley as a garnish scattered on the dish only, not on the table around it.",
+      "garnish_notes": [
+        "Chopped green parsley is present on the dish, but additional parsley leaves appear on the table outside the bowl, which should be removed."
+      ],
+      "judge_ms": 6123,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "092_b2_s22_20261228-125925_vas.png",
+      "sha256": "25e4fce0496f0bb227feaec97d8d888dd1a56585540bd85f8f8cb6fdc9a4af00",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is spiral-shaped (fusilli/cavatappi-type extruded pasta), not small round toasted fregola pearls with a rough surface piled into a mound.",
+        "No open clam shells are visible; the defining component requiring gaping clam halves showing meat scattered through the pearls is missing."
+      ],
+      "fix": "Change the image prompt to specify small round, rough-textured toasted fregola pearls (couscous-sized) piled into a mound, suffused with saffron yellow/deep golden tones, with open clam shells (valves gaping to reveal the meat) scattered and nestled among the pearls; retain the scattered chopped green parsley garnish.",
+      "garnish_notes": [
+        "Chopped green parsley is present and scattered through the dish."
+      ],
+      "judge_ms": 5954,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "092_b3_s23_20261228-131234_bnc.png",
+      "sha256": "65b8e6adf59bb03a9b270a837ce9ecc0933999b5e2dd71afde466b50c9d43dbb",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is spiral-shaped (fusilli/rotini) rather than small round fregola pearls with a rough toasted surface piled into a mound.",
+        "No open clam shells are visible scattered through the pearls; the brief requires gaping clam halves showing the meat.",
+        "Loose green herbs are spilled on the wooden table outside the dish, which is a Must-not-show violation."
+      ],
+      "fix": "Change the image prompt to show small round toasted fregola pearls piled in a mound, with open clam shells scattered through the pearls and their halves gaping to show the meat. Keep the saffron yellow/golden tones. Keep chopped parsley inside the dish only, and remove all loose herb spills from the table surface.",
+      "garnish_notes": [
+        "Chopped green parsley is present on and between the pasta, though it is on the wrong pasta shape."
+      ],
+      "judge_ms": 5537,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "092_b3_s24_20261228-131236_5jo.png",
+      "sha256": "7252c67232ff6c097ebb4f1340434deb563b60b93b126adbd64848c1920f0fbd",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is spiral/ribbon-shaped (resembling fusilli), not small round fregola pearls with a rough toasted surface piled into a mound.",
+        "Loose ingredients (chopped green herbs and a single pasta piece) are visible on the wooden table outside the dish, violating the rule that everything edible must be served in the dish."
+      ],
+      "fix": "Regenerate with small, round, toasted fregola pearls (couscous-like) piled into a mound, suffused with saffron yellow/deep golden tones. Keep open clam shells integrated within the pearls. Remove all loose herbs and pasta from the table surface so nothing edible sits outside the bowl. Chopped parsley may remain as garnish inside the dish.",
+      "garnish_notes": [
+        "Chopped green parsley is present on the dish (including a larger sprig on top)."
+      ],
+      "judge_ms": 7409,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "092_b3_s25_20261228-131238_a7i.png",
+      "sha256": "838226f14899bf270db60fc003be2aaf4764bffe45d918dc7d5a1c45fa39cad4",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is not fregola: it appears to be a shell-shaped or ear-shaped pasta (like orecchiette/cavatelli), not small round toasted pearls with a rough surface piled into a mound.",
+        "No open clam shells are visible anywhere in the dish; the brief requires gaping clam halves showing the meat, scattered through the fregola pearls."
+      ],
+      "fix": "Regenerate with small round toasted fregola pearls piled in a mound, open clam shells (halves gaping to show the meat) scattered through the pearls, and saffron yellow/deep golden tones suffusing the mound. Keep the chopped green parsley garnish.",
+      "garnish_notes": [
+        "Chopped green parsley is present on the dish."
+      ],
+      "judge_ms": 5233,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "092_b3_s26_20261228-131242_a29.png",
+      "sha256": "2afa903516ab41388b588796cd8330d4a1b997365fa74730f17b04aa9e7b0dae",
+      "gen_s": 4.42,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clam shells are visible scattered through the fregola pearls; the brief requires gaping clam halves showing the meat mixed into the mound."
+      ],
+      "fix": "Regenerate the image so that open clam shells with gaping halves revealing the clam meat are clearly scattered through and nestled among the fregola pearls, rather than the mound containing only pasta pearls.",
+      "garnish_notes": [
+        "Parsley is present (both a top sprig and scattered chopped leaves), satisfying the garnish component."
+      ],
+      "judge_ms": 6759,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "092_b3_s27_20261228-131244_o4w.png",
+      "sha256": "a05e3a619f1e80b8748231f4a6b8965a61c8626f0cf06112b23b0324c17bea89",
+      "gen_s": 2.0,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Chopped green parsley is present and scattered throughout the fregola and clams, with a larger parsley sprig on top."
+      ],
+      "judge_ms": 8397,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "092_b3_s28_20261228-131246_utj.png",
+      "sha256": "ca0eadd64152ddbaa342c7f98fcf7138bf9960c8722e67de2f4ea2319a554928",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "092_b3_s29_20261228-131248_muf.png",
+      "sha256": "d480389cd18269b3d61b7d629bde430723ecde5bf976a904e0d5fe68549df312",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "092_b3_s30_20261228-131250_702.png",
+      "sha256": "dbedbf3d6eb614af8480e0d780018362dc7c2dda6b4f9e769ac3c3b5fe18a6ba",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Perle tostate, mare dentro!",
+    "en": "Toasted pearls, the sea inside!",
+    "duration_s": 1.9,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,900\nPerle tostate, mare dentro!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,900\nToasted pearls, the sea inside!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 51.9,
+      "usd_per_hour": 1.5,
+      "usd": 0.0216
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0287,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 27,
+      "path": "092/media/092_b3_s27_20261228-131244_o4w.png"
+    },
+    "batches": 3
+  }
+}

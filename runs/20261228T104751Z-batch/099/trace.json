@@ -1,0 +1,357 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/099",
+  "record": {
+    "id": "099",
+    "recipe": "cavatelli e fagioli",
+    "region": "molise",
+    "course": "primo",
+    "key_ingredients": "hand-rolled shells; white beans; chili",
+    "plating": "small shell-shaped pasta in a deep bowl; white beans scattered; chili flecks",
+    "hot": "hot",
+    "voice_line": "Piccole conchiglie, cuore grande!",
+    "components": "D: small hand-rolled cavatelli, short curled shells with a dimpled hollow; D: whole creamy white beans scattered between the shells; D: a mounded toss served in a deep bowl; G: flecks of red chili scattered over the top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: small hand-rolled cavatelli, short curled shells with a dimpled hollow; whole creamy white beans scattered between the shells; a mounded toss served in a deep bowl; flecks of red chili scattered over the top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "small hand-rolled cavatelli, short curled shells with a dimpled hollow",
+      "whole creamy white beans scattered between the shells",
+      "a mounded toss served in a deep bowl"
+    ],
+    "garnish": [
+      "flecks of red chili scattered over the top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "seashells, clam shells, orecchiette, gnocchi",
+    "motion_prompt": "The camera pulls back slowly from a close-up of the deep bowl, steam rising in soft drifting curls over the shell-shaped pasta and scattered white beans. A flat 2d nonna, a paper-cutout figure in her apron, steps gently into frame from the side with small, light steps, her simple form swaying as she moves. She settles beside the bowl and eases into a soft, living bow \u2014 a warm bend at the waist with a gentle breathing sway, never stiff, never theatrical. Flat storybook motion throughout: steam keeps curling, her apron hem keeps drifting lightly; one simple path, five seconds.",
+    "caption_en": "Little shells, big heart!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "099_b1_s7_20261228-123530_34a.png",
+      "sha256": "ce94666b276478cb6dba8c17f224fbd4cd5061423a5700f11b4e72f43bb362a6",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs are scattered over the dish, but the brief does not mention herbs as a permitted component. The only garnish specified is flecks of red chili. Herbs not named in the brief are a 'Must not show' violation when on the dish."
+      ],
+      "fix": "Remove all fresh herb garnish from the dish. Keep only flecks of red chili scattered over the top. Maintain the mounded cavatelli and whole white beans in the deep bowl.",
+      "garnish_notes": [
+        "Red chili flecks are present on top (mixed with the herbs), but because the disallowed herbs are also present, the image must be retried."
+      ],
+      "judge_ms": 12345,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "099_b1_s8_20261228-123532_89q.png",
+      "sha256": "56cf2b073acdb2bb78394d745c62c4e46f7dee005232ee3b05c1de4daa4e6b5c",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves are visible on top of the dish, but the brief does not mention herbs as a component. Herbs are allowed only where the brief names them; only red chili flecks are permitted as garnish."
+      ],
+      "fix": "Remove the fresh green herbs from the top of the dish in the image prompt. Keep the small hand-rolled cavatelli, whole creamy white beans scattered between the shells, and the mounded toss in a deep bowl. Red chili flecks may remain as the only permitted garnish.",
+      "garnish_notes": [
+        "Red chili flecks are scattered over the top."
+      ],
+      "judge_ms": 7663,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "099_b1_s9_20261228-123534_vke.png",
+      "sha256": "435776fac8a752a5e6655b34d212c82a8e1d974be94b50943ad566acb91ccde6",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb sprigs/leaves are visible on top of the dish, but the brief does not include herbs as a component (only red chili flecks are specified as garnish). Herbs are not allowed on the dish unless named in the brief."
+      ],
+      "fix": "Remove the fresh herb garnish from the image prompt. Keep only the red chili flecks scattered over the top as the garnish.",
+      "garnish_notes": [
+        "Red chili flecks appear to be present on top of the dish."
+      ],
+      "judge_ms": 7886,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "099_b1_s10_20261228-123536_eec.png",
+      "sha256": "9099aed0433840d2580d5c9f5f1a13a06f8bfa33152db5085442706aec37cda2",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves are visible on the dish (central garnish), but the brief does not mention herbs and explicitly prohibits unmentioned fresh herb sprigs or leaves on the dish."
+      ],
+      "fix": "\"Remove the fresh herb leaves from the image prompt; keep only the cavatelli, whole white beans, and flecks of red chili scattered on top, mounded in a deep bowl.\"",
+      "garnish_notes": [
+        "Red chili flecks are present on top as required."
+      ],
+      "judge_ms": 11661,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "099_b1_s11_20261228-123538_t4d.png",
+      "sha256": "53d085d3780825ee08283b05d4e7be67aeac3eaa6829ec0da4463bb13ffecdde",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Whole creamy white beans are not clearly visible scattered between the cavatelli shells; the dish appears to be mostly pasta in sauce.",
+        "Fresh green herbs are mounded on top of the dish, but the brief does not name herbs as an allowed component.",
+        "Loose green herb sprigs/leaves are visible outside the bowl on the table surface (bottom right), which violates the rule against ingredients spilled outside the dish."
+      ],
+      "fix": "Regenerate the image so that whole creamy white beans are clearly scattered among the short curled cavatelli shells in a deep bowl. Remove the pile of green herbs from the top of the dish (keep only scattered red chili flecks as the named garnish if desired). Ensure no loose herbs or other ingredients appear on the table/cloth outside the bowl.",
+      "garnish_notes": [
+        "Red chili flecks are visible on top; unauthorized green herbs are also mounded on the dish and spilled outside it."
+      ],
+      "judge_ms": 9206,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "099_b1_s12_20261228-123540_jtf.png",
+      "sha256": "0aa642ec457ebfbdbec06acbba3ef1cb7204b936fa721532b3e1454761e91d83",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves are on top of the dish, but the brief does not mention herbs as an allowed component or garnish; fresh herb sprigs or leaves not named in the brief are a must-not-show violation.",
+        "Red chili flecks appear scattered on the wooden surface outside the bowl; loose ingredients spilled outside the dish are a must-not-show violation unless it is only a light dusting on the rim/table right around the dish."
+      ],
+      "fix": "Remove the green herb leaves from the dish so only the brief-authorized red chili flecks remain as garnish. Ensure all edible ingredients stay inside the deep bowl and clean any spilled chili flakes from the table/board outside the bowl. Keep the cavatelli, white beans, and mounded presentation as shown.",
+      "garnish_notes": [
+        "Red chili flecks are present on top of the dish (garnish requirement met)."
+      ],
+      "judge_ms": 6494,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "099_b1_s13_20261228-123542_ljy.png",
+      "sha256": "cc1e79d71dcb80c91de3cd137a670e17788b0e027afcbf351718c7cd9453a1ea",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs are scattered over the dish, but the brief does not list herbs as an allowed component or garnish; only red chili flecks are named."
+      ],
+      "fix": "Remove the green herbs from the dish. Keep only the red chili flecks as garnish scattered over the cavatelli and beans in the deep bowl.",
+      "garnish_notes": [
+        "Red chili flecks are present and scattered over the top as specified."
+      ],
+      "judge_ms": 6850,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "099_b1_s14_20261228-123544_t4d.png",
+      "sha256": "83acfbc087ed433acdfc33e99817fc4d9b9638481de2d51e46cfd61214d36389",
+      "gen_s": 2.13,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: whole creamy white beans are not visible scattered among the pasta shells.",
+        "Must-not-show violation: fresh herb sprigs (green sprigs) are placed on top of the dish, but herbs are not named in the brief.",
+        "Must-not-show violation: red chili flakes are scattered on the wooden table outside the bowl (loose ingredients outside the dish)."
+      ],
+      "fix": "Adjust the image prompt to include whole white beans scattered through the cavatelli, remove the herb sprigs, and keep all red chili flecks inside the bowl with no spillage on the table surface.",
+      "garnish_notes": [
+        "Red chili flecks are present on top of the dish."
+      ],
+      "judge_ms": 7577,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "099_b2_s15_20261228-130000_w6h.png",
+      "sha256": "03c98f8cf474ae973264a021d48aa14a119c2187df2c919bcfb44d5d04897ed6",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves are visible on and mixed with the dish, but the brief does not mention herbs as a component. Only red chili flecks are specified as garnish, which violates the 'Must not show' rule for unmentioned fresh herbs on the dish."
+      ],
+      "fix": "Remove the fresh herb leaves/sprigs from the image or prompt. The dish should contain only the cavatelli, whole white beans, and red chili flecks as garnish, mounded in a deep bowl, with no other green foliage on top.",
+      "garnish_notes": [
+        "Red chili flecks are present and scattered over the top as specified."
+      ],
+      "judge_ms": 9363,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "099_b2_s16_20261228-130002_2pm.png",
+      "sha256": "915358df9080b3a5b93ce9248362776a0272efd55098de3b95ab980cfa0e6cb5",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: whole creamy white beans are not scattered among the pasta shells; the bowl appears to contain only pasta.",
+        "Must-not-show violation: fresh green herbs are visible on the dish, but herbs are not named in the brief and are not permitted unless specified."
+      ],
+      "fix": "Add whole white beans (cannellini or similar) tossed through and scattered among the cavatelli in the deep bowl. Remove the unmentioned fresh green herbs. Keep the mounded toss in the deep bowl and the red chili flecks as garnish.",
+      "garnish_notes": [
+        "Red chili flecks are present scattered over the top (garnish requirement met)."
+      ],
+      "judge_ms": 8300,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "099_b2_s17_20261228-130004_rym.png",
+      "sha256": "cce52016b91786edf1b94f27e82da1bdfc3ebd9fa471f454c422f2c032ac9240",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "The cavatelli are not clearly rendered as short curled shells with a dimpled hollow; the white pasta shapes look like smooth ovals or beans rather than hand-rolled cavatelli.",
+        "Chopped green herbs are sprinkled over the dish, but herbs are not a named component in the brief and are prohibited under 'Must not show.'"
+      ],
+      "fix": "Regenerate the image so the cavatelli are visibly small, hand-rolled, short curled shells with dimpled hollows tossed among whole creamy white beans in a deep bowl. Remove the unmentioned chopped green herbs from the dish; only red chili flecks may appear as garnish.",
+      "garnish_notes": [
+        "Red chili flecks are present on top (along with a larger red chili piece). Green herbs are present but are not part of the brief and must be removed."
+      ],
+      "judge_ms": 11024,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "099_b2_s18_20261228-130006_fnm.png",
+      "sha256": "c5d3aae4edeccaf04c00311213271beefcc62db5863c30af37ddb02c965208a5",
+      "gen_s": 2.15,
+      "verdict": "RETRY",
+      "problems": [
+        "Whole creamy white beans are not visible among the pasta shells; the defining bean component is missing or not distinguishable.",
+        "A fresh herb sprig sits on top of the dish, but herbs are not named in the brief and violate the 'must not show' rule."
+      ],
+      "fix": "Add whole creamy white beans scattered between the cavatelli shells in the bowl, and remove the fresh herb sprig so only red chili flecks remain as garnish.",
+      "garnish_notes": [
+        "Red chili flecks are present on top of the dish."
+      ],
+      "judge_ms": 5351,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "099_b2_s19_20261228-130008_aa3.png",
+      "sha256": "29cb28debc1705aa0d8e33f560bba61dd3e8e6666be41b396002770e6242ea37",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole creamy white beans scattered between the shells' is missing or not clearly visible; the bowl appears to contain only cavatelli pasta shells without distinct beans mixed in.",
+        "Fresh green herb leaves/sprigs appear on the dish as garnish, but the brief does not mention herbs and lists unmentioned fresh herbs under 'Must not show'."
+      ],
+      "fix": "Adjust the image prompt to include whole white beans (e.g., cannellini) clearly scattered among the cavatelli shells in the deep bowl, and remove the green herbs, keeping only red chili flecks as garnish.",
+      "garnish_notes": [
+        "Red chili flecks are present on top as specified garnish."
+      ],
+      "judge_ms": 9214,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "099_b2_s20_20261228-130010_np7.png",
+      "sha256": "b8512a207ec940cf9d25da79e7efec5a458b698a81695751038d767f7d2fd276",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is folded ring-shaped pasta (like tortellini), not small hand-rolled cavatelli shells with dimpled hollows.",
+        "No whole creamy white beans are visible scattered between the pasta shells.",
+        "Fresh green herb leaves are on the dish, but the brief does not list herbs as a component.",
+        "A whole red chili pepper is lying on the wooden table outside the bowl, which is a loose ingredient outside the dish."
+      ],
+      "fix": "Regenerate the image showing a mounded toss in a deep bowl made of small hand-rolled cavatelli (short curled shells with dimpled hollows) with whole creamy white beans scattered between them. Top with only flecks of red chili. Remove the fresh herbs from the dish and remove the whole chili pepper from the table surface outside the bowl.",
+      "garnish_notes": [
+        "Red chili flecks are scattered over the top of the dish."
+      ],
+      "judge_ms": 7101,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "099_b2_s21_20261228-130012_0aa.png",
+      "sha256": "21695530500e9913042cddc79263f03e402b0477281fe6171715163598c6d51b",
+      "gen_s": 2.1,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No fix needed; image meets brief.",
+      "garnish_notes": [
+        "Red chili flecks are visible scattered over the top of the dish."
+      ],
+      "judge_ms": 5550,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "099_b2_s22_20261228-130014_an9.png",
+      "sha256": "37636d571c164d3fafa8a238b471cffac81553897cbeeca49603c007c6ad671b",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Piccole conchiglie, cuore grande!",
+    "en": "Little shells, big heart!",
+    "duration_s": 2.1,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,100\nPiccole conchiglie, cuore grande!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,100\nLittle shells, big heart!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.9,
+      "usd_per_hour": 1.5,
+      "usd": 0.0137
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0208,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 21,
+      "path": "099/media/099_b2_s21_20261228-130012_0aa.png"
+    },
+    "batches": 2
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/063",
+  "record": {
+    "id": "063",
+    "recipe": "baccal\u00e0 mantecato",
+    "region": "veneto",
+    "course": "antipasto",
+    "key_ingredients": "whipped salt cod; white cream; polenta squares",
+    "plating": "white whipped cloud mound; small golden polenta square leaning beside",
+    "hot": "hot",
+    "voice_line": "Montato a nuvola, a mano!",
+    "components": "D: a white cloud mound of baccal\u00e0 mantecato, the whipped salt cod beaten to a thick pale cream; D: a small golden polenta square leaning against the side of the mound; G: soft peaked ridges across the airy surface of the mound"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a white cloud mound of baccal\u00e0 mantecato, the whipped salt cod beaten to a thick pale cream; a small golden polenta square leaning against the side of the mound; soft peaked ridges across the airy surface of the mound. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a white cloud mound of baccal\u00e0 mantecato, the whipped salt cod beaten to a thick pale cream",
+      "a small golden polenta square leaning against the side of the mound"
+    ],
+    "garnish": [
+      "soft peaked ridges across the airy surface of the mound"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "whole fish, raw cod fillet, dried salt cod pieces, mashed potatoes, ice cream, sweet meringue",
+    "motion_prompt": "The camera drifts slowly back from the close-up of the white whipped cloud mound, and the small golden polenta square settles into view leaning beside it. A flat 2d nonna glides in from the side with paper-cutout lightness, her apron and headscarf fluttering softly as she crosses the frame. She stops beside the plate and gives one warm, living bow toward the dish, shoulders and head bobbing gently through the arc rather than holding a pose. Steam curls off the hot mound the whole time; everything keeps moving a little. Softly painted storybook scene, flat auteur 2d animation, gentle continuous motion throughout, never theatrical.",
+    "caption_en": "Whipped into a cloud, by hand!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "063_b1_s7_20261228-122536_hkj.png",
+      "sha256": "18aedd1195eb7118b8810256bd60aad1083deb78c798629fd12f3a4a75e603ed",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "The golden polenta square is shown underneath the white mound as a base, rather than leaning against the side of the mound as the brief requires.",
+        "A fresh green herb leaf appears on top of the mound; herbs are not mentioned in the brief and are prohibited unless the brief names them."
+      ],
+      "fix": "Adjust the prompt so the white cloud mound of baccal\u00e0 mantecato sits on the plate with a small golden polenta square leaning against its side (not beneath it as a base), and remove the fresh herb leaf from the dish.",
+      "garnish_notes": [
+        "Soft peaked ridges are visible across the airy surface of the white mound."
+      ],
+      "judge_ms": 7274,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "063_b1_s8_20261228-122538_t6o.png",
+      "sha256": "aaf43c83a29b5ed2d186fdc301610d2723d775b18f5a6717cc1ff2c1da6bcc1a",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The white baccal\u00e0 mantecato is not illustrated as a 'white cloud mound' \u2014 it is spread flat across the top of the polenta rather than formed into a mounded, airy peak.",
+        "The golden polenta is not a 'small square leaning against the side' of the mound \u2014 it is a large rectangular base underneath with the white cream on top. The two defining components are not integrated as the brief describes."
+      ],
+      "fix": "Change the image prompt to show a distinct white cloud-like mound of whipped pale baccal\u00e0 cream with a small golden polenta square leaning against its side, rather than cream spread over a polenta block.",
+      "garnish_notes": [
+        "Soft peaked ridges are visible across the white surface, so the garnish component is present."
+      ],
+      "judge_ms": 5074,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "063_b1_s9_20261228-122540_nou.png",
+      "sha256": "4cfce7a3b6038f995f394d47c8020309ed7f38081817daf8c354bc5ccdee346f",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'a small golden polenta square leaning against the side of the mound' is missing or incorrectly depicted. The image shows a yellow/golden layer at the base or underneath the white mound, not a separate small square leaning against the side as the brief requires."
+      ],
+      "fix": "Change the image prompt to show a small, distinct square of golden polenta leaning against the side of the white baccal\u00e0 mantecato mound, rather than a yellow base layer underneath it.",
+      "garnish_notes": [
+        "Soft peaked ridges across the airy surface are not clearly visible (only a single central peak is present); this is a garnish component, so its absence does not force a RETRY."
+      ],
+      "judge_ms": 9532,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "063_b1_s10_20261228-122543_2q6.png",
+      "sha256": "fe59b8fe489ea53af6610a6102aeded7d04a99a6e9c5ad801259bebc32a44687",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "The golden polenta square is not leaning against the side of the white mound as required. Instead, the white baccal\u00e0 mantecato mound is piled on top of the polenta block, with the cream covering the top and cascading down the front face. The spatial relationship between the two defining components is incorrect."
+      ],
+      "fix": "Adjust the image prompt so the white cloud mound of whipped baccal\u00e0 is the primary element, with a small golden polenta square leaning against its side rather than serving as a base underneath the mound.",
+      "garnish_notes": [],
+      "judge_ms": 6939,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "063_b1_s11_20261228-122545_pis.png",
+      "sha256": "6551d9e4eaaf19ca3d97979b8e63553f66873376198ecd7cc434f2e1048317a3",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The small golden polenta square is resting on top of the white mound rather than leaning against the side of the mound as required by the brief."
+      ],
+      "fix": "Adjust the image prompt so the golden polenta square leans against the side of the white cloud mound instead of sitting on top of it.",
+      "garnish_notes": [],
+      "judge_ms": 9208,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "063_b1_s12_20261228-122547_rm9.png",
+      "sha256": "ac39ba233a270cdbc9391235dbfc4c618727aaae6da314cfe21c3a962febf6ca",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: a small golden polenta square leaning against the side of the white cloud mound is not present in the image."
+      ],
+      "fix": "Add a small golden polenta square leaning against the side of the white cloud mound in the image prompt.",
+      "garnish_notes": [
+        "Soft peaked ridges across the airy surface of the mound appear to be present."
+      ],
+      "judge_ms": 4845,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "063_b1_s13_20261228-122549_tpb.png",
+      "sha256": "1d55598908aa792aa13237f30fa6d6e1c101c3f8ecddf3e1a0ba465acca32ae2",
+      "gen_s": 2.21,
+      "verdict": "RETRY",
+      "problems": [
+        "The golden polenta square is positioned underneath the white mound as a base, not leaning against the side of the mound as required.",
+        "Fresh herb sprigs are present on top of the dish, but the brief does not name herbs as an allowed component."
+      ],
+      "fix": "Change the image prompt so the small golden polenta square leans against the side of the white baccal\u00e0 mantecato mound rather than sitting beneath it, and remove the fresh herb sprigs from the top of the mound.",
+      "garnish_notes": [
+        "Soft peaked ridges are present across the airy surface of the white mound."
+      ],
+      "judge_ms": 6519,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "063_b1_s14_20261228-122551_40i.png",
+      "sha256": "d9c1b21d7fc82dd0716f2b89239115642c489e24a753ce28981afd703defd6fc",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing or plainly wrong defining component: a small golden polenta square leaning against the side of the mound is not present. The image shows a golden base or ring underneath/around the white mound instead of a distinct small square leaning against the side."
+      ],
+      "fix": "Change the image prompt to specify a distinct small golden polenta square leaning against the side of the white cloud mound, rather than a full golden base or ring underneath it.",
+      "garnish_notes": [
+        "Soft peaked ridges across the airy surface of the mound are present."
+      ],
+      "judge_ms": 10110,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "063_b2_s15_20261228-125656_5qr.png",
+      "sha256": "7a976aaeb675025e384e567251495ba116ed2cb2bfd46f6e2f07839f975e4d90",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The golden polenta square is positioned as a base underneath the white mound rather than leaning against the side of the mound as required.",
+        "There appears to be spilled white cream smeared on the wooden surface outside the dish, which violates the 'must not show loose ingredients spilled outside' rule."
+      ],
+      "fix": "Change the image prompt so the small golden polenta square sits beside the white cloud mound and leans against its side (not underneath it as a pedestal/base), and ensure no edible spills or smears appear on the table surface outside the dish.",
+      "garnish_notes": [
+        "Soft peaked ridges are visible across the airy surface of the mound."
+      ],
+      "judge_ms": 11222,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "063_b2_s16_20261228-125658_4uk.png",
+      "sha256": "38c5936d67fc75c2ce48828844a2b2e01d840d62a4398964a10fba0e54b72fae",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'small golden polenta square leaning against the side of the mound' is missing or wrong. The image shows a solid white rectangular block with a yellow dollop on top, rather than a soft white cloud mound with a polenta square leaning against its side."
+      ],
+      "fix": "Change the image prompt to depict a soft, airy white cloud mound of whipped baccal\u00e0 mantecato with a small golden polenta square leaning against the side of the mound, rather than a rectangular block topped with a yellow dollop.",
+      "garnish_notes": [
+        "Soft peaked ridges are visible across the surface of the white component, satisfying the garnish component."
+      ],
+      "judge_ms": 6563,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "063_b2_s17_20261228-125700_cj4.png",
+      "sha256": "b65581c2fceea3221470aac9549fb9a60d379fff9af00c481eac7b428add437e",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The small golden polenta square is positioned underneath the white cloud mound as a base, rather than leaning against the side of the mound as required by the brief."
+      ],
+      "fix": "Change the image prompt so the golden polenta square leans against the side of the white cloud mound, instead of sitting beneath it as a supporting block.",
+      "garnish_notes": [
+        "Soft peaked ridges are visible across the airy surface of the white mound."
+      ],
+      "judge_ms": 6336,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "063_b2_s18_20261228-125702_khr.png",
+      "sha256": "c4f8ef7bc924dbc453b6eace01efc398d0597f2114df84cb7700cad6ad8c1205",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing the small golden polenta square leaning against the side of the white cloud mound."
+      ],
+      "fix": "Add a small golden polenta square positioned so it leans against the side of the white baccal\u00e0 mantecato mound.",
+      "garnish_notes": [
+        "The mound shows soft peaked ridges across its airy surface, matching the garnish component."
+      ],
+      "judge_ms": 6990,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "063_b2_s19_20261228-125704_vjc.png",
+      "sha256": "a51b894c2fd3fcf2eb42c1d19f51447d25cef1bbd63b76ac78a2a4b5edc5f0f3",
+      "gen_s": 2.1,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [],
+      "judge_ms": 4497,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "063_b2_s20_20261228-125706_hu6.png",
+      "sha256": "e12aa227b8b75947501f141002232cfd23e8e7f1f1b15b05beac44447f624ada",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "063_b2_s21_20261228-125708_kb1.png",
+      "sha256": "e1c9702f779739b8958e0dfaf5968b02f1f41cdc37819a52580b196133f4462f",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "063_b2_s22_20261228-125710_mis.png",
+      "sha256": "5a76817ab633544d353f65b69ca447a7bcb685a3c12c22784c7d498c9372bdb7",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Montato a nuvola, a mano!",
+    "en": "Whipped into a cloud, by hand!",
+    "duration_s": 2.0,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,000\nMontato a nuvola, a mano!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,000\nWhipped into a cloud, by hand!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.7,
+      "usd_per_hour": 1.5,
+      "usd": 0.0136
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0187,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 19,
+      "path": "063/media/063_b2_s19_20261228-125704_vjc.png"
+    },
+    "batches": 2
+  }
+}

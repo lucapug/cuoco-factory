@@ -1,0 +1,494 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/082",
+  "record": {
+    "id": "082",
+    "recipe": "strangozzi al tartufo",
+    "region": "umbria",
+    "course": "primo",
+    "key_ingredients": "thick noodles; black truffle shavings",
+    "plating": "thick dark noodles in a shallow bowl; black truffle shavings scattered on top",
+    "hot": "hot",
+    "voice_line": "Il tartufo si trova, non si compra!",
+    "components": "D: strangozzi, thick long dark noodles, each strand dense and rough; D: a mounded toss served in a shallow bowl; D: thin black truffle shavings scattered on top, dark slivers against the noodles; G: a light veil of olive oil sheening the noodles"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: strangozzi, thick long dark noodles, each strand dense and rough; a mounded toss served in a shallow bowl; thin black truffle shavings scattered on top, dark slivers against the noodles; a light veil of olive oil sheening the noodles. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "strangozzi, thick long dark noodles, each strand dense and rough",
+      "a mounded toss served in a shallow bowl",
+      "thin black truffle shavings scattered on top, dark slivers against the noodles"
+    ],
+    "garnish": [
+      "a light veil of olive oil sheening the noodles"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "tomato sauce, red sauce, spaghetti, linguine, chocolate truffles, chocolate dessert, ice cream, white truffle, mushrooms, porcini",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the shallow bowl, thick dark noodles and scattered black truffle shavings easing into view on a softly painted storybook table, thin steam curling up from the hot dish. A flat 2d nonna steps in from the side with small bobbing paper-cutout steps, shawl and apron edges flickering gently, and settles beside the bowl. She eases into a light, living bow over the dish, dipping softly with a small bounce, head and shoulders swaying gently as she holds the bow \u2014 humble and warm, never theatrical. Steam keeps curling, her edges keep fluttering, movement flows through every moment. Flat side-on cutout motion, paper-cutout energy, no 3d depth, no camera spin, one simple path across five seconds.",
+    "caption_en": "Truffles are found, not bought!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "082_b1_s7_20261228-123051_iz3.png",
+      "sha256": "5e6a51e6ce6212a145c6dc1e810c4fc49797fc4fca03a2638235dcdb6e459375",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The noodles appear thin rather than thick, dense, and rough as specified in the brief.",
+        "Thin black truffle shavings are not clearly visible or scattered on top of the noodles; the dish appears to be just dark noodles without distinct truffle slivers."
+      ],
+      "fix": "Adjust the image prompt to show thick, rough-textured dark strangozzi noodles mounded in a shallow bowl, with clearly visible thin black truffle shavings scattered on top as distinct dark slivers against the noodles.",
+      "garnish_notes": [
+        "Olive oil sheen/veil on the noodles is not clearly visible."
+      ],
+      "judge_ms": 6283,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "082_b1_s8_20261228-123053_o9x.png",
+      "sha256": "2b33c54d7fc5ec1e5d58d45b3342a25f1f9b2e1fc0cf8b794c756c13fa010ca1",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "The noodles are thin and stringy rather than thick, dense, rough strangozzi strands.",
+        "There are no thin black truffle shavings scattered on top; the dark slivers are missing.",
+        "Green leafy herbs appear on the dish, but herbs are not mentioned in the brief and are not permitted as an unlisted garnish."
+      ],
+      "fix": "Change the image prompt to show thick, rough, dark strangozzi noodles in a shallow bowl, mounded and tossed, with thin black truffle shavings scattered over the top. Remove all green herbs/leaves. Add a light olive oil sheen on the noodles if desired.",
+      "garnish_notes": [
+        "Olive oil sheen is not clearly visible, but this is a garnish component and does not trigger a RETRY by itself."
+      ],
+      "judge_ms": 11109,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "082_b1_s9_20261228-123055_z9a.png",
+      "sha256": "5656b7403d10fd891753dab03a3622baf78ffe5bb6f36d8a52808a31a222bff0",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: thin black truffle shavings scattered on top are not visible.",
+        "Defining component wrong: the noodles appear thin and smooth rather than thick, dense, and rough strands of strangozzi.",
+        "Must-not-show violation: a small green herb sprig/leaf is visible on the dish, and herbs are not mentioned in the brief."
+      ],
+      "fix": "Regenerate with thick, rough-textured, dark strangozzi strands piled in a mound in a shallow bowl. Add clearly visible thin black truffle shavings scattered over the noodles. Remove any herb sprigs or leaves from the dish. Keep the shallow bowl and wooden surface; a light olive-oil sheen is optional.",
+      "garnish_notes": [
+        "Olive oil sheen not clearly visible (acceptable as a faint/missing garnish)."
+      ],
+      "judge_ms": 9421,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "082_b1_s10_20261228-123057_ros.png",
+      "sha256": "cdd3e22fec67e9fccde4811e26bced731cdb4c5a05bce045c9e4202a4875e1a3",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "A fresh green herb leaf or sprig is visible on top of the noodle mound (upper-left area), but herbs are not mentioned in the brief and are prohibited unless named.",
+        "The noodles appear thin and stringy rather than thick, dense, and rough-textured as required for strangozzi.",
+        "Distinct black truffle shavings are not clearly visible as separate dark slivers against the dark noodles."
+      ],
+      "fix": "Remove the herb garnish entirely. Render the noodles as thick, substantial, dark strands with dense, rough texture rather than fine stringy noodles. Add clearly distinct thin black truffle shavings scattered on top as visible dark slivers against the noodles. Keep the shallow bowl and mounded presentation.",
+      "garnish_notes": [
+        "Olive oil sheen is not clearly visible on the noodles."
+      ],
+      "judge_ms": 11798,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "082_b1_s11_20261228-123059_c2u.png",
+      "sha256": "0ea2b6cd408b7a8f1236311c0861a8070a0f723842ffc0526d2b5770d04dd001",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: thin black truffle shavings scattered on top of the noodles are not clearly visible.",
+        "Must-not-show violation: a fresh green herb sprig is placed on top of the dish, but herbs are not mentioned in the brief and are not allowed as a garnish here."
+      ],
+      "fix": "Remove the green herb sprig from the top of the pasta. Add clearly visible thin black truffle shavings scattered across the top of the mounded strangozzi so they appear as dark slivers against the noodles.",
+      "garnish_notes": [
+        "A light veil of olive oil sheening the noodles appears to be present (visible sheen/light reflection)."
+      ],
+      "judge_ms": 8458,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "082_b1_s12_20261228-123101_fcw.png",
+      "sha256": "708250c89fb6e0514fb66a73b81168c40840e9597af0d246d87e98541a5acf97",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: thin black truffle shavings are not visible as distinct dark slivers scattered on top; the mound appears to be only black noodles.",
+        "Noodles appear thin rather than thick, dense, and rough as specified for strangozzi.",
+        "Must-not-show violation: a small green herb leaf/sprig is visible at the top of the mound, and fresh herbs are not mentioned in the brief."
+      ],
+      "fix": "Regenerate with thick, rough, dark strangozzi noodles mounded in a shallow bowl, with clearly visible thin black truffle shavings scattered on top as distinct dark slivers. Remove any herb garnish. Keep the bowl on the wooden surface with no loose ingredients spilled outside it.",
+      "garnish_notes": [
+        "Olive oil sheen is not visible or is very faint on the noodles."
+      ],
+      "judge_ms": 9560,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "082_b1_s13_20261228-123103_17v.png",
+      "sha256": "a7c66c6deecdb5fded2097c5468e3299bf14d9ab1e3d7b86e7619755cb223c52",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: thin black truffle shavings are not scattered on top of the noodles.",
+        "Must-not-show violation: fresh green herb sprigs/leaves are on the dish, but herbs are not mentioned in the brief and are not allowed as a defining or garnish component here."
+      ],
+      "fix": "Replace the green herb topping with thin black truffle shavings scattered across the mounded dark noodles in the shallow bowl; render the strangozzi as thick, long, dark, dense, and rough-textured strands.",
+      "garnish_notes": [
+        "A light veil of olive oil sheening the noodles is not visible."
+      ],
+      "judge_ms": 8092,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "082_b1_s14_20261228-123106_d0z.png",
+      "sha256": "4cc9f471eeeb60ea3b72e33fca96010e252e9d1c0a789716a8615713e6f89b2e",
+      "gen_s": 2.13,
+      "verdict": "RETRY",
+      "problems": [
+        "The noodles appear thin and wiry rather than thick, dense, and rough as specified for strangozzi.",
+        "Loose pasta strands are spilled on the wooden table surface outside the bowl, which violates the 'must not show loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Adjust the prompt to specify thick, dense, rough-textured dark strangozzi strands mounded in a shallow bowl, and remove any stray noodle strands from the table surface so everything edible stays inside the dish.",
+      "garnish_notes": [
+        "No visible olive oil sheen on the noodles."
+      ],
+      "judge_ms": 8201,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "082_b2_s15_20261228-125837_g0w.png",
+      "sha256": "216f3467b111487c952d9b64885f607ac492b046eae0ac7a6ac5e02e756a56d9",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'thin black truffle shavings scattered on top' is missing or not distinguishable. The image shows a mound of dark noodles, but no distinct truffle shavings are visible as dark slivers scattered against the noodles."
+      ],
+      "fix": "Add thin black truffle shavings scattered across the top of the noodle mound so they appear as distinct dark slivers against the noodles.",
+      "garnish_notes": [
+        "No visible light veil of olive oil sheening the noodles (garnish component absent, but this is acceptable and noted)."
+      ],
+      "judge_ms": 7278,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "082_b2_s16_20261228-125839_q5b.png",
+      "sha256": "d069398e7ac7c09aaeb57dec1cfead23e951664587ce7f670bee22423d45d5d5",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: thin black truffle shavings scattered on top are not visible as distinct dark slivers against the noodles.",
+        "Must-not-show violation: fresh green herb sprigs/leaves appear on top of the dish, but herbs are not named anywhere in the brief."
+      ],
+      "fix": "Regenerate the image showing a mounded toss of thick, long, dark strangozzi noodles in a shallow bowl, with clearly visible thin black truffle shavings scattered on top as dark slivers against the noodles. Remove all fresh herb garnish from the dish. A light olive oil sheen is optional (garnish absence is acceptable).",
+      "garnish_notes": [
+        "No visible light veil of olive oil sheening the noodles."
+      ],
+      "judge_ms": 11566,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "082_b2_s17_20261228-125841_7g4.png",
+      "sha256": "649ddb0bf40eb0edb1b2733c13b48f3071f7f2bc24fedae257c6965239c4d1f8",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Thin black truffle shavings are missing from the top of the mound; instead, green herbs are scattered on top.",
+        "The noodles appear thin and delicate rather than thick, long, dense, and rough as specified for strangozzi.",
+        "Fresh herbs are present on the dish, but the brief does not mention herbs as an allowed component."
+      ],
+      "fix": "Update the image prompt to show a mound of thick, long, dark, dense and rough strangozzi noodles in a shallow bowl, topped with thin black truffle shavings scattered over the noodles. Remove any fresh herbs. Keep the light olive oil sheen on the noodles.",
+      "garnish_notes": [
+        "A light veil of olive oil sheening the noodles appears to be present."
+      ],
+      "judge_ms": 12703,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "082_b2_s18_20261228-125843_xz1.png",
+      "sha256": "59e5d06976dd1221b3e11032997930d4237d93fc6b9397c33d0722e0039c01f8",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The noodles appear thin and wiry rather than thick, dense, and rough strands as specified for strangozzi.",
+        "Thin black truffle shavings are not visibly scattered on top as distinct dark slivers against the noodles.",
+        "The bowl appears relatively deep rather than a shallow bowl."
+      ],
+      "fix": "Regenerate with thick, substantial dark pasta strands that have a rough, dense texture; clearly scatter thin black truffle shavings on top as visible dark slivers; serve in a shallow bowl with a light olive oil sheen on the noodles.",
+      "garnish_notes": [
+        "Olive oil veil/sheen is not clearly visible on the noodles."
+      ],
+      "judge_ms": 8916,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "082_b2_s19_20261228-125845_w44.png",
+      "sha256": "b87842ed1b6fc9b48dc54fdb50884c1af4d8406996ec51ab8c8f921d915755b6",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Thin black truffle shavings scattered on top are not clearly visible; the dish shows only dark noodles without distinct truffle slivers against them.",
+        "The noodles appear thin rather than thick, dense, rough strangozzi strands as specified."
+      ],
+      "fix": "Regenerate with thick, rough-textured dark strangozzi strands mounded in a shallow bowl, and add clearly visible thin black truffle shavings scattered over the top so they stand out as separate dark slivers against the noodles.",
+      "garnish_notes": [
+        "Olive oil sheen is not clearly visible."
+      ],
+      "judge_ms": 7504,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "082_b2_s20_20261228-125848_te1.png",
+      "sha256": "c99929b5f50c18a7dd6b51ec91ba7ec8328b05b22adf9b7d9e4bd47aca3b5b2f",
+      "gen_s": 2.15,
+      "verdict": "RETRY",
+      "problems": [
+        "The noodles appear thin and delicate rather than thick, long, dense strangozzi strands. No distinct thin black truffle shavings are visible scattered on top as a separate component against the noodles; the entire dish reads as uniform thin dark strands."
+      ],
+      "fix": "Regenerate with a prompt specifying thick, rough-textured dark strangozzi noodles mounded in a shallow bowl, with clearly separate thin black truffle shavings scattered on top as dark slivers against the noodles.",
+      "garnish_notes": [
+        "Olive oil sheen is faintly visible pooling in the bowl, but not clearly presented as a light veil sheening the noodles."
+      ],
+      "judge_ms": 9042,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "082_b2_s21_20261228-125850_i39.png",
+      "sha256": "94de3d97cdd95dab297683d1356f822779030ab11dbee1a093b331d6d1eb751c",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The noodles appear thin and wiry rather than thick, dense, and rough strands of strangozzi.",
+        "Thin black truffle shavings are not clearly visible scattered on top; the dish reads as dark noodles without distinguishable truffle slivers."
+      ],
+      "fix": "Regenerate with thick, dense, rough-textured dark strangozzi strands mounded in a shallow bowl, and add clearly visible thin black truffle shavings scattered on top so they read as distinct dark slivers against the noodles.",
+      "garnish_notes": [
+        "Olive oil sheen is faint or not clearly visible on the noodles."
+      ],
+      "judge_ms": 10026,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "082_b2_s22_20261228-125852_kgm.png",
+      "sha256": "eda5e1b182a72e054a5bbe1937f4f7ca636f04d1e4a7f77cd7910daa7fb4d9fe",
+      "gen_s": 2.16,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: thin black truffle shavings scattered on top of the noodles are not clearly present.",
+        "Must not show violation: fresh herb sprigs/leaves are visible on top of the dish, but the brief does not mention herbs as an allowed component."
+      ],
+      "fix": "Regenerate the image showing thick, long, dark strangozzi noodles mounded in a shallow bowl, topped with thin black truffle shavings (dark slivers) scattered across the surface. Remove all green herb sprigs or leaves from the dish.",
+      "garnish_notes": [
+        "No visible light veil of olive oil sheening the noodles (garnish component absent/faint)."
+      ],
+      "judge_ms": 7207,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "082_b3_s23_20261228-131201_1ob.png",
+      "sha256": "bbde4583118999424ff6e18a37328c8672d188dc174910db77d5f783e3165be1",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing thin black truffle shavings scattered on top of the noodles (defining component). The image shows a mound of dark noodles but no distinguishable truffle shavings scattered over them."
+      ],
+      "fix": "Add thin black truffle shavings scattered on top of the strangozzi noodles so they appear as dark slivers against the noodles.",
+      "garnish_notes": [
+        "Light veil of olive oil sheening the noodles is not visible (garnish component absent)."
+      ],
+      "judge_ms": 10406,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "082_b3_s24_20261228-131203_oaz.png",
+      "sha256": "05b24455250103c6ce790bf7a2dd31d88842c5bbe4917a647e55e5f0c264aa35",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs/leaves are on top of the dish, but the brief does not mention herbs and prohibits unlisted fresh herb sprigs or leaves on the dish.",
+        "Thin black truffle shavings are not clearly visible scattered on top of the noodles; the dark strands appear to be the pasta itself, with no distinct dark slivers of truffle against them."
+      ],
+      "fix": "Remove the green herbs from the dish. Add distinct thin black truffle shavings scattered over the dark noodles. Keep the thick, long, dense, rough dark strangozzi mounded in a shallow bowl. Optionally include a light olive oil sheen on the noodles.",
+      "garnish_notes": [
+        "Light olive oil sheen is not clearly visible on the noodles (this is a pass-with-note garnish absence, not a retry reason)."
+      ],
+      "judge_ms": 8763,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "082_b3_s25_20261228-131205_m1n.png",
+      "sha256": "3280ca367aea8531332ce2a7692a10ea4826576a43699e31d6d62897c91c005b",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'thin black truffle shavings scattered on top, dark slivers against the noodles' is missing or not clearly distinguishable from the dark noodles. The image shows fresh green herb sprigs/leaves on the dish, but the brief does not mention herbs; herbs are a 'Must not show' violation unless named in the brief."
+      ],
+      "fix": "Adjust the image prompt to show strangozzi as thick, long, dark, dense rough noodles in a mounded toss in a shallow bowl, with distinct thin black truffle shavings scattered on top as visible dark slivers against the noodles. Remove all fresh green herbs/herb sprigs from the dish. A light veil of olive oil sheening the noodles is optional (garnish note only).",
+      "garnish_notes": [
+        "The light veil of olive oil sheening the noodles is not visible (faint/missing), but this is a garnish component and does not trigger a RETRY."
+      ],
+      "judge_ms": 7429,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "082_b3_s26_20261228-131207_ej8.png",
+      "sha256": "5f05fe63bc5b0f52f3d49c88ab1e27082aa058cc1c32edff0d25e0179cd52cb4",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'thin black truffle shavings scattered on top, dark slivers against the noodles' is not correctly depicted. The visible slivers on the dark noodles are light/white rather than dark black truffle shavings."
+      ],
+      "fix": "Change the image prompt to specify thin black/dark truffle shavings scattered on top of the mound of dark noodles, ensuring they appear as dark slivers against the noodles rather than light-colored specks.",
+      "garnish_notes": [
+        "Olive oil sheen is not clearly visible; if present it is faint. This is a garnish note only and does not trigger a RETRY."
+      ],
+      "judge_ms": 6618,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "082_b3_s27_20261228-131209_yr7.png",
+      "sha256": "16b143e0adb6cae04c017ca19418a5cf29f774edd96cfd09cb28f1608cfc76fb",
+      "gen_s": 2.05,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No fixes needed.",
+      "garnish_notes": [
+        "The light veil of olive oil sheening the noodles is not clearly visible in the image."
+      ],
+      "judge_ms": 8874,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "082_b3_s28_20261228-131211_3ly.png",
+      "sha256": "297b1144c922cfb1eaf0fb8f8c3951558bd013da4216c10677657863ab0a0259",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "082_b3_s29_20261228-131213_2eb.png",
+      "sha256": "7352fa4a1e5d83b8e8c994faa4f5d432b2869b7d66f6e1d0209bc97cd6b7dbd9",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "082_b3_s30_20261228-131215_l0c.png",
+      "sha256": "8f9d2b8fab804dc459a2a9eaa58d0f8796a7847ffea6cdc81f8a2b3ae3aafde0",
+      "gen_s": 2.15,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il tartufo si trova, non si compra!",
+    "en": "Truffles are found, not bought!",
+    "duration_s": 2.25,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,250\nIl tartufo si trova, non si compra!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,250\nTruffles are found, not bought!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 49.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0205
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0256,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 27,
+      "path": "082/media/082_b3_s27_20261228-131209_yr7.png"
+    },
+    "batches": 3
+  }
+}

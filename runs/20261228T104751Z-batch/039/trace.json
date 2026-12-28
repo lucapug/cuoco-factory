@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/039",
+  "record": {
+    "id": "039",
+    "recipe": "bistecca alla fiorentina",
+    "region": "toscana",
+    "course": "secondo",
+    "key_ingredients": "thick t-bone; rosy pink center; charred crust",
+    "plating": "thick t-bone with one slice laid beside; rosy pink center; charred crust",
+    "hot": "hot",
+    "voice_line": "Fuoco forte, cuore rosato!",
+    "components": "D: a thick t-bone bistecca alla fiorentina with a deeply charred dark crust; D: rosy pink, juicy center of the meat showing at the cut side; G: one thick slice laid beside the whole t-bone"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a thick t-bone bistecca alla fiorentina with a deeply charred dark crust; rosy pink, juicy center of the meat showing at the cut side; one thick slice laid beside the whole t-bone. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a thick t-bone bistecca alla fiorentina with a deeply charred dark crust",
+      "rosy pink, juicy center of the meat showing at the cut side"
+    ],
+    "garnish": [
+      "one thick slice laid beside the whole t-bone"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "spinach, cream sauce, gravy, fries, Florence skyline, Duomo cathedral",
+    "motion_prompt": "Hand-drawn 2d auteur animation with flat paper-cutout energy, one simple camera path, 5 seconds, no cuts. The camera eases back slowly from the close-up of the charred t-bone, pulling out to a wider table view as the rosy pink slice rests beside the steak and a thin curl of heat keeps rising off the crust the whole time. The flat 2d storybook nonna enters from the side of the frame with a small side-to-side stepping walk, her plain apron swaying softly, then she folds down into a light, living bow and settles there, still gently swaying \u2014 nothing ever holds still, nothing theatrical, just warm paper-flat movement.",
+    "caption_en": "High heat, a rosy heart!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "039_b1_s7_20261228-121854_eb2.png",
+      "sha256": "e6c30ecb4c0dd4f76de3da84b91b00aefe60aa7f7855c32b6b612ca597289dc8",
+      "gen_s": 2.03,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "One thick slice is visible beside/behind the main T-bone steak."
+      ],
+      "judge_ms": 10428,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "039_b1_s8_20261228-121856_v9w.png",
+      "sha256": "0502691a7b539d3a5e84ff0754d6f47213e1a643c797496d1ec3f73d2a5860b6",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "039_b1_s9_20261228-121858_if4.png",
+      "sha256": "408c91ac507faee7183626635c72939c605498d9d6c8ec4d1626b49781774696",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "039_b1_s10_20261228-121900_d55.png",
+      "sha256": "28891b0fcca4a34d437b587d550f2ddac0abe205c743e34ab692e729edaa4cf8",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "039_b1_s11_20261228-121902_9gm.png",
+      "sha256": "a259ebca62fb568104f773d1e9a02dfa128aa98edde58b7e00bb28221013817a",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "039_b1_s12_20261228-121904_jue.png",
+      "sha256": "62fed07c461b04aaa7e670019d0d014037cf2f40289a70f2eca91eac2d4b7a8b",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "039_b1_s13_20261228-121906_yzu.png",
+      "sha256": "3cccc50244f28cb2e01e4117b0cf6d662bd32f265d1b28dec0efe9f5a2065247",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "039_b1_s14_20261228-121908_5e3.png",
+      "sha256": "546702013c379d29bc3ae187e30f8ca877c605f6c17c436b367e22894911f68c",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Fuoco forte, cuore rosato!",
+    "en": "High heat, a rosy heart!",
+    "duration_s": 1.9,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,900\nFuoco forte, cuore rosato!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,900\nHigh heat, a rosy heart!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "039/media/039_b1_s7_20261228-121854_eb2.png"
+    },
+    "batches": 1
+  }
+}

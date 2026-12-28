@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/007",
+  "record": {
+    "id": "007",
+    "recipe": "gnocchi alla romana",
+    "region": "lazio",
+    "course": "primo",
+    "key_ingredients": "semolina gnocchi discs; golden baked crust; melted butter",
+    "plating": "baked semolina discs slightly overlapping in a row; golden crust tops",
+    "hot": "hot",
+    "voice_line": "Al forno, con la crosticina d'oro!",
+    "components": "D: gnocchi alla romana, flat pale-golden semolina discs slightly overlapping in a row; D: a deep golden-brown baked crust covering each disc's top; G: a glossy sheen of melted butter over the golden crust"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: gnocchi alla romana, flat pale-golden semolina discs slightly overlapping in a row; a deep golden-brown baked crust covering each disc's top; a glossy sheen of melted butter over the golden crust. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "gnocchi alla romana, flat pale-golden semolina discs slightly overlapping in a row",
+      "a deep golden-brown baked crust covering each disc's top"
+    ],
+    "garnish": [
+      "a glossy sheen of melted butter over the golden crust"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "potato gnocchi, ridged dumplings, lasagna, scalloped potato bake, loose couscous grains, gold leaf, metallic gold",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the overlapping semolina discs; a thin wisp of steam rises off the golden crust tops and shimmers with melted butter. A flat 2d nonna glides into frame beside the dish with a light paper-cutout step, her apron swaying, then folds into a small gentle bow toward the plate \u2014 a soft bob down and up, alive and breathing, never a stiff pose, never theatrical. Softly painted storybook look, flat 2d shapes moving with simple cutout energy, one smooth five-second take, no cuts.",
+    "caption_en": "Baked in the oven, with its golden crust!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "007_b1_s7_20261228-121001_08r.png",
+      "sha256": "cb17b826b01bcebe9e17d87d2481db8ade2dd1188627d45c9cc7d8ebba952dd6",
+      "gen_s": 2.1,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "A glossy sheen of melted butter is visible over the golden crust."
+      ],
+      "judge_ms": 15418,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "007_b1_s8_20261228-121003_8b1.png",
+      "sha256": "3b07a31bd9d1f9139f0a9c7d3ca2039def53edb80485606937401f5f12ad2f39",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "007_b1_s9_20261228-121005_82e.png",
+      "sha256": "7fc9ba9334b0b905011af1b1945acc0442924f7b4dfbc84c982c84b422e3f39e",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "007_b1_s10_20261228-121007_l7f.png",
+      "sha256": "2fada408c37623178712f6a70d6fd4407d25b17f0d4229b04e21eee5e477b587",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "007_b1_s11_20261228-121009_bcf.png",
+      "sha256": "ddd71fc1579ee664b169485189617e9545203d4b7756a9b663a873919aeba857",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "007_b1_s12_20261228-121011_ez4.png",
+      "sha256": "318163aec8486787fcf768a6ccbcb666fe0a7a30d7711dc2ecb14bbe20ec60e3",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "007_b1_s13_20261228-121014_iu8.png",
+      "sha256": "25d0b7e7a6f156e40f4f69c6abccfc8dfe52ed654c7092dea8a220002a164134",
+      "gen_s": 2.17,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "007_b1_s14_20261228-121016_whj.png",
+      "sha256": "8e81a7d0ef94c93ab61bfb4bc062932aa61541e15b25245229350d7639e8d1e4",
+      "gen_s": 2.16,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Al forno, con la crosticina d'oro!",
+    "en": "Baked in the oven, with its golden crust!",
+    "duration_s": 4.84,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,840\nAl forno, con la crosticina d'oro!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,840\nBaked in the oven, with its golden crust!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.8,
+      "usd_per_hour": 1.5,
+      "usd": 0.007
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "007/media/007_b1_s7_20261228-121001_08r.png"
+    },
+    "batches": 1
+  }
+}

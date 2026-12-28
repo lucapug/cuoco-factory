@@ -1,0 +1,186 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/053",
+  "record": {
+    "id": "053",
+    "recipe": "orecchiette alle cime di rapa",
+    "region": "puglia",
+    "course": "primo",
+    "key_ingredients": "ear-shaped pasta; green turnip tops; chili; anchovy",
+    "plating": "little ear-shaped pasta tossed with dark green turnip tops; shallow bowl mound",
+    "hot": "hot",
+    "voice_line": "Fatte col pollice, una a una!",
+    "components": "D: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; D: dark green turnip tops, wilted and glossy, tossed through the pasta; D: a mounded toss served in a shallow bowl; G: slivers of melted anchovy glinting amber among the greens; G: thin red chili rings scattered on top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back; dark green turnip tops, wilted and glossy, tossed through the pasta; a mounded toss served in a shallow bowl; slivers of melted anchovy glinting amber among the greens; thin red chili rings scattered on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "little ear-shaped orecchiette, each piece with a thumb-pressed hollow and a slightly domed back",
+      "dark green turnip tops, wilted and glossy, tossed through the pasta",
+      "a mounded toss served in a shallow bowl"
+    ],
+    "garnish": [
+      "slivers of melted anchovy glinting amber among the greens",
+      "thin red chili rings scattered on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "human ears, ears of corn, turnip roots, radishes, broccoli heads, bow-tie pasta, shell pasta, spaghetti",
+    "motion_prompt": "Flat 2d auteur animation on a softly painted storybook backdrop \u2014 flat moves, paper-cutout energy, no solid 3d world. Five seconds, one simple path. The clip opens on the dish close-up: a shallow bowl mounded with little ear-shaped pasta and dark green turnip tops, thin steam curling and swaying off the mound. The camera pulls back in one smooth, slightly drifting glide. A flat 2d nonna, drawn as a cutout with a swaying apron hem, steps into frame beside the bowl and eases into a light, living bow \u2014 shoulders rounding, head dipping toward the dish, one open hand softly presenting it \u2014 then a small half-rise that never quite settles. Steam keeps curling, the greens shiver faintly, her sleeves and apron keep breathing with motion all the way to the last frame, where she rests gently bowed beside the steaming bowl.",
+    "caption_en": "Made with the thumb, one by one!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "053_b1_s7_20261228-122253_qij.png",
+      "sha256": "bd0c39acbae5fc0d16d965c7c2123b756fb75f04d132e484a62c80fc03e7e6f5",
+      "gen_s": 1.96,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Thin red chili rings are scattered on top; melted anchovy slivers are not clearly visible."
+      ],
+      "judge_ms": 9352,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "053_b1_s8_20261228-122255_gcn.png",
+      "sha256": "4d465f9e89caa484462eedc17a37e89572bbaf566c94e3caa525b352482c23b3",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "053_b1_s9_20261228-122257_o1z.png",
+      "sha256": "fbcb4feb75d3d23d0a012db30d5d4d29894223d383b6678ffd7ad5115e3839ff",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "053_b1_s10_20261228-122259_3mo.png",
+      "sha256": "af0032599c9f15e64839107165562f43263bf11b48b339d6814356da9b6b096e",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "053_b1_s11_20261228-122301_y4f.png",
+      "sha256": "92e79249e84938d98b511ddbc1d67b0a18759c154f654c798d1cf49d91bec8e3",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "053_b1_s12_20261228-122303_uwq.png",
+      "sha256": "0d0bc0db378732816da8ac2649a2dd6cea0eb61955001c1259808a2368c1f2eb",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "053_b1_s13_20261228-122305_vx2.png",
+      "sha256": "f588c8093bee98eaea189faee056323ea266b6b6233cbc276aaacb5f3d65fd34",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "053_b1_s14_20261228-122307_hxq.png",
+      "sha256": "7f0c9cabccdbd5bad1f8723fddbcf600f72ca29412e2ea58f75fa9b8e9f59e12",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Fatte col pollice, una a una!",
+    "en": "Made with the thumb, one by one!",
+    "duration_s": 2.72,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,720\nFatte col pollice, una a una!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,720\nMade with the thumb, one by one!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0067
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "053/media/053_b1_s7_20261228-122253_qij.png"
+    },
+    "batches": 1
+  }
+}

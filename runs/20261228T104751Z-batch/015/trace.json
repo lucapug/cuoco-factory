@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/015",
+  "record": {
+    "id": "015",
+    "recipe": "linguine alla puttanesca",
+    "region": "campania",
+    "course": "primo",
+    "key_ingredients": "black olives; capers; tomato sauce red; garlic",
+    "plating": "twirled red spaghetti; black olives and capers scattered on top",
+    "hot": "hot",
+    "voice_line": "Olive nere e capperi: rossa e orgogliosa!",
+    "components": "D: linguine, flat pale strands twirled into a glossy nest; D: bright red tomato sauce coating each strand; D: plump black olives, whole and oval, scattered on top; G: tiny round capers dotted across the red"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: linguine, flat pale strands twirled into a glossy nest; bright red tomato sauce coating each strand; plump black olives, whole and oval, scattered on top; tiny round capers dotted across the red. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "linguine, flat pale strands twirled into a glossy nest",
+      "bright red tomato sauce coating each strand",
+      "plump black olives, whole and oval, scattered on top"
+    ],
+    "garnish": [
+      "tiny round capers dotted across the red"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "anchovies, fish, olive branches, olive leaves, parmesan, grated cheese, parsley, basil",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the twirled red linguine, thin steam rising from the sauce and curling aside as the plate settles into view. A flat 2d paper-cutout nonna shuffles in from the edge of the frame with small steps, her apron and shawl swaying with each step. She stops beside the dish and gives a light, living bow: her head and shoulders dip down and rise again, twice, her weight still shifting, apron swaying, the black olives and capers on top trembling faintly. Soft hand-painted storybook motion throughout \u2014 flat cutout movement, one simple path, nothing theatrical, everything gently alive through to the final frame.",
+    "caption_en": "Black olives and capers: red and proud!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "015_b1_s7_20261228-121213_l8d.png",
+      "sha256": "06b9c6b901a4fe7139a2ef910f5edd52133fd0df11982132824cc40fb3510101",
+      "gen_s": 1.96,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "tiny round capers dotted across the red are not clearly visible or are faint"
+      ],
+      "judge_ms": 8332,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "015_b1_s8_20261228-121215_23n.png",
+      "sha256": "9cceab1ae562054eb19b225c25ca5d652f446863bb7eadfb10cb2c13534c2f12",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "015_b1_s9_20261228-121217_qxl.png",
+      "sha256": "db0f01c8548c02d2a0ec5b30d08d350b25d3d5cac80beadf0a4e51928b5c5eee",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "015_b1_s10_20261228-121219_ipw.png",
+      "sha256": "251b5b35c4e2b6544bbd7be0f161f254a224069f5bd414083c6e99a233131351",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "015_b1_s11_20261228-121221_ly7.png",
+      "sha256": "93dfc89088b672f0f442110b400caac112bba2e7108759fd774e58e2b90b5a4c",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "015_b1_s12_20261228-121223_vkh.png",
+      "sha256": "2d40717f86d12c1f8b63e95c3349f1ed6b5d8a0e6b88a46972b95e7e0b403e69",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "015_b1_s13_20261228-121225_05g.png",
+      "sha256": "3eb17c9b54cc10b99b338a3970ec1ab6cbe39660f5745d4f06cdf606cdebd713",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "015_b1_s14_20261228-121227_qqx.png",
+      "sha256": "04ca7425835ddf2743c1a86a21fe16ed3c514189ec6b21efece2ca084236cef1",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Olive nere e capperi: rossa e orgogliosa!",
+    "en": "Black olives and capers: red and proud!",
+    "duration_s": 4.16,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,160\nOlive nere e capperi: rossa e orgogliosa!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,160\nBlack olives and capers: red and proud!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "015/media/015_b1_s7_20261228-121213_l8d.png"
+    },
+    "batches": 1
+  }
+}

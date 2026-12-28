@@ -1,0 +1,190 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/030",
+  "record": {
+    "id": "030",
+    "recipe": "panettone",
+    "region": "lombardia",
+    "course": "dolce",
+    "key_ingredients": "tall domed bread; candied orange; raisins",
+    "plating": "tall domed loaf standing; one wedge cut showing tall airy yellow crumb",
+    "hot": "cold",
+    "voice_line": "Si taglia alto, si mangia piano!",
+    "components": "D: a tall domed panettone with a deep brown crust, standing upright; D: amber candied orange peel studded through the crumb; D: dark plump raisins dotted through the crumb; D: the tall, airy, yellow crumb revealed in the cut face; G: a wedge slice cut from the loaf"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a tall domed panettone with a deep brown crust, standing upright; amber candied orange peel studded through the crumb; dark plump raisins dotted through the crumb; the tall, airy, yellow crumb revealed in the cut face; a wedge slice cut from the loaf. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a tall domed panettone with a deep brown crust, standing upright",
+      "amber candied orange peel studded through the crumb",
+      "dark plump raisins dotted through the crumb",
+      "the tall, airy, yellow crumb revealed in the cut face"
+    ],
+    "garnish": [
+      "a wedge slice cut from the loaf"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "pandoro, star-shaped cake, iced fruitcake, white glaze, powdered sugar dusting, chocolate chips, bundt cake ring, holly decorations",
+    "motion_prompt": "The camera pulls back slowly from a close-up of the tall domed panettone, the cut wedge with its airy yellow crumb sharp in front, until the whole loaf is seen standing on the table. A flat 2d nonna enters from the side with a few light paper-cutout steps, apron edges swaying as she moves. She settles beside the loaf and offers a light, living bow \u2014 a soft dip of head and shoulders that keeps a gentle bob through her whole figure, hands smoothing her apron so nothing ever freezes into a pose. A faint drift of steam rises off the cut crumb; the scene moves in flat storybook layers throughout. Five seconds, one simple path, no theatrical flourish.",
+    "caption_en": "Cut it tall, eat it slow!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "030_b1_s7_20261228-121626_0k4.png",
+      "sha256": "837ea09ae22ce87a1e511f308a440539a9f2fab8d44c1c63c279948b3a1ebb40",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing amber candied orange peel in the crumb \u2014 the cut face shows only dark dried fruit (raisins), with no studded amber/orange candied peel visible."
+      ],
+      "fix": "Add visible amber or orange-colored candied citrus peel pieces mixed among the dark raisins on the cut face and throughout the yellow crumb, so both defining fruits are clearly present and studded through the loaf as described. Keep the tall domed shape, deep brown crust, and upright presentation.",
+      "garnish_notes": [
+        "No separate wedge slice is shown beside or on the loaf; only the cut face of the main loaf is visible. This is a garnish absence, not a retry reason."
+      ],
+      "judge_ms": 6570,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "030_b1_s8_20261228-121628_4p2.png",
+      "sha256": "d4727951435c04e192dc85198fc5469d0bd3e8b55e042d2691ba4a83a497e367",
+      "gen_s": 1.99,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "The wedge slice cut from the loaf is not present in the image; the panettone appears split open rather than having a separate wedge removed."
+      ],
+      "judge_ms": 7203,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "030_b1_s9_20261228-121630_5t9.png",
+      "sha256": "1cd3c376d86a0ab55749eaeb662fbd0bada70e0f288ee21fe12baac8f62af412",
+      "gen_s": 1.96,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "030_b1_s10_20261228-121632_hh1.png",
+      "sha256": "03e60244aa31089a79385068ea63078025a3b15b782741154fbf240eeb06dd66",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "030_b1_s11_20261228-121634_l88.png",
+      "sha256": "8d190b7fe28d7b947cbfa764a1fdce6080e6f92bdf5315c0b7215c868175fc6f",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "030_b1_s12_20261228-121636_54y.png",
+      "sha256": "629d7c83157a41fab2909cbc96b63c2b11ae970e4941f9a554e1efc03415be6e",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "030_b1_s13_20261228-121638_2j5.png",
+      "sha256": "1df3028268ac5126099d3844b98915932c311a46fb6e5a6c6ed9ea8200d8a67c",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "030_b1_s14_20261228-121640_k3b.png",
+      "sha256": "9f7df10fdb5b094a443c027d1fa4d83b9344dd5c7ff82b8b3ad3884aa5bec51b",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Si taglia alto, si mangia piano!",
+    "en": "Cut it tall, eat it slow!",
+    "duration_s": 2.1,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,100\nSi taglia alto, si mangia piano!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,100\nCut it tall, eat it slow!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.1,
+      "usd_per_hour": 1.5,
+      "usd": 0.0067
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "030/media/030_b1_s8_20261228-121628_4p2.png"
+    },
+    "batches": 1
+  }
+}

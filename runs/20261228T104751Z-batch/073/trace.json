@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/073",
+  "record": {
+    "id": "073",
+    "recipe": "gubana",
+    "region": "friuli",
+    "course": "dolce",
+    "key_ingredients": "spiral pastry; nuts and raisins",
+    "plating": "spiral coiled roll seen from above; golden ring swirl; light sugar dust",
+    "hot": "cold",
+    "voice_line": "Una spirale di festa!",
+    "components": "D: a gubana, a coiled spiral roll of golden-brown sweet leavened dough, shaped into a ring; D: a swirled filling of dark raisins and chopped nuts wound through the coil; G: a light dusting of white sugar over the crust"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a gubana, a coiled spiral roll of golden-brown sweet leavened dough, shaped into a ring; a swirled filling of dark raisins and chopped nuts wound through the coil; a light dusting of white sugar over the crust. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a gubana, a coiled spiral roll of golden-brown sweet leavened dough, shaped into a ring",
+      "a swirled filling of dark raisins and chopped nuts wound through the coil"
+    ],
+    "garnish": [
+      "a light dusting of white sugar over the crust"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "cinnamon roll, pretzel, bagel, snail shell, icing swirl",
+    "motion_prompt": "Five-second softly painted storybook clip, flat 2d paper-cutout energy. From the overhead close-up of the golden spiral gubana, the camera pulls back slowly and steadily to a wider view of the table while a light dusting of sugar keeps drifting and settling across the swirl. A flat 2d nonna glides into the frame from the edge along one simple path, her shawl and skirt swaying gently with each small step, and settles beside the dish; she gives a light, living bow \u2014 a soft rounded nod with a tiny settle, one flat hand gesturing warmly toward the gubana. Sugar dust keeps drifting through the whole clip; every element stays in soft continuous motion, nothing holds static, nothing theatrical, only smooth flat moves.",
+    "caption_en": "A spiral of celebration!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "073_b1_s7_20261228-122821_0iz.png",
+      "sha256": "21801ff608bcb20a2fc1de9fc3285db5e1832f3d701937a567dfceb4ade252fa",
+      "gen_s": 2.03,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "The light dusting of white sugar over the crust is not visible or is faint/absent."
+      ],
+      "judge_ms": 8621,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "073_b1_s8_20261228-122823_sua.png",
+      "sha256": "ae6130b2c584d2774e2f958f26f5968510ff4ecd07410ff15fe4f5d3aed36ec3",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "073_b1_s9_20261228-122825_r7p.png",
+      "sha256": "8facadd21ddc5f1dc9771c8891a8222bcf731f0530f50563bb9921ca96c0d5e8",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "073_b1_s10_20261228-122827_1fo.png",
+      "sha256": "78ffefdb76f090f9f945f4ca632be8b2105018647180a15f7e75cb0947a9fadc",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "073_b1_s11_20261228-122829_lv4.png",
+      "sha256": "9ea55cd7868bf03ecd1d45189a4b9232e558a2498ce6010c144074935cd61601",
+      "gen_s": 1.96,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "073_b1_s12_20261228-122831_wxc.png",
+      "sha256": "30b2a82fc20edb45a5d90038800b2604b689017e9ba9e2d18f1e146c11116e32",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "073_b1_s13_20261228-122833_kvj.png",
+      "sha256": "310ff3101ce485e9076868b7cb8566335a5aaaaea9fd5aa9d6df51ec836dedf9",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "073_b1_s14_20261228-122835_jbp.png",
+      "sha256": "70edded8eedcb33db96b80b4a52f97517d8f532abcfe21976d1ee59a2b1fac88",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Una spirale di festa!",
+    "en": "A spiral of celebration!",
+    "duration_s": 2.9,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,900\nUna spirale di festa!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,900\nA spiral of celebration!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "073/media/073_b1_s7_20261228-122821_0iz.png"
+    },
+    "batches": 1
+  }
+}

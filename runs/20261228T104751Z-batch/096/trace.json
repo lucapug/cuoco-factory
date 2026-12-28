@@ -1,0 +1,336 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/096",
+  "record": {
+    "id": "096",
+    "recipe": "strascinati con mollica",
+    "region": "basilicata",
+    "course": "primo",
+    "key_ingredients": "dragged pasta; golden breadcrumbs; crumbled fried red peppers",
+    "plating": "thick hand-dragged pasta discs; golden crumbs with red pepper flecks on top",
+    "hot": "hot",
+    "voice_line": "Strascicati piano, dorati bene!",
+    "components": "D: strascinati, thick hand-dragged pasta discs with a rough drag-marked surface and softly domed backs; D: mollica, golden breadcrumbs scattered in a crumbly layer over the discs; G: flecks of crumbled fried red peppers studding the golden crumbs"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: strascinati, thick hand-dragged pasta discs with a rough drag-marked surface and softly domed backs; mollica, golden breadcrumbs scattered in a crumbly layer over the discs; flecks of crumbled fried red peppers studding the golden crumbs. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "strascinati, thick hand-dragged pasta discs with a rough drag-marked surface and softly domed backs",
+      "mollica, golden breadcrumbs scattered in a crumbly layer over the discs"
+    ],
+    "garnish": [
+      "flecks of crumbled fried red peppers studding the golden crumbs"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "bread loaf, sliced bread, whole bell peppers, diced tomatoes, tomato sauce",
+    "motion_prompt": "Soft 2D paper-cutout animation in a flat painted storybook world. The camera pulls back slowly from a close-up of the thick hand-dragged pasta discs; golden crumbs and red pepper flecks settle with a light drift, and thin steam curls up from the hot plate the entire time. A flat cutout nonna shuffles into the frame from the side in simple two-step hops, apron and sleeves swinging flat like paper. She stops beside the dish and eases into a gentle, living bow \u2014 upper body tilting down a little, flat hands fluttering softly at her sides, a small sway still in her \u2014 while the steam never stops rising. Five seconds, one smooth pull-back-to-bow path, motion flowing through every moment.",
+    "caption_en": "Drag them gently, make them golden!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "096_b1_s7_20261228-123441_0rh.png",
+      "sha256": "a4e3b924abd42bc32a02cdeb9d246ba90149b59a32f6c09eb4becf8ce700fe2f",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is flat ribbon noodles, not strascinati (thick hand-dragged discs with a rough drag-marked surface and softly domed backs).",
+        "The mollica is piled in a mound rather than scattered as a crumbly layer over the pasta discs."
+      ],
+      "fix": "Regenerate the image showing strascinati pasta\u2014thick hand-dragged discs with rough drag-marked surfaces and softly domed backs\u2014topped with golden breadcrumbs scattered in a crumbly layer over the discs.",
+      "garnish_notes": [
+        "No flecks of crumbled fried red peppers visible studding the golden crumbs."
+      ],
+      "judge_ms": 7950,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "096_b1_s8_20261228-123443_19h.png",
+      "sha256": "5bf328b50d7d2f5d527bf6ac6b4352d8c7c1907c12ff77e4a76efa7ee314e85f",
+      "gen_s": 1.94,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is flat ribbon noodles, not thick hand-dragged strascinati discs with rough drag-marked surfaces and softly domed backs."
+      ],
+      "fix": "Regenerate with thick, irregular hand-dragged pasta discs (strascinati) showing visible drag marks and domed backs, topped with a crumbly layer of golden breadcrumbs (mollica).",
+      "garnish_notes": [
+        "No visible flecks of crumbled fried red peppers studding the golden crumbs (garnish absent/faint, which is a PASS with note, not a RETRY)."
+      ],
+      "judge_ms": 7424,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "096_b1_s9_20261228-123445_2wg.png",
+      "sha256": "423641559495823a82d477fb59c4d347002ca291ecddad8a13ac819f680affe7",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is flat ribbon noodles (like fettuccine), not strascinati: thick hand-dragged pasta discs with a rough drag-marked surface and softly domed backs. This defining component is plainly wrong."
+      ],
+      "fix": "Regenerate with thick, hand-dragged pasta discs (strascinati) showing rough drag marks and softly domed backs, topped with golden breadcrumbs scattered in a crumbly layer. Remove or replace the flat ribbon pasta.",
+      "garnish_notes": [
+        "No flecks of crumbled fried red peppers are visible studding the golden crumbs."
+      ],
+      "judge_ms": 5529,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "096_b1_s10_20261228-123447_pj8.png",
+      "sha256": "54be752db14933eaa245609dd18a6d87ae839840ddcaaf2097d22781753e9613",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: strascinati pasta discs are not visible anywhere in the image.",
+        "Defining component wrongly presented: the golden mollica appears as a bare pile of breadcrumbs on the plate, not scattered in a crumbly layer over pasta discs.",
+        "Possible must-not-show issue: loose crumbs are visible on the plate rim and around the base of the plate on the wooden surface."
+      ],
+      "fix": "Change the image prompt to show thick hand-dragged strascinati discs with rough drag-marked surfaces and softly domed backs, with golden breadcrumbs scattered over them as a crumbly topping. Remove loose crumbs from the plate rim and surrounding table. Add flecks of crumbled fried red peppers if possible, though their absence is only a garnish note.",
+      "garnish_notes": [
+        "No flecks of crumbled fried red peppers visible on the golden crumbs."
+      ],
+      "judge_ms": 9331,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "096_b1_s11_20261228-123449_57t.png",
+      "sha256": "4aec3e55cf5306c2dd9fec8dc89e3401368b46b010557cb86b710947456386b0",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'strascinati' (thick hand-dragged pasta discs with rough drag-marked surfaces and softly domed backs) is missing. The image shows only a mound of golden breadcrumbs/mollica with no pasta visible underneath or integrated with it."
+      ],
+      "fix": "Change the image prompt to show strascinati pasta discs as the base, with golden breadcrumbs scattered in a crumbly layer over the discs. The pasta should have a rough, drag-marked surface and softly domed backs, clearly visible beneath or mixed with the mollica.",
+      "garnish_notes": [
+        "Flecks of crumbled fried red peppers are absent from the golden crumbs; per brief this is a garnish note only and would not by itself trigger a RETRY."
+      ],
+      "judge_ms": 4105,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "096_b1_s12_20261228-123451_b21.png",
+      "sha256": "3a6719de9547d13285b3ec2e347c5d9c401dd094a5238d93767bb96168e6de4f",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is long, thin noodle strands, not thick hand-dragged pasta discs (strascinati) with rough drag-marked surfaces and softly domed backs. The defining pasta component is plainly wrong."
+      ],
+      "fix": "Change the image prompt to show thick, hand-dragged pasta discs (strascinati) with visible drag marks and domed backs, topped with a crumbly layer of golden breadcrumbs (mollica). Do not use long thin noodles or spaghetti-style strands.",
+      "garnish_notes": [
+        "No flecks of crumbled fried red peppers are visible studding the golden crumbs. This garnish component is absent, which is a PASS with a garnish note rather than a RETRY reason."
+      ],
+      "judge_ms": 5451,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "096_b1_s13_20261228-123453_b9v.png",
+      "sha256": "b5a319d5262667419add26367bcb0ab8271f94790cbe87572ae09947269c7cb6",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is long thin strands/noodles, not thick hand-dragged pasta discs (strascinati) with a rough drag-marked surface and softly domed backs."
+      ],
+      "fix": "\"Regenerate with thick hand-dragged pasta discs (strascinati) showing rough drag-marked surfaces and softly domed backs, topped with a crumbly layer of golden breadcrumbs (mollica). Keep any red pepper flecks as a light garnish among the crumbs, and avoid long thin noodle strands.\"",
+      "garnish_notes": [
+        "Faint red flecks, likely crumbled fried red peppers, are visible among the breadcrumbs."
+      ],
+      "judge_ms": 7299,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "096_b1_s14_20261228-123455_1mj.png",
+      "sha256": "3aab89bbdcbaae78c9c31b6010a2e6c33431a5b35c30f9b88aa0a1e83bb31a57",
+      "gen_s": 2.18,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is flat ribbon noodles, not thick hand-dragged discs with a rough drag-marked surface and softly domed backs as required for strascinati.",
+        "Breadcrumbs are spilled outside the dish onto the wooden table surface around the plate, which violates the 'must not show loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Regenerate with thick hand-dragged pasta discs (rough drag-marked surfaces, softly domed backs) topped with a crumbly layer of golden breadcrumbs. Ensure no breadcrumbs or other ingredients spill onto the table, board, or cloth outside the plate.",
+      "garnish_notes": [
+        "Crumbled fried red pepper flecks are absent or not visible in the golden crumbs."
+      ],
+      "judge_ms": 5157,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "096_b2_s15_20261228-125944_w2s.png",
+      "sha256": "7038898278b841fff2b4faee46651c9ac81402da7d81f7a1777d11f6bc6dfa0a",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is long flat ribbon noodles, not thick hand-dragged strascinati discs with rough drag-marked surfaces and softly domed backs. The defining pasta component is missing/wrong."
+      ],
+      "fix": "Change the image prompt to depict thick, irregular hand-dragged pasta discs (strascinati) with characteristic drag marks and domed backs, topped with a crumbly layer of golden breadcrumbs (mollica), instead of flat ribbon pasta.",
+      "garnish_notes": [],
+      "judge_ms": 7161,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "096_b2_s16_20261228-125946_qqy.png",
+      "sha256": "62dbb0033883f3d850126d2066b776e0c5d32858bbcb916f57b8de264b934aac",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is long, flat ribbon noodles (like fettuccine), not the thick hand-dragged pasta discs with a rough drag-marked surface and softly domed backs required for strascinati.",
+        "There are visible breadcrumbs spilled in a heap on the wooden table surface outside the plate, which violates the rule that no loose ingredients may appear outside the dish."
+      ],
+      "fix": "Regenerate the image showing thick, irregular hand-dragged pasta discs (strascinati) topped with golden breadcrumbs, and ensure the table surface around the plate is clean with no spilled crumbs or ingredients.",
+      "garnish_notes": [
+        "No visible flecks of crumbled fried red peppers studding the crumbs (garnish absent, which is acceptable as a PASS note but does not override the other failures)."
+      ],
+      "judge_ms": 6266,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "096_b2_s17_20261228-125948_ild.png",
+      "sha256": "fde11d37d092211246c1a804e789e1e9c0dd1149e779747b65a8cdeb6c87d49c",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is long, flat ribbon noodles, not the thick, short hand-dragged discs with rough drag-marked surfaces and softly domed backs required for strascinati.",
+        "There are small loose crumbs/bits visible on the wooden table outside the dish, which violates the rule against loose ingredients spilled outside the dish."
+      ],
+      "fix": "Change the image prompt to specify thick, short, irregular hand-dragged pasta discs (strascinati) with rough drag-marked surfaces and domed backs, topped with golden breadcrumbs. Remove any loose ingredients from the table surface outside the plate.",
+      "garnish_notes": [
+        "Red pepper flecks appear to be present within the golden crumbs."
+      ],
+      "judge_ms": 9688,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "096_b2_s18_20261228-125950_5p5.png",
+      "sha256": "9f3fa7d62d600bccc4d56ad306b57f83be738c3c22766609b15d4374dcf2c22b",
+      "gen_s": 2.08,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Crumbled fried red pepper flecks are visible studding the golden breadcrumb topping."
+      ],
+      "judge_ms": 6414,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "096_b2_s19_20261228-125952_vx7.png",
+      "sha256": "f47d6d6ea218d185d6f33d1c0478cf7e240a77a83ed7c06c34c7adfdc86f1f42",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "096_b2_s20_20261228-125954_a6r.png",
+      "sha256": "98d17e1d995e6f782c22357b7cad71a08dca47c2cbf4b6b1235b60d473ce1d56",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "096_b2_s21_20261228-125956_lrs.png",
+      "sha256": "aaf56aabe8de4e26ce05f3b75f3fa6d8e0744d2380d570b4d8e668e220d1da96",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "096_b2_s22_20261228-125958_jhp.png",
+      "sha256": "2d7a5ea95701ef05bf908a11d0f0abefb5270432dba2a636f4579f507c93a893",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Strascicati piano, dorati bene!",
+    "en": "Drag them gently, make them golden!",
+    "duration_s": 3.52,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,520\nStrascicati piano, dorati bene!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,520\nDrag them gently, make them golden!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.7,
+      "usd_per_hour": 1.5,
+      "usd": 0.0136
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0207,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 18,
+      "path": "096/media/096_b2_s18_20261228-125950_5p5.png"
+    },
+    "batches": 2
+  }
+}

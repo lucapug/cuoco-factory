@@ -1,0 +1,180 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/014",
+  "record": {
+    "id": "014",
+    "recipe": "frittata di scammaro",
+    "region": "campania",
+    "course": "primo",
+    "key_ingredients": "pan-fried semi-boiled spaghetti; Gaeta olives, capers, raisins, pine nuts; parsley; black pepper",
+    "plating": "round low flat disc; one wedge cut showing packed spaghetti strands",
+    "hot": "hot",
+    "voice_line": "Pasta di ieri, oro di oggi!",
+    "components": "D: a round frittata di scammaro, a low flat disc of pan-fried spaghetti, about two fingers thick, with a crisp golden-brown crust on both flat faces; D: the cut side showing glossy spaghetti strands packed and set into a firm disc by the pan-frying, studded with the lean condiment \u2014 black Gaeta olives, capers, raisins and pine nuts visible among the strands"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round frittata di scammaro, a low flat disc of pan-fried spaghetti, about two fingers thick, with a crisp golden-brown crust on both flat faces; the cut side showing glossy spaghetti strands packed and set into a firm disc by the pan-frying, studded with the lean condiment \u2014 black Gaeta olives, capers, raisins and pine nuts visible among the strands. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round frittata di scammaro, a low flat disc of pan-fried spaghetti, about two fingers thick, with a crisp golden-brown crust on both flat faces",
+      "the cut side showing glossy spaghetti strands packed and set into a firm disc by the pan-frying, studded with the lean condiment \u2014 black Gaeta olives, capers, raisins and pine nuts visible among the strands"
+    ],
+    "garnish": []
+  },
+  "plan": {
+    "negative_prompt": "egg omelette, potato tortilla, pizza, quiche, tomato sauce, pine branches, pine cones, evergreen sprigs, grapes",
+    "motion_prompt": "Five-second 2D cutout animation, softly painted storybook scene. Open on the close-up of the spaghetti frittata disc: packed golden-brown strands showing in the cut wedge, glossy Gaeta olives, dark raisins and pinoli flecks, a thin curl of steam rising off the hot surface. The camera pulls back in one flat, steady slide \u2014 a paper-backdrop move, no perspective swivel \u2014 widening to reveal the table. A flat 2D nonna enters from frame left with a simple two-step cutout walk, apron and headscarf swaying with each step, and stops beside the dish. She folds into a small, gentle bow toward the frittata, hands settling softly at her front \u2014 light and living, a warm household nod, never theatrical \u2014 with her shoulders and the steam still drifting so nothing holds static. One simple path: pull back, walk in, bow; the last frame settles on her gentle bow beside the dish.",
+    "caption_en": "Yesterday's pasta, today's gold!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "014_b1_s7_20261228-121157_qzv.png",
+      "sha256": "5d22931f1deca112fed9bb8a15f713fdf08eee3d0d5733e90ac938f38d895d37",
+      "gen_s": 1.99,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [],
+      "judge_ms": 12711,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "014_b1_s8_20261228-121159_3av.png",
+      "sha256": "892583c984fd4c72f9148224f2bc2900e7553ecd0ff6da00e61a87c87395f74d",
+      "gen_s": 1.95,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "014_b1_s9_20261228-121201_u43.png",
+      "sha256": "6ebf328906d31fc6cf1e6d9b8f68ca58d33279a098c16e7eb33ca1ccb0e89619",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "014_b1_s10_20261228-121203_mtu.png",
+      "sha256": "6e56e4d8dec16a41f1ad3affbd2dab27beae441418546715b090b69ece9909d6",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "014_b1_s11_20261228-121205_04p.png",
+      "sha256": "798bf9c2bd3fb5e0f6729e50e8903d787ce74e2c6b8be793454644f6f5a77485",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "014_b1_s12_20261228-121207_yuk.png",
+      "sha256": "8c61ff6e7b120c34850a5b55d7b42ea0f51415829e9f138158021bbae4686f0b",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "014_b1_s13_20261228-121209_zj9.png",
+      "sha256": "dd88c9efc111bc0b95a4906af88100d922ea89d72a0624f3ea343024a6bdd071",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "014_b1_s14_20261228-121211_007.png",
+      "sha256": "d7de5c4fc718b9880b8d14e6dd08bff8e6db0332f6f7cf82588ecdae595bfdbe",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Pasta di ieri, oro di oggi!",
+    "en": "Yesterday's pasta, today's gold!",
+    "duration_s": 1.6,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,600\nPasta di ieri, oro di oggi!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,600\nYesterday's pasta, today's gold!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "014/media/014_b1_s7_20261228-121157_qzv.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/084",
+  "record": {
+    "id": "084",
+    "recipe": "canederli",
+    "region": "trentino",
+    "course": "primo",
+    "key_ingredients": "bread dumplings; broth or melted butter",
+    "plating": "three round pale dumplings sitting in a pool of melted golden butter",
+    "hot": "hot",
+    "voice_line": "Il pane vecchio non si butta!",
+    "components": "D: three round pale canederli, soft bread dumplings with a rough, breadcrumb-flecked surface; G: a shallow pool of melted golden butter beneath and around the dumplings; G: plump rounded tops rising just above the butter's surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: three round pale canederli, soft bread dumplings with a rough, breadcrumb-flecked surface; a shallow pool of melted golden butter beneath and around the dumplings; plump rounded tops rising just above the butter's surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "three round pale canederli, soft bread dumplings with a rough, breadcrumb-flecked surface"
+    ],
+    "garnish": [
+      "a shallow pool of melted golden butter beneath and around the dumplings",
+      "plump rounded tops rising just above the butter's surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "asian dumplings, potstickers, gyoza, matzo balls, meatballs, potato gnocchi, croutons",
+    "motion_prompt": "Soft 2d storybook animation, flat paper-cutout motion. The camera pulls back in one slow move from the close-up of the three pale bread dumplings in their pool of golden butter; the butter shimmers gently and thin steam curls and drifts as the frame opens up. A flat, hand-drawn nonna enters from the side in a few simple sliding steps, apron and sleeves swaying, shoulders bobbing lightly. She stops beside the dish and folds into a light, living bow \u2014 a soft forward nod with a little spring in it, hands settling on her apron \u2014 then eases halfway back up, still swaying faintly, weight shifting from foot to foot. One simple path, gentle continuous motion all the way through, nothing stiff, nothing theatrical; flat moves and cutout energy, not a solid 3d world.",
+    "caption_en": "You never throw away old bread!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "084_b1_s7_20261228-123124_muk.png",
+      "sha256": "10139a4d53409454d30f2fe6f92db7aa16038631797115cf50ac3ad5d705f934",
+      "gen_s": 2.09,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed; the image matches the brief.",
+      "garnish_notes": [],
+      "judge_ms": 9435,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "084_b1_s8_20261228-123126_7pr.png",
+      "sha256": "568962944e76cc5f2c9e475625aa17e1ff2eff436f1084686dcd854fcb551504",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "084_b1_s9_20261228-123128_e19.png",
+      "sha256": "580296b87a56c055c348770a3393c94c6da7f6cba233319f67b69a68c34feca3",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "084_b1_s10_20261228-123130_0i2.png",
+      "sha256": "90a38a5a050179b495f4f6612faf417267bb9cc35a032a0ce860e3562278c837",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "084_b1_s11_20261228-123132_913.png",
+      "sha256": "73e1b08e42ba946d5b308803a0aed09e00fc5f9f0e6b0f60df22b1f9786f9bc1",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "084_b1_s12_20261228-123134_m3s.png",
+      "sha256": "1bacd8de5f0fb5c400ae8ea778b71f9a3a0c50a2e25770345b3a283267ada1e6",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "084_b1_s13_20261228-123136_p63.png",
+      "sha256": "e1ed7f8112feceabfcda24a9bda3a915952113529d249d738dc8cf7c1efd7fb9",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "084_b1_s14_20261228-123138_uzz.png",
+      "sha256": "93768a99b3aad9c7f34e69087d4fbf2b86b749171d9eaa0f69e6efd2fa3edbc8",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il pane vecchio non si butta!",
+    "en": "You never throw away old bread!",
+    "duration_s": 3.1,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,100\nIl pane vecchio non si butta!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,100\nYou never throw away old bread!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "084/media/084_b1_s7_20261228-123124_muk.png"
+    },
+    "batches": 1
+  }
+}

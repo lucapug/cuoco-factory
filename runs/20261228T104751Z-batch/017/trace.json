@@ -1,0 +1,200 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/017",
+  "record": {
+    "id": "017",
+    "recipe": "sfogliatella",
+    "region": "campania",
+    "course": "dolce",
+    "key_ingredients": "shell pastry; crispy layered ridges; ricotta filling",
+    "plating": "one shell pastry standing upright; crisp ridged layers; powdered sugar dusting",
+    "hot": "hot",
+    "voice_line": "Riccia fuori, cremosa dentro!",
+    "components": "D: a shell-shaped sfogliatella standing upright on the plate; D: crisp golden-brown layered ridges fanning across the shell like pleats; D: creamy white ricotta filling nestled inside the shell; G: a light dusting of white powdered sugar over the ridges"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a shell-shaped sfogliatella standing upright on the plate; crisp golden-brown layered ridges fanning across the shell like pleats; creamy white ricotta filling nestled inside the shell; a light dusting of white powdered sugar over the ridges. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a shell-shaped sfogliatella standing upright on the plate",
+      "crisp golden-brown layered ridges fanning across the shell like pleats",
+      "creamy white ricotta filling nestled inside the shell"
+    ],
+    "garnish": [
+      "a light dusting of white powdered sugar over the ridges"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "seashell, conch shell, croissant, cannoli, leaves, foliage",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the standing sfogliatella, its golden ridged layers crisply lit as thin curls of steam rise from the warm pastry and a final dusting of powdered sugar drifts down and settles. A flat 2d nonna, drawn as a paper cutout, steps into the frame from the side with small shuffling steps, apron and sleeves swaying in simple flat shapes; she stops beside the pastry, folds her hands over her apron and tips into a light, gentle bow toward the dish \u2014 a soft living dip that rises a little again, warm smile, never stiff, never theatrical. Softly painted storybook bakery interior, flat 2d auteur animation with paper-cutout energy, the pastry keeping its true crisp texture while everything around it moves with constant gentle life, the clip ending as she eases into the bow.",
+    "caption_en": "Crispy outside, creamy inside!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "017_b1_s7_20261228-121245_pbd.png",
+      "sha256": "e80a3b247410769cdf4ba685b0f002adff0e69a60de702a30203478daa1164f7",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The pastry is not shell-shaped or standing upright; it is a flat, round, horizontally layered pastry lying on the plate.",
+        "The layers are stacked horizontally like a cake rather than forming crisp golden-brown pleated ridges fanning across a shell.",
+        "No creamy white ricotta filling is visible nestled inside a shell; the filling appears as horizontal layers throughout the pastry.",
+        "There is a heavy mound of powdered sugar on top and scattered on the plate, exceeding a light dusting over the ridges."
+      ],
+      "fix": "Change the image prompt to depict a single shell-shaped sfogliatella standing upright on a plate, with crisp golden-brown layered ridges fanning across the shell like pleats, with creamy white ricotta filling visible and nestled inside the shell opening, and only a light dusting of powdered sugar over the ridges (no heap on top and no spill on the plate or table).",
+      "garnish_notes": [
+        "The image shows a heavy mound of powdered sugar on top and scattered on the plate rather than a light dusting over the ridges."
+      ],
+      "judge_ms": 7908,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "017_b1_s8_20261228-121247_13a.png",
+      "sha256": "6e608ec22d87ed1e077389bc808fd472243a50c7a383c377d5a146a380aed775",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The sfogliatella is not standing upright on the plate in its characteristic shell shape; it is presented as a short, round stack lying flat/horizontal rather than an upright shell."
+      ],
+      "fix": "Adjust the image prompt to specify that the sfogliatella stands upright on the plate in its traditional shell/lobster-tail orientation, with the layered pleats fanning vertically from the shell and the creamy ricotta filling visible inside the upright shell cavity.",
+      "garnish_notes": [
+        "Powdered sugar is present but applied heavily across the top and plate rim rather than as a light dusting over the ridges; the plate-rim dusting is permitted and not a violation."
+      ],
+      "judge_ms": 9074,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "017_b1_s9_20261228-121249_gzj.png",
+      "sha256": "3202aef1c7fd2049b4a913b9554bb42bf3a53fb2e15d8fbdc2cf0f8f48d66582",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The pastry is rectangular and stacked horizontally on the plate, not shell-shaped and standing upright as required. The layered ridges are arranged in horizontal sheets rather than fanning across a shell like pleats. The creamy white filling is layered between pastry sheets instead of being nestled inside a shell."
+      ],
+      "fix": "Change the image prompt to depict a shell-shaped sfogliatella standing upright on the plate, with crisp golden-brown layered ridges fanning across the shell like pleats, and creamy white ricotta filling nestled inside the shell.",
+      "garnish_notes": [
+        "Powdered sugar is dusted over the ridges and lightly on the plate around the dish, which is acceptable."
+      ],
+      "judge_ms": 9450,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "017_b1_s10_20261228-121251_8do.png",
+      "sha256": "9e2d4b60b6fe450942925678aafd977afa5d408a2ff38484d227d1a67475e841",
+      "gen_s": 2.0,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Light dusting of white powdered sugar is visible over the ridges. Additional light powdered-sugar dusting appears on the plate surface around the base, which is permitted as a light dusting on the plate rim."
+      ],
+      "judge_ms": 11092,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "017_b1_s11_20261228-121253_mp0.png",
+      "sha256": "645fc945c0ef6d0fcd048f90849ff91e2af6fa6d6e11bb95c9fbfe9c8a071064",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "017_b1_s12_20261228-121255_2rm.png",
+      "sha256": "e60a374139652df88564f2fccf44c2cd0f660804dbcff284fd34213714670436",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "017_b1_s13_20261228-121258_vwg.png",
+      "sha256": "9b98fd99f4dea49f252239749192c2f03e4a6879e8d445a859d9899b632dd0b4",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "017_b1_s14_20261228-121300_u3p.png",
+      "sha256": "fefbf3cc4891cab6223bd16cecf5002295a23f707ab4fac90f09eb13c929dfd4",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Riccia fuori, cremosa dentro!",
+    "en": "Crispy outside, creamy inside!",
+    "duration_s": 1.9,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,900\nRiccia fuori, cremosa dentro!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,900\nCrispy outside, creamy inside!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0067
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 10,
+      "path": "017/media/017_b1_s10_20261228-121251_8do.png"
+    },
+    "batches": 1
+  }
+}

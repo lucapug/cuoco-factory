@@ -1,0 +1,194 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/037",
+  "record": {
+    "id": "037",
+    "recipe": "zabaione",
+    "region": "piemonte",
+    "course": "dolce",
+    "key_ingredients": "golden frothy egg custard in a glass",
+    "plating": "tall stemmed glass; golden frothy cream rising above the rim",
+    "hot": "hot",
+    "voice_line": "Schiuma d'oro al marsala!",
+    "components": "D: zabaione, a golden frothy egg custard whipped to a light bubbly foam; D: a tall stemmed glass with a slim clear bowl holding the custard; G: the frothy cream rising above the rim in a soft peaked dome"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: zabaione, a golden frothy egg custard whipped to a light bubbly foam; a tall stemmed glass with a slim clear bowl holding the custard; the frothy cream rising above the rim in a soft peaked dome. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "zabaione, a golden frothy egg custard whipped to a light bubbly foam",
+      "a tall stemmed glass with a slim clear bowl holding the custard"
+    ],
+    "garnish": [
+      "the frothy cream rising above the rim in a soft peaked dome"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "eggnog, lemon curd, cr\u00e8me br\u00fbl\u00e9e, custard tart, strawberries, gelato",
+    "motion_prompt": "Five-second clip in flat 2d auteur animation, paper-cutout energy, softly painted storybook scene. Opening on a close-up of the tall stemmed glass: the golden frothy custard crowns above the rim, gently trembling, thin wisps of steam drifting off the hot foam, tiny bubbles softly popping in slow rhythm. The camera pulls back in one smooth, flat drift, easing the glass to one side of the painted table. A flat 2d nonna enters from the opposite edge with light paper-cutout steps, her shawl and apron swaying softly as she moves. She settles beside the glass, leans in with a small delighted tilt of the head toward the warm golden foam, then offers a light, living bow \u2014 a soft nodding dip with rounded shoulders, headscarf bobbing, apron hem settling. Continuous gentle motion throughout, never a frozen pose, never theatrical, ending with her standing beside the steaming glass.",
+    "caption_en": "Golden foam with Marsala!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "037_b1_s7_20261228-121821_m69.png",
+      "sha256": "55536cac11b903fc8c29a02d20c506d864b56a98237669aa0b1e1620e6869833",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The custard is shown as smooth, opaque layers rather than a golden, frothy egg custard whipped to a light bubbly foam. The defining zabaione texture\u2014airy, aerated, bubbly foam\u2014is missing."
+      ],
+      "fix": "Change the image prompt to depict zabaione as a uniform golden, light, aerated egg custard foam with visible bubbles, filling the tall stemmed glass with a slim clear bowl, instead of layered smooth pudding.",
+      "garnish_notes": [
+        "The frothy cream rising above the rim in a soft peaked dome is absent."
+      ],
+      "judge_ms": 5677,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "037_b1_s8_20261228-121823_swc.png",
+      "sha256": "00099a33236f419307ebf6170e345b44115022db960bfbf32433eb53133a1366",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "The glass bowl is wide and shallow (coupe-style), not the slim clear bowl specified in the brief.",
+        "The custard appears as a smooth golden liquid rather than a light, whipped, bubbly frothy foam.",
+        "The garnish component\u2014frothy cream rising above the rim in a soft peaked dome\u2014is absent."
+      ],
+      "fix": "Update the image prompt to specify a tall stemmed glass with a narrow/slim clear bowl, filled with golden zabaione that looks light, airy, and visibly bubbly/foamy, with the foam optionally forming a soft peaked dome above the rim.",
+      "garnish_notes": [
+        "The frothy cream rising above the rim in a soft peaked dome is missing from the image."
+      ],
+      "judge_ms": 10792,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "037_b1_s9_20261228-121825_8et.png",
+      "sha256": "bfec2c07359b5a3b99dca4f8e0cddcf4a2a76048a0c974d8ad15def62347d0db",
+      "gen_s": 2.09,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "The frothy cream garnish is present as a soft, white peaked dome rising above the rim of the glass."
+      ],
+      "judge_ms": 11702,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "037_b1_s10_20261228-121827_ge7.png",
+      "sha256": "f2e0552c07e4c7aa86548efb0fcb814a9e33d40a8470aa8cec08ed4b0b1eb654",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "037_b1_s11_20261228-121830_oo4.png",
+      "sha256": "78c71e15fb105c41a90f90bdb33c6c64c055f666b9ca38b45922e64aec90a7fc",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "037_b1_s12_20261228-121831_j2n.png",
+      "sha256": "4910734977dbd5361ab6d4823dfc90edba64f9ed94658edce05ac15cfdeb4734",
+      "gen_s": 1.95,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "037_b1_s13_20261228-121834_h1x.png",
+      "sha256": "ad1b79a9dd5f421889a2c5ca0b33bb2a345b056dbac2b467a1c427340c4bc54e",
+      "gen_s": 2.15,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "037_b1_s14_20261228-121836_v88.png",
+      "sha256": "95fddcd7197d8fa28f0be70a07c9198ca048ec244273396e8e58ddef9d9db396",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Schiuma d'oro al marsala!",
+    "en": "Golden foam with Marsala!",
+    "duration_s": 4.24,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,240\nSchiuma d'oro al marsala!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,240\nGolden foam with Marsala!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0122,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "037/media/037_b1_s9_20261228-121825_8et.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/042",
+  "record": {
+    "id": "042",
+    "recipe": "cantucci e vin santo",
+    "region": "toscana",
+    "course": "dolce",
+    "key_ingredients": "almond biscotti; glass of golden sweet wine",
+    "plating": "cluster of almond biscotti standing upright; small glass of golden wine beside",
+    "hot": "cold",
+    "voice_line": "Prima si intinge, poi si mangia!",
+    "components": "D: a cluster of golden-brown cantucci, elongated oval almond biscotti standing upright on the plate; D: slivered pale almonds studded through the dense crumb of each biscotto slice; D: a small glass of golden Vin Santo standing beside the biscotti; G: a few cantuccio crumbs on the plate beside the biscotti and the glass"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a cluster of golden-brown cantucci, elongated oval almond biscotti standing upright on the plate; slivered pale almonds studded through the dense crumb of each biscotto slice; a small glass of golden Vin Santo standing beside the biscotti; a few cantuccio crumbs on the plate beside the biscotti and the glass. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a cluster of golden-brown cantucci, elongated oval almond biscotti standing upright on the plate",
+      "slivered pale almonds studded through the dense crumb of each biscotto slice",
+      "a small glass of golden Vin Santo standing beside the biscotti"
+    ],
+    "garnish": [
+      "a few cantuccio crumbs on the plate beside the biscotti and the glass"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "red wine, wine bottle, chocolate chips, chocolate drizzle, soft cookies, icing, crostini",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the upright cluster of biscotti and the small glass of golden wine. As the view widens, a flat 2d nonna glides into frame from the side with light paper-cutout steps, her skirt shape swaying gently as she comes. She stops beside the dish and gives a soft, living bow \u2014 head and shoulders dipping in one smooth arc, then bobbing lightly back up with a warm little nod, weight shifting on her feet. Nothing ever settles: the biscotti cluster rocks almost imperceptibly, the surface of the wine shivers with golden reflections, a few loose almonds drift down and settle beside the glass. Flat storybook energy throughout \u2014 shapes slide and tilt like cut paper, soft edges, no solid 3d world.",
+    "caption_en": "First you dip, then you eat!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "042_b1_s7_20261228-121943_v39.png",
+      "sha256": "1f745d8a68e38574904e948f6ff700f3594dbec177b6a567f7861ee18e146383",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'slivered pale almonds studded through the dense crumb of each biscotto slice' is missing or not visible. The cantucci in the image show no clear almond slivers embedded in the biscotti; only whole almonds are placed on the plate beside them."
+      ],
+      "fix": "Regenerate the image so the cantucci clearly display slivered pale almonds studded through their crumb/surface, while keeping the cluster upright on the plate and the small glass of golden Vin Santo beside them.",
+      "garnish_notes": [
+        "A few cantuccio crumbs are visible on the plate beside the biscotti and the glass, so the garnish component is present."
+      ],
+      "judge_ms": 10895,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "042_b1_s8_20261228-121945_zre.png",
+      "sha256": "6b45de37abb8e88a2dc5800b712d05d30c9903e9891f8e75d7512bc6a770b0ef",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The cantucci are lying flat on the plate instead of standing upright as required. No slivered pale almonds are visible studded through the dense crumb of each biscotto slice."
+      ],
+      "fix": "Change the image prompt so the cantucci stand upright on the plate in a cluster, with visible slivered pale almonds embedded through the biscotti crumb, and keep the small glass of golden Vin Santo beside them.",
+      "garnish_notes": [
+        "Crumb garnish is present on the plate beside the biscotti."
+      ],
+      "judge_ms": 6223,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "042_b1_s9_20261228-121947_4po.png",
+      "sha256": "fa0eaffb1e72326ef738dd7950d7b77fe6380d39e6b574120d4f04ceb10fbd40",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The biscotti are rolled/curled cookies rather than elongated oval cantucci slices standing upright. The cross-sections show a rolled structure instead of a dense almond-studded crumb. Slivered pale almonds are not visibly studded through each biscotto slice. Loose almonds are visible on the wooden table outside the dish, which violates the 'must not show loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Regenerate with actual cantucci: elongated oval almond biscotti slices standing upright on the plate, each showing a dense crumb with slivered pale almonds visible inside. Keep the glass of golden Vin Santo beside them. Remove all loose almonds from the table surface; keep any crumbs only on the plate beside the biscotti and glass.",
+      "garnish_notes": [],
+      "judge_ms": 7840,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "042_b1_s10_20261228-121949_pjy.png",
+      "sha256": "528c02f00f030bcfa7e9bad7bf48354450d41f17455159a24eb60ea8c9029013",
+      "gen_s": 2.11,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Distinct cantuccio crumbs are faint or absent; the granular material on the plate appears to be sugar dusting rather than visible biscuit crumbs."
+      ],
+      "judge_ms": 15151,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "042_b1_s11_20261228-121951_iu2.png",
+      "sha256": "596de1824bb3f40d8548228ece1ad138f724709bc5f6bcc8d7c7cd6246948ee8",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "042_b1_s12_20261228-121953_zfo.png",
+      "sha256": "af9622d1e36c1ecae40729656dab2702cc45fbed3c0e7de556fa2d9f584e8b5a",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "042_b1_s13_20261228-121956_abl.png",
+      "sha256": "58954d38a82b2a9600e327d0f22c267176954a88fe1d45796a3db675b9301cbd",
+      "gen_s": 2.17,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "042_b1_s14_20261228-121958_7ld.png",
+      "sha256": "43d143103bee42666f994ce22153140aaa548db0528b485028cc5c0879c06f3c",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Prima si intinge, poi si mangia!",
+    "en": "First you dip, then you eat!",
+    "duration_s": 2.0,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,000\nPrima si intinge, poi si mangia!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,000\nFirst you dip, then you eat!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0122,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 10,
+      "path": "042/media/042_b1_s10_20261228-121949_pjy.png"
+    },
+    "batches": 1
+  }
+}

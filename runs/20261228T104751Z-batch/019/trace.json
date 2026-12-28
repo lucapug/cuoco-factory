@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/019",
+  "record": {
+    "id": "019",
+    "recipe": "tagliatelle al rag\u00f9",
+    "region": "emilia",
+    "course": "primo",
+    "key_ingredients": "fresh egg pasta ribbons; rich red-brown meat rag\u00f9; parmigiano",
+    "plating": "wide ribbons folded flat; rich red-brown rag\u00f9 pooled on top",
+    "hot": "hot",
+    "voice_line": "Il rag\u00f9 vuole ore, non minuti!",
+    "components": "D: tagliatelle, wide flat fresh egg pasta ribbons in a warm golden yellow, folded flat on the plate; D: rich red-brown meat rag\u00f9 pooled on top of the ribbons, thick and glossy; G: a light dusting of finely grated parmigiano, pale ivory, over the rag\u00f9"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: tagliatelle, wide flat fresh egg pasta ribbons in a warm golden yellow, folded flat on the plate; rich red-brown meat rag\u00f9 pooled on top of the ribbons, thick and glossy; a light dusting of finely grated parmigiano, pale ivory, over the rag\u00f9. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "tagliatelle, wide flat fresh egg pasta ribbons in a warm golden yellow, folded flat on the plate",
+      "rich red-brown meat rag\u00f9 pooled on top of the ribbons, thick and glossy"
+    ],
+    "garnish": [
+      "a light dusting of finely grated parmigiano, pale ivory, over the rag\u00f9"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "spaghetti, meatballs, bright red tomato sauce, basil garnish",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the hot tagliatelle, thin steam curling up off the pooled red-brown rag\u00f9 the whole time. A flat 2d nonna steps into the widened frame with light paper-cutout steps, her apron and sleeves swinging in simple flat arcs. She stops beside the plate and offers a soft, living bow \u2014 head and shoulders dipping in a small warm bob, a gentle flutter of her apron, then easing back up \u2014 always in gentle motion, never a frozen pose, never theatrical. Hand-drawn storybook energy, flat moves on a softly painted scene; five seconds, one simple path.",
+    "caption_en": "Rag\u00f9 wants hours, not minutes!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "019_b1_s7_20261228-121318_68p.png",
+      "sha256": "54f88b1bfe78b618f56d5d80973d682854709535cae61184faa259115352f3a4",
+      "gen_s": 2.01,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Light dusting of finely grated parmigiano (pale ivory) is present over the rag\u00f9."
+      ],
+      "judge_ms": 9579,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "019_b1_s8_20261228-121320_ged.png",
+      "sha256": "da29c807568a9fa1afc16aad2f99722f8b9087efe052d4bdbed033335cf5a715",
+      "gen_s": 1.96,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "019_b1_s9_20261228-121322_8zj.png",
+      "sha256": "730a0967d02df0aa5481d3a1f405da084e42115d08b03c8794419be2f13ddee1",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "019_b1_s10_20261228-121324_5yw.png",
+      "sha256": "0c41aaa2032bf5b8d415d37503c8da38b5da80182a10ca5203b8d6db9137ee32",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "019_b1_s11_20261228-121326_ag9.png",
+      "sha256": "d2555907f554dd42bd70dbd3a5b09a1d31897301e3e6c50c4f5347e73337292c",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "019_b1_s12_20261228-121328_76m.png",
+      "sha256": "67c12e92463fceba559ee4fe88918a01a6754c587ebb0306e5cecce18df74247",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "019_b1_s13_20261228-121330_rk2.png",
+      "sha256": "e33d0464ff48f092eca031c1f3fabba7a98c3f31ffb64cd6e6675d68b3977484",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "019_b1_s14_20261228-121332_oid.png",
+      "sha256": "1af389f701e9980e27a3e8d0bb8530b9b9103d462990588d0fa06bde01de620a",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il rag\u00f9 vuole ore, non minuti!",
+    "en": "Rag\u00f9 wants hours, not minutes!",
+    "duration_s": 2.05,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,050\nIl rag\u00f9 vuole ore, non minuti!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,050\nRag\u00f9 wants hours, not minutes!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "019/media/019_b1_s7_20261228-121318_68p.png"
+    },
+    "batches": 1
+  }
+}

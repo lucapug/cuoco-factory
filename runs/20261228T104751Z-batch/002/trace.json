@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/002",
+  "record": {
+    "id": "002",
+    "recipe": "cacio e pepe",
+    "region": "lazio",
+    "course": "primo",
+    "key_ingredients": "pecorino romano; black pepper; creamy white sauce",
+    "plating": "creamy twirled mound in a warm shallow bowl; black pepper flecks visible",
+    "hot": "hot",
+    "voice_line": "Tre ingredienti, zero scuse!",
+    "components": "D: cacio e pepe, pasta strands twirled into a tight creamy mound in a shallow bowl; D: a glossy ivory-white pecorino sauce clinging to every strand; D: fine black pepper flecks speckled through the pale cream; G: a light veil of finely grated pecorino gathered at the center of the mound"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: cacio e pepe, pasta strands twirled into a tight creamy mound in a shallow bowl; a glossy ivory-white pecorino sauce clinging to every strand; fine black pepper flecks speckled through the pale cream; a light veil of finely grated pecorino gathered at the center of the mound. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "cacio e pepe, pasta strands twirled into a tight creamy mound in a shallow bowl",
+      "a glossy ivory-white pecorino sauce clinging to every strand",
+      "fine black pepper flecks speckled through the pale cream"
+    ],
+    "garnish": [
+      "a light veil of finely grated pecorino gathered at the center of the mound"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "tomato sauce, red sauce, chili flakes, bell peppers, parmesan wedge, guanciale, bacon, parsley, peppercorns",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the creamy twirled pasta mound in its warm shallow bowl, soft steam rising and curling off the hot dish, the pasta keeping its painted creamy surface throughout. A flat 2d nonna walks into frame from the right with a light paper-cutout gait \u2014 simple hinged steps, apron and skirt swinging flat like cut paper. She stops beside the bowl, sets her feet, and folds into a small, easy bow: shoulders dipping, one hand smoothing her apron, her head nodding gently at the bottom of the dip. She eases partway back up, still rocking softly on her heels as the steam keeps drifting. Flat storybook 2d animation, one continuous move, five seconds, lively but unhurried, never stiff, never theatrical.",
+    "caption_en": "Three ingredients, no excuses!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "002_b1_s7_20261228-120219_2e5.png",
+      "sha256": "4f21e56cd53df348224073ccc7a1cea1739ddd29ad24d5d17465ed5d9f0718be",
+      "gen_s": null,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "The garnish of finely grated pecorino gathered at the center of the mound is not clearly visible or is faint."
+      ],
+      "judge_ms": 12692,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "002_b1_s8_20261228-120840_rpd.png",
+      "sha256": "37699632805083807f1726acc79d4a910e631198bec1d9076f3173534f920f2f",
+      "gen_s": 5.59,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "002_b1_s9_20261228-120843_fhr.png",
+      "sha256": "b06f023460a239ccda0ff2ea9d5c37a42e9496d8c61ce21e539e14abdc0279bd",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "002_b1_s10_20261228-120845_rwa.png",
+      "sha256": "bb74c256d1db60efa302b003ec500098fd8120f52bc0f12b675851fbbec44d94",
+      "gen_s": 2.16,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "002_b1_s11_20261228-120847_qs6.png",
+      "sha256": "4286f1018c70c4d53fa81bd2c4edf88e69f0469ff816ad62bbe3ed67c89c1b96",
+      "gen_s": 2.21,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "002_b1_s12_20261228-120849_bvn.png",
+      "sha256": "63731f262f8b09b6b3dac176d16b43088d2baf99be184803315c4c9091f1119e",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "002_b1_s13_20261228-120851_3w8.png",
+      "sha256": "ae7d91bc1e9bdde9b39bbb85658928cdda4ca63c0bf39195e6315e8c40b16abf",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "002_b1_s14_20261228-120853_9wb.png",
+      "sha256": "3a8c1f17726f733fdb695dcc080b247d8239b1339f1f70ccaaf11efc3fa0f48a",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Tre ingredienti, zero scuse!",
+    "en": "Three ingredients, no excuses!",
+    "duration_s": 1.88,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,880\nTre ingredienti, zero scuse!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,880\nThree ingredients, no excuses!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 18.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0077
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0128,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "002/media/002_b1_s7_20261228-120219_2e5.png"
+    },
+    "batches": 1
+  }
+}

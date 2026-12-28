@@ -1,0 +1,189 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/006",
+  "record": {
+    "id": "006",
+    "recipe": "carciofi alla giudia",
+    "region": "lazio",
+    "course": "contorno",
+    "key_ingredients": "fried artichoke; golden crispy leaves open like a flower",
+    "plating": "one fried artichoke standing upright; golden leaves splayed open like a flower",
+    "hot": "hot",
+    "voice_line": "Fritti fino a farli fiorire!",
+    "components": "D: carciofi alla giudia, one whole artichoke fried crisp; D: golden crispy leaves splayed open like a flower; D: the artichoke standing upright on the plate; G: a thin drizzle of golden olive oil over the crisp leaf tips"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: carciofi alla giudia, one whole artichoke fried crisp; golden crispy leaves splayed open like a flower; the artichoke standing upright on the plate; a thin drizzle of golden olive oil over the crisp leaf tips. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "carciofi alla giudia, one whole artichoke fried crisp",
+      "golden crispy leaves splayed open like a flower",
+      "the artichoke standing upright on the plate"
+    ],
+    "garnish": [
+      "a thin drizzle of golden olive oil over the crisp leaf tips"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "Star of David, menorah, Jewish symbols, onion blossom, blooming onion, sunflower, actual flower, pale steamed vegetable",
+    "motion_prompt": "The clip opens on the close-up of the standing fried artichoke, golden leaves splayed like an open flower. Thin curls of steam rise from the hot leaves, swaying and bending as they climb. The camera pulls back slowly in one flat, steady move, like a painted backdrop sliding away. As the frame widens, the flat 2D nonna glides in from the right with two small paper-cutout steps, her shawl and apron edge swaying with each step, hands folded in front of her. She stops beside the dish and gives a light, living bow \u2014 a soft dip at the waist with a small nod of the head, then a gentle rise back up, never frozen, while the steam keeps curling off the crispy leaves. Flat illustrated motion, paper-cutout energy, soft storybook timing, one simple path from close-up to her bow.",
+    "caption_en": "Fried until they bloom!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "006_b1_s7_20261228-120944_c3t.png",
+      "sha256": "6fd938457cb55024f92b6e433b86556dc6173afc2ebdb690bbb6b6b30ef1f66a",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The artichoke is not depicted as fried crisp with golden crispy leaves; it appears fresh/raw with green leaves and browned tips rather than golden-brown and crispy. The leaves are not splayed open like a flower and remain largely closed at the crown. A thin drizzle of golden olive oil over the crisp leaf tips is absent (only a pool of oil sits in the plate beneath)."
+      ],
+      "fix": "Change the image prompt to show a whole deep-fried artichoke standing upright on the plate, with golden-brown, crispy leaves splayed open wide like an open flower, and add a thin drizzle of golden olive oil over the crisp leaf tips. Keep any oil contained on the plate with no spills outside the dish.",
+      "garnish_notes": [
+        "Missing garnish: thin drizzle of golden olive oil over the crisp leaf tips."
+      ],
+      "judge_ms": 11839,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "006_b1_s8_20261228-120946_gui.png",
+      "sha256": "ef1ceae468ccdf48dca11b091868e8cb9765b7ecce84cda53d2e0059f3caa6f0",
+      "gen_s": 2.02,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "The olive oil is pooled around the base on the plate rather than shown as a thin drizzle over the crisp leaf tips."
+      ],
+      "judge_ms": 5775,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "006_b1_s9_20261228-120949_amy.png",
+      "sha256": "7fb3721da09f5c6c7594f7f05798d472f95c2682c08e6e078314b923c836f1fa",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "006_b1_s10_20261228-120951_88h.png",
+      "sha256": "c298d4cc98d108096507f24cda0cfe74e3d4587a7b30a5223c36d22809c6532b",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "006_b1_s11_20261228-120953_h9u.png",
+      "sha256": "5e7e3beb37b163ce5c6a6b604458aab00591ea041db5f603f1278bdbe7c4e88f",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "006_b1_s12_20261228-120955_jcu.png",
+      "sha256": "62528ad68905d41e35c68b6f05465177bbed014df2e46a618b022f6c6cf37927",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "006_b1_s13_20261228-120957_3zt.png",
+      "sha256": "8ec7d72140c26f63169c447555c23e65ba00c1c565b6e682b16f44e45e5dd8a0",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "006_b1_s14_20261228-120959_iqz.png",
+      "sha256": "bb25db5be1274ebeb53c8a1240e53c4bec0ade13ac72c9109905820fba246709",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Fritti fino a farli fiorire!",
+    "en": "Fried until they bloom!",
+    "duration_s": 1.65,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,650\nFritti fino a farli fiorire!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,650\nFried until they bloom!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "006/media/006_b1_s8_20261228-120946_gui.png"
+    },
+    "batches": 1
+  }
+}

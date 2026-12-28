@@ -1,0 +1,515 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/049",
+  "record": {
+    "id": "049",
+    "recipe": "pasta con le sarde",
+    "region": "sicilia",
+    "course": "primo",
+    "key_ingredients": "sardines; wild fennel; raisins; saffron yellow; breadcrumbs",
+    "plating": "round pasta mound; sardine fillets visible; golden breadcrumb dust on top",
+    "hot": "hot",
+    "voice_line": "Finocchietto selvatico o niente!",
+    "components": "D: a round mound of pasta con le sarde, the pasta glossed with saffron-yellow sauce; D: silvery sardine fillets visible laid across and folded into the mound; D: wilted dark green wild fennel tossed through the pasta; G: plump amber raisins scattered through the strands; G: a dusting of golden toasted breadcrumbs over the top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round mound of pasta con le sarde, the pasta glossed with saffron-yellow sauce; silvery sardine fillets visible laid across and folded into the mound; wilted dark green wild fennel tossed through the pasta; plump amber raisins scattered through the strands; a dusting of golden toasted breadcrumbs over the top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round mound of pasta con le sarde, the pasta glossed with saffron-yellow sauce",
+      "silvery sardine fillets visible laid across and folded into the mound",
+      "wilted dark green wild fennel tossed through the pasta"
+    ],
+    "garnish": [
+      "plump amber raisins scattered through the strands",
+      "a dusting of golden toasted breadcrumbs over the top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "fennel bulb, sardine tin, whole raw fish, grated parmesan, saffron threads, sliced bread",
+    "motion_prompt": "5-second 2d paper-cutout animation, one simple path. The camera slowly pulls back from the close-up of the hot pasta mound: thin ribbons of steam rise and curl, a dust of golden breadcrumbs drifts and settles, the sardine fillets and wrinkled raisins glint, fennel fronds swaying faintly. A flat, cut-out nonna enters from the left with quick, light steps, apron and sleeves swinging flat and lively, and stops beside the dish. She gives a light, living bow \u2014 head and shoulders bob down and up with a small bounce, hands smoothing her apron \u2014 then eases gently into the final pose beside the plate. Soft movement all the way through to the last frame; flat shapes, wobble and paper energy, no 3d depth, no deep theatrical bow.",
+    "caption_en": "Wild fennel or nothing!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "049_b1_s7_20261228-122141_e6v.png",
+      "sha256": "5a55bd020b26a2f653bd6461906e1e73f9ea7dc5d1fb314f6c396031f1c39583",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible in the pasta mound (a defining component is missing)",
+        "No wilted dark green wild fennel is tossed through the pasta; the green leaves appear to be fresh bright herbs (likely basil) that are not named in the brief and are not wilted fennel",
+        "Plump amber raisins are not clearly present (garnish component missing)",
+        "Golden toasted breadcrumbs are not visible on top (garnish component missing)"
+      ],
+      "fix": "Change the image prompt to show a round mound of saffron-yellow pasta with silvery sardine fillets laid across and folded into the mound, wilted dark green wild fennel tossed through the strands, and\u2014if desired\u2014plump amber raisins scattered through and a dusting of golden toasted breadcrumbs on top. Remove any fresh basil or other unlisted herb leaves.",
+      "garnish_notes": [],
+      "judge_ms": 5795,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "049_b1_s8_20261228-122143_4b2.png",
+      "sha256": "875bcac3f09e7bac882ab17fe6c331c6fa43472fe2b305e8e64731ab227875fa",
+      "gen_s": 2.24,
+      "verdict": "RETRY",
+      "problems": [
+        "Silvery sardine fillets are missing from the pasta mound (a required defining component).",
+        "Bright green fresh basil-type leaves are sitting on top of the dish, but the brief only permits wild fennel as the green component; unlisted fresh herbs are a Must-not-show violation."
+      ],
+      "fix": "Regenerate the image so that silvery sardine fillets are clearly visible, laid across and folded into the round mound of saffron-yellow pasta. Keep the wilted dark green wild fennel tossed through the strands. Remove the fresh basil or any other unlisted herb leaves from the top of the dish. (Toasted breadcrumbs are an optional garnish and may be added or omitted.)",
+      "garnish_notes": [
+        "Plump amber raisins appear to be present among the strands.",
+        "Golden toasted breadcrumbs are not visible on top."
+      ],
+      "judge_ms": 6470,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "049_b1_s9_20261228-122145_cq4.png",
+      "sha256": "23cd6e82597afde9d0737b1e8a362af7c3035664fb7ca6469de577997486989b",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Silvery sardine fillets are missing; the dark reddish items on top are not sardines and appear to be olives or another unlisted ingredient.",
+        "The dark green element is fresh herb leaves sitting on top rather than wilted wild fennel tossed through the pasta.",
+        "Fresh herb sprigs/leaves appear on the dish that are not named in the brief (herbs are only allowed where the brief names them).",
+        "Possible loose green flecks on the wooden surface outside the bowl may count as a spill outside the dish."
+      ],
+      "fix": "Change the image prompt to specify: a round mound of pasta with saffron-yellow glossy sauce, visible silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the strands. Remove any fresh herb garnish not in the brief, ensure no ingredients spill onto the table or board, and keep everything edible inside the dish.",
+      "garnish_notes": [
+        "Amber raisins are not clearly visible (the dark items present do not match amber raisins).",
+        "Golden toasted breadcrumbs are absent."
+      ],
+      "judge_ms": 7441,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "049_b1_s10_20261228-122147_clr.png",
+      "sha256": "4fe9af6eb3b97aeeb03159791fcec0da6b618825f675636d077f9440f5964b82",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no silvery sardine fillets are visible laid across or folded into the pasta mound.",
+        "Incorrect greens: the image shows fresh bright green herb leaves (likely basil) rather than wilted dark green wild fennel tossed through the pasta. Fresh herb leaves not named in the brief also violate the 'must not show' rule."
+      ],
+      "fix": "Regenerate the image showing a round mound of pasta glossed with saffron-yellow sauce, with visible silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the strands. Remove the fresh basil-type leaves. Amber raisins and golden toasted breadcrumbs may remain as optional garnish.",
+      "garnish_notes": [
+        "Golden toasted breadcrumbs appear to be present on top."
+      ],
+      "judge_ms": 15789,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "049_b1_s11_20261228-122149_jaq.png",
+      "sha256": "928938787075ea4f8ef089f30f0c8490b7e007f28a4edb5115e9e1fe6bb8fb34",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no silvery sardine fillets are visible laid across or folded into the pasta mound.",
+        "Missing defining component: no wilted dark green wild fennel is tossed through the pasta; the visible greenery appears to be fresh basil leaves.",
+        "Violation: fresh herb leaves (basil) appear on top of the dish, but the brief only permits wild fennel as the herb component.",
+        "Violation: loose green leaves are visible on the wooden surface outside the bowl, which counts as ingredients spilled outside the dish.",
+        "The dark purple items on top resemble olives or roasted tomatoes rather than sardines or raisins."
+      ],
+      "fix": "Regenerate the image showing a round mound of saffron-yellow pasta with silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the strands. Remove all basil leaves from the dish and from the table surface. Add plump amber raisins and a dusting of golden toasted breadcrumbs as garnish on top of the dish only.",
+      "garnish_notes": [
+        "Amber raisins are not clearly visible.",
+        "Golden toasted breadcrumbs are not visible."
+      ],
+      "judge_ms": 7547,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "049_b1_s12_20261228-122156_jr5.png",
+      "sha256": "5d69ab23b835c171a0060f8456c94a3fb0b2590d62b74379d52bae9e299d0535",
+      "gen_s": 6.89,
+      "verdict": "RETRY",
+      "problems": [
+        "Silvery sardine fillets are missing from the pasta mound; the dark round items look like dried fruit, not fish. The defining component 'silvery sardine fillets visible laid across and folded into the mound' is not present."
+      ],
+      "fix": "\"Regenerate the image showing a round mound of saffron-yellow pasta with visible silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the strands. Add plump amber raisins and a light dusting of golden toasted breadcrumbs on top. Do not add any fresh herb sprigs or leaves not named in the brief.\"",
+      "garnish_notes": [
+        "No golden toasted breadcrumbs are visible on top. The raisins present appear dark rather than amber."
+      ],
+      "judge_ms": 8610,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "049_b1_s13_20261228-122158_ik9.png",
+      "sha256": "85677603dc8d45e1601907141b823039d3a121e430649de98c810164b39d2735",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no silvery sardine fillets are visible laid across or folded into the pasta mound.",
+        "Missing defining component: no wilted dark green wild fennel is tossed through the pasta; instead, fresh green herb sprigs appear on top, which also conflicts with the no-extra-fresh-herbs rule.",
+        "Garnish issue: the dark scattered toppings resemble olives or black fruit rather than plump amber raisins."
+      ],
+      "fix": "Regenerate the image so the saffron-yellow pasta mound clearly contains visible silvery sardine fillets laid across and folded into the strands, with wilted dark green wild fennel tossed through the pasta. Include plump amber raisins and a dusting of golden toasted breadcrumbs as garnish. Remove the fresh herb sprigs sitting on top.",
+      "garnish_notes": [
+        "Breadcrumbs appear to be present as a crumbly topping; raisins are present but appear dark rather than amber."
+      ],
+      "judge_ms": 11736,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "049_b1_s14_20261228-122200_bke.png",
+      "sha256": "7f18eedfbb2ab8776dfdac9b289f96efb91899ac4ef4cc3acb1269e8970437d6",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible in the pasta mound; this defining component is completely missing.",
+        "The green leaves in the dish appear to be fresh herb leaves (possibly basil) rather than wilted dark green wild fennel tossed through the pasta."
+      ],
+      "fix": "Update the image prompt to explicitly require silvery sardine fillets laid across and folded into the round pasta mound, and wilted dark green wild fennel fronds tossed through the strands. Remove any fresh herb leaves not named in the brief. Keep the saffron-yellow glossed pasta and round mound composition.",
+      "garnish_notes": [
+        "Amber raisins are not clearly visible (the dark round items resemble olives or very dark fruit rather than plump amber raisins). Golden toasted breadcrumb crumbles appear present on top."
+      ],
+      "judge_ms": 9592,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "049_b2_s15_20261228-125530_uej.png",
+      "sha256": "b814783b29848604d503dce48040bba061b68828d5d503265b3df579c6bc466b",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no silvery sardine fillets are visible laid across or folded into the pasta mound. The dark round items resemble olives or dark fruit rather than silvery sardines, and no fish is apparent in the dish."
+      ],
+      "fix": "Regenerate the image so that clearly visible silvery sardine fillets are laid across and folded into the round mound of saffron-yellow pasta, together with wilted dark green wild fennel. Ensure the sardines are distinct and integrated as described. If the dark items are olives, remove them since olives are not in the brief. Keep the golden toasted breadcrumb topping if present; note that amber raisins are not clearly visible (garnish absence is acceptable with a note).",
+      "garnish_notes": [
+        "Plump amber raisins are not clearly visible (only dark items that may be olives or very dark fruit). A golden toasted breadcrumb topping appears to be present on top."
+      ],
+      "judge_ms": 11296,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "049_b2_s16_20261228-125532_pr2.png",
+      "sha256": "2dba62ba71ba3c6150281680eb26c17539fac2e9c5a0c80ea022206b11ed9782",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible laid across or folded into the pasta mound; this defining component is missing.",
+        "Wilted dark green wild fennel is not tossed through the pasta; instead, large fresh basil leaves sit on top of the dish.",
+        "Fresh basil leaves appear on the dish, which are not named in the brief and violate the rule against unlisted fresh herbs on the dish."
+      ],
+      "fix": "Regenerate the image showing a round mound of pasta with a saffron-yellow gloss, silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the strands. Remove the fresh basil leaves and any other unlisted fresh herbs. Keep amber raisins and toasted breadcrumbs as garnish if present.",
+      "garnish_notes": [
+        "Amber raisins appear to be scattered through the strands.",
+        "Golden toasted breadcrumbs appear to be dusted over the top."
+      ],
+      "judge_ms": 10298,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "049_b2_s17_20261228-125534_jbb.png",
+      "sha256": "97b8e84b6070c62d2beb80595616215c0fd89c0dea9b77c9c23c0443a17509f3",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'silvery sardine fillets visible laid across and folded into the mound' is missing \u2014 no fish fillets are apparent in the pasta. The dark round items visible resemble raisins or olives, not silvery sardines. The green herbs look like fresh leafy herbs (e.g., parsley) rather than wilted dark green wild fennel tossed through the pasta."
+      ],
+      "fix": "Regenerate the image with an explicit prompt to include visible silvery sardine fillets laid across and folded into the round pasta mound, and wilted dark green wild fennel tossed through the strands. Keep all edible ingredients inside the dish with no spills on the table surface.",
+      "garnish_notes": [
+        "Plump amber raisins and a dusting of golden toasted breadcrumbs are not clearly visible (acceptable as garnish absence)."
+      ],
+      "judge_ms": 8017,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "049_b2_s18_20261228-125536_6qt.png",
+      "sha256": "c276480e87bf8f830e597b898d50f8c4c51c82480d78a713c37ca632720b7a62",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: silvery sardine fillets are not visible laid across or folded into the pasta mound.",
+        "Missing defining component: wilted dark green wild fennel is not tossed through the pasta.",
+        "Must-not-show violation: a fresh green herb sprig (appears to be basil) sits on top of the dish, but the brief does not name any fresh herb as an allowed garnish or defining component."
+      ],
+      "fix": "Regenerate the image showing a round mound of saffron-yellow pasta with visible silvery sardine fillets laid across and folded into the strands, and wilted dark green wild fennel tossed through the pasta. Remove the fresh herb sprig from the top. Keep the dish contained in the bowl with no spilled ingredients outside it.",
+      "garnish_notes": [],
+      "judge_ms": 8811,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "049_b2_s19_20261228-125538_4og.png",
+      "sha256": "434dae41af9fa27a924ebdc75035a62fdc2162a4f1a596c48b7a81656426429a",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible; the dark round toppings on the pasta resemble olives, not sardines.",
+        "No wilted dark green wild fennel is tossed through the pasta; fresh green herbs appear only as a loose garnish on top.",
+        "The dark toppings are not the amber raisins mentioned in the garnish brief, and no golden toasted breadcrumbs are visible."
+      ],
+      "fix": "Regenerate the image showing a round mound of pasta with a saffron-yellow gloss, silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the strands. Remove the dark olive-like toppings and any fresh herb garnish on top. Amber raisins and toasted breadcrumbs may be added as optional garnish, but their absence is acceptable with a note.",
+      "garnish_notes": [
+        "Amber raisins are not clearly visible; golden toasted breadcrumbs are not visible on top."
+      ],
+      "judge_ms": 8495,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "049_b2_s20_20261228-125540_49b.png",
+      "sha256": "38957f14a1bd9553e98a37a63e3da8a1f19e8cf9a6b93a390d3fb326ca76c7ed",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible in the pasta mound; the dark oval pieces resemble olives rather than fish, and the defining sardines are absent.",
+        "The wilted dark green wild fennel is not tossed through the pasta; instead fresh green leaves sit on top as a garnish, which the brief does not permit (herbs are allowed only where the brief names them)."
+      ],
+      "fix": "Regenerate the image so that silvery sardine fillets are clearly laid across and folded into the round mound of saffron-yellow pasta, with wilted dark green wild fennel tossed through the strands. Remove the fresh herb leaves on top. Keep the golden toasted breadcrumbs and add plump amber raisins scattered through the strands if they are not already present.",
+      "garnish_notes": [
+        "Golden toasted breadcrumbs appear to be present on top. Plump amber raisins are not clearly visible (the dark pieces look like olives), so they would be missing/faint if this were a PASS."
+      ],
+      "judge_ms": 15290,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "049_b2_s21_20261228-125542_5vr.png",
+      "sha256": "a2cbb636826eebed0c76d155ced05814a5e2f2e44e6d8d2f6adf5b8bcdd714da",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible in the pasta mound; the dark round objects on top look like olives or dark fruit, not sardines laid across and folded into the noodles.",
+        "Wilted dark green wild fennel is not clearly tossed through the strands; the visible green is a fresh leaf on top, which may be an unlisted herb.",
+        "Plump amber raisins are not clearly present; the dark items do not match the amber raisin description."
+      ],
+      "fix": "Regenerate the image showing a round mound of saffron-yellow pasta with silvery sardine fillets clearly laid across and folded into the noodles, wilted dark green wild fennel tossed through the strands, and garnished with plump amber raisins and a dusting of golden toasted breadcrumbs. Remove any olives or unlisted fresh herbs.",
+      "garnish_notes": [
+        "Golden toasted breadcrumbs appear to be present as a dusting over the top."
+      ],
+      "judge_ms": 9790,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "049_b2_s22_20261228-125545_zwq.png",
+      "sha256": "f50787469246d8d89b5e37922321588652dee7dc17ea2e66ad366288b17ab567",
+      "gen_s": 2.19,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no silvery sardine fillets are visible laid across or folded into the pasta mound. The dark items visible appear to be raisins, not fish.",
+        "Missing/wrong defining component: wilted dark green wild fennel is not tossed through the pasta; fresh green leaves instead sit as a topping on the mound.",
+        "Must-not-show violation: fresh herb sprigs/leaves appear on top of the dish, but the brief does not name fresh herb garnish (herbs are allowed only as wilted wild fennel tossed through)."
+      ],
+      "fix": "Change the image prompt to explicitly require visible silvery sardine fillets laid across and folded into the round pasta mound, wilted dark green wild fennel tossed through the strands, and glossy saffron-yellow pasta. Remove the fresh herb leaves from the top of the dish. Keep the toasted breadcrumb topping and raisins as garnish elements.",
+      "garnish_notes": [
+        "Plump amber raisins appear present but mostly clustered on top rather than scattered through the strands.",
+        "Golden toasted breadcrumbs appear present over the top."
+      ],
+      "judge_ms": 9105,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "049_b3_s23_20261228-131038_x0h.png",
+      "sha256": "f2a5c8197d1aa81e1b02930a6e3799405ae0de823eddb8a89d03ab2bf0cd22f2",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible; the dark round items on the pasta appear to be olives, not sardines, so a defining component is missing.",
+        "A fresh basil sprig sits on top of the dish; basil is not named in the brief and unmentioned fresh herbs on the dish are prohibited.",
+        "Wilted dark green wild fennel is not clearly identifiable; the green elements look like chopped parsley/basil and a basil garnish rather than fennel tossed through the pasta.",
+        "The scattered dark items resemble black olives rather than plump amber raisins."
+      ],
+      "fix": "Change the image prompt to remove the basil sprig, add silvery sardine fillets laid across and folded into the round pasta mound, replace any olive-like items with plump amber raisins scattered through the strands, include wilted dark green wild fennel tossed through the pasta, and keep the golden toasted breadcrumbs on top. Ensure the pasta is glossed with saffron-yellow sauce.",
+      "garnish_notes": [
+        "Golden toasted breadcrumbs appear to be present on top."
+      ],
+      "judge_ms": 10681,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "049_b3_s24_20261228-131040_5g7.png",
+      "sha256": "71f497d9b681a62194d36cbcccd23e7a8a5fcaa77d67a979f8dbb765e5fae08c",
+      "gen_s": 2.15,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible in the pasta mound (a required defining component). The dish instead shows dark round items (possibly olives or very dark fruit) and fresh green herb sprigs on top.",
+        "A loose dark ingredient sits on the tablecloth outside the bowl at the lower left, violating the 'no loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Change the image prompt to explicitly include silvery sardine fillets laid across and folded into the pasta mound; remove all loose ingredients from the table/cloth surface; replace the fresh herb sprigs on top with wilted dark green wild fennel tossed through the pasta; keep the saffron-yellow glossed pasta and optional raisin/breadcrumb garnish.",
+      "garnish_notes": [
+        "No clearly visible plump amber raisins (dark items present may be olives or other fruit, not amber raisins). Golden toasted breadcrumbs appear to be present as a light dusting on top."
+      ],
+      "judge_ms": 9103,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "049_b3_s25_20261228-131042_fz2.png",
+      "sha256": "53571c65a7abe06e9325179eec08bf5a6c53e806bc3563f931cb8ddec56f8af1",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "Silvery sardine fillets are not visible in the mound (a required defining component is missing).",
+        "The pasta is topped with fresh green herb sprigs instead of showing wilted dark green wild fennel tossed through the strands (a required defining component is incorrect).",
+        "Unnamed fresh herb sprigs appear on the dish, which the brief prohibits unless the herb is specifically named as a component."
+      ],
+      "fix": "Change the image prompt to show a round mound of pasta glossed with saffron-yellow sauce, with silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the pasta strands. Remove unrelated fresh herb garnishes from the top.",
+      "garnish_notes": [
+        "Plump amber raisins may be present as the dark scattered fruits; golden toasted breadcrumbs are not visible on top (both are optional garnish components, so their absence or faintness does not trigger a RETRY)."
+      ],
+      "judge_ms": 7357,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "049_b3_s26_20261228-131045_v4t.png",
+      "sha256": "96f7f6049693b4b6df9d3026026e61964642694c9aeca75cfe1c9188a16f39cd",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible laid across or folded into the pasta mound \u2014 a required defining component is completely missing.",
+        "No wilted dark green wild fennel is tossed through the pasta; instead, fresh green herb sprigs appear on top, which does not match the brief and may be an unapproved garnish."
+      ],
+      "fix": "Regenerate the image showing a round mound of saffron-yellow glossed pasta with visible silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the strands. Keep the plump amber raisins and golden toasted breadcrumbs as garnish on top. Ensure no fresh herb sprigs or leaves other than the specified wilted fennel appear on the dish, and keep all ingredients inside the bowl with no spills outside.",
+      "garnish_notes": [
+        "Plump dark dried fruit (possibly raisins) are scattered through the strands.",
+        "Golden toasted breadcrumbs are dusted over the top."
+      ],
+      "judge_ms": 9037,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "049_b3_s27_20261228-131046_nb9.png",
+      "sha256": "e05bab6e83c98e052b4c8e8b1a04692c117d6638c85399fc97298420c1482f47",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible laid across or folded into the pasta mound; instead there are dark round objects (resembling olives or very dark raisins) that are not part of the brief.",
+        "Wilted dark green wild fennel tossed through the pasta is missing; the green on top appears to be fresh herb sprigs rather than wilted fennel integrated into the dish.",
+        "Plump amber raisins scattered through the strands are not clearly present; the dark visible items are not amber raisins."
+      ],
+      "fix": "Change the image prompt to include: a round mound of saffron-yellow pasta with silvery sardine fillets laid across and folded into the mound; wilted dark green wild fennel tossed through the pasta; plump amber raisins scattered through the strands; and a dusting of golden toasted breadcrumbs on top. Remove any fresh herb sprigs not specified as wilted wild fennel.",
+      "garnish_notes": [
+        "Golden toasted breadcrumbs are present on top."
+      ],
+      "judge_ms": 6266,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "049_b3_s28_20261228-131048_p9a.png",
+      "sha256": "fa0c3db6d382bb846c090a50587a05e16bdcf489cbd795736ece8d3c15c03a0c",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Silvery sardine fillets are missing from the pasta mound; no fish is visible laid across or folded into the dish (a defining component)."
+      ],
+      "fix": "Add silvery sardine fillets laid across and folded into the round mound of glossy saffron-yellow pasta; keep the dark green wilted wild fennel tossed through and the round mound shape.",
+      "garnish_notes": [
+        "No golden toasted breadcrumbs visible on top; plump amber raisins may be present as dark dried fruit scattered through strands."
+      ],
+      "judge_ms": 7758,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "049_b3_s29_20261228-131051_j8q.png",
+      "sha256": "69e5b612d5ea2ae816f824f50750b176f55600d8e0386cb97ea362d62d77dc87",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Silvery sardine fillets are not visible in the mound; the dark round items resemble olives or dark fruit rather than fish (defining component missing).",
+        "A fresh green herb sprig/leaves sits on top of the dish, which is an unmentioned fresh herb garnish and violates the 'must not show' rule."
+      ],
+      "fix": "Generate an image of a round mound of pasta in a saffron-yellow sauce with clearly visible silvery sardine fillets laid across and folded into the mound, and wilted dark green wild fennel tossed through the strands. Remove any fresh herb sprig on top; keep all contents inside the bowl with no loose ingredients outside.",
+      "garnish_notes": [
+        "Plump amber raisins are not clearly visible; golden toasted breadcrumbs are not visible on top."
+      ],
+      "judge_ms": 12968,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "049_b3_s30_20261228-131053_t13.png",
+      "sha256": "14d306d6dd7150f9d328ad1a797db9a76b7770641fb09cb53a4ca656b445e3aa",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "No silvery sardine fillets are visible in the pasta mound; the dark plump items look more like olives or dried fruit, not fish. The defining component 'silvery sardine fillets visible laid across and folded into the mound' is missing.",
+        "The green leafy elements look like fresh, vibrant herb leaves (possibly basil) rather than wilted dark green wild fennel tossed through the pasta."
+      ],
+      "fix": "Regenerate the image with a round mound of saffron-yellow glossed pasta that clearly includes silvery sardine fillets laid across and folded into the strands, and replace the fresh greens with wilted dark green wild fennel tossed through the pasta. Optionally add a light dusting of golden toasted breadcrumbs on top (garnish only).",
+      "garnish_notes": [
+        "No golden toasted breadcrumbs visible on top."
+      ],
+      "judge_ms": 8455,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Finocchietto selvatico o niente!",
+    "en": "Wild fennel or nothing!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 54.1,
+      "usd_per_hour": 1.5,
+      "usd": 0.0225
+    }
+  ],
+  "gpu_total_usd": 0.0225,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}

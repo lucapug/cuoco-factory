@@ -1,0 +1,329 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/035",
+  "record": {
+    "id": "035",
+    "recipe": "bagna cauda",
+    "region": "piemonte",
+    "course": "antipasto",
+    "key_ingredients": "warm garlic-anchovy dip; raw winter vegetables",
+    "plating": "central warm dip bowl; raw vegetable spears fanned around it",
+    "hot": "hot",
+    "voice_line": "Aglio e acciughe, il bacio piemontese!",
+    "components": "D: a central bowl of warm bagna cauda, the pale-golden garlic-anchovy dip with a smooth glossy surface; D: raw winter vegetables cut into crisp spears, fanned in a circle around the bowl; G: tiny pale flecks of dissolved garlic and anchovy suspended in the dip"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a central bowl of warm bagna cauda, the pale-golden garlic-anchovy dip with a smooth glossy surface; raw winter vegetables cut into crisp spears, fanned in a circle around the bowl; tiny pale flecks of dissolved garlic and anchovy suspended in the dip. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a central bowl of warm bagna cauda, the pale-golden garlic-anchovy dip with a smooth glossy surface",
+      "raw winter vegetables cut into crisp spears, fanned in a circle around the bowl"
+    ],
+    "garnish": [
+      "tiny pale flecks of dissolved garlic and anchovy suspended in the dip"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "cheese fondue, melted cheese, chocolate dip, mayonnaise, cream sauce, green herb sauce",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the steaming dip bowl, revealing the raw vegetable spears fanned around it, swaying with light paper-cutout trembles while thin steam rises in flat, stylized curls. A flat 2d nonna enters the frame from the left with a soft cutout walk, shawl and apron swaying; she stops beside the dish, dips into a small lively bow \u2014 a quick bob of head and shoulders with a spring in it \u2014 then straightens, still gently rocking, one hand smoothing her apron. Flat 2d auteur animation throughout: shapes slide and flex like cut paper, colors stay flat, one simple path of motion, continuous gentle movement, never a static pose, never theatrical.",
+    "caption_en": "Garlic and anchovies, the Piedmontese kiss!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "035_b1_s7_20261228-121748_t4c.png",
+      "sha256": "7ea35ff800559e0221a8934f1b320a9a81b463842ef369f89269fa1747599894",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'raw winter vegetables cut into crisp spears, fanned in a circle around the bowl' is missing. The image shows only a bowl of dip with no vegetables arranged around it."
+      ],
+      "fix": "Add raw winter vegetables (such as cardoon, fennel, carrot, celery, or cabbage) cut into crisp spears and fanned in a circle around the central bowl of pale-golden bagna cauda.",
+      "garnish_notes": [],
+      "judge_ms": 7375,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "035_b1_s8_20261228-121750_85a.png",
+      "sha256": "3f06e6c9f4d34016287e55113874b55ffa142b0068ab9e4157f1b1641ba7be87",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The image is missing the defining component: raw winter vegetables cut into crisp spears, fanned in a circle around the central bowl of bagna cauda. The bowl appears alone on the wooden surface with no vegetable accompaniment."
+      ],
+      "fix": "Add to the image prompt: raw winter vegetables (such as cardoons, celery, fennel, carrot, or radish) cut into crisp spears and fanned in a circle around the central bowl of pale-golden bagna cauda.",
+      "garnish_notes": [
+        "The dip surface shows some dark speckling, but the brief's garnish of tiny pale flecks of dissolved garlic and anchovy suspended in the dip is not clearly visible."
+      ],
+      "judge_ms": 11441,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "035_b1_s9_20261228-121752_izp.png",
+      "sha256": "bab9ad727cb63d02e27b98d759a5252bd1b8a12d8961936ac8a9833fdcbfc1e6",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: raw winter vegetables cut into crisp spears, fanned in a circle around the bowl",
+        "Must-not-show violation: fresh herb sprig (green sprig) placed on the dip, which is not named in the brief"
+      ],
+      "fix": "Add raw winter vegetables (e.g., cardoon, fennel, carrot, celery, or pepper spears) cut into crisp batons and fanned in a circle around the central bowl. Remove the green herb sprig from the dip. Keep the pale-golden glossy dip in the central bowl.",
+      "garnish_notes": [
+        "Tiny pale flecks of dissolved garlic and anchovy appear suspended in the dip."
+      ],
+      "judge_ms": 4514,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "035_b1_s10_20261228-121754_3ca.png",
+      "sha256": "1ee562168811462b07db532bd0e0e28607c3093ee87d4ea712924cce45e75f82",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "The raw winter vegetables are inside the bowl mixed with the dip, not fanned in a circle around the bowl as required.",
+        "The vegetables appear to be thin slices rather than crisp spears.",
+        "The dip's surface is not clearly visible as smooth and glossy because it is covered by vegetable slices and specks."
+      ],
+      "fix": "Change the image prompt to show a central bowl of bagna cauda with a visible smooth, glossy pale-golden surface, and arrange raw winter vegetable spears (e.g., cardoon, fennel, celery, pepper) in a circle around the outside of the bowl rather than inside it.",
+      "garnish_notes": [
+        "Tiny pale flecks of dissolved garlic and anchovy are not clearly visible in the dip; only darker specks can be seen."
+      ],
+      "judge_ms": 12926,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "035_b1_s11_20261228-121756_0x0.png",
+      "sha256": "466aac935417c5b61e60bb2989d202e7c5a621c2b1e9819f474130ae9808f684",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: raw winter vegetables cut into crisp spears fanned in a circle around the bowl. The image shows only the dip bowl with some pieces inside, but no surrounding ring of vegetable spears as required by the brief."
+      ],
+      "fix": "Add raw winter vegetables (such as cardoon, fennel, cabbage, or celery) cut into crisp spears and arranged in a circle around the central bowl of bagna cauda. Ensure the vegetables are outside the bowl, fanned outward, not inside or spilled on the table.",
+      "garnish_notes": [
+        "Tiny pale flecks of dissolved garlic and anchovy are faintly visible in the dip but not clearly distinct; this is a garnish note, not a RETRY reason."
+      ],
+      "judge_ms": 4714,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "035_b1_s12_20261228-121759_ihi.png",
+      "sha256": "1b656d0a59a8e387ebbdf21ac1071a816f41c3c30ca58946fd51c4b08c95cf4e",
+      "gen_s": 2.13,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'raw winter vegetables cut into crisp spears, fanned in a circle around the bowl' is missing entirely. The image shows only a bowl of dip with green leaves lining the rim; no vegetable spears are present around the bowl."
+      ],
+      "fix": "Add raw winter vegetables (such as cardoon, celery, fennel, or pepper spears) cut into crisp sticks and arranged fanned in a circle around the central bowl of bagna cauda. Remove the green leaves lining the bowl rim unless they are specifically part of the brief, as unmentioned fresh leaves on the dish are a must-not-show violation.",
+      "garnish_notes": [
+        "Tiny pale flecks of garlic and anchovy are faintly visible on the dip surface, but this is a garnish component and does not affect the RETRY verdict."
+      ],
+      "judge_ms": 17100,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "035_b1_s13_20261228-121801_y0x.png",
+      "sha256": "3a63aaaf516efeda05a733853197828150fcc0a1d6c256f8c94b3f4ad24bf3ae",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "The central bowl of pale-golden dip is present, but the defining component 'raw winter vegetables cut into crisp spears, fanned in a circle around the bowl' is entirely missing. The bowl sits alone on a wooden surface with no vegetables surrounding it."
+      ],
+      "fix": "Add raw winter vegetables (such as cardoon, celery, fennel, carrot, or pepper spears) cut into batons and arranged in a circle around the central bowl of bagna cauda. Keep all vegetables inside the composition as part of the served dish, not spilled loosely on the table.",
+      "garnish_notes": [
+        "The dip surface shows some darker flecks and small elements on top, but it is unclear whether these are the specified tiny pale flecks of dissolved garlic and anchovy."
+      ],
+      "judge_ms": 6849,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "035_b1_s14_20261228-121803_onk.png",
+      "sha256": "6ce278321f422f0b27dce8b9dd4650317c2924c1f91a26dc55266988bbaccb69",
+      "gen_s": 2.15,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: raw winter vegetables cut into crisp spears, fanned in a circle around the bowl",
+        "Must-not-show violation: fresh herb sprigs/leaves (green onions/scallions) are on the dish, but the brief does not name any herbs for this dish"
+      ],
+      "fix": "Change the image prompt to show a central bowl of pale-golden bagna cauda dip with raw winter vegetables (such as cardoons, fennel, peppers, carrots, celery, or cabbage) cut into crisp spears and fanned in a circle around the bowl on the table. Remove the green onions/scallions from inside the bowl. The only garnish should be tiny pale flecks of dissolved garlic and anchovy suspended in the dip.",
+      "garnish_notes": [
+        "No visible tiny pale flecks of dissolved garlic and anchovy in the dip"
+      ],
+      "judge_ms": 6040,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "035_b2_s15_20261228-125458_3xl.png",
+      "sha256": "9446bb9068393efe77668702f0df34f55dd9c4c30a13f4a0bbfbbcc12a6a1904",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no raw winter vegetables cut into crisp spears are fanned in a circle around the central bowl. The image shows only the bowl of dip with background greenery, not the required vegetable arrangement.",
+        "Must-not-show issue: fresh herb sprigs/feathery greens appear on top of the dip, but the brief does not mention herbs as an allowed component on the dish (only tiny pale garlic-anchovy flecks are permitted as garnish)."
+      ],
+      "fix": "Regenerate with a central bowl of pale-golden, glossy bagna cauda and add raw winter vegetables (such as celery, fennel, cardoon, or cabbage) cut into crisp spears and fanned in a circle around the bowl. Remove the herb sprigs from the dip surface; keep only tiny pale flecks of dissolved garlic and anchovy suspended in the dip if any garnish is shown.",
+      "garnish_notes": [],
+      "judge_ms": 12483,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "035_b2_s16_20261228-125500_ug2.png",
+      "sha256": "b599bf6443a81846661bbf03e8d3a303eac8dc4310fa72cb3ffbae6ad9ea916f",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The raw winter vegetable spears are not fanned in a circle around the bowl; they appear to be placed inside the bowl around the dip, with no vegetables arranged on the surface surrounding the bowl as required."
+      ],
+      "fix": "Regenerate the image so that raw winter vegetables (e.g., endive, cardoon, fennel, or celery) are cut into crisp spears and fanned in a circle on the board around the central bowl of bagna cauda, rather than placed inside the bowl.",
+      "garnish_notes": [
+        "The tiny pale flecks of dissolved garlic and anchovy suspended in the dip are not clearly visible; only dark specks (possibly pepper) are seen on the surface."
+      ],
+      "judge_ms": 13525,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "035_b2_s17_20261228-125502_pl6.png",
+      "sha256": "49fc69d72b78b5b960a4e34bed1aabdda09422f82fb550f20a3563afe123332b",
+      "gen_s": 2.09,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Tiny pale flecks of dissolved garlic and anchovy suspended in the dip are not clearly visible; the surface shows darker speckling instead."
+      ],
+      "judge_ms": 12797,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "035_b2_s18_20261228-125504_7x4.png",
+      "sha256": "239ead661b7629f843d682125f0e049a479825e041b82af250a0b01747ae9c43",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "035_b2_s19_20261228-125506_cz7.png",
+      "sha256": "14748ef0e97e76dd56f924b4a8472b30d4f35724b2c2a7e55bfbdcd033157642",
+      "gen_s": 1.96,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "035_b2_s20_20261228-125508_a5t.png",
+      "sha256": "9e179d202cc25cd3d24d6bc1e7c1bacd50e244302071ed96374f66e4450563da",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "035_b2_s21_20261228-125510_5xt.png",
+      "sha256": "f5455c641f6d28d18f78944d62bb647a12c7fe6916a6d355d29897d21ec3adab",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "035_b2_s22_20261228-125512_l35.png",
+      "sha256": "3ee6cb6be9170796a2fce97d87952e379dc0d0471c860f393a67ca15fb535d23",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Aglio e acciughe, il bacio piemontese!",
+    "en": "Garlic and anchovies, the Piedmontese kiss!",
+    "duration_s": 2.65,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,650\nAglio e acciughe, il bacio piemontese!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,650\nGarlic and anchovies, the Piedmontese kiss!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 33.0,
+      "usd_per_hour": 1.5,
+      "usd": 0.0138
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0191,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 17,
+      "path": "035/media/035_b2_s17_20261228-125502_pl6.png"
+    },
+    "batches": 2
+  }
+}

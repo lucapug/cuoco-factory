@@ -1,0 +1,194 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/041",
+  "record": {
+    "id": "041",
+    "recipe": "torta della nonna",
+    "region": "toscana",
+    "course": "dolce",
+    "key_ingredients": "custard tart; pine nuts; powdered sugar",
+    "plating": "wedge slice on a plate; visible custard layer; pine nuts on golden top",
+    "hot": "cold",
+    "voice_line": "La nonna non sbaglia mai!",
+    "components": "D: a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side; D: slim ivory pine nuts studded into the browned crust; G: a light dry dusting of white icing sugar over the lid; G: a slice cut from the tart"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side; slim ivory pine nuts studded into the browned crust; a light dry dusting of white icing sugar over the lid; a slice cut from the tart. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round torta della nonna with a golden-brown shortcrust lid, the thick pale-golden custard layer visible in the cut side",
+      "slim ivory pine nuts studded into the browned crust"
+    ],
+    "garnish": [
+      "a light dry dusting of white icing sugar over the lid",
+      "a slice cut from the tart"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "pine branches, fir branches, pine cones, evergreen sprigs, jam filling, chocolate chips",
+    "motion_prompt": "Over five seconds, one simple path: the camera pulls back slowly from the close-up of the golden custard tart wedge, pine nuts and powdered sugar glinting on its top, until the plate rests on the table in a softly painted storybook view. A flat 2D nonna, drawn as a warm paper-cutout figure, enters from the left with small, light steps \u2014 apron and sleeves swaying gently with each step. She stops beside the plate and gives a light, living bow: knees bending softly, head and shoulders dipping forward with a little bounce, then easing back up into a warm smile. All motion stays flat and simple, cutout-animation energy throughout \u2014 never stiff, never static, never theatrical.",
+    "caption_en": "Grandma is never wrong!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "041_b1_s7_20261228-121927_fzx.png",
+      "sha256": "d35ab6d065251711587c9d6cf3c937fd409bc57fe7d253ffcacf86a377593f4d",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: slim ivory pine nuts are not studded into the browned crust; the crust edge is smooth/fluted but has no nuts."
+      ],
+      "fix": "Add slim ivory pine nuts pressed into the golden-brown shortcrust lid/rim around the edge of the torta.",
+      "garnish_notes": [
+        "Light dusting of white icing sugar is present over the lid; a slice is cut from the tart."
+      ],
+      "judge_ms": 12210,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "041_b1_s8_20261228-121929_xmo.png",
+      "sha256": "7e211b8767783fa3ba9bb62c53db6d8f6a43c0e64600d2342f9270811ebdaae4",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The tart is shown whole; no slice has been cut, so the thick pale-golden custard layer is not visible in a cut side as required. Green pistachio pieces are on the lid instead of the specified slim ivory pine nuts, and the nuts appear scattered over the sugar rather than studded into the browned crust."
+      ],
+      "fix": "Cut or depict a slice removed from the tart so the thick pale-golden custard layer is visible in the cut side. Replace the green pistachios with slim ivory pine nuts and press them into the golden-brown shortcrust lid rather than scattering them on top of the icing sugar.",
+      "garnish_notes": [
+        "A slice cut from the tart (garnish component) is missing, which is a PASS with note. Light icing sugar dusting over the lid is present."
+      ],
+      "judge_ms": 17500,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "041_b1_s9_20261228-121931_ihw.png",
+      "sha256": "8cd7a166e406066694a09a30bba45717d33809547a67c216d4361a7145063741",
+      "gen_s": 2.07,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Light dusting of icing sugar is present over the lid.",
+        "A slice has been cut from the tart."
+      ],
+      "judge_ms": 14500,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "041_b1_s10_20261228-121933_xmr.png",
+      "sha256": "13db07daea0f7f33e89be5257c1f2ace6e0db342c7d7d10b3b4526994b237c2e",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "041_b1_s11_20261228-121935_64c.png",
+      "sha256": "66097f5a73a86f1dc8065b649942770cfa517a9394dd4f42cc97712805cea0b5",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "041_b1_s12_20261228-121937_y0d.png",
+      "sha256": "4511e71ac34aa1939282a154662953a2c2e7f1e57342131a4a55431e9452dfa8",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "041_b1_s13_20261228-121939_qb3.png",
+      "sha256": "dda2e45269f7f7a5b955d1d8162b39c44054b2b8be6d0f0b71b588ca0beee11f",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "041_b1_s14_20261228-121941_55l.png",
+      "sha256": "0f7fc412c3a6753ed614f4600100ac399a84a54b30cd4ef5a2e3d9d7df2b7cc5",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "La nonna non sbaglia mai!",
+    "en": "Grandma is never wrong!",
+    "duration_s": 2.4,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,400\nLa nonna non sbaglia mai!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,400\nGrandma is never wrong!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0122,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "041/media/041_b1_s9_20261228-121931_ihw.png"
+    },
+    "batches": 1
+  }
+}

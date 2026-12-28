@@ -1,0 +1,316 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/062",
+  "record": {
+    "id": "062",
+    "recipe": "fegato alla veneziana",
+    "region": "veneto",
+    "course": "secondo",
+    "key_ingredients": "liver; caramelized golden onions",
+    "plating": "liver slices on a bed of caramelized onions; glossy pile on top",
+    "hot": "hot",
+    "voice_line": "Cipolle dorate, fegato gentile!",
+    "components": "D: thin slices of liver, browned at the edges, laid across the bed; D: a broad bed of soft golden-brown caramelized onions beneath the slices; D: a glossy pile of amber-gold onions heaped on top; G: a light gloss of onion glaze coating the slices"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: thin slices of liver, browned at the edges, laid across the bed; a broad bed of soft golden-brown caramelized onions beneath the slices; a glossy pile of amber-gold onions heaped on top; a light gloss of onion glaze coating the slices. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "thin slices of liver, browned at the edges, laid across the bed",
+      "a broad bed of soft golden-brown caramelized onions beneath the slices",
+      "a glossy pile of amber-gold onions heaped on top"
+    ],
+    "garnish": [
+      "a light gloss of onion glaze coating the slices"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "gondolas, Venice canals, carnival masks, whole raw organ, foie gras, p\u00e2t\u00e9, caramel sauce drizzle, red onion slices",
+    "motion_prompt": "Five seconds, one simple path. We open tight on the hot dish \u2014 glossy liver slices crowning their bed of golden caramelized onions, thin steam curling up, the glossy pile softly shimmering. The camera pulls back in one smooth, flat move, paper-cutout style, until the plate sits comfortably centered in frame. Into the widened scene a flat 2d nonna walks in from the left with small lively steps, apron and skirt swinging with each step. She stops beside the dish, settles her weight, and leans into a gentle living bow \u2014 head and shoulders dipping forward with a warm little nod, then rising a touch, swaying as she holds the bow. Steam keeps drifting and the onions keep glinting through the whole clip; every element stays in soft motion, never a frozen pose. Flat storybook look throughout: silhouette-flat moves, cutout energy, softly painted textures, never a rigid 3d world.",
+    "caption_en": "Golden onions, tender liver!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "062_b1_s7_20261228-122520_qvd.png",
+      "sha256": "0bd61ee0c2ad5e646a0d7582567b2488d247ca06dff9b644d00ac54203fc3850",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing a broad bed of soft golden-brown caramelized onions beneath the liver slices. The image shows liver slices piled on the plate with a glossy onion heap on top, but no distinct onion base layer is visible beneath the slices."
+      ],
+      "fix": "Adjust the image prompt to explicitly require a visible base layer of soft, golden-brown caramelized onions underneath the thin liver slices, so the onions form a bed that the slices are laid across, with the glossy onion pile heaped on top.",
+      "garnish_notes": [
+        "The slices appear to have a light glossy coating consistent with onion glaze, which satisfies the garnish component if present."
+      ],
+      "judge_ms": 10764,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "062_b1_s8_20261228-122522_4ij.png",
+      "sha256": "3c77ad1872a303356967f123001ea707469b61069bb8359d6e8a95c01ae6570d",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not clearly show thin slices of liver laid across a bed of onions; the dish appears to be a uniform pile of similar round slices without distinct liver and onion components.",
+        "There is no clear broad bed of soft golden-brown caramelized onions beneath the slices.",
+        "There is no distinct glossy pile of amber-gold onions heaped on top separate from the liver slices."
+      ],
+      "fix": "Change the image prompt to specify three distinct components: a broad bed of soft golden-brown caramelized onions as the base, thin slices of liver browned at the edges laid across that bed, and a glossy pile of amber-gold caramelized onions heaped on top of the liver slices. Make the liver slices visibly different in texture and shape from the onions rather than uniform round discs.",
+      "garnish_notes": [
+        "The dish appears glossy, suggesting a light onion glaze may be present, but this cannot compensate for the missing defining components."
+      ],
+      "judge_ms": 7986,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "062_b1_s9_20261228-122524_1b8.png",
+      "sha256": "3b526f815f76167463fec34942b86ff7d6d755e9160fea7044f14685d49fb14c",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing a broad bed of soft golden-brown caramelized onions beneath the liver slices. The onions appear primarily as a heap on top; a distinct onion bed under the slices is not clearly visible."
+      ],
+      "fix": "Adjust the image prompt to show clear layering: a broad bed of soft golden-brown caramelized onions beneath the thin liver slices, with the glossy amber-gold onion heap on top.",
+      "garnish_notes": [],
+      "judge_ms": 13027,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "062_b1_s10_20261228-122526_k1y.png",
+      "sha256": "eae862c75d274d49733b759b67cc51eeb56169c226e81f2532e66a097b79f2fe",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'a broad bed of soft golden-brown caramelized onions beneath the slices' is not clearly visible. The liver slices appear to be arranged directly on the plate with the onions primarily heaped on top, rather than laid across a visible onion bed."
+      ],
+      "fix": "Regenerate with a prompt specifying thin liver slices laid across a clearly visible broad bed of soft golden-brown caramelized onions, ensuring the onion bed shows beneath and around the liver slices, with an additional glossy pile of amber-gold onions heaped on top.",
+      "garnish_notes": [
+        "The light gloss of onion glaze coating the slices is present."
+      ],
+      "judge_ms": 9210,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "062_b1_s11_20261228-122528_h7w.png",
+      "sha256": "12bb2e6bd1f925f7c0e1843caa43d42f17a6ece16c1aa424de12c8c88c371ca6",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'a broad bed of soft golden-brown caramelized onions beneath the slices' is not clearly visible; the liver slices appear to rest directly on the plate rather than on an onion bed. Readable text/letters appear as a watermark in the bottom-left corner, which violates the 'must not show readable text or letters' rule."
+      ],
+      "fix": "Regenerate the image so the thin browned liver slices are laid across a clearly visible broad bed of soft golden-brown caramelized onions, with the glossy amber-gold onion pile heaped on top. Remove all watermarks, logos, and readable text from the frame.",
+      "garnish_notes": [
+        "A light gloss of onion glaze coating the slices is not clearly distinguishable."
+      ],
+      "judge_ms": 6427,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "062_b1_s12_20261228-122530_at8.png",
+      "sha256": "5696eb8577fec851c7b1656f7011d78af2b0864a2a1405015b756fcb04e94ac5",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herb sprig visible on the dish, but the brief does not mention herbs and lists fresh herb sprigs/leaves as a 'Must not show' violation."
+      ],
+      "fix": "Remove the herb sprig from the image prompt. Keep only the defining components: thin browned liver slices on a bed of caramelized onions, topped with a glossy pile of amber-gold onions, with a light gloss of onion glaze coating the slices. No herbs.",
+      "garnish_notes": [],
+      "judge_ms": 6049,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "062_b1_s13_20261228-122532_de3.png",
+      "sha256": "5aa7e85ccab4cf53dbaefc88dd75e8763db87ecd9898364c130ed0994cb21863",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herb sprigs are visible on top of the onion pile; the brief forbids fresh herb sprigs or leaves on the dish unless named in the brief, and herbs are not mentioned."
+      ],
+      "fix": "Remove the green herb garnish from the image prompt; show only thin browned liver slices on a broad bed of soft golden-brown caramelized onions, with a glossy pile of amber-gold onions heaped on top, and no herbs.",
+      "garnish_notes": [
+        "A light gloss of onion glaze appears to coat the liver slices."
+      ],
+      "judge_ms": 10686,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "062_b1_s14_20261228-122534_v3c.png",
+      "sha256": "7d9d1ad7a1104464b9cde56ebac3bd1f322c22520281acd0a5419519a9b20987",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves are visible on the dish, but the brief does not mention herbs as a component (Must-not-show violation).",
+        "The onions do not form a clear, distinct broad bed beneath the liver slices; they appear mixed throughout rather than serving as a base layer with liver laid across it."
+      ],
+      "fix": "Remove all fresh herb leaves or sprigs from the dish. Restyle the composition to show thin browned liver slices laid across a distinct, broad bed of soft golden-brown caramelized onions, with a glossy pile of amber-gold onions heaped on top.",
+      "garnish_notes": [],
+      "judge_ms": 13848,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "062_b2_s15_20261228-125640_558.png",
+      "sha256": "5c051b2fff907e03a3b0dcad7bdda6f8a28b2259a00691d324929c618e55059b",
+      "gen_s": 2.0,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [],
+      "judge_ms": 15691,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "062_b2_s16_20261228-125642_8hr.png",
+      "sha256": "08dbc5ff85ae484776765c3ccf47e24f3b39499d6d008749294a9ab4ee0930a2",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "062_b2_s17_20261228-125644_39s.png",
+      "sha256": "50727660c953914259a49f3d16c3dc2092bb6fc25a5088107c23364a87ecfabb",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "062_b2_s18_20261228-125646_wkf.png",
+      "sha256": "fd25551a8345a32c7780eb7fa42de10fa87828cc0561eb718cf39c79f67598cb",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "062_b2_s19_20261228-125648_dhb.png",
+      "sha256": "48b3156fcd99b9c48e925eb2b6b4f81e09e350d1064f76308802508258da9480",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "062_b2_s20_20261228-125650_a86.png",
+      "sha256": "2e2b2ea890e3bc4e19199e25c1e917184196a040590eff58625196fcaf9e6684",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "062_b2_s21_20261228-125652_rg3.png",
+      "sha256": "99238460a12d4000313c3a307ddd0f8441fa3014abeac6290b61f8b0a9b7a221",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "062_b2_s22_20261228-125654_mxl.png",
+      "sha256": "3be28e96117f7c208ad674bca50583dd2f60d1222567fe48a91873f7f179709b",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Cipolle dorate, fegato gentile!",
+    "en": "Golden onions, tender liver!",
+    "duration_s": 2.25,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,250\nCipolle dorate, fegato gentile!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,250\nGolden onions, tender liver!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0135
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0185,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 15,
+      "path": "062/media/062_b2_s15_20261228-125640_558.png"
+    },
+    "batches": 2
+  }
+}

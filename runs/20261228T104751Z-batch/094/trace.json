@@ -1,0 +1,186 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/094",
+  "record": {
+    "id": "094",
+    "recipe": "cuzzupa",
+    "region": "calabria",
+    "course": "dolce",
+    "key_ingredients": "braided easter bread; whole eggs in shell; colored sugar confetti",
+    "plating": "braided golden loaf; whole eggs nested in the loops; colored sugar confetti",
+    "hot": "cold",
+    "voice_line": "L'uovo nella treccia, la festa nel pane!",
+    "components": "D: cuzzupa, a braided sweet bread loaf baked deep golden with plump rope-like braids; D: whole eggs in their shells nested in the braided loops; G: colored sugar confetti in tiny bright dots scattered over the crust"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: cuzzupa, a braided sweet bread loaf baked deep golden with plump rope-like braids; whole eggs in their shells nested in the braided loops; colored sugar confetti in tiny bright dots scattered over the crust. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "cuzzupa, a braided sweet bread loaf baked deep golden with plump rope-like braids",
+      "whole eggs in their shells nested in the braided loops"
+    ],
+    "garnish": [
+      "colored sugar confetti in tiny bright dots scattered over the crust"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "chocolate eggs, Easter bunny, Easter basket, hot cross buns, cracked eggs, bird's nest, paper confetti",
+    "motion_prompt": "A flat, softly painted storybook scene in 2d paper-cutout style. The camera eases back from the close-up of the braided golden loaf, whole eggs nested in its loops, colored sugar confetti scattered on the crust \u2014 the loaf sits cool and settled, no steam. A flat 2d nonna enters the frame beside the dish, her cutout figure bobbing with a light, living gait, apron edges fluttering as she moves. She settles into a gentle, warm bow toward the loaf and rises partway again, hands folded, small paper-cutout motion flowing all the way through the five seconds \u2014 never a stiff hold, never theatrical. One simple path: pull back, she steps in, she bows.",
+    "caption_en": "The egg in the braid, the feast in the bread!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "094_b1_s7_20261228-123408_2bs.png",
+      "sha256": "81ba6b8d46901975d2469727c21854fc86ff7b576e52a284f75cec59c02f848a",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'whole eggs in their shells nested in the braided loops' is missing. The image shows a braided golden bread loaf, but there are no whole eggs visible in the loops."
+      ],
+      "fix": "Regenerate the image to include whole raw eggs in their shells visibly nested within the loops of the braided sweet bread loaf, while keeping the deep golden color and plump rope-like braids.",
+      "garnish_notes": [
+        "Colored sugar confetti in tiny bright dots is present and scattered over the crust."
+      ],
+      "judge_ms": 7478,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "094_b1_s8_20261228-123410_1a2.png",
+      "sha256": "40f3ec63f684dc124074d54a0c0653fbe7ea6bb4cbf13cb8efd990e8c93d6b6f",
+      "gen_s": 2.05,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [],
+      "judge_ms": 8240,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "094_b1_s9_20261228-123412_32x.png",
+      "sha256": "0d1f0c4315dbdf002f48bc7305bfc8af2f6421c68e3f163db049ead5804994c2",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "094_b1_s10_20261228-123414_2ef.png",
+      "sha256": "385bb6fac462d2acf0c657b235c11289aef13d0a8194120bf4fe0cdc664f0b4f",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "094_b1_s11_20261228-123416_8gg.png",
+      "sha256": "1f9ff9dd4dc2ccf685c82adaeb4c111cd967fb9b01bb1eef02b4e4652ea9b0a4",
+      "gen_s": 1.97,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "094_b1_s12_20261228-123418_hnw.png",
+      "sha256": "3d110c474c4f9487fb0cd0bbc3399ae0c3f943fea5bac3499e656ac396b35721",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "094_b1_s13_20261228-123420_1d3.png",
+      "sha256": "0485dd4e3359f955b15c782fd2f0906df583d75ab3ed4ac8d7fc4b8e27c271f5",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "094_b1_s14_20261228-123422_a3x.png",
+      "sha256": "07d3e44a6560966723192ee4b58d336311d1d8a5a8d346ee5c0573252c42d39a",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "L'uovo nella treccia, la festa nel pane!",
+    "en": "The egg in the braid, the feast in the bread!",
+    "duration_s": 4.4,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,400\nL'uovo nella treccia, la festa nel pane!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,400\nThe egg in the braid, the feast in the bread!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.0,
+      "usd_per_hour": 1.5,
+      "usd": 0.0067
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0137,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "094/media/094_b1_s8_20261228-123410_1a2.png"
+    },
+    "batches": 1
+  }
+}

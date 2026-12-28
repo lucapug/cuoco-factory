@@ -1,0 +1,331 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/051",
+  "record": {
+    "id": "051",
+    "recipe": "cassata siciliana",
+    "region": "sicilia",
+    "course": "dolce",
+    "key_ingredients": "sponge; white ricotta; green marzipan; candied fruit",
+    "plating": "one wedge slice; green marzipan band visible; candied fruit over white ricotta",
+    "hot": "cold",
+    "voice_line": "Un dolce vestito di Palermo!",
+    "components": "D: a wedge slice of cassata siciliana, layers of pale-golden sponge around a thick white ricotta filling; D: a smooth green marzipan band encircling the slice, visible on the cut side; G: bright candied fruit pieces studding the white ricotta top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a wedge slice of cassata siciliana, layers of pale-golden sponge around a thick white ricotta filling; a smooth green marzipan band encircling the slice, visible on the cut side; bright candied fruit pieces studding the white ricotta top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a wedge slice of cassata siciliana, layers of pale-golden sponge around a thick white ricotta filling",
+      "a smooth green marzipan band encircling the slice, visible on the cut side"
+    ],
+    "garnish": [
+      "bright candied fruit pieces studding the white ricotta top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "watermelon slice, cheesecake, tiramisu, gelato scoop, fresh berries, lemon wedges",
+    "motion_prompt": "The wedge of cassata siciliana fills the frame at first, its green marzipan band and glossy candied fruit catching the light, cold and still. The camera pulls back slowly and smoothly while the candied fruit glints and the white ricotta shimmers softly. A flat, paper-cutout nonna steps into frame from the left in three small shuffling steps, apron and sleeves swaying with each step. She stops beside the plate, leans gently toward the slice, and gives a light, living bow \u2014 a soft dip and rise, a single nod of the head, hands folded loosely. The motion never stops: her apron settles, the fruit keeps glinting to the last frame. Flat 2d cutout animation, softly painted storybook scene, one simple path, no cuts, five seconds.",
+    "caption_en": "A sweet dressed up in Palermo!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "051_b1_s7_20261228-122219_v2j.png",
+      "sha256": "fa537d3dac063c91e5d1dee142b6292967ba8a0a30e70922fd011b6e197aef1e",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The slice is rectangular rather than a wedge.",
+        "The sponge is green instead of pale-golden.",
+        "There is no smooth green marzipan band encircling the slice visible on the cut side; the green appears to be the sponge itself or a top-only element."
+      ],
+      "fix": "Regenerate the image as a wedge-shaped slice of cassata siciliana with pale-golden sponge layers surrounding thick white ricotta filling, and add a distinct smooth green marzipan band around the exterior that is visible on the cut side. Candied fruit on top remains optional garnish.",
+      "garnish_notes": [],
+      "judge_ms": 7589,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "051_b1_s8_20261228-122221_6ry.png",
+      "sha256": "0ba8899b4ede7fd5fd400f03ad126aca1f7d34db98ac3e59ea8936962708e61c",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "The green marzipan band does not encircle the slice and is not visible on the cut side; it appears only as a partial green crescent on the top surface.",
+        "The slice is rectangular rather than a wedge.",
+        "The cross-section does not clearly show pale-golden sponge layers surrounding a thick white ricotta filling as described."
+      ],
+      "fix": "Change the image prompt to depict a wedge-shaped slice of cassata siciliana with pale-golden sponge forming the outer layers and a thick white ricotta filling at the center. Add a smooth green marzipan band that wraps around the entire slice and is clearly visible on the vertical cut face. Bright candied fruit pieces may be added on the white ricotta top (garnish-level detail).",
+      "garnish_notes": [
+        "Bright candied fruit pieces are not clearly visible on the white ricotta top; the surface appears dusted with powdered sugar and topped with a green decoration. This is a garnish absence and does not trigger a RETRY."
+      ],
+      "judge_ms": 7522,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "051_b1_s9_20261228-122223_eft.png",
+      "sha256": "c92e4805d54992fdb0fd01f7e2a945fa1df4d9495353f7c26eb35bc0a4111077",
+      "gen_s": 2.35,
+      "verdict": "RETRY",
+      "problems": [
+        "The slice is a rectangular block, not a wedge slice as required.",
+        "The green band appears to be a wavy internal layer rather than a smooth marzipan band encircling the slice.",
+        "The sponge layers look white/off-white rather than pale-golden."
+      ],
+      "fix": "Regenerate the image showing a wedge-shaped (triangular sector) slice of cassata siciliana with pale-golden sponge layers surrounding thick white ricotta filling, and a smooth green marzipan band wrapped around the exterior of the slice, clearly visible on the cut side. Keep the candied fruit garnish on top.",
+      "garnish_notes": [
+        "Bright candied fruit pieces are visible studding the top, so the garnish component is present."
+      ],
+      "judge_ms": 11168,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "051_b1_s10_20261228-122225_yto.png",
+      "sha256": "c86482215d04ae67ebe7d83df967b3a20ad2d47a125530cf83211daf60d8f5a3",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The slice is rectangular, not a wedge slice as required by the brief.",
+        "The green marzipan band is not visible on the cut side; the cut face shows white ricotta on the exterior edge, and the green appears only as a top rim/drip rather than a smooth band encircling the slice."
+      ],
+      "fix": "Change the image prompt to specify a wedge-shaped slice of cassata siciliana with a smooth green marzipan band clearly visible on the cut face/encircling the slice, layered pale-golden sponge and thick white ricotta filling, with candied fruit on top.",
+      "garnish_notes": [
+        "Bright candied fruit pieces are present on the top ricotta layer."
+      ],
+      "judge_ms": 7180,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "051_b1_s11_20261228-122227_0vx.png",
+      "sha256": "0f959ab81d7746a8562b04568d6b3689da055e32f9c8d0acd55550a057eac112",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The slice is a rectangular block, not a wedge slice as specified in the brief.",
+        "There is no smooth green marzipan band encircling the slice on the cut side; the green appears as thick internal filling layers instead.",
+        "The pale-golden sponge does not encase the thick white ricotta filling as described; the structure is layered like a sandwich with green layers between the sponge and ricotta."
+      ],
+      "fix": "Change the image prompt to illustrate a wedge-shaped slice of cassata siciliana with pale-golden sponge forming the outer layers around a thick white ricotta filling, and a thin smooth green marzipan band visible around the cut side edge. Keep bright candied fruit pieces on top as garnish.",
+      "garnish_notes": [
+        "Bright candied fruit pieces are present on top, though they appear on the upper sponge surface rather than studding the ricotta."
+      ],
+      "judge_ms": 11369,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "051_b1_s12_20261228-122229_4lg.png",
+      "sha256": "75e81bdaab7ba56fe43c4b46812a56137f4e0eaf49c9d0ad02d5e3302063a9bd",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The slice is rectangular, not a wedge as required by the brief.",
+        "The green marzipan appears as a top coating and side covering rather than a smooth band encircling the slice that is clearly visible on the cut side.",
+        "The interior shows alternating horizontal sponge and filling layers rather than pale-golden sponge surrounding a thick white ricotta filling."
+      ],
+      "fix": "Regenerate the image showing a wedge-shaped (triangular) slice of cassata siciliana. The sponge should be pale-golden and form the outer layers around a thick white ricotta filling. Add a distinct, smooth green marzipan band that encircles the slice and is clearly visible on the cut face. Keep the candied fruit garnish on top if present.",
+      "garnish_notes": [
+        "Small yellow/orange pieces are visible on the top, consistent with candied fruit garnish."
+      ],
+      "judge_ms": 15585,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "051_b1_s13_20261228-122233_alb.png",
+      "sha256": "29e96792c3478b3d8b92682224a8d494290b35c1926a74c03d873d31d4c6eb00",
+      "gen_s": 3.49,
+      "verdict": "RETRY",
+      "problems": [
+        "The slice is rectangular/square, not a wedge as required by the brief.",
+        "The green marzipan covers the top surface instead of appearing as a smooth band encircling the slice and visible on the cut side."
+      ],
+      "fix": "Regenerate the image as a triangular wedge slice of cassata siciliana with pale-golden sponge layers around thick white ricotta filling, and a smooth green marzipan band visible around the cut side rather than covering the top.",
+      "garnish_notes": [
+        "Bright candied fruit pieces are present on top but appear to be resting on the green surface rather than studding the white ricotta top; since garnish is never a RETRY reason, this is noted only."
+      ],
+      "judge_ms": 9316,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "051_b1_s14_20261228-122235_ecp.png",
+      "sha256": "eb7d89f117fc6cb0e4c6a888f00916618588fd7c535ce76c89127cc63a443c46",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows a square/rectangular block, not a wedge slice as required by the brief.",
+        "There are loose crumbs or spilled specks visible on the plate rim and wooden table surface around the dish, which violates the 'must not show loose ingredients spilled outside' rule."
+      ],
+      "fix": "Regenerate the image as a wedge-shaped slice (triangular cut) of cassata siciliana with pale-golden sponge layers surrounding a thick white ricotta filling. Include a smooth green marzipan band encircling the wedge and visible on the cut side. Remove all loose crumbs or spilled ingredients from the plate and surrounding table so everything edible stays within the slice.",
+      "garnish_notes": [
+        "Bright candied fruit pieces are not clearly visible studding a white ricotta top; the top appears to be sponge with scattered crumbs rather than a white ricotta surface garnished with candied fruit."
+      ],
+      "judge_ms": 15177,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "051_b2_s15_20261228-125607_7pe.png",
+      "sha256": "3fcb302bd0108e6bdb62f7b6d6453bace4ef433b489ce047b2f29df4f8a219b8",
+      "gen_s": 6.2,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Bright candied fruit pieces are visible studding the white ricotta top."
+      ],
+      "judge_ms": 21713,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "051_b2_s16_20261228-125609_49o.png",
+      "sha256": "844d4fdb03d2ff4fc078d4c15fd8050e6fce241e9dd07f0e7a4b88e35fff600d",
+      "gen_s": 1.95,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "051_b2_s17_20261228-125611_x4n.png",
+      "sha256": "d7369780aa3c6f0f323b28aaf92dea86bf026faf07d5af9ad3b8e09c3f93c386",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "051_b2_s18_20261228-125613_1zr.png",
+      "sha256": "aa1d29d5dacdbf54ed3d0d7848de8273bbd960957f3904eaedac91ddf9d8f3c9",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "051_b2_s19_20261228-125615_pi7.png",
+      "sha256": "c27a4a3bbc6fc720918a34eea91945b69658b0eda58da2e117f31e501975c102",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "051_b2_s20_20261228-125617_oo1.png",
+      "sha256": "4ae49070e2237f1b3599cf989e07659364e95a67a611081bd8c1fbda5eef2bb5",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "051_b2_s21_20261228-125619_apx.png",
+      "sha256": "c0fc21edc8773515e9e1068708b25d8e740f883557293ba5b6b4dda7da2cc225",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "051_b2_s22_20261228-125621_3x7.png",
+      "sha256": "65123c5d43fea5cdefedc8caa4d2b560ed6e7370dc1fbf15622b41a629dccf29",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Un dolce vestito di Palermo!",
+    "en": "A sweet dressed up in Palermo!",
+    "duration_s": 2.35,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,350\nUn dolce vestito di Palermo!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,350\nA sweet dressed up in Palermo!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 38.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.016
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0213,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 15,
+      "path": "051/media/051_b2_s15_20261228-125607_7pe.png"
+    },
+    "batches": 2
+  }
+}

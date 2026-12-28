@@ -1,0 +1,195 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/023",
+  "record": {
+    "id": "023",
+    "recipe": "mortadella con pistacchio",
+    "region": "emilia",
+    "course": "antipasto",
+    "key_ingredients": "pink mortadella; green pistachio bits",
+    "plating": "thin pink slices arranged as a rose; green pistachio crumbs on top",
+    "hot": "cold",
+    "voice_line": "Fette sottili, bocconi felici!",
+    "components": "D: mortadella con pistacchio, thin pink slices pliable and glossy, coiled into a tight rose on the plate; D: small green pistachio bits studded through the pale-pink slices like speckles; G: a scattering of crushed green pistachio crumbs over the rose"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: mortadella con pistacchio, thin pink slices pliable and glossy, coiled into a tight rose on the plate; small green pistachio bits studded through the pale-pink slices like speckles; a scattering of crushed green pistachio crumbs over the rose. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "mortadella con pistacchio, thin pink slices pliable and glossy, coiled into a tight rose on the plate",
+      "small green pistachio bits studded through the pale-pink slices like speckles"
+    ],
+    "garnish": [
+      "a scattering of crushed green pistachio crumbs over the rose"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "whole sausage log, casing, salami, pistachio shells, whole pistachios in shell, rose flower, rose petals",
+    "motion_prompt": "Softly painted storybook animation, flat 2d paper-cutout style. The camera pulls back in one smooth move from the close-up of the thin pink slices arranged as a rose; the green pistachio crumbs shimmer and settle faintly, the rose edges quivering gently like cut paper in a light breeze. A flat 2d nonna enters from the side in a few small bobbing steps, apron and sleeves swaying, her whole figure keeping a loose paper-cutout sway. She stops beside the plate and bows lightly toward the dish \u2014 head and shoulders folding in a warm, living nod, then easing back up, still softly rocking, never a frozen pose, never theatrical. One simple path over five seconds: pull back, she steps in, she bows.",
+    "caption_en": "Thin slices, happy bites!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "023_b1_s7_20261228-121428_5r5.png",
+      "sha256": "37b00da75420c5e426bbbf54d125687321e9835918d0095b61738c9b4d920a9f",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The meat slices are deep pink/red rather than pale-pink mortadella, and they lack the characteristic fat specks of mortadella.",
+        "Small green pistachio bits are not studded through the slices like speckles; the green pieces appear mostly as toppings or whole items on top rather than integrated through the meat."
+      ],
+      "fix": "Change the image prompt to specify pale-pink mortadella slices (with visible fat marbling), thin and pliable, coiled into a tight rose on the plate, with small chopped green pistachio pieces mixed into/studded through the meat slices like speckles; keep the crushed green pistachio crumbs as a light garnish on top.",
+      "garnish_notes": [
+        "Crushed green pistachio crumbs are scattered over the rose as garnish."
+      ],
+      "judge_ms": 11367,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "023_b1_s8_20261228-121432_xqm.png",
+      "sha256": "2f0bb468fa2ddc2c3d9252cfc5899efde327cde2b2549c851d30690dd66d6122",
+      "gen_s": 4.43,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component is missing: the thin pink mortadella slices do not show small green pistachio bits studded through the pale-pink meat like speckles. The green pieces visible are large whole pistachios sitting on top, not embedded speckles in the slices.",
+        "The garnish is incorrect: instead of crushed green pistachio crumbs over the rose, the image shows whole green pistachios and a white powdery dusting.",
+        "There appear to be green leafy bits/herbs on the dish, which violate the must-not-show rule because the brief does not mention herbs."
+      ],
+      "fix": "Regenerate the image so the coiled mortadella rose visibly contains small green pistachio speckles within the pink slices, and replace the whole pistachios and white powder with a light scattering of crushed green pistachio crumbs only. Remove any herb leaves or sprigs from the plate.",
+      "garnish_notes": [
+        "Crushed green pistachio crumbs garnish is missing; whole pistachios and white powder are present instead."
+      ],
+      "judge_ms": 12750,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "023_b1_s9_20261228-121435_vrq.png",
+      "sha256": "9f35d7d7d225b38b51d50582a1eda0244acc7905114338f2868aaeefbb38c343",
+      "gen_s": 2.1,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Crushed green pistachio crumbs are scattered over the rose, so the garnish component is present."
+      ],
+      "judge_ms": 7889,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "023_b1_s10_20261228-121437_ury.png",
+      "sha256": "776bb45cf1e17d4ec7975bb74cc054bf326c193581690dc61eaaedf144557b58",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "023_b1_s11_20261228-121439_5se.png",
+      "sha256": "b548d426b1e1b195fe21cb47933eaf7d11cf9c34d5254289f65891ab1c150b16",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "023_b1_s12_20261228-121441_n0d.png",
+      "sha256": "03bb78049c65f16f560ce080c9861102f0c3abc4b6f02c5127f687801be41e61",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "023_b1_s13_20261228-121443_yyu.png",
+      "sha256": "9c99e47e93123a6061b93fe3df00f2bd7e81021ae33946e7acfae20061716378",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "023_b1_s14_20261228-121445_wpz.png",
+      "sha256": "c1e48cda4371c07aad2bea3358f76feca923077bf584d8ca46faffa4725841c2",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Fette sottili, bocconi felici!",
+    "en": "Thin slices, happy bites!",
+    "duration_s": 2.3,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,300\nFette sottili, bocconi felici!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,300\nThin slices, happy bites!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 18.7,
+      "usd_per_hour": 1.5,
+      "usd": 0.0078
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0129,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "023/media/023_b1_s9_20261228-121435_vrq.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/065",
+  "record": {
+    "id": "065",
+    "recipe": "risotto al radicchio rosso",
+    "region": "veneto",
+    "course": "primo",
+    "key_ingredients": "red radicchio; creamy rice",
+    "plating": "creamy pale rice mound with deep red radicchio ribbons folded through",
+    "hot": "hot",
+    "voice_line": "Rosso e amaro, gentile nel risotto!",
+    "components": "D: risotto, creamy pale rice, each plump grain coated and clinging to the next; D: deep red radicchio ribbons folded through the rice, the pale grains streaked with crimson; D: a soft rounded mound of rice on the plate holding its creamy shape; G: a light glossy sheen over the surface of the mound"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: risotto, creamy pale rice, each plump grain coated and clinging to the next; deep red radicchio ribbons folded through the rice, the pale grains streaked with crimson; a soft rounded mound of rice on the plate holding its creamy shape; a light glossy sheen over the surface of the mound. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "risotto, creamy pale rice, each plump grain coated and clinging to the next",
+      "deep red radicchio ribbons folded through the rice, the pale grains streaked with crimson",
+      "a soft rounded mound of rice on the plate holding its creamy shape"
+    ],
+    "garnish": [
+      "a light glossy sheen over the surface of the mound"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "tomato sauce, beetroot, red cabbage, lettuce leaves, red wine, saffron yellow risotto",
+    "motion_prompt": "Five-second 2D storybook scene, one simple lateral path. The camera pulls back gently from the close-up of the creamy pale rice mound, its deep red ribbons folded through, a thin wisp of steam curling up from the hot dish. A flat 2D nonna glides into frame from the right with light paper-cutout steps, shawl and apron swaying softly; she settles beside the dish and leans into a small, living bow \u2014 shoulders dipping, hands gathered on her apron, a soft nod that keeps bobbing all the way through \u2014 then eases halfway upright again. Flat auteur-animation energy: everything moves gently and continuously, no static pose, no theatrical gesture.",
+    "caption_en": "Red and bitter, gentle in the risotto!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "065_b1_s7_20261228-122609_esd.png",
+      "sha256": "cc4cbfb847f93e3eb8f636ee8bdc8b63f5e8f1ff4038fa097e87e77a2b44705f",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herb sprigs/leaves appear on top of the risotto mound, but the brief does not name herbs as a permitted component for this dish."
+      ],
+      "fix": "Remove the green herb garnish from the image prompt. Show only the creamy pale risotto mound with deep red radicchio ribbons folded through it, holding its soft rounded shape.",
+      "garnish_notes": [
+        "The light glossy sheen is faint or not clearly visible over the mound; this is acceptable as a PASS with a garnish note."
+      ],
+      "judge_ms": 7742,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "065_b1_s8_20261228-122611_0hf.png",
+      "sha256": "ff4a57f76a6cac211fead926872d806b9ff578118b40a58ff6d36efaf549445a",
+      "gen_s": 1.94,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herbs/sprouts are scattered on top of the risotto as garnish, but the brief does not mention any herbs for this dish. The rules prohibit fresh herb sprigs or leaves on the dish that no component in the brief mentions."
+      ],
+      "fix": "Remove the green herb garnish from the image prompt. Keep only the creamy pale risotto with deep red radicchio ribbons folded through, formed into a soft rounded mound, with an optional light glossy sheen on the surface.",
+      "garnish_notes": [
+        "The brief calls for a light glossy sheen; the image surface appears creamy and glossy, which satisfies this garnish element if present. However, the unauthorized green herbs must be removed."
+      ],
+      "judge_ms": 8297,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "065_b1_s9_20261228-122613_wly.png",
+      "sha256": "29abe25eb9f6a09244fb1507d1b0033a93550905c4f6f9911a2dbdadc46d6918",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The deep red radicchio ribbons are draped over the top of the mound rather than folded through the rice; the pale grains are not streaked with crimson throughout as required by the brief."
+      ],
+      "fix": "Adjust the image prompt so the radicchio ribbons are integrated and folded through the creamy pale risotto, with the grains visibly streaked with crimson throughout the mound, rather than placed decoratively on the surface.",
+      "garnish_notes": [
+        "No clear light glossy sheen is visible over the surface of the mound."
+      ],
+      "judge_ms": 5316,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "065_b1_s10_20261228-122615_inb.png",
+      "sha256": "d51ebf6b2b8c793a3f83f76542f00598b6e6f731c8189e66b04760dc218ffbf4",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herb leaves are on the dish, but the brief does not mention herbs (must not show).",
+        "The deep red radicchio ribbons are piled mostly on top rather than folded through the rice, and the pale grains are not streaked with crimson throughout the mound."
+      ],
+      "fix": "Remove the fresh herb leaves from the dish. Restyle so the deep red radicchio ribbons are folded through the creamy pale rice, with the grains visibly streaked with crimson, forming a soft rounded mound that holds its shape. (The light glossy sheen is absent, but that only warrants a garnish note, not a retry.)",
+      "garnish_notes": [
+        "No light glossy sheen is visible over the surface of the mound."
+      ],
+      "judge_ms": 7157,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "065_b1_s11_20261228-122617_7h3.png",
+      "sha256": "4c20c7e7f6f31a6e197b50f1499daa8e23dcb49440dd09fb6cd1c502072f2e49",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The deep red radicchio ribbons are only placed on top of the mound as a garnish; they are not folded through the rice, and the pale grains are not streaked with crimson throughout the risotto as required."
+      ],
+      "fix": "Adjust the image prompt so the radicchio ribbons are mixed/folded into the risotto mound, with crimson streaks visible among the pale rice grains throughout, rather than only sitting on the surface.",
+      "garnish_notes": [
+        "A light glossy sheen over the surface of the mound is not clearly visible; treat as a faint/missing garnish."
+      ],
+      "judge_ms": 6297,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "065_b1_s12_20261228-122620_r3j.png",
+      "sha256": "ec66870bdbee458c243334274d0816fb853f538976853306d9d3fa7d94dee433",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The deep red radicchio ribbons are layered on top of the mound rather than folded through the rice, and the pale grains are not visibly streaked with crimson throughout the risotto as required."
+      ],
+      "fix": "Adjust the image prompt so the radicchio ribbons are folded/mixed through the creamy pale rice, with crimson streaks running through the grains throughout the mound rather than only sitting on the surface.",
+      "garnish_notes": [
+        "The light glossy sheen over the surface of the mound is not clearly visible."
+      ],
+      "judge_ms": 8307,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "065_b1_s13_20261228-122622_gjm.png",
+      "sha256": "0c6b31c69fd8c959e05ebb1abe0b4b128e5478de09c60d03fc4c22c34c937c3d",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "Deep red radicchio ribbons are piled on top of the mound rather than folded through the rice",
+        "Pale rice grains are not visibly streaked with crimson; they appear uniformly pale/white",
+        "Fresh green herb-like leaves or sprigs appear among the radicchio on top, though the brief does not mention herbs"
+      ],
+      "fix": "Adjust the image prompt so the deep red radicchio ribbons are folded and mixed through the creamy pale risotto, with individual grains visibly streaked with crimson, while the mound still holds its soft rounded shape. Remove any unmentioned herb sprigs or leaves from the top of the dish.",
+      "garnish_notes": [
+        "No light glossy sheen is visible over the surface of the mound"
+      ],
+      "judge_ms": 7217,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "065_b1_s14_20261228-122624_sol.png",
+      "sha256": "b731562bb9b2b96698d1f05efcc8973b9ce6c7d4e88ce8af49dcdfd178792ade",
+      "gen_s": 2.12,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "No clear light glossy sheen visible over the mound; garnish component is faint or absent."
+      ],
+      "judge_ms": 7185,
+      "cached": false
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Rosso e amaro, gentile nel risotto!",
+    "en": "Red and bitter, gentle in the risotto!",
+    "duration_s": 2.45,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,450\nRosso e amaro, gentile nel risotto!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,450\nRed and bitter, gentle in the risotto!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 14,
+      "path": "065/media/065_b1_s14_20261228-122624_sol.png"
+    },
+    "batches": 1
+  }
+}

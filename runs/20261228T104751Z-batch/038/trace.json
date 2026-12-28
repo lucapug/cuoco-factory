@@ -1,0 +1,208 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/038",
+  "record": {
+    "id": "038",
+    "recipe": "ribollita",
+    "region": "toscana",
+    "course": "primo",
+    "key_ingredients": "thick bread soup; black cabbage; white beans",
+    "plating": "rustic clay bowl; very thick dark soup mound; olive oil drizzle on top",
+    "hot": "hot",
+    "voice_line": "Due volte bollita, mille volte buona!",
+    "components": "D: ribollita, a very thick dark bread soup heaped in a dense mound in a rustic clay bowl; D: black cabbage leaves, dark green and glossy, wilted into the soup; D: soft white beans, pale ivory, studded through the dark body; G: a golden-green olive oil drizzle pooling on the surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: ribollita, a very thick dark bread soup heaped in a dense mound in a rustic clay bowl; black cabbage leaves, dark green and glossy, wilted into the soup; soft white beans, pale ivory, studded through the dark body; a golden-green olive oil drizzle pooling on the surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "ribollita, a very thick dark bread soup heaped in a dense mound in a rustic clay bowl",
+      "black cabbage leaves, dark green and glossy, wilted into the soup",
+      "soft white beans, pale ivory, studded through the dark body"
+    ],
+    "garnish": [
+      "a golden-green olive oil drizzle pooling on the surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "minestrone, thin watery broth, bread bowl, croutons, purple cabbage, chickpeas, lentils, split pea soup, cream swirl, olives",
+    "motion_prompt": "Over five seconds, one simple path. The clip opens in a tight close-up on the rustic clay bowl \u2014 the thick dark ribollita mound with its glistening olive-oil drizzle, thin curls of steam rising in slow, hand-drawn loops. The camera pulls back in one smooth flat slide, like a cutout carried backward across the softly painted storybook tabletop, until the bowl sits small in the warm Tuscan scene. Halfway through, the flat 2d nonna steps into frame from the side in simple paper-cutout strides, sleeves and apron swaying a beat behind her. She stops beside the dish and gives a light, living bow \u2014 shoulders dipping, head nodding, a soft hinge-like spring in her sway as she settles into the greeting, never stiff, never theatrical. The soup's surface trembles faintly, alive but true to its real material; steam keeps curling and the oil keeps shimmering to the very last frame.",
+    "caption_en": "Boiled twice, a thousand times good!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "038_b1_s7_20261228-121838_i0n.png",
+      "sha256": "fc39492cdedde7c6c43a5cc7c6f8563b0696312290f0c9da285903192be9ec62",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The very thick dark bread soup is not clearly visible as a distinct component; the bowl appears to be dominated by cooked greens rather than a dense, porridge-like bread soup mound.",
+        "The pale ivory white beans are not clearly studded through the dark soup body; the visible beans appear to rest on top of the cabbage leaves rather than being distributed through the dish."
+      ],
+      "fix": "Adjust the image prompt to show a very thick, dark, porridge-like ribollita bread soup forming a dense mound in the rustic clay bowl, with dark glossy black cabbage leaves wilted into the soup and pale ivory white beans distributed throughout/studded in the soup body (not merely sitting on top of the leaves).",
+      "garnish_notes": [],
+      "judge_ms": 8883,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "038_b1_s8_20261228-121840_acb.png",
+      "sha256": "1b97ab6cb2677bbd6ac3d977054c2de7a676db1613091ebf2fe00428297ae405",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: the image does not show a very thick dark bread soup heaped in a dense mound. The bowl appears to contain mostly wilted black cabbage leaves and white beans, with no visible dark bread-soup body or mound."
+      ],
+      "fix": "Change the image prompt to include a very thick, dark bread soup base mounded densely in the rustic clay bowl, with black cabbage leaves wilted into it and pale ivory beans studded through the dark body.",
+      "garnish_notes": [
+        "Golden-green olive oil drizzle is present and pooling on the surface."
+      ],
+      "judge_ms": 7363,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "038_b1_s9_20261228-121842_n2w.png",
+      "sha256": "b30e918494fe015177bec3d4a4ecb1af39185d4be3116169c0ab6a18154e4d4a",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not show a very thick dark bread soup heaped in a dense mound. Instead, the dark green leaves appear to float in a thinner liquid/broth with visible liquid around them, lacking the characteristic thick, porridge-like bread soup body of ribollita. The white beans are scattered among the leaves but are not clearly studded through a thick dark soup base."
+      ],
+      "fix": "Change the image prompt to specify a thick, dense, porridge-like dark bread soup mounded high in the center of a rustic clay bowl, with black cabbage (cavolo nero) leaves and pale ivory white beans integrated throughout the thick body rather than floating in broth.",
+      "garnish_notes": [
+        "No golden-green olive oil drizzle is visible pooling on the surface."
+      ],
+      "judge_ms": 10696,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "038_b1_s10_20261228-121844_djt.png",
+      "sha256": "25d6c1de39120a142c42cace9c8e69d91b2145f38d04ca68b54cd4c04fe03e32",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The soup is not a very thick dark bread soup heaped in a dense mound; it appears brothy and liquid with a flat surface level with the bowl rim, rather than a dense, mounded consistency.",
+        "The white beans are not clearly studded through a thick dark body; they are visible only at the front edge of a liquid surface."
+      ],
+      "fix": "Change the image prompt to specify a very thick, dense, dark bread soup (ribollita) heaped high in a mound above the rim of a rustic clay bowl, with black cabbage leaves wilted into the thick body and pale ivory white beans studded throughout the dense mixture, not floating in thin broth.",
+      "garnish_notes": [
+        "Golden-green olive oil drizzle is visible pooling on the surface."
+      ],
+      "judge_ms": 8564,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "038_b1_s11_20261228-121846_tpn.png",
+      "sha256": "d5ec9685c2f2b1478e3f7fcfe9032916c05c22f1b506893db8ecdb2f10ced1e3",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The soup is depicted as brothy and loose, not as a 'very thick dark bread soup heaped in a dense mound.' The contents appear to float in liquid rather than forming a thick, dense mound. No bread is visible incorporated into the body of the soup."
+      ],
+      "fix": "\"Revise the image prompt to show ribollita as a very thick, dense bread-and-vegetable soup heaped in a mound above the rim of a rustic clay bowl, with black cabbage leaves and pale ivory white beans studded through the thick dark body, plus a golden-green olive oil drizzle pooling on the surface.\"",
+      "garnish_notes": [
+        "Olive oil drizzle is present and pooling on the surface."
+      ],
+      "judge_ms": 6141,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "038_b1_s12_20261228-121848_nah.png",
+      "sha256": "dc3ec5a44c7fec4da87f7b11cc6afb0000ff4f8ce5775377dae330a27607fa0f",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The dish is not shown as a very thick dark bread soup heaped in a dense mound; it appears to be cooked dark leaves in liquid rather than a thick, dense ribollita.",
+        "No soft white beans (pale ivory) are visible studded through the dark body of the soup."
+      ],
+      "fix": "Change the image prompt to specify a very thick, dense ribollita mounded high in the rustic clay bowl, with visible pale ivory cannellini beans distributed throughout the dark bread-and-cabbage base, rather than mostly loose leaves in broth.",
+      "garnish_notes": [
+        "No golden-green olive oil drizzle is visible pooling on the surface (garnish absence is acceptable; record as note only)."
+      ],
+      "judge_ms": 5998,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "038_b1_s13_20261228-121850_bty.png",
+      "sha256": "58ede29aefdb7288c6cdfa84212600efca9b2ead4deececddb1bf29afd21b771",
+      "gen_s": 2.13,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [],
+      "judge_ms": 7360,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "038_b1_s14_20261228-121852_d45.png",
+      "sha256": "3f9c357aa224012babe8d109f1713f8423046cce446b447e9801b7240a7b7b49",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Due volte bollita, mille volte buona!",
+    "en": "Boiled twice, a thousand times good!",
+    "duration_s": 2.6,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,600\nDue volte bollita, mille volte buona!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,600\nBoiled twice, a thousand times good!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0122,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 13,
+      "path": "038/media/038_b1_s13_20261228-121850_bty.png"
+    },
+    "batches": 1
+  }
+}

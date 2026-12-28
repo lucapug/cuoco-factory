@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/068",
+  "record": {
+    "id": "068",
+    "recipe": "farinata",
+    "region": "liguria",
+    "course": "lievitato",
+    "key_ingredients": "thin golden chickpea pancake; black pepper",
+    "plating": "round thin golden pancake; black pepper speckles; one wedge lifted on a spatula",
+    "hot": "hot",
+    "voice_line": "Ceci e olio, si mangia in piedi!",
+    "components": "D: a round, thin golden farinata, the chickpea pancake baked flat into a wide disc; G: fine black pepper speckles scattered over the golden top; G: one wedge cut from the pancake, lifted on a spatula"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round, thin golden farinata, the chickpea pancake baked flat into a wide disc; fine black pepper speckles scattered over the golden top; one wedge cut from the pancake, lifted on a spatula. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round, thin golden farinata, the chickpea pancake baked flat into a wide disc"
+    ],
+    "garnish": [
+      "fine black pepper speckles scattered over the golden top",
+      "one wedge cut from the pancake, lifted on a spatula"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "fluffy breakfast pancakes, stacked pancakes, maple syrup, butter, frittata, omelette, tomato sauce, melted cheese",
+    "motion_prompt": "Five-second clip. First frame: close-up of the thin golden farinata, one wedge lifted on a spatula, black pepper speckles across its surface, gentle steam rising. The camera pulls back slowly and steadily, one continuous move across the whole clip. As the frame widens, a flat 2d nonna shuffles into view beside the dish, paper-cutout steps, apron swinging lightly. She settles next to the farinata and gives a light, living bow \u2014 a quick dip with a little bounce back up, as if proudly offering it. Flat storybook animation throughout, never a static hold: steam keeps curling off the hot pancake, the pepper-speckled surface shimmers faintly, the lifted wedge sways a hair on the spatula, and the nonna's bow keeps a soft bob. Simple path, no theatrical flourish, softly painted 2d world.",
+    "caption_en": "Chickpeas and oil \u2014 you eat it standing up!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "068_b1_s7_20261228-122659_cji.png",
+      "sha256": "77a159a4f963ea781f9efb2d4c259b86740dac54794d51f0f9f47063ff787e1e",
+      "gen_s": 2.12,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No fix needed.",
+      "garnish_notes": [
+        "Fine black pepper speckles are scattered over the golden top; the one wedge cut from the pancake and lifted on a spatula is missing."
+      ],
+      "judge_ms": 12621,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "068_b1_s8_20261228-122701_040.png",
+      "sha256": "397c085257a8426e7e48a3dbbe5bcb270a882ecfc9f7fb94fc9b04bcbdaaebbf",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "068_b1_s9_20261228-122703_i88.png",
+      "sha256": "f8344fc0d7e03388a35a2ece9c3cd73e8c1d0e8b4e0ee019527409d8ebfe50ce",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "068_b1_s10_20261228-122705_1yv.png",
+      "sha256": "ae569252802e71d8f4177aa43be6230c356c7cd2fc554ebec64e0de5efb1bd68",
+      "gen_s": 2.14,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "068_b1_s11_20261228-122707_vkt.png",
+      "sha256": "1fa573492077d8e310762214e88b6036f1f9b0e7b65500a7298c0a66444edf4f",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "068_b1_s12_20261228-122709_xlv.png",
+      "sha256": "1ac6c74078684dd42bd327c6c158afcf10ca2721ec547d60ff72da5a68b151c7",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "068_b1_s13_20261228-122711_i71.png",
+      "sha256": "ea05494479331c7581c109cf02fbe8c45d83baa9c5398777d9e9331823d5fb74",
+      "gen_s": 2.14,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "068_b1_s14_20261228-122713_hsb.png",
+      "sha256": "de95f409b1a0e4f61e27cbf6e31680f442d7e4fe9234d7a7474930e2af2c67bd",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Ceci e olio, si mangia in piedi!",
+    "en": "Chickpeas and oil \u2014 you eat it standing up!",
+    "duration_s": 1.85,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,850\nCeci e olio, si mangia in piedi!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,850\nChickpeas and oil \u2014 you eat it standing up!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.7,
+      "usd_per_hour": 1.5,
+      "usd": 0.007
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "068/media/068_b1_s7_20261228-122659_cji.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/057",
+  "record": {
+    "id": "057",
+    "recipe": "ciceri e tria",
+    "region": "puglia",
+    "course": "primo",
+    "key_ingredients": "chickpeas; pasta; half fried strips golden",
+    "plating": "twisted pasta with chickpeas; crispy fried pasta strips standing on top",
+    "hot": "hot",
+    "voice_line": "Met\u00e0 fritta, tutta magia!",
+    "components": "D: ciceri e tria, strips of pasta twisted into a plump mound; D: whole pale-yellow chickpeas scattered through the twists; D: golden crispy fried tria strips standing upright on top; G: a drizzle of golden olive oil glossing the pasta strips and the chickpeas"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: ciceri e tria, strips of pasta twisted into a plump mound; whole pale-yellow chickpeas scattered through the twists; golden crispy fried tria strips standing upright on top; a drizzle of golden olive oil glossing the pasta strips and the chickpeas. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "ciceri e tria, strips of pasta twisted into a plump mound",
+      "whole pale-yellow chickpeas scattered through the twists",
+      "golden crispy fried tria strips standing upright on top"
+    ],
+    "garnish": [
+      "a drizzle of golden olive oil glossing the pasta strips and the chickpeas"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "green peas, french fries, potato sticks, fried chicken, onion rings, tomato sauce",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the twisted pasta resting in creamy chickpeas, the golden crispy strips standing on top and swaying faintly as if touched by warm air, steam rising in flat painted wisps. A flat 2d illustrated nonna shuffles into frame from the left with a light paper-cutout step, apron and skirt swinging with each small movement, then leans into a soft living bow toward the dish \u2014 head and shoulders folding warmly, one hand pressed to her chest \u2014 before easing partway back upright with a gentle nod. Loose flowing 2d auteur animation throughout, flat cutout motion, the scene breathing and alive, never static, never stiff or theatrical.",
+    "caption_en": "Half fried, all magic!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "057_b1_s7_20261228-122358_rmi.png",
+      "sha256": "d874e87e4560835493b19410e6aa247306765ad2b0c34b448c21378eacf3bed9",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no golden crispy fried tria strips standing upright on top of the pasta mound. The visible pasta appears to be soft cooked ribbons rather than separate crispy fried strips standing upright."
+      ],
+      "fix": "Regenerate the image so that the pasta mound is topped by distinct golden crispy fried tria strips standing upright, while the softer twisted pasta strips remain beneath them, with whole pale-yellow chickpeas scattered through the twists.",
+      "garnish_notes": [],
+      "judge_ms": 7576,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "057_b1_s8_20261228-122400_qzd.png",
+      "sha256": "2b80841824b80a4faee2f0325818c42fc0d447bc1632ddeb37d48ca8340e46f8",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: golden crispy fried tria strips standing upright on top of the pasta mound are not visible; the pasta appears to be all cooked/twisted strips without a separate crispy upright topping.",
+        "Must-not-show violation: fresh herb sprigs/leaves are present on the dish, but the brief does not mention herbs and they are not allowed here."
+      ],
+      "fix": "Regenerate the image showing twisted pasta strips in a plump mound with whole pale-yellow chickpeas scattered through the twists, and add golden crispy fried tria strips standing upright on top. Include a drizzle of golden olive oil glossing the pasta and chickpeas. Remove all fresh herb sprigs or leaves. Ensure no loose ingredients are spilled outside the dish on the table.",
+      "garnish_notes": [],
+      "judge_ms": 10483,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "057_b1_s9_20261228-122403_bn1.png",
+      "sha256": "e31edf2c43a783776becd22bf7dedea996812f6092432727c8166cc7558bdb95",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: golden crispy fried tria strips standing upright on top of the pasta mound. The image shows a twisted pasta mound with chickpeas, but no distinct upright crispy fried strips on top as required by the brief."
+      ],
+      "fix": "Revise the image prompt to specify that, in addition to the twisted pasta mound and scattered chickpeas, there are separate golden crispy fried tria strips standing upright on top of the mound.",
+      "garnish_notes": [
+        "No clear drizzle of golden olive oil glossing the pasta strips and chickpeas is visible (garnish component absent/faint, which is a PASS with note, not a RETRY)."
+      ],
+      "judge_ms": 8289,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "057_b1_s10_20261228-122405_45u.png",
+      "sha256": "884f68eb1b22be5be231738ab7712c6e146a078fe45af0d45003e230914797fd",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'golden crispy fried tria strips standing upright on top' is missing. Instead, a glass tube-like object rises from the center with oil dripping from it.",
+        "Loose chickpeas and oil are visible spilled on the plate surface outside the central pasta mound, rather than kept within the dish."
+      ],
+      "fix": "Remove the glass tube/oil dispenser entirely. Replace it with several golden, crispy fried pasta strips (tria) standing upright on top of the pasta mound and chickpeas. Keep whole pale-yellow chickpeas scattered through the pasta twists. Remove or tightly contain any loose chickpeas/oil on the plate rim so nothing edible spills outside the dish.",
+      "garnish_notes": [
+        "Olive oil is present but is delivered via a central tube rather than as a drizzle glossing the pasta strips and chickpeas."
+      ],
+      "judge_ms": 8885,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "057_b1_s11_20261228-122407_0dg.png",
+      "sha256": "dd69efe719a7632cc0c17aadce91f035d756a20c02d29dd34e40a05b0cba15b4",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The whole pale-yellow chickpeas are clustered on top of the pasta rather than scattered through the twists.",
+        "The golden crispy fried tria strips standing upright on top are missing; only twisted pasta is visible in the mound."
+      ],
+      "fix": "Adjust the image prompt so that whole pale-yellow chickpeas are distributed throughout the twisted pasta mound, and add several golden crispy fried tria strips standing upright on top of the dish.",
+      "garnish_notes": [
+        "No clear drizzle of golden olive oil glossing the pasta strips and chickpeas is visible."
+      ],
+      "judge_ms": 7892,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "057_b1_s12_20261228-122409_j96.png",
+      "sha256": "9b7ee54abb287507d2afc12e3f11d13daa725049dcd4eedfd483c5512852b001",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: golden crispy fried tria strips are not standing upright on top of the mound.",
+        "Must not show violation: a chickpea is spilled on the wooden table outside the dish (bottom left).",
+        "Chickpeas appear mostly piled on top rather than scattered through the pasta twists."
+      ],
+      "fix": "Revise the image prompt to include distinct golden crispy fried tria strips standing upright on top of the pasta mound, scatter whole pale-yellow chickpeas through the pasta twists (not just on top), and remove any spilled chickpeas from the table surface outside the bowl.",
+      "garnish_notes": [
+        "Olive oil drizzle is not clearly visible or glossing the dish."
+      ],
+      "judge_ms": 8034,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "057_b1_s13_20261228-122411_1n9.png",
+      "sha256": "6192bbe52f73d8d4a8d76600f57086018531f246af3aa93a32578ca802f851da",
+      "gen_s": 2.15,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Golden olive oil drizzle is visible glossing the top of the pasta and chickpeas."
+      ],
+      "judge_ms": 7493,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "057_b1_s14_20261228-122413_bqw.png",
+      "sha256": "ed219948f510f48fb3e57546227de34c72bc57db231f55a473bffb409e095d93",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Met\u00e0 fritta, tutta magia!",
+    "en": "Half fried, all magic!",
+    "duration_s": 1.95,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,950\nMet\u00e0 fritta, tutta magia!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,950\nHalf fried, all magic!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.5,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 13,
+      "path": "057/media/057_b1_s13_20261228-122411_1n9.png"
+    },
+    "batches": 1
+  }
+}

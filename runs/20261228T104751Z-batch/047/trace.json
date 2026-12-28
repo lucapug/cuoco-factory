@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/047",
+  "record": {
+    "id": "047",
+    "recipe": "cannolo siciliano",
+    "region": "sicilia",
+    "course": "dolce",
+    "key_ingredients": "crispy tube; white ricotta cream; pistachio; candied cherry",
+    "plating": "one tube lying flat; white ricotta peeking from both ends; pistachio dust",
+    "hot": "cold",
+    "voice_line": "Croccante fuori, nuvola dentro!",
+    "components": "D: a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate; D: smooth white ricotta cream peeking from both open ends; G: a pale-green dusting of pistachio crumbs on the exposed ricotta; G: one glossy red candied cherry"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate; smooth white ricotta cream peeking from both open ends; a pale-green dusting of pistachio crumbs on the exposed ricotta; one glossy red candied cherry. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a golden-brown crisp fried tube with blistered bubbled ridges, lying flat on the plate",
+      "smooth white ricotta cream peeking from both open ends"
+    ],
+    "garnish": [
+      "a pale-green dusting of pistachio crumbs on the exposed ricotta",
+      "one glossy red candied cherry"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "cannelloni pasta, \u00e9clair, chocolate-dipped shell, chocolate chips, candied orange",
+    "motion_prompt": "Five seconds, 2d paper-cutout animation on a softly painted storybook set. The camera pulls back smoothly from the cannolo close-up while a little pistachio dust drifts down and settles around the tube. The flat nonna enters from the left with short cutout steps, her apron flapping like hinged paper, and stops beside the dish. She eases into a soft, light bow with a gentle bob through her shoulders and scarf, still breathing with movement as the clip ends \u2014 never a frozen pose.",
+    "caption_en": "Crispy outside, cloud inside!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "047_b1_s7_20261228-122108_amj.png",
+      "sha256": "f0383fabcaa4e5d6654f01d429a2ef8e1f2efc9d4aa6938614cb6c0de1c46065",
+      "gen_s": 2.04,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Pale-green dusting consistent with pistachio crumbs is present on the ricotta and plate. Multiple glossy red cherries (appears to be three) are visible rather than a single cherry."
+      ],
+      "judge_ms": 21331,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "047_b1_s8_20261228-122110_fv2.png",
+      "sha256": "081f0a5bebcd9e78847bee16af8dafd03367a7b3e0f4e66212795bb131a7a007",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "047_b1_s9_20261228-122112_qz9.png",
+      "sha256": "866743d6184baf011c495a4b648e8c176bd3a7368ef607fed53be76d1f032628",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "047_b1_s10_20261228-122114_alb.png",
+      "sha256": "4a8a5de7f07f51f8c17a586bb9bf03eef72f7cd38f2a34093a13727adea7eae9",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "047_b1_s11_20261228-122116_dpa.png",
+      "sha256": "78bbec6a0c5bbddeb83fe4927ed40efd3071a610ef54196b4a0ead1062ba2960",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "047_b1_s12_20261228-122118_hg2.png",
+      "sha256": "2a5d425f083b8fe94013481f269fae6fa2d27e6eb15748542b1d263419096657",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "047_b1_s13_20261228-122120_sma.png",
+      "sha256": "8ccaf232ae154d60c75b6483a8be59e7716afc439d27092acaf8a7db9ae3da88",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "047_b1_s14_20261228-122122_x8g.png",
+      "sha256": "db71c1610af8e588ca4dad0c870dd52c9df664aacca8357691fe98e10c8df3a1",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Croccante fuori, nuvola dentro!",
+    "en": "Crispy outside, cloud inside!",
+    "duration_s": 2.1,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,100\nCroccante fuori, nuvola dentro!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,100\nCrispy outside, cloud inside!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0122,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "047/media/047_b1_s7_20261228-122108_amj.png"
+    },
+    "batches": 1
+  }
+}

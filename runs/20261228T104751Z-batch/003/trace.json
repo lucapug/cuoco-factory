@@ -1,0 +1,505 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/003",
+  "record": {
+    "id": "003",
+    "recipe": "amatriciana",
+    "region": "lazio",
+    "course": "primo",
+    "key_ingredients": "guanciale; tomato sauce red; pecorino; chili",
+    "plating": "twirled red spaghetti; crisp guanciale pieces on top; deep bowl",
+    "hot": "hot",
+    "voice_line": "Guanciale a cubetti, il resto \u00e8 amore!",
+    "components": "D: amatriciana of twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl; D: crisp golden-edged guanciale pieces on top; G: a light dusting of finely grated white pecorino; G: thin red chili rings scattered over"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: amatriciana of twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl; crisp golden-edged guanciale pieces on top; a light dusting of finely grated white pecorino; thin red chili rings scattered over. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "amatriciana of twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl",
+      "crisp golden-edged guanciale pieces on top"
+    ],
+    "garnish": [
+      "a light dusting of finely grated white pecorino",
+      "thin red chili rings scattered over"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "bacon, pancetta, cream, onion, garlic, meat sauce, meatballs, parmesan, ketchup, penne, rigatoni",
+    "motion_prompt": "Five seconds, one simple path. The clip opens on a tight close-up of the deep bowl: glossy red sauce over twirled spaghetti, crisp guanciale pieces catching the light, a thin ribbon of steam curling upward. The camera pulls back in one smooth, flat move \u2014 the softly painted storybook kitchen sliding past with paper-cutout parallax, planes shifting gently against each other. A flat 2d nonna enters from the right with a light, bouncy shuffle, apron swaying, head tipped warmly toward the dish. She settles beside the bowl and eases into a gentle bow \u2014 a soft, living dip with a small follow-through bounce, hands folding at her waist, her flat cutout form rocking slightly as it settles. Steam keeps drifting and the sauce keeps glistening through the final frame, so the image breathes from first second to last: nothing stiff, no held static pose, nothing theatrical.",
+    "caption_en": "Guanciale in little cubes, the rest is love!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "003_b1_s7_20261228-120855_gyn.png",
+      "sha256": "7a0c3ff3833084caa89a3ac17bee07de84ea9966f661013ec8688b668aee173c",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces on top (a large white soft-cheese dollop appears instead).",
+        "Must-not-show violation: fresh green herb sprigs/leaves are on the dish, but the brief does not list herbs as a component."
+      ],
+      "fix": "Regenerate with twirled spaghetti in glossy red tomato sauce mounded in a deep bowl, topped with crisp golden-edged guanciale pieces; remove the fresh herbs and replace the soft-cheese dollop with only a light dusting of grated pecorino and thin red chili rings.",
+      "garnish_notes": [
+        "The white topping looks like a soft cheese dollop rather than a light dusting of grated pecorino; red chili appears as specks/flakes rather than thin rings."
+      ],
+      "judge_ms": 14062,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "003_b1_s8_20261228-120857_d20.png",
+      "sha256": "1cdee6009577f9d3f0c603f4c853223164ccc6ae307e31a5822070764c926df3",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces are not visible on top of the pasta.",
+        "Must-not-show violation: fresh green herbs are scattered on top of the dish, but the brief does not mention herbs for amatriciana.",
+        "Possible must-not-show violation: a small red speck (loose ingredient) appears on the wooden table outside the bowl at bottom left."
+      ],
+      "fix": "Regenerate the image showing twirled spaghetti coated in glossy red tomato sauce mounded in a deep bowl, with clearly visible crisp golden-edged guanciale pieces resting on top. Remove all fresh green herbs from the dish. Ensure no loose ingredients are spilled on the table outside the bowl. A light dusting of grated pecorino and thin red chili rings may be added as optional garnish, but their absence is acceptable with a garnish note.",
+      "garnish_notes": [
+        "No thin red chili rings visible.",
+        "No clear light dusting of finely grated white pecorino visible (the white topping appears to be a creamy dollop rather than a dusting)."
+      ],
+      "judge_ms": 7342,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "003_b1_s9_20261228-120859_3cp.png",
+      "sha256": "fd53f981dc1491417a9f28019604d15854b8598a05cf6711d48526b3f850f0e8",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces are not visible on top of the pasta",
+        "Must-not-show violation: fresh green herb leaves/sprigs are on the dish, but the brief does not include herbs"
+      ],
+      "fix": "Add clearly visible crisp golden-edged guanciale pieces resting on top of the sauced spaghetti; remove all fresh herb leaves/sprigs from the dish. Keep the twirled spaghetti mounded in a deep bowl coated in glossy red tomato sauce. Retain the light dusting of finely grated white pecorino and thin red chili rings as garnish.",
+      "garnish_notes": [
+        "Thin red chili rings and finely grated white pecorino appear present on top of the dish"
+      ],
+      "judge_ms": 7863,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "003_b1_s10_20261228-120901_4va.png",
+      "sha256": "b8aa0ae130e228ddc8b9dfdf9eb52d8549dac1af82c33f7ec27a5bd123ad6f91",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Crisp golden-edged guanciale pieces on top are missing or not clearly visible (required defining component).",
+        "Fresh green herbs are present on the dish, but herbs are not named in the brief (must-not-show violation)."
+      ],
+      "fix": "Change the image prompt to show twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl, topped with clearly visible crisp golden-edged guanciale pieces, a light dusting of finely grated white pecorino, and thin red chili rings. Remove the fresh green herb garnish.",
+      "garnish_notes": [],
+      "judge_ms": 7907,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "003_b1_s11_20261228-120903_i7n.png",
+      "sha256": "c032e6976b76a5a294868a1b09160609b3d7c577dfb3951a2fec660efc1e418e",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'crisp golden-edged guanciale pieces on top' is missing or not clearly depicted; no distinct guanciale pieces are visible on the pasta.",
+        "Fresh green herbs/leaves appear on the dish, but the brief does not mention herbs as an allowed component (herbs are permitted only where named)."
+      ],
+      "fix": "Regenerate the image so that clearly visible, crisp golden-edged guanciale pieces are placed on top of the twirled sauced spaghetti mound. Remove any undeclared fresh herb sprigs or leaves from the dish; keep the garnish limited to a light dusting of finely grated white pecorino and, optionally, thin red chili rings.",
+      "garnish_notes": [
+        "Thin red chili rings are absent or not clearly visible (garnish absence is a note, not a RETRY reason). Light white pecorino dusting appears present."
+      ],
+      "judge_ms": 16749,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "003_b1_s12_20261228-120905_wuu.png",
+      "sha256": "03a64d8cb6fceffb587e3b2628f68284e1783ede8c949b968d097759a944ae6f",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'crisp golden-edged guanciale pieces on top' is missing or not clearly depicted; the toppings visible do not clearly show crisp, golden-edged guanciale.",
+        "Fresh green herb leaves/springs are present on the dish, but the brief does not mention herbs and explicitly prohibits fresh herb sprigs or leaves on the dish when not named in the brief."
+      ],
+      "fix": "Regenerate the image showing twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl, with clearly visible crisp golden-edged guanciale pieces on top. Remove all fresh herb garnish. A light dusting of finely grated white pecorino and thin red chili rings may be included as optional garnish, but no fresh herbs should appear.",
+      "garnish_notes": [],
+      "judge_ms": 9282,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "003_b1_s13_20261228-120908_3gb.png",
+      "sha256": "cacdf10c04795b0cf0e5787fe98c5ceb6f1d72ef2938d158d949421bb1474016",
+      "gen_s": 2.16,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces on top are not visible in the image.",
+        "Possible Must-not-show violation: green herb flecks appear on the dish, but herbs are not named in the brief."
+      ],
+      "fix": "Add crisp golden-edged guanciale pieces scattered on top of the pasta and cheese. Remove any visible fresh herbs from the dish. Keep the twirled sauced spaghetti in the deep bowl, white pecorino dusting, and red chili rings.",
+      "garnish_notes": [
+        "White grated pecorino and thin red chili rings are present as garnish."
+      ],
+      "judge_ms": 9086,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "003_b1_s14_20261228-120910_h0k.png",
+      "sha256": "f2a0263f9fbe0953fd2750d5f324118ea554f2a91ac27387ea396696f867044d",
+      "gen_s": 2.15,
+      "verdict": "RETRY",
+      "problems": [
+        "Crisp golden-edged guanciale pieces on top are missing; the dish shows sauce, cheese, and chili but no identifiable guanciale.",
+        "Whole red chili peppers are lying loose on the wooden table outside the bowl (bottom left), which is a loose-ingredient spill outside the dish and violates the 'must not show' rule."
+      ],
+      "fix": "Render twirled spaghetti coated in glossy red tomato sauce, mounded in a deep bowl, topped with crisp golden-edged guanciale pieces. Keep the grated pecorino and thin red chili rings on the pasta itself, and remove any loose chilies or ingredients from the table surface around the bowl.",
+      "garnish_notes": [
+        "Finely grated white pecorino and thin red chili rings are present on the dish."
+      ],
+      "judge_ms": 7163,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "003_b2_s15_20261228-125319_bfq.png",
+      "sha256": "cdfda4a89b5e7faedb9530be94a0b761ed4279e8d4cd0cbd4fd672b6c82fe069",
+      "gen_s": 5.74,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces are not visible on top of the pasta",
+        "The image shows fresh green herb sprigs/leaves on the dish, but the brief does not mention herbs as an allowed component (must not show)"
+      ],
+      "fix": "Regenerate the image showing twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl, with crisp golden-edged guanciale pieces clearly placed on top. Remove the fresh green herbs. Add only a light dusting of finely grated white pecorino and/or thin red chili rings if desired (their absence is acceptable as a garnish note). Ensure no readable text, logos, or spilled ingredients appear outside the bowl.",
+      "garnish_notes": [
+        "Thin red chili rings are absent; pecorino dusting may be present but is obscured by unmentioned green herbs"
+      ],
+      "judge_ms": 14204,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "003_b2_s16_20261228-125321_wzf.png",
+      "sha256": "d9ec9886a7ab8eba235caaf922908984d61583a0dc55005e6d4d56e76dc4d296",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces on top of the pasta are not visible.",
+        "Must-not-show violation: fresh green herb sprigs/leaves are on the dish, but the brief does not mention herbs as an allowed component."
+      ],
+      "fix": "Update the image prompt to show twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl, with crisp golden-edged guanciale pieces clearly placed on top. Remove any fresh herb garnish. The light dusting of white pecorino may remain as a garnish element.",
+      "garnish_notes": [
+        "Thin red chili rings are absent; this is acceptable as a garnish note and does not trigger a RETRY."
+      ],
+      "judge_ms": 13356,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "003_b2_s17_20261228-125323_wru.png",
+      "sha256": "f156c4034094c23827b2a3bba5fef53cc35d8c8c1b7d62c286cac3e62ad915a8",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "Crisp golden-edged guanciale pieces on top are missing \u2014 the mound on the pasta appears to be grated cheese with green herbs rather than guanciale.",
+        "Fresh green herbs appear on the dish, but herbs are not named in the brief and are not allowed as a component unless specified.",
+        "Thin red chili rings scattered over the dish are missing (required garnish)."
+      ],
+      "fix": "Regenerate the image so the spaghetti is mounded in the deep bowl with glossy red tomato sauce, topped with clearly visible crisp golden-edged guanciale pieces, with no fresh herb sprigs or leaves on the dish, and add thin red chili rings scattered over the top (plus a light dusting of finely grated white pecorino).",
+      "garnish_notes": [
+        "Pecorino dusting: not clearly visible; chili rings: missing."
+      ],
+      "judge_ms": 11326,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "003_b2_s18_20261228-125325_nqg.png",
+      "sha256": "cfc446b1afba038bae5f2d38e762f1c0f5715abe2f0f3365b617f39423bb66aa",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces are not clearly present on top of the sauced spaghetti.",
+        "Must-not-show violation: fresh green herb sprigs/leaves are sitting on the dish, but the brief does not name herbs as an allowed component."
+      ],
+      "fix": "Regenerate the image so that the deep bowl contains twirled spaghetti strands coated in glossy red tomato sauce, mounded in the center, with clearly visible crisp golden-edged guanciale pieces resting on top. Remove the fresh green herb sprigs/leaves. A light dusting of finely grated white pecorino and/or thin red chili rings may appear as optional garnish on the dish, but no herbs should be included.",
+      "garnish_notes": [
+        "No thin red chili rings are visible. The white topping resembles grated cheese/pecorino but appears heaped rather than a light dusting and is combined with prohibited herbs; garnish deficiencies are noted but do not drive the RETRY."
+      ],
+      "judge_ms": 10323,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "003_b2_s19_20261228-125327_a9x.png",
+      "sha256": "875e787168d5edce9d324b61f94efa68a1397e5491a717430962db217f3a7b33",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no visible crisp golden-edged guanciale pieces on top of the pasta mound.",
+        "Must-not-show violation: green herb flecks/leaves appear on the dish, but the brief does not list herbs as a permitted component."
+      ],
+      "fix": "Regenerate the image so that distinct crisp golden-edged guanciale pieces are clearly resting on top of the twirled, sauce-coated spaghetti mound in the deep bowl. Remove all fresh herb garnish; keep only the light dusting of finely grated white pecorino and, if desired, thin red chili rings as the sole garnishes.",
+      "garnish_notes": [],
+      "judge_ms": 9168,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "003_b2_s20_20261228-125329_09k.png",
+      "sha256": "35dc576f794720d695cbf96536851d1e72f4cef09f71e39fde064d6ab2cba744",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no crisp golden-edged guanciale pieces are visible on top of the pasta mound.",
+        "Must not show violation: two whole fresh red chili peppers are lying on the wooden table outside the bowl (loose ingredient outside the dish).",
+        "Must not show violation: fresh green herb leaves/sprigs are scattered on the dish, but the brief does not mention herbs."
+      ],
+      "fix": "Remove the whole chilies from the table surface and remove the green herbs from the pasta. Add crisp, golden-edged guanciale pieces resting on top of the twirled sauced spaghetti in the deep bowl. Keep the bowl and pasta as shown.",
+      "garnish_notes": [
+        "No thin red chili rings are visible scattered over the dish (only whole chilies outside the bowl, which is a violation). White crumbly topping resembling pecorino is present on top."
+      ],
+      "judge_ms": 7150,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "003_b2_s21_20261228-125331_ybg.png",
+      "sha256": "040ae9dda259867c451ca139be5199818ed8e013b191b4b500d9ffc5b1f1031f",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing crisp golden-edged guanciale pieces on top of the pasta (a defining component).",
+        "Missing thin red chili rings scattered over the dish (garnish component)."
+      ],
+      "fix": "Add image prompt instructions to include crisp, golden-edged guanciale pieces resting on top of the twirled spaghetti, and scatter thin red chili rings over the pasta and cheese.",
+      "garnish_notes": [
+        "Finely grated white pecorino is present as a dusting on top.",
+        "Thin red chili rings are missing."
+      ],
+      "judge_ms": 9654,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "003_b2_s22_20261228-125333_aj6.png",
+      "sha256": "f807adad8c9f609b16a1c53ac63bda800a7538b35b148d8b48edcfbf0f0db4e5",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces on top. The sauce also appears more orange/golden than a glossy red tomato sauce."
+      ],
+      "fix": "Add clearly visible crisp, golden-edged guanciale pieces resting on top of the twirled spaghetti mound, and adjust the sauce to be a glossy red tomato sauce coating the strands.",
+      "garnish_notes": [
+        "Pecorino dusting and thin red chili rings appear present on the dish."
+      ],
+      "judge_ms": 8558,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "003_b3_s23_20261228-130915_1s8.png",
+      "sha256": "cf66099e8b2fb54945f01e5a6f989d7aee3a739fcb2a89f51a0d00bb01295f7c",
+      "gen_s": 5.63,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no crisp golden-edged guanciale pieces are visible on top of the pasta.",
+        "Must-not-show violation: fresh herb sprigs/leaves are on the dish, but the brief does not permit herbs.",
+        "Garnish is incorrect: the white topping appears as a heap/mound rather than a light dusting of finely grated white pecorino, and thin red chili rings are not visible."
+      ],
+      "fix": "Regenerate the image showing twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl, topped with crisp golden-edged guanciale pieces. Replace the white herb-topped mound with only a light dusting of finely grated white pecorino and scattered thin red chili rings. Ensure no fresh herbs or unlisted garnishes appear on the dish.",
+      "garnish_notes": [
+        "Pecorino dusting is absent or presented as a heap rather than a light dusting.",
+        "Thin red chili rings are absent.",
+        "Fresh herb sprigs are present but not permitted by the brief."
+      ],
+      "judge_ms": 10674,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "003_b3_s24_20261228-130917_al7.png",
+      "sha256": "35762284e87992715b6f68565b28178d851188a4325d0c24eba6796e5957a128",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces are not visible on top of the pasta.",
+        "Must-not-show violation: fresh green herb sprigs/leaves are visible on the dish, but herbs are not named in the brief for this dish."
+      ],
+      "fix": "Generate an image of twirled spaghetti strands coated in glossy red tomato sauce, mounded in a deep bowl, with crisp golden-edged guanciale pieces clearly placed on top. Remove all fresh herb sprigs or leaves from the dish. A light dusting of grated white pecorino may remain as a garnish, and thin red chili rings may be added (absence is acceptable as a garnish note).",
+      "garnish_notes": [
+        "Thin red chili rings not visible (absence is acceptable as a garnish note, not a retry reason). Light dusting of finely grated white pecorino appears present."
+      ],
+      "judge_ms": 8456,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "003_b3_s25_20261228-130919_tu3.png",
+      "sha256": "a2e6f9eff5a0d24a33d8ecfcc8d83d7390e6803a15a7ff942b5974e65ae159f8",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: crisp golden-edged guanciale pieces on top are not clearly visible on the dish.",
+        "Must-not-show violation: a whole red chili pepper is lying on the wooden surface outside the bowl (a loose ingredient outside the dish).",
+        "Unauthorized element: green herb leaves/sprigs appear on top of the dish, but herbs are not named in the brief."
+      ],
+      "fix": "Regenerate with twirled spaghetti coated in glossy red tomato sauce, mounded in a deep bowl, topped with clearly visible crisp golden-edged guanciale pieces. Remove the chili pepper from the table. Remove any fresh herbs. Keep the light dusting of finely grated white pecorino and add thin red chili rings scattered over the dish as garnish.",
+      "garnish_notes": [
+        "Finely grated white pecorino dusting appears present on top.",
+        "Thin red chili rings scattered over the dish are not clearly visible (garnish absence is a PASS with note, not a RETRY reason by itself)."
+      ],
+      "judge_ms": 9605,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "003_b3_s26_20261228-130921_7lc.png",
+      "sha256": "36f39f8d3053d4c637c2896ede600e6319a4ad988ae488b6763ec1f1b6271f9d",
+      "gen_s": 2.47,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces on top of the pasta."
+      ],
+      "fix": "Add crisp golden-edged guanciale pieces resting on top of the mounded spaghetti in the image prompt.",
+      "garnish_notes": [
+        "Light dusting of finely grated white pecorino present.",
+        "Thin red chili rings scattered over present."
+      ],
+      "judge_ms": 10269,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "003_b3_s27_20261228-130923_1hx.png",
+      "sha256": "9647aa232e912192182030a7c2ffc2db2191e39ff291ba64a4e43ec0dafb311a",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces on top. The image shows spaghetti in tomato sauce with a white cheese topping, but no visible crisp golden-edged guanciale pieces resting on the mound."
+      ],
+      "fix": "\"Regenerate the image so that distinct crisp golden-edged guanciale pieces are clearly placed on top of the twirled spaghetti mound coated in glossy red tomato sauce within the deep bowl.\"",
+      "garnish_notes": [
+        "A white grated topping resembling pecorino is present on top; thin red chili rings are not clearly visible."
+      ],
+      "judge_ms": 8481,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "003_b3_s28_20261228-130925_i6q.png",
+      "sha256": "76faf8b0dedb27ce1bb64cc36ab9ce0545af81ff2208cabedfe0488027dc3c8c",
+      "gen_s": 2.15,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces are not visible on top of the pasta.",
+        "Must-not-show violation: two whole red chili peppers are lying loose on the wooden table outside the bowl (spilled ingredients outside the dish).",
+        "Must-not-show violation: fresh green herb sprigs/leaves appear on the dish, but the brief does not mention herbs as an allowed component."
+      ],
+      "fix": "Regenerate the image so that the bowl contains only twirled spaghetti coated in glossy red tomato sauce, mounded in the deep bowl, topped with crisp golden-edged guanciale pieces, a light dusting of finely grated white pecorino, and thin red chili rings. Remove the whole chilies from the table surface and remove the extra fresh herbs from the dish.",
+      "garnish_notes": [
+        "Light dusting of finely grated white pecorino is present on top.",
+        "Thin red chili rings are scattered over the dish."
+      ],
+      "judge_ms": 7084,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "003_b3_s29_20261228-130927_pgb.png",
+      "sha256": "18688955f8c06bf096fa24450d5bcfda6845aef6e054df92d74593fa796028fb",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: crisp golden-edged guanciale pieces on top of the pasta. The image shows twirled spaghetti in red sauce with chili rings and white cheese, but no visible guanciale."
+      ],
+      "fix": "Add crisp golden-edged guanciale pieces scattered on top of the sauced, twirled spaghetti mound in the deep bowl.",
+      "garnish_notes": [
+        "Thin red chili rings are scattered over the dish (present). Light dusting of finely grated white pecorino/shreds is visible on top (present)."
+      ],
+      "judge_ms": 6666,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "003_b3_s30_20261228-130930_u3n.png",
+      "sha256": "9ae04208635dab1fc66baea1084a40dafb5633ee58355240c7c9042ce92da581",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing crisp golden-edged guanciale pieces on top (defining component absent)",
+        "Pasta sauce appears orange/cream rather than glossy red tomato sauce (defining component wrong)",
+        "Fresh green herbs on the dish (Must-not-show violation: herbs not named in brief)",
+        "Loose red chili pepper on the wooden table outside the bowl (Must-not-show violation: loose ingredient outside the dish)"
+      ],
+      "fix": "Regenerate with spaghetti twirled and coated in glossy red tomato sauce, mounded in a deep bowl, topped with crisp golden-edged guanciale pieces and thin red chili rings. Remove all green herbs from the dish. Remove any loose ingredients (whole chili, herbs, etc.) from the table surface outside the bowl. Add a light dusting of finely grated white pecorino if visible.",
+      "garnish_notes": [
+        "Finely grated white pecorino dusting not visible (absent/faint - garnish note only, not a RETRY reason)",
+        "Thin red chili rings appear present on top of the pasta"
+      ],
+      "judge_ms": 7265,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Guanciale a cubetti, il resto \u00e8 amore!",
+    "en": "Guanciale in little cubes, the rest is love!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 56.9,
+      "usd_per_hour": 1.5,
+      "usd": 0.0237
+    }
+  ],
+  "gpu_total_usd": 0.0237,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}

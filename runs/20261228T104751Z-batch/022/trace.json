@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/022",
+  "record": {
+    "id": "022",
+    "recipe": "prosciutto e melone",
+    "region": "emilia",
+    "course": "antipasto",
+    "key_ingredients": "pink prosciutto slices; orange melon wedges",
+    "plating": "pink prosciutto slices draped over orange melon wedges; round white plate",
+    "hot": "cold",
+    "voice_line": "Il dolce incontra il salato!",
+    "components": "D: prosciutto e melone, thin rosy-pink prosciutto slices with pale white fat edges draped in soft translucent folds; D: thick orange melon wedges with glossy moist cut faces half-hidden beneath the slices; G: a plain round white plate"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: prosciutto e melone, thin rosy-pink prosciutto slices with pale white fat edges draped in soft translucent folds; thick orange melon wedges with glossy moist cut faces half-hidden beneath the slices; a plain round white plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "prosciutto e melone, thin rosy-pink prosciutto slices with pale white fat edges draped in soft translucent folds",
+      "thick orange melon wedges with glossy moist cut faces half-hidden beneath the slices"
+    ],
+    "garnish": [
+      "a plain round white plate"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "bacon, cooked ham, watermelon, whole melons, melon balls on picks, cheese, olives, breadsticks, charcuterie board",
+    "motion_prompt": "Soft 2d storybook animation, flat paper-cutout motion, everything gently alive. The camera pulls back slowly from the close-up of the dish, the draped prosciutto slices rippling faintly like light paper as the round white plate settles into the wider table scene, the orange melon wedges catching a soft glint. A flat hand-drawn nonna enters from the side in a few small shuffling steps, shawl and apron swaying with her walk; she stops beside the plate and dips into one light, living bow toward the dish, shoulders folding warmly, then easing back up. Continuous gentle 2d movement throughout, no static hold, nothing theatrical.",
+    "caption_en": "Sweet meets salty!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "022_b1_s7_20261228-121412_3k1.png",
+      "sha256": "c41dc64d86c46159708c1fec37f6e69608e1cb69ed90c510685ff45c1f26ce69",
+      "gen_s": 2.03,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "No garnish present; none required by brief."
+      ],
+      "judge_ms": 4950,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "022_b1_s8_20261228-121414_7ks.png",
+      "sha256": "75c1905d55bafe9fff8aa9237187b9d93245b14a2ee0a271ec7294aeb6c38cdc",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "022_b1_s9_20261228-121416_7r9.png",
+      "sha256": "4cb399c5ae98e4753a7b5490595341e073d1383099f58032c0be8e61e25ca613",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "022_b1_s10_20261228-121418_sme.png",
+      "sha256": "40430ddf3f1e9cadd46997e4fcce4588eaa0da03647c69f4937a01e960d5c1b3",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "022_b1_s11_20261228-121420_5ie.png",
+      "sha256": "a676744e650c56578d4e8247f2309e5c5b01c53f4a8ea355ccec526866ff91ae",
+      "gen_s": 1.94,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "022_b1_s12_20261228-121422_eo8.png",
+      "sha256": "420700d28e2cd0a305f17afb0b0f1535021754b3530e4e6fb5a3841bda872f7e",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "022_b1_s13_20261228-121424_xme.png",
+      "sha256": "061a0d69978ef2cc44a9fbc0e4d7f3d9f6ab778e271ffdf0fc6bb5b8ba2f9619",
+      "gen_s": 2.19,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "022_b1_s14_20261228-121426_678.png",
+      "sha256": "10b660f51c53e0d4b5105dccb6616dd4575d91833b4945b9bc34b00e4859d3b9",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il dolce incontra il salato!",
+    "en": "Sweet meets salty!",
+    "duration_s": 4.25,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,250\nIl dolce incontra il salato!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,250\nSweet meets salty!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.5,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "022/media/022_b1_s7_20261228-121412_3k1.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/009",
+  "record": {
+    "id": "009",
+    "recipe": "pizza margherita",
+    "region": "campania",
+    "course": "lievitato",
+    "key_ingredients": "tomato sauce red; mozzarella white pools; basil leaves green; charred puffy crust",
+    "plating": "whole round pizza seen from above; red sauce; white mozzarella pools; green basil",
+    "hot": "hot",
+    "voice_line": "Rosso, bianco e verde: la bandiera in tavola!",
+    "components": "D: a whole round pizza margherita with a puffy charred crust rim; D: a layer of bright red tomato sauce spread across the base; D: white pools of melted mozzarella scattered over the red sauce; G: a scattering of green basil leaves on top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a whole round pizza margherita with a puffy charred crust rim; a layer of bright red tomato sauce spread across the base; white pools of melted mozzarella scattered over the red sauce; a scattering of green basil leaves on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a whole round pizza margherita with a puffy charred crust rim",
+      "a layer of bright red tomato sauce spread across the base",
+      "white pools of melted mozzarella scattered over the red sauce"
+    ],
+    "garnish": [
+      "a scattering of green basil leaves on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "daisies, flowers, pepperoni, pineapple, mushrooms, olives, sliced pizza",
+    "motion_prompt": "The pizza margherita fills the frame from above, glossy red sauce, milky white mozzarella pools, green basil leaves, thin steam wisps curling up from the hot charred puffy crust. The camera drifts back and down in one smooth continuous move, tilting from overhead toward a soft table-side view while the steam keeps rising. A flat paper-cutout nonna enters with light, simple steps \u2014 cut-out energy, flat lateral movement, nothing solid or 3d \u2014 stops beside the pizza and gives one easy living bow: shoulders and head dipping gently, hands folded, a soft breathing bob that never settles, never stiff, never theatrical. The scene reads as a softly painted storybook illustration; the pizza stays true to its real materials while everything around it moves in flat, hand-cut rhythm. Five seconds, one simple path.",
+    "caption_en": "Red, white and green: the flag on the table!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "009_b1_s7_20261228-121034_ydh.png",
+      "sha256": "70e05d11cfda8b1e4d8a4229bccd1a713d6fc215ea826a57fe3000e9d3cf990e",
+      "gen_s": 2.03,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Green basil leaves are present on top of the pizza as garnish."
+      ],
+      "judge_ms": 9857,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "009_b1_s8_20261228-121036_hqg.png",
+      "sha256": "0f14968e8c87b886fa64ec003eb48541f538cca903356b561a816e157509c615",
+      "gen_s": 1.95,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "009_b1_s9_20261228-121038_zqe.png",
+      "sha256": "9d3fdd583f42c93d0de73841f2f679407ac937e189e3bf42b630b5661e628f80",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "009_b1_s10_20261228-121041_a5l.png",
+      "sha256": "2ddb41eaa131d5dea7f5e69d85f1a9be06a078b57d7621e8717c987d41f4d30e",
+      "gen_s": 2.54,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "009_b1_s11_20261228-121043_dhb.png",
+      "sha256": "e655df636702628f4143a953d3b5527e10ca21e17c1c0e40fc5c4858c3f30a43",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "009_b1_s12_20261228-121045_2n0.png",
+      "sha256": "5deadba0787a3b5ed5e66b27c1e640f8152d59a863e8a25488ba661dba60cfd5",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "009_b1_s13_20261228-121047_qmc.png",
+      "sha256": "01e12c7082fd858e4bd3cb41c310db355256f5cb80df681bf0ac9b00911e301d",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "009_b1_s14_20261228-121049_lqe.png",
+      "sha256": "ed4b2e9c4ab260d96a6b6370136a61f411b3617bafa7c55aae9f9c4999b11856",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Rosso, bianco e verde: la bandiera in tavola!",
+    "en": "Red, white and green: the flag on the table!",
+    "duration_s": 2.75,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,750\nRosso, bianco e verde: la bandiera in tavola!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,750\nRed, white and green: the flag on the table!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.7,
+      "usd_per_hour": 1.5,
+      "usd": 0.007
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "009/media/009_b1_s7_20261228-121034_ydh.png"
+    },
+    "batches": 1
+  }
+}

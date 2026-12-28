@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/031",
+  "record": {
+    "id": "031",
+    "recipe": "scaloppine al limone",
+    "region": "lombardia",
+    "course": "secondo",
+    "key_ingredients": "veal slices; lemon butter glaze; bright yellow",
+    "plating": "veal slices fanned in a bright yellow lemon-butter glaze pool",
+    "hot": "hot",
+    "voice_line": "Burro e limone, niente altro!",
+    "components": "D: scaloppine, thin veal slices with a lightly seared golden surface; D: a bright yellow lemon-butter glaze in a glossy pool beneath the slices; D: the slices fanned tip over tip, edges dipped in the yellow glaze; G: thin yellow lemon slices laid beside the scaloppine"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: scaloppine, thin veal slices with a lightly seared golden surface; a bright yellow lemon-butter glaze in a glossy pool beneath the slices; the slices fanned tip over tip, edges dipped in the yellow glaze; thin yellow lemon slices laid beside the scaloppine. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "scaloppine, thin veal slices with a lightly seared golden surface",
+      "a bright yellow lemon-butter glaze in a glossy pool beneath the slices",
+      "the slices fanned tip over tip, edges dipped in the yellow glaze"
+    ],
+    "garnish": [
+      "thin yellow lemon slices laid beside the scaloppine"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "scallops, breaded schnitzel, capers, cream sauce, parsley garnish",
+    "motion_prompt": "The camera pulls back slowly from the close-up of veal slices fanned in their bright yellow lemon-butter glaze, faint steam curling up as the glaze surface shimmers and glistens. A flat paper-cutout nonna enters the frame with small bobbing steps, shawl and apron swaying with each step, then settles beside the dish and leans into a gentle, living bow, hands folding and head nodding warmly. Softly painted storybook scene, flat 2d cutout animation, everything drifting with constant light motion \u2014 glaze sheen, steam, the nonna's sway \u2014 never a held pose, one simple path over five seconds.",
+    "caption_en": "Butter and lemon, nothing else!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "031_b1_s7_20261228-121642_2aq.png",
+      "sha256": "81ede3782cc276cbf31a31f46ac3e8730d69339eb6b9186d73c80af4b8a50401",
+      "gen_s": 1.96,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Thin yellow lemon slices are present on the plate as garnish alongside the scaloppine."
+      ],
+      "judge_ms": 12237,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "031_b1_s8_20261228-121644_752.png",
+      "sha256": "5e0557c01971476c6d919cc5e638592e4ad2688737ca9f0847bfbbedb7b83c39",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "031_b1_s9_20261228-121646_psu.png",
+      "sha256": "d68b0ec81c4d3a00e75efa1bb7e4641ff7b9a264aa7ed369144f2da9e4a6895c",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "031_b1_s10_20261228-121648_cbt.png",
+      "sha256": "0957e6e4aa6696d78688cf8156548fdb04b1df9ba8bb0aa3d16bba51490a31d9",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "031_b1_s11_20261228-121650_t6t.png",
+      "sha256": "4b8aeb0872ac4fe124206bafec5f799b370f2831deca1861fd0f8e846b2cd940",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "031_b1_s12_20261228-121652_04t.png",
+      "sha256": "04c836bb8abbaea82e90658f84d99568818d60b43085be74bdca979e4c8cf3c8",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "031_b1_s13_20261228-121654_63n.png",
+      "sha256": "24329c5151a3e7d92f91ad6a65e81c9c7c217edfdfff9492690230c500bc9e46",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "031_b1_s14_20261228-121657_a3j.png",
+      "sha256": "1a055e49f521fca4ab2dfe28766e7d0d373c7434334d99b72c927aa8dc990ca1",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Burro e limone, niente altro!",
+    "en": "Butter and lemon, nothing else!",
+    "duration_s": 4.6,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,600\nBurro e limone, niente altro!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,600\nButter and lemon, nothing else!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "031/media/031_b1_s7_20261228-121642_2aq.png"
+    },
+    "batches": 1
+  }
+}

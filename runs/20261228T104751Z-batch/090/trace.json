@@ -1,0 +1,475 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/090",
+  "record": {
+    "id": "090",
+    "recipe": "porceddu",
+    "region": "sardegna",
+    "course": "secondo",
+    "key_ingredients": "roast suckling pig; crispy amber skin; myrtle",
+    "plating": "small whole roast standing on a platter; crisp amber skin; myrtle sprigs around",
+    "hot": "hot",
+    "voice_line": "Croccante, come vuole la tradizione!",
+    "components": "D: a small whole porceddu, suckling pig roasted deep golden brown, standing upright on a platter; D: taut crisp skin, crackled and glossy amber over the roast; G: sprigs of dark green myrtle scattered around the platter"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a small whole porceddu, suckling pig roasted deep golden brown, standing upright on a platter; taut crisp skin, crackled and glossy amber over the roast; sprigs of dark green myrtle scattered around the platter. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a small whole porceddu, suckling pig roasted deep golden brown, standing upright on a platter",
+      "taut crisp skin, crackled and glossy amber over the roast"
+    ],
+    "garnish": [
+      "sprigs of dark green myrtle scattered around the platter"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "live pig, cartoon piglet with face, apple in mouth, burnt charred skin, glazed ham",
+    "motion_prompt": "The camera glides back slowly from a close-up of the small whole roast, its crisp amber skin gleaming, thin steam curling up from the hot meat. As the platter settles into view, a flat 2d storybook nonna steps in beside it with a light paper-cutout walk, her sleeves and apron swaying with each step. She leans into a small, living bow toward the dish and rises gently, her weight still shifting, hands folding softly; the myrtle sprigs tremble faintly and the steam keeps drifting. Softly painted 2d animation, flat cutout energy, gentle continuous motion from first frame to last.",
+    "caption_en": "Crispy, just as tradition wants it!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "090_b1_s7_20261228-123302_6bp.png",
+      "sha256": "db948e8bce54d9dbdf31b88288fce9974751c51f106ee9f5fce2955b05e059d5",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The porceddu is lying on its side/belly on the platter rather than standing upright as required.",
+        "The green sprigs on the dish appear to be rosemary (needle-like leaves), not the specified dark green myrtle; unmentioned herbs on the dish violate the must-not-show rule."
+      ],
+      "fix": "Regenerate the image showing a small whole suckling pig standing upright on a platter, roasted deep golden brown with taut crackled glossy amber skin, garnished with sprigs of dark green myrtle scattered on the platter. Do not include rosemary or other herbs not named in the brief.",
+      "garnish_notes": [
+        "Required dark green myrtle garnish is absent; visible sprigs resemble rosemary instead."
+      ],
+      "judge_ms": 13363,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "090_b1_s8_20261228-123305_0zl.png",
+      "sha256": "dbc939f064171e55c22cfad31182976ec125f5eb39964c04ee72e17b100e5075",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component is incorrect: the image shows a large roast lying flat on a platter, not a small whole suckling pig (porceddu) standing upright as the brief requires.",
+        "The visible herbs on the dish appear to be rosemary rather than the specified dark green myrtle; unmentioned fresh herbs on the dish are a must-not-show violation."
+      ],
+      "fix": "Generate an image of a small whole roasted suckling pig standing upright on a platter, with deep golden-brown taut crisp glossy amber skin. Optionally include dark green myrtle sprigs on the platter as garnish (garnish absence is acceptable), and ensure no other herbs or unmentioned ingredients appear on the dish.",
+      "garnish_notes": [
+        "The image shows rosemary-like herbs instead of the brief's specified dark green myrtle; myrtle is absent."
+      ],
+      "judge_ms": 11602,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "090_b1_s9_20261228-123307_14a.png",
+      "sha256": "0018ef86c91e8f3eed248001182684a8d73e6c344062b36161b4c5bb38203ca1",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The porceddu is lying on its side on the platter instead of standing upright as required by the brief.",
+        "The visible herbs appear to be rosemary (needle-like leaves) rather than the specified dark green myrtle; unapproved herbs on the dish are a Must-not-show violation.",
+        "There appear to be herb sprigs on the wooden surface outside the platter, which counts as a spill/heap outside the dish."
+      ],
+      "fix": "Regenerate with a small whole suckling pig standing upright on the platter, deep golden-brown taut crackled skin with glossy amber finish. Garnish only with dark green myrtle sprigs on the platter. No other herbs, no readable text or logos, and no ingredients spilled outside the dish onto the table or board.",
+      "garnish_notes": [],
+      "judge_ms": 8858,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "090_b1_s10_20261228-123309_7bg.png",
+      "sha256": "d36f1440ac73a04823e0d61dc1d785c5425586c076244d8d9ac83276f228156a",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows rosemary sprigs (needle-like leaves), not the specified dark green myrtle. Since the brief names only myrtle as the allowed herb, unlisted fresh herbs on the dish are a Must-not-show violation. The green sprigs are also heaped around the base of the pig rather than lightly scattered as myrtle sprigs on the platter."
+      ],
+      "fix": "Regenerate the image showing a small whole roasted suckling pig (porceddu), deep golden brown with taut, crackled, glossy amber skin, standing upright on a wooden platter. Garnish only with lightly scattered dark green myrtle sprigs on the platter; remove all rosemary and any other unlisted herbs, and ensure nothing is spilled outside the dish.",
+      "garnish_notes": [],
+      "judge_ms": 10363,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "090_b1_s11_20261228-123311_4zs.png",
+      "sha256": "9bfe85a892f8ff778549fd9153231c9d2ae57a9c90d5746bf6a60faeedfaea5d",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The suckling pig is lying on its side/belly on the platter rather than standing upright as required.",
+        "Loose herb sprigs are visible spilled outside the platter onto the wooden board (bottom right corner), violating the no-spill-outside-the-dish rule.",
+        "The herbs on the dish appear to be rosemary or similar un-named herbs rather than the specified dark green myrtle, and un-named herbs are not permitted on the dish."
+      ],
+      "fix": "Revise the image prompt to show a small whole suckling pig standing upright on its legs on a dark platter, with deep golden-brown crackled glossy skin. Garnish only with scattered sprigs of dark green myrtle on the platter, ensuring no herbs or ingredients appear outside the platter on the table or board.",
+      "garnish_notes": [],
+      "judge_ms": 14962,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "090_b1_s12_20261228-123313_cff.png",
+      "sha256": "4887b6594ed664685df53819aff27a58180239e01c608aafdb56f0e1f41c0ab2",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component is incorrect: the image shows a rolled or flat roast lying on its side, not a small whole porceddu (suckling pig) standing upright on a platter. The skin is glossy and dark, but the form and posture do not match the brief."
+      ],
+      "fix": "Change the image prompt to depict a whole small suckling pig (porceddu), roasted deep golden brown, standing upright on a platter, with taut crisp skin that is crackled and glossy amber.",
+      "garnish_notes": [
+        "Green herb sprigs are present on the platter; whether they are myrtle specifically is not clearly identifiable, but they are correctly placed on the dish rather than spilled onto the table."
+      ],
+      "judge_ms": 7611,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "090_b1_s13_20261228-123315_h2n.png",
+      "sha256": "ddb5740947f670516f1d55d168c134002d84f427f8008d4e7661d22b352523ee",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The image does not show a small whole suckling pig standing upright on the platter. Instead, it depicts a flat roast/cut of meat lying down, so the defining component 'a small whole porceddu... standing upright' is missing or plainly wrong."
+      ],
+      "fix": "Regenerate the image to show a small whole suckling pig (porceddu), roasted deep golden brown, standing upright on a platter, with taut crisp crackled glossy amber skin. Include sprigs of dark green myrtle as the garnish on the platter.",
+      "garnish_notes": [
+        "The visible herbs appear to be rosemary-type sprigs rather than the specified dark green myrtle; garnish issues alone would not force a RETRY, but the herb type should be corrected to myrtle to match the brief."
+      ],
+      "judge_ms": 8204,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "090_b1_s14_20261228-123317_zcb.png",
+      "sha256": "9c6c78793cf72c17c9d2336b93268e3f895cb455e68bc6f59452f0c989602d35",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The porceddu is lying on its side on the platter instead of standing upright as required.",
+        "The green sprigs on the dish appear to be rosemary rather than the specified dark green myrtle, and herbs not named in the brief must not be shown on the dish."
+      ],
+      "fix": "Regenerate the image showing a small whole suckling pig standing upright on a platter with taut, crisp, crackled, glossy amber-brown skin, and garnish with sprigs of dark green myrtle scattered around the platter (not rosemary).",
+      "garnish_notes": [],
+      "judge_ms": 8844,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "090_b2_s15_20261228-125854_bk4.png",
+      "sha256": "052554736f87ffb6c93345bfe11dafb4574ab18086640c0d1bc20fe03768c898",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The suckling pig is lying flat on its side on the platter instead of standing upright as required. The herbs visible on and around the meat appear to be rosemary rather than the specified dark green myrtle, and herbs not named in the brief are present on the dish."
+      ],
+      "fix": "Change the image prompt to show a small whole suckling pig standing upright on a wooden platter, with deep golden brown, taut, crisp, crackled, glossy amber skin. Scatter dark green myrtle sprigs on the platter around the pig. Remove any herbs other than myrtle from the dish. Ensure no text, logos, brand names, or spilled loose ingredients outside the platter are visible.",
+      "garnish_notes": [
+        "The image shows green herb sprigs on the platter, but they resemble rosemary rather than the specified dark green myrtle; myrtle is not clearly present."
+      ],
+      "judge_ms": 8948,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "090_b2_s16_20261228-125856_g1h.png",
+      "sha256": "3a6ba7a694835e890cde19e435fcfeefbbce0347882c14f09d5b7f60c85be2ab",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The suckling pig is lying on its side on the platter, not standing upright as the brief requires.",
+        "The green herb appears to be rosemary (needle-like leaves) rather than dark green myrtle, and it is heaped on the meat and spilling off the platter onto the table surface, which violates the no-loose-ingredients-outside-the-dish rule and introduces an unmentioned herb."
+      ],
+      "fix": "Regenerate the image showing a small whole suckling pig standing upright on a platter, with deep golden-brown taut crackled glossy amber skin. If garnish is included, use only dark green myrtle sprigs kept on the dish/platter with no spillage onto the table; otherwise omit garnish entirely.",
+      "garnish_notes": [
+        "No compliant dark green myrtle garnish is visible; the image shows rosemary-like herbs spilling off the platter."
+      ],
+      "judge_ms": 6884,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "090_b2_s17_20261228-125858_0ox.png",
+      "sha256": "f9ac8bd465f53d0a3373830601b03beab966e6e800fe9b46282593511a209073",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The suckling pig is lying on its side on the platter, not standing upright as required by the brief.",
+        "The green garnish appears to be rosemary rather than the specified dark green myrtle sprigs.",
+        "Herb sprigs are scattered on the wooden board outside the platter, which violates the rule against loose ingredients outside the dish."
+      ],
+      "fix": "Regenerate the image showing a small whole suckling pig standing upright on a platter with deep golden brown, taut crackled skin. Use only dark green myrtle sprigs as garnish, keeping them on the platter with none spilled onto the table or board.",
+      "garnish_notes": [],
+      "judge_ms": 8913,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "090_b2_s18_20261228-125900_4mk.png",
+      "sha256": "2626cd1b6386f29bce84148d6c736a5425523e2a61287092d14d5d3659734815",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The suckling pig is lying on its side on the platter, not standing upright as required by the brief.",
+        "The image shows rosemary sprigs instead of the specified dark green myrtle; rosemary is an unmentioned herb and is not permitted on the dish.",
+        "Loose herb sprigs/needles appear on the wooden surface outside the platter, which counts as loose ingredients outside the dish."
+      ],
+      "fix": "Regenerate the image showing a small whole suckling pig standing upright on a platter with deep golden brown, taut, crackled, glossy amber skin. Use dark green myrtle sprigs as the garnish (or omit the garnish and note it), and ensure no loose ingredients or unmentioned herbs appear on the table or outside the dish.",
+      "garnish_notes": [],
+      "judge_ms": 11923,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "090_b2_s19_20261228-125902_35y.png",
+      "sha256": "04a7a25123b63d96baf8693fd3339fe70e9ee4a0e7289f8158f41fc38d4b1f97",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The roast is not a small whole suckling pig standing upright; it is a large roast joint lying on its side on the platter.",
+        "The skin is glossy and amber, but the form and posture do not match the brief's requirement for a whole porceddu standing upright."
+      ],
+      "fix": "Regenerate the image showing a small whole suckling pig (porceddu) standing upright on the wooden platter, with deep golden-brown taut crackled glossy amber skin, and dark green myrtle sprigs scattered on the platter around it.",
+      "garnish_notes": [
+        "Herb sprigs are present at the base on the platter (acceptable placement), but they appear to be rosemary rather than myrtle and are clustered at the front instead of scattered around."
+      ],
+      "judge_ms": 9753,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "090_b2_s20_20261228-125904_2vd.png",
+      "sha256": "6cd8af79dfab8af99bd95565d9beec9e05e4ff470eeb285d5e2af9a866f94839",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The porceddu is lying on its side on the platter instead of standing upright as required by the defining components.",
+        "Green herb sprigs are scattered on the wooden table around the platter (outside the dish), which is a prohibited spill/heap around the dish, not an acceptable garnish placement."
+      ],
+      "fix": "Regenerate the image so the small whole suckling pig stands upright on the platter, roasted deep golden brown with taut crisp crackled glossy amber skin. Keep all dark green myrtle garnish confined to the platter/dish only, with no herbs or loose ingredients on the table surface around it.",
+      "garnish_notes": [],
+      "judge_ms": 6849,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "090_b2_s21_20261228-125906_isa.png",
+      "sha256": "264757a6a3aa239965ec0ea702433b8b945789c23fe3bb984d7556cfe3fcd7b5",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The porceddu is lying horizontal on the platter rather than standing upright as specified in the defining components."
+      ],
+      "fix": "Regenerate the image so the small whole suckling pig is standing upright on the platter, with deep golden-brown taut crisp crackled glossy amber skin, and dark green myrtle sprigs around the platter.",
+      "garnish_notes": [
+        "Green sprigs are present around the platter, but they appear to be rosemary-like rather than the specified dark green myrtle; myrtle is absent or not clearly identifiable."
+      ],
+      "judge_ms": 6672,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "090_b2_s22_20261228-125908_3kn.png",
+      "sha256": "82399ef0314568737454ff4334b2ad92d53c5c5918cf2547a80d7fe7bb052568",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The porceddu is not standing upright; it is lying horizontally on the platter.",
+        "The meat appears to be a large roast joint rather than a small whole suckling pig.",
+        "The green sprigs look like rosemary rather than the specified dark green myrtle; unlisted herbs on the dish are a Must-not-show violation unless they match the brief."
+      ],
+      "fix": "Change the image prompt to show a small whole suckling pig (porceddu) standing upright on a platter, roasted deep golden brown with taut, crackled, glossy amber skin, with dark green myrtle sprigs on the platter.",
+      "garnish_notes": [],
+      "judge_ms": 8170,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "090_b3_s23_20261228-131217_yli.png",
+      "sha256": "74015469216d248d902b23a626bd3a570ef1272f2cb06632d527bf90b910bfba",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The suckling pig is lying on its side on the board rather than standing upright on the platter as required by the brief.",
+        "The herbs on the dish appear to be rosemary (needle-like leaves) instead of the specified dark green myrtle; unlisted herbs on the dish are a must-not-show violation."
+      ],
+      "fix": "Change the image prompt to show the whole suckling pig standing upright on its legs on a platter, with deep golden brown, crackled, glossy amber skin. Replace the rosemary with sprigs of dark green myrtle scattered around the platter.",
+      "garnish_notes": [],
+      "judge_ms": 9720,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "090_b3_s24_20261228-131219_l1g.png",
+      "sha256": "aad09a8339845cf5e828ae44252b55c3a608f4a2d87bb42ddb34b4d52548416e",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The whole suckling pig is lying flat on its side on the platter instead of standing upright as the brief requires."
+      ],
+      "fix": "Regenerate the image so the small whole roasted suckling pig (porceddu) is positioned standing upright on the platter, with deep golden-brown taut crisp crackled glossy amber skin. Keep the dark green myrtle sprigs scattered on the platter around the base, with no readable text, logos, or loose ingredients spilled outside the dish.",
+      "garnish_notes": [
+        "Green sprigs (appearing to be myrtle or similar small-leaved herb) are present around the base of the roast on the platter, satisfying the garnish component."
+      ],
+      "judge_ms": 8466,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "090_b3_s25_20261228-131221_rgg.png",
+      "sha256": "55c1bd0b7392928472a563bc67e5dc34bad1aae3563354d20450cd7938d5ac50",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The porceddu is lying on its side on the platter rather than standing upright as required. The meat appears to be a roasted joint/rolled cut instead of a small whole suckling pig. The visible garnish sprigs look like rosemary (needle-like leaves), not the specified dark green myrtle, and unmentioned herbs on the dish are a must-not-show violation."
+      ],
+      "fix": "Regenerate with a small whole suckling pig positioned standing upright on a platter, deep golden brown with taut crackled glossy amber skin. Use only dark green myrtle sprigs for garnish if included, or omit garnish (acceptable with a garnish note); ensure no rosemary or other unmentioned herbs appear on the dish.",
+      "garnish_notes": [],
+      "judge_ms": 6905,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "090_b3_s26_20261228-131223_lmn.png",
+      "sha256": "61948637ca9b0bb8bc7f11c47c1f5c88046f18f2bdb0f986219dd931656c005f",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The suckling pig is lying on its side on the platter, not standing upright as the brief requires.",
+        "The green sprigs appear to be rosemary (needle-like leaves) rather than the specified dark green myrtle; unapproved herbs violate the must-not-show rule."
+      ],
+      "fix": "Regenerate the image showing a small whole suckling pig standing upright on a platter, roasted deep golden brown with taut, crackled, glossy amber skin, garnished with sprigs of dark green myrtle (small oval glossy leaves) on the platter only, with no loose ingredients spilled outside the dish.",
+      "garnish_notes": [
+        "The image uses rosemary-like sprigs instead of the brief's dark green myrtle."
+      ],
+      "judge_ms": 8686,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "090_b3_s27_20261228-131225_cgt.png",
+      "sha256": "8f1679c2a4cd6c7583345f01b9cbf17b9417b7477ec6225f7aacda1e2bd89ce0",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component is incorrect: the image shows a joint of roasted meat lying on its side, not a small whole suckling pig (porceddu) standing upright on the platter.",
+        "The greenery on the platter appears to be rosemary or another needle-leaf herb rather than the specified dark green myrtle, which is an unmentioned herb on the dish (a must-not-show violation)."
+      ],
+      "fix": "Regenerate the image to show a small whole suckling pig (porceddu) roasted deep golden brown, standing upright on a platter, with taut crisp crackled glossy amber skin. Garnish the platter with sprigs of dark green myrtle (not rosemary or other unmentioned herbs). Ensure no readable text, logos, or spilled ingredients appear outside the dish.",
+      "garnish_notes": [
+        "Herb sprigs are present on the platter but appear to be rosemary rather than the brief's specified dark green myrtle."
+      ],
+      "judge_ms": 9066,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "090_b3_s28_20261228-131227_ffz.png",
+      "sha256": "d41779af5f931d3481c330620c9c334fa27ee5c04fe6b18c1abcaefb2204b338",
+      "gen_s": 2.05,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Myrtle is not visible; rosemary-type sprigs are used as garnish on the platter instead."
+      ],
+      "judge_ms": 12384,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "090_b3_s29_20261228-131229_n0i.png",
+      "sha256": "2f17540af06d8fc6142a4543996fd49a853d5bf5f47ef28dddb1a9ad033ed01a",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "090_b3_s30_20261228-131232_glw.png",
+      "sha256": "b6ec4ee18241fb1ceb6ac260c8bd6ff3835577b762cde252ca566d1ffe071c11",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Croccante, come vuole la tradizione!",
+    "en": "Crispy, just as tradition wants it!",
+    "duration_s": 2.35,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,350\nCroccante, come vuole la tradizione!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,350\nCrispy, just as tradition wants it!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 49.0,
+      "usd_per_hour": 1.5,
+      "usd": 0.0204
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0274,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 28,
+      "path": "090/media/090_b3_s28_20261228-131227_ffz.png"
+    },
+    "batches": 3
+  }
+}

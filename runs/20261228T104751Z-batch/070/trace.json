@@ -1,0 +1,500 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/070",
+  "record": {
+    "id": "070",
+    "recipe": "frittura di paranza",
+    "region": "liguria",
+    "course": "antipasto",
+    "key_ingredients": "mixed small fried seafood; golden; lemon",
+    "plating": "paper-lined basket; small golden fried fish piled high; lemon wedges",
+    "hot": "hot",
+    "voice_line": "Piccoli pesci, grande festa!",
+    "components": "D: frittura di paranza, small mixed seafood fried to a deep golden crisp, piled high in a mound; D: a paper-lined basket cradling the pile, its liner's edge visible around the fried fish; G: bright yellow lemon wedges beside the mound"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: frittura di paranza, small mixed seafood fried to a deep golden crisp, piled high in a mound; a paper-lined basket cradling the pile, its liner's edge visible around the fried fish; bright yellow lemon wedges beside the mound. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "frittura di paranza, small mixed seafood fried to a deep golden crisp, piled high in a mound",
+      "a paper-lined basket cradling the pile, its liner's edge visible around the fried fish"
+    ],
+    "garnish": [
+      "bright yellow lemon wedges beside the mound"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "french fries, onion rings, popcorn chicken, thick-battered fish sticks, whole large fish, raw seafood platter",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the paper-lined basket piled with golden fried fish, gentle steam curling upward and the lemon wedges catching a little brightness as the frame widens. A flat 2d nonna steps into the frame from the side with a light, bouncy paper-cutout walk, her simple shapes shifting and her apron fluttering as she moves, then she leans forward into a small warm bow that keeps swaying softly, like a cutout hinged at the waist \u2014 her head, hands and dress edges never quite still. The paper in the basket rustles faintly, the steam keeps drifting. Softly painted storybook motion, flat and lively, one continuous pull-back-and-entry path, five seconds, nothing frozen, nothing theatrical.",
+    "caption_en": "Little fish, big celebration!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "070_b1_s7_20261228-122732_52z.png",
+      "sha256": "a535030ccd791b6f6b6e453580d6d4a28aab9cd78f0b5fdde253d3040bb94ae0",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is not paper-lined and no liner edge is visible around the fried fish; the brief requires a paper-lined basket with the liner's edge visible. Fresh green herbs appear on the fried seafood and on the table, but herbs are not named in the brief and are a must-not-show violation. A cut lemon half and a whole lemon sit on the table outside the basket, which counts as loose ingredients outside the dish."
+      ],
+      "fix": "Change the image prompt to show fried mixed seafood piled high in a basket that is lined with paper, with the paper liner's edge visible around the food. Remove all unlisted herbs from the dish and table, and remove the extra lemons from the table so nothing edible sits outside the basket.",
+      "garnish_notes": [
+        "A lemon wedge is present on the dish in the basket."
+      ],
+      "judge_ms": 13012,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "070_b1_s8_20261228-122734_hf7.png",
+      "sha256": "cacd2c8909073f27ac37ff31bae3b7f141c44fe169629bd3044ac8f985545480",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing paper liner: the basket is bare woven wicker with no visible liner edge around the fried fish, but the brief requires a paper-lined basket cradling the pile.",
+        "Ingredient outside the dish: a whole lemon sits on the table outside the basket; everything edible must be served in the dish."
+      ],
+      "fix": "Render the fried seafood mound in a wicker basket lined with paper so the liner's edge is visible around the fried fish. Remove the whole lemon from the table surface outside the basket.",
+      "garnish_notes": [
+        "Lemon wedges are present inside the basket among the mound rather than distinctly beside it; a whole lemon also rests on top of the mound. Garnish issues do not trigger a RETRY."
+      ],
+      "judge_ms": 9926,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "070_b1_s9_20261228-122736_hra.png",
+      "sha256": "bd5a414c29d6c098a0d68fb5ad624a7432902d494133396ea5d583d3d568b502",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket has no visible paper liner edging the pile of fried seafood; the food sits directly in the woven basket.",
+        "Fresh herb sprigs are scattered over the dish, but herbs are not named in the brief and must not show.",
+        "A lemon wedge sits on the wooden table outside the dish; loose edible items outside the dish are a must-not-show violation."
+      ],
+      "fix": "Regenerate with a woven basket lined with paper whose edge is visible around the deep golden crisp mixed fried seafood mound; remove all herb sprigs; remove the loose lemon wedge from the tabletop so nothing edible sits outside the dish.",
+      "garnish_notes": [],
+      "judge_ms": 10303,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "070_b1_s10_20261228-122738_ddm.png",
+      "sha256": "506f93026a1ce1eaf53306124073da9d50d48bbc00a8cd3b6f579ee8b1c6983b",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is not paper-lined and no liner edge is visible around the fried seafood, which is a required defining component.",
+        "Fresh green herbs are scattered on the seafood, but the brief does not mention herbs; unmentioned herbs are a must-not-show violation.",
+        "A lemon wedge sits on the table outside the basket; edible ingredients outside the dish are not permitted.",
+        "The lemons inside appear as whole fruits rather than the specified bright yellow lemon wedges beside the mound."
+      ],
+      "fix": "Change the image prompt to show a paper-lined basket with the liner's edge visible around the pile, filled with small mixed fried seafood (not just large shrimp) piled high. Garnish with bright yellow lemon wedges beside the mound inside the dish. Remove all unmentioned herbs and ensure no loose edible items (such as the lemon wedge) appear on the table outside the basket.",
+      "garnish_notes": [
+        "No proper garnish as specified: lemon wedges are not clearly placed beside the mound; one wedge is outside the dish."
+      ],
+      "judge_ms": 9988,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "070_b1_s11_20261228-122740_of2.png",
+      "sha256": "725ea66286c86f6949fe493c66ae50a50d0dc8a12ec2e133f682e0588e47dcd3",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is not visibly paper-lined; the liner's edge is missing around the fried fish (defining component absent).",
+        "Fresh green herbs are scattered on the fried seafood, but the brief does not name herbs as an allowed component (must-not-show violation).",
+        "A whole lemon sits on the table outside the basket; loose ingredients outside the dish are prohibited (must-not-show violation)."
+      ],
+      "fix": "Change the image prompt to specify a paper-lined basket with the paper liner's edge visible around the pile of fried seafood, remove all fresh herbs from the dish, and remove the whole lemon from the table so no edible ingredient appears outside the basket.",
+      "garnish_notes": [
+        "Lemon wedges are present on the dish."
+      ],
+      "judge_ms": 9987,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "070_b1_s12_20261228-122742_062.png",
+      "sha256": "6dc4e1ca539805b3ad3a9e20bbccd9371e0181594850a5578ccc3ccb27780861",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is not paper-lined; the liner's edge is not visible around the fried seafood mound\u2014the food appears to rest directly in the wicker basket.",
+        "Fresh herbs are sprinkled on the dish, but the brief does not name herbs as a permitted component (only lemon wedges are listed for garnish)."
+      ],
+      "fix": "Update the image prompt to specify a wicker basket lined with paper, with the paper liner's edge visible cradling the pile of fried seafood. Remove all fresh herbs from the dish, keeping only the lemon wedges as garnish.",
+      "garnish_notes": [
+        "Lemon wedges are present on the dish."
+      ],
+      "judge_ms": 9490,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "070_b1_s13_20261228-122744_j57.png",
+      "sha256": "308559a8300d82925f78c0767f65ff4e5d6de64244876c618af616f43d7100af",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herbs are sprinkled over the fried seafood, but the brief does not list herbs as a permitted component.",
+        "A whole lemon sits on the table outside the paper-lined basket; edible ingredients must remain inside the dish and not appear loose on the table surface."
+      ],
+      "fix": "Remove all herb sprigs/leaves from the dish. Remove the whole lemon from the table so that only the fried seafood and lemon wedges remain inside the paper-lined basket.",
+      "garnish_notes": [
+        "Lemon wedges are present on the dish as garnish."
+      ],
+      "judge_ms": 16727,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "070_b1_s14_20261228-122746_2fa.png",
+      "sha256": "bf350c79d989eca4e579db58876311182d15bc63685dfdedf9c153940943c6f2",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket lacks a visible paper-liner edge around the fried seafood mound; the mound appears to sit directly in a bare woven basket.",
+        "Fresh green herbs are visible on top of the dish, but the brief does not mention herbs as a permitted component (must-not-show: unmentioned herb sprigs or leaves on the dish)."
+      ],
+      "fix": "Regenerate the image so the fried seafood is in a basket lined with paper, with the paper edge visible around the mound, and remove all fresh herbs from the dish.",
+      "garnish_notes": [
+        "Bright yellow lemon wedges beside the mound are absent; lemon slices appear on top of the mound instead, and a whole lemon sits on the table beside the basket."
+      ],
+      "judge_ms": 14606,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "070_b2_s15_20261228-125745_txj.png",
+      "sha256": "65b2fa154670f8f35df621137c8e76c2426e1693cf33915a7ae1b5007e173a5b",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: the basket shows no visible paper liner; the fried seafood appears to rest directly in bare woven wicker, and no liner edge is visible around the pile.",
+        "Must-not-show violation: fresh herb sprigs/leaves are scattered over the dish, but herbs are not named in the brief.",
+        "Must-not-show violation: a lemon wedge and herb sprigs are placed on the table outside the dish (spilled outside)."
+      ],
+      "fix": "Regenerate with a paper-lined basket where the liner's edge is clearly visible cradling the mound of golden fried mixed seafood; remove all unmentioned herbs from the dish; keep any lemon garnish on the dish (beside the mound within the basket) and remove the lemon wedge and herbs from the table surface.",
+      "garnish_notes": [
+        "No paper liner visible; lemon wedges are present but one is on the table outside the dish rather than on it; fresh herbs appear on the dish though not specified in the brief."
+      ],
+      "judge_ms": 11731,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "070_b2_s16_20261228-125747_zb7.png",
+      "sha256": "69cf6b35313de2903fe9fb409b28df6848611dfc76928f43ab201a4460add9a8",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing paper-lined basket: the woven basket has no visible paper liner edge around the fried fish as required.",
+        "Loose lemons outside the dish on the table surface (one whole lemon bottom-left and one halved lemon bottom-right) \u2014 this is a 'loose ingredients spilled outside the dish' violation.",
+        "Fresh herb sprigs (green fronds) on top of the fried seafood \u2014 the brief does not mention herbs, so they are a must-not-show violation on the dish."
+      ],
+      "fix": "Add a visible paper liner cradling the fried seafood with its edge showing around the mound; remove the whole lemon and lemon half from the table outside the bowl; remove the herb garnish from the dish. Lemon wedges may remain as garnish (or be omitted \u2014 garnish absence is a PASS with a note).",
+      "garnish_notes": [
+        "Lemon wedges are present inside the pile rather than beside the mound; garnish absence would still be a PASS, but placement should match 'beside the mound' if included."
+      ],
+      "judge_ms": 9756,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "070_b2_s17_20261228-125749_qfq.png",
+      "sha256": "aae380a1b596de72e2e2eb8b998cfb7039879b1f5ef878373206d9e95dfa40c0",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "No visible paper liner in the basket; the defining component requires a paper-lined basket with the liner's edge visible around the fried fish.",
+        "Fresh green herbs are scattered over the fried seafood, but herbs are not mentioned in the brief and must not appear on the dish.",
+        "A whole lemon sits on the table outside the basket; edible ingredients must not appear outside the serving dish."
+      ],
+      "fix": "Show the fried seafood mound in a wicker basket lined with visible paper (parchment or newsprint) with the liner edge showing around the fish. Remove all fresh herbs from the dish. Remove the whole lemon from the table surface; keep only the dish contents inside the basket, with lemon wedges allowed as garnish on or beside the mound.",
+      "garnish_notes": [
+        "Lemon wedges are present on/among the seafood mound."
+      ],
+      "judge_ms": 9695,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "070_b2_s18_20261228-125751_rwg.png",
+      "sha256": "033ef46608ccd57df0045c18cf71080e40fd838f1c97ddf91a65c384b973c946",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is woven wicker, not a paper-lined basket with a visible paper liner edge around the fried fish.",
+        "The fried items appear to be round balls or potatoes, not small mixed seafood (frittura di paranza).",
+        "A lemon wedge sits on the table outside the basket, which is a loose ingredient spilled outside the dish.",
+        "Fresh rosemary/herb sprigs are on the dish, but herbs are not mentioned in the brief and are not allowed as garnish here."
+      ],
+      "fix": "Change the image prompt to show a paper-lined basket (visible paper liner edges) cradling a high mound of small mixed fried seafood (golden crisp fish, calamari, shrimp). Keep bright yellow lemon wedges only on/in the dish beside the mound as optional garnish, or omit them. Remove any lemon wedge or loose ingredients from the table surface. Remove all herb sprigs from the dish.",
+      "garnish_notes": [],
+      "judge_ms": 9661,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "070_b2_s19_20261228-125756_9y1.png",
+      "sha256": "0bf7521bc04c1816fffc9b967114448fa7f61b60b84ebf9b2bd4580204733aeb",
+      "gen_s": 4.67,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket has no visible paper liner or liner edge around the fried food; the brief requires a paper-lined basket cradling the pile.",
+        "The fried pieces look like uniform round balls rather than small mixed seafood of varied shapes (e.g., assorted small fish, calamari, shrimp).",
+        "Fresh green herbs are scattered on the dish, but herbs are not a named component in the brief and are prohibited unless specified.",
+        "Whole lemons sit on the table beside the basket; edible ingredients must be served in the dish, not placed outside it."
+      ],
+      "fix": "Regenerate with a paper-lined basket showing the liner's edge around the pile; use a mound of small mixed fried seafood (varied small seafood pieces, deep golden crisp); add bright yellow lemon wedges as garnish beside the mound within the basket; remove all herbs and remove the whole lemons from the table.",
+      "garnish_notes": [],
+      "judge_ms": 13341,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "070_b2_s20_20261228-125758_yuj.png",
+      "sha256": "91aa874937bf899993403b9ab1cc965cf3158dc5aaec2f5f1f9236a0d11946ae",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: the basket has no visible paper liner; the brief requires a paper-lined basket with the liner's edge visible around the fried fish.",
+        "Must-not-show violation: fresh herb sprigs (rosemary) are on the fried seafood, but the brief does not name herbs as an allowed component.",
+        "Must-not-show violation: a whole lemon sits on the table outside the basket; edible items must be served in the dish, not loose on the table."
+      ],
+      "fix": "Regenerate with a woven basket lined with visible parchment paper whose edge shows around the mound of fried seafood; remove all herb sprigs; remove the whole lemon from the table surface. Lemon wedges may remain as garnish on the dish (absence would be a pass with note). Keep no text, logos, or loose ingredients outside the dish.",
+      "garnish_notes": [
+        "Lemon wedges are present on/in the mound rather than beside it; garnish placement is a pass-with-note issue, not a retry trigger."
+      ],
+      "judge_ms": 14131,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "070_b2_s21_20261228-125800_ig8.png",
+      "sha256": "41ef5f21229ca2b2f3e95f879eae3343280b954783f7f791623ac46f1416b713",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: the basket has no visible paper liner and no liner edge is seen around the fried fish pile. The brief requires a paper-lined basket cradling the mound with the liner's edge visible around the fried seafood."
+      ],
+      "fix": "Change the image prompt to specify a paper-lined basket with the paper liner's edge clearly visible around the pile of deep golden fried mixed seafood. Also place the bright yellow lemon wedge beside the mound on the dish rather than on top of it.",
+      "garnish_notes": [
+        "A bright yellow lemon wedge is present, but it sits on top of the mound instead of beside it."
+      ],
+      "judge_ms": 12019,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "070_b2_s22_20261228-125802_b3g.png",
+      "sha256": "9cfd6ef45fdf6412e29a574b710ceeae6c263617b1b4da6de25c3234f5345f83",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is not paper-lined; no paper liner edge is visible around the mound of fried seafood. The image shows a plain woven basket, whereas the brief requires a paper-lined basket with the liner's edge visible around the fried fish."
+      ],
+      "fix": "Change the image prompt to specify a paper-lined basket (e.g., parchment or newsprint liner) with the paper edge clearly visible cradling and surrounding the pile of golden fried mixed seafood.",
+      "garnish_notes": [
+        "Lemon wedges are present on/within the mound, but a whole loose lemon sits on the table beside the basket; chopped green herbs are sprinkled on the dish though herbs are not named in the brief."
+      ],
+      "judge_ms": 7743,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "070_b3_s23_20261228-131127_87b.png",
+      "sha256": "36fcbdd380ef5338329de9bdf2c9e60c18c000e59c078f466932f51a157f2401",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "The fried items do not match frittura di paranza: they are round reddish items resembling meatballs or arancini, not small mixed seafood fried to a deep golden crisp piled in a mound.",
+        "The paper-lined basket with its liner's edge visible around the food is missing; the items sit directly in a bare wicker basket.",
+        "Fresh green herb sprigs/leaves are on top of the dish, but the brief does not name herbs as an allowed component, so they violate the 'must not show' rule."
+      ],
+      "fix": "Change the main subject to a high mound of small mixed fried seafood (shrimp, calamari, small white fish) that is deep golden and crisp. Place it in a wicker basket lined with paper so the liner's edge is visible around the seafood. Remove all fresh herb sprigs or leaves from the dish.",
+      "garnish_notes": [
+        "Yellow lemon slices/wedges appear to be present among the food in the basket."
+      ],
+      "judge_ms": 7398,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "070_b3_s24_20261228-131129_j47.png",
+      "sha256": "b97c1eb7f635cc168f492cc51c51a23f316558cbbfb634b02ce8aa111f1c0659",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: the basket shows only woven wicker with no visible paper-liner edge around the fried fish as required.",
+        "Must-not-show violation: a whole lemon and a lemon wedge sit on the table outside the basket; edible items must be served in the dish, not placed loose on the surface.",
+        "Must-not-show violation: fresh green herbs are sprinkled over the seafood, but herbs are not named in any brief component and are not allowed here."
+      ],
+      "fix": "Regenerate the image so the woven basket has a visible paper liner edge cradling the piled golden seafood mound. Remove the loose lemons from the table surface. Remove the loose herb garnish from the dish; keep only bright yellow lemon wedges as garnish beside the mound within the basket.",
+      "garnish_notes": [],
+      "judge_ms": 18407,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "070_b3_s25_20261228-131131_fkw.png",
+      "sha256": "d4f2cb01853cb0cb8e76b73dbf27ef8a4d02c22a18a93e8143de697397750d23",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is not paper-lined; no paper liner edge is visible around the fried seafood (missing defining component).",
+        "Fresh green herbs/leaves are sprinkled on the fried seafood, but herbs are not mentioned in the brief (must-not-show violation)."
+      ],
+      "fix": "Change the image prompt to show the fried seafood in a paper-lined basket with the liner's edge visible around the mound, and remove all fresh herb garnish from the dish.",
+      "garnish_notes": [],
+      "judge_ms": 8871,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "070_b3_s26_20261228-131134_dh9.png",
+      "sha256": "5485e1bd181cc4423fd25adc25e972868795412ecc5be1607c69242aded20120",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is not paper-lined and no paper liner edge is visible around the fried seafood mound."
+      ],
+      "fix": "Change the image prompt to include a paper liner (parchment or newsprint) inside the woven basket, with its edge visible cradling the pile of fried seafood.",
+      "garnish_notes": [
+        "Bright yellow lemon wedges are present with the mound."
+      ],
+      "judge_ms": 6484,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "070_b3_s27_20261228-131136_bb7.png",
+      "sha256": "cded7189c1498e621e358c184daad735600bfb95660adefd32e1f5a51190c7a2",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh herbs (green flecks) are visible on the fried seafood, but the brief does not mention herbs as an allowed component.",
+        "A whole lemon sits on the table outside the basket, violating the rule that everything edible must be served in the dish."
+      ],
+      "fix": "Remove the herbs from the fried items and remove the whole lemon from the table surface. Keep only the fried seafood in the paper-lined basket; lemon wedges as garnish are optional and their absence or placement would only warrant a garnish note, not a retry.",
+      "garnish_notes": [
+        "Lemon wedges are present among the mound rather than clearly beside it, and a whole lemon incorrectly appears outside the dish on the table."
+      ],
+      "judge_ms": 17484,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "070_b3_s28_20261228-131138_oee.png",
+      "sha256": "643c00fe8ee7ead8ff6cafa19da33dc017d7a49f8153c6667ca5bc9eab5a7150",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "No paper liner is visible in the basket; the fried seafood sits directly in the wicker weave, so the required paper-lined basket with visible liner edge is missing.",
+        "Fresh green herbs are sprinkled on the seafood, but herbs are not named in the brief and are prohibited on the dish unless specified.",
+        "A cut lemon half sits on the table outside the basket/dish, which is an edible item outside the dish (not a light dusting)."
+      ],
+      "fix": "Regenerate with a paper-lined basket showing the liner's edge around the mound of fried seafood; remove all fresh herbs from the dish; remove the lemon half from the table so nothing edible sits outside the dish.",
+      "garnish_notes": [
+        "The brief calls for bright yellow lemon wedges beside the mound; the image shows a lemon slice on top of the mound and a lemon half on the table instead, but garnish absence or mismatch is not a RETRY basis."
+      ],
+      "judge_ms": 12397,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "070_b3_s29_20261228-131140_8wl.png",
+      "sha256": "add49e9927c8b6216ac77cf8c1dd00a8bcecff85810ac52f426deba6ec869c06",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: the basket has no visible paper liner; the brief requires a paper-lined basket with the liner's edge visible around the fried fish.",
+        "Must-not-show violation: fresh herb sprigs/leaves appear on the seafood, but the brief does not mention herbs as an allowed component."
+      ],
+      "fix": "Add a visible paper liner (e.g., parchment or newsprint) inside the woven basket so its edge is visible cradling the piled fried seafood, and remove any fresh herb sprigs or leaves from the dish.",
+      "garnish_notes": [
+        "Lemon wedges are present within/on top of the seafood pile rather than beside the mound; a whole lemon and lemon half also sit on the table outside the basket."
+      ],
+      "judge_ms": 12002,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "070_b3_s30_20261228-131142_x2x.png",
+      "sha256": "2d2176fb749784cdd0e7632dc0c51fc28cb821e81fd64471a2c1995071ee383a",
+      "gen_s": 2.13,
+      "verdict": "RETRY",
+      "problems": [
+        "The basket is plain wicker and lacks the required visible paper-lined edge around the fried fish.",
+        "Lemon slices are placed on the table outside the basket, violating the rule that no loose ingredients appear outside the dish.",
+        "Green herbs are sprinkled on the seafood, but herbs are not a listed component in the brief."
+      ],
+      "fix": "Update the image prompt to specify a basket lined with paper with the liner's edge visible around the mound of fried seafood. Remove all lemon slices from the table surface outside the dish. Remove any unmentioned herb garnishes from the dish.",
+      "garnish_notes": [
+        "Lemon wedges are present on top of the mound, but additional lemon slices appear outside the dish on the table."
+      ],
+      "judge_ms": 8001,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Piccoli pesci, grande festa!",
+    "en": "Little fish, big celebration!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 51.5,
+      "usd_per_hour": 1.5,
+      "usd": 0.0215
+    }
+  ],
+  "gpu_total_usd": 0.0215,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}

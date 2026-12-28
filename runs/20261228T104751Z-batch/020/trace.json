@@ -1,0 +1,464 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/020",
+  "record": {
+    "id": "020",
+    "recipe": "tortellini in brodo",
+    "region": "emilia",
+    "course": "primo",
+    "key_ingredients": "meat-filled rings; golden clear broth",
+    "plating": "three stuffed rings floating in clear golden broth",
+    "hot": "hot",
+    "voice_line": "In brodo, o non sono tortellini!",
+    "components": "D: three tortellini in brodo, small meat-filled pasta rings with pinched folded seams; D: clear golden broth served in a bowl, transparent enough to show the rings beneath its surface; G: the rings floating free on the broth's surface, spaced apart"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: three tortellini in brodo, small meat-filled pasta rings with pinched folded seams; clear golden broth served in a bowl, transparent enough to show the rings beneath its surface; the rings floating free on the broth's surface, spaced apart. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "three tortellini in brodo, small meat-filled pasta rings with pinched folded seams",
+      "clear golden broth served in a bowl, transparent enough to show the rings beneath its surface"
+    ],
+    "garnish": [
+      "the rings floating free on the broth's surface, spaced apart"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "tomato sauce, creamy sauce, ravioli, onion rings, noodles",
+    "motion_prompt": "Five seconds, one simple path: the camera pulls back softly from the close-up of the three tortellini in the clear golden broth; the surface keeps a gentle shimmer, the rings bob lightly and thin steam curls upward. A flat 2d paper-cutout nonna walks in from the side with a simple, sketched gait, her apron swaying like cut paper. She stops beside the bowl and gives a light, living bow \u2014 a small dip forward with a warm little bounce and a soft settle back up, nothing stiff or theatrical. Flat storybook 2d motion throughout: everything drifts and sways gently, no moment freezes.",
+    "caption_en": "In broth, or they're not tortellini!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "020_b1_s7_20261228-121339_8kt.png",
+      "sha256": "bbe5dbcceb953bee79ffb6c594a5d48af596a15e985e6a7f89c1d9d1569ebf67",
+      "gen_s": 6.3,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows roughly five or six tortellini, not the required three. The pasta pieces do not match the brief: they are not small meat-filled rings with pinched folded seams. Several appear as open cups or pouches with a visible dollop of filling sitting exposed on top/in the center, rather than enclosed sealed rings."
+      ],
+      "fix": "Change the image prompt to specify exactly three small tortellini, properly formed as enclosed meat-filled rings with visible pinched folded seams, floating in clear golden broth in a bowl.",
+      "garnish_notes": [
+        "The tortellini are not clearly spaced apart; some are close together or touching. This is a presentation/garnish note, not a RETRY reason."
+      ],
+      "judge_ms": 11826,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "020_b1_s8_20261228-121341_txz.png",
+      "sha256": "3518e3603e0a65b9d5b442ca8ac2a0e78afa3eb54cfac156914aa87328dc92c2",
+      "gen_s": 1.94,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows roughly 10\u201312 tortellini, not the required three. The defining component specifies exactly three tortellini.",
+        "The tortellini are clustered and floating on the surface rather than resting in clear broth transparent enough to show rings beneath the surface."
+      ],
+      "fix": "Regenerate with exactly three small meat-filled tortellini with pinched folded seams in a bowl of clear golden broth, spaced apart, with broth transparent enough to reveal any submerged portions of the rings. Do not add extra pasta or garnish.",
+      "garnish_notes": [
+        "The tortellini are not floating free and spaced apart; they are clustered together on the surface."
+      ],
+      "judge_ms": 12746,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "020_b1_s9_20261228-121343_vr2.png",
+      "sha256": "d98e9d896cc8aee8ef9d8902da8e387da8aabe21de99ae2563dfc1699ad0c82c",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The bowl contains many tortellini (about ten), not the three specified in the brief. The defining component 'three tortellini in brodo' is plainly wrong."
+      ],
+      "fix": "Change the image prompt to show exactly three small meat-filled tortellini with pinched folded seams floating in clear golden broth in a bowl, spaced apart on the surface, with no extra tortellini added.",
+      "garnish_notes": [],
+      "judge_ms": 10500,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "020_b1_s10_20261228-121345_c3w.png",
+      "sha256": "8e47ec8eb96899075f36bcb810b3a9c26ae977ca357af818e3605dbb0b258b00",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows many more than three tortellini; the brief requires exactly three.",
+        "The pasta rings lack pinched folded seams and look like plain smooth rings rather than tortellini."
+      ],
+      "fix": "Regenerate with exactly three tortellini, shaped as small meat-filled pasta rings with visible pinched folded seams, floating in clear golden broth in a bowl.",
+      "garnish_notes": [],
+      "judge_ms": 10074,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "020_b1_s11_20261228-121347_y90.png",
+      "sha256": "30a411655f23e8ab39c156743d4deb4c29e1f6f5acfa66b710a7fe01d058e450",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows five pasta rings instead of the required three tortellini. The rings also lack visible pinched folded seams and appear as smooth, uniform rings rather than small meat-filled tortellini with the characteristic pinched/sealed shape."
+      ],
+      "fix": "Regenerate with exactly three small tortellini in a bowl of clear golden broth. Ensure the pasta rings show pinched folded seams and a meat-filled, ring-with-tail tortellini shape rather than smooth plain rings. Keep the broth transparent enough to suggest depth, with the three tortellini floating free and spaced apart on the surface. No text, logos, spilled ingredients, or herbs.",
+      "garnish_notes": [],
+      "judge_ms": 8908,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "020_b1_s12_20261228-121349_2lx.png",
+      "sha256": "e3608c1d14971535876f23697432f55c706e5fd3de270951fc652ed6960e97db",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows approximately nine tortellini instead of the three specified in the defining components."
+      ],
+      "fix": "Regenerate the image with exactly three small meat-filled tortellini with pinched folded seams floating in clear golden broth in a bowl.",
+      "garnish_notes": [],
+      "judge_ms": 14504,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "020_b1_s13_20261228-121351_07d.png",
+      "sha256": "8fe52877cfbaa44031a277076537df150a2f421fce2be8f2757d66e41881c552",
+      "gen_s": 2.16,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows five tortellini in the bowl, but the defining component requires exactly three tortellini."
+      ],
+      "fix": "Regenerate the image so that the bowl contains exactly three tortellini floating in clear golden broth, with the rings spaced apart and partially submerged so their pinched folded seams remain visible.",
+      "garnish_notes": [],
+      "judge_ms": 11660,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "020_b1_s14_20261228-121353_hn8.png",
+      "sha256": "c6dd735005d2ffc5c1c3d4efdf1aaeb4b6c37957bdc75aa55495e41b2fd71050",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not tortellini: the bowl contains large plump gathered-top dumplings rather than small meat-filled pasta rings with pinched folded seams.",
+        "There are about six or seven pieces visible, not the required three tortellini.",
+        "The items sit on top of the broth as large opaque dumplings rather than appearing as small rings floating free and spaced apart in clear, transparent broth that shows the rings beneath the surface."
+      ],
+      "fix": "Change the image prompt to show exactly three small ring-shaped tortellini with pinched folded seams in clear golden broth, floating freely and spaced apart on the surface, transparent enough that the rings are visible beneath the broth.",
+      "garnish_notes": [],
+      "judge_ms": 9161,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "020_b2_s15_20261228-125408_kph.png",
+      "sha256": "ebaf7764fd029ebfe5ca01b6cd1e7c7006fe62c3295ada971aba219fd26f5e32",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows roughly six tortellini rings, not the three specified in the brief.",
+        "The tortellini are clustered together touching one another rather than spaced apart.",
+        "All visible tortellini float on the broth\u2019s surface; none are visible beneath the surface despite the brief calling for broth transparent enough to show rings beneath it."
+      ],
+      "fix": "Regenerate with exactly three meat-filled tortellini rings with pinched folded seams, spaced apart and floating on clear golden broth in a ceramic bowl, with the broth transparent enough to reveal rings beneath the surface; wooden table setting, no readable text or logos, no spilled ingredients outside the bowl, no fresh herbs.",
+      "garnish_notes": [],
+      "judge_ms": 21618,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "020_b2_s16_20261228-125410_rci.png",
+      "sha256": "d919af3f80237897072621fe919230f0249563ca97306f5d457b7cebacf8ae29",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows roughly 8-9 pasta pieces, not three. The pieces look like gathered-top dumplings or soup dumplings rather than small meat-filled tortellini rings with pinched folded seams. The broth does not appear clear and transparent enough to show rings beneath its surface; the pasta appears to sit on top of the liquid rather than floating as rings within it."
+      ],
+      "fix": "Regenerate with exactly three tortellini in a bowl of clear, transparent golden broth. The tortellini should be small meat-filled pasta rings with classic pinched folded seams, floating free and spaced apart on the broth's surface, with the broth clear enough to show the rings beneath.",
+      "garnish_notes": [],
+      "judge_ms": 5184,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "020_b2_s17_20261228-125412_upe.png",
+      "sha256": "a0562456f37af9399efa13b2e1613539ce2824848e32c8f1a62cd747ebc31c4f",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows six tortellini instead of the required three.",
+        "A watermark or signature with readable text/letters is visible in the bottom-left corner, which violates the 'must not show readable text or logos' rule."
+      ],
+      "fix": "Generate an image with exactly three tortellini in a bowl of clear golden broth, ensuring no text, logos, or watermarks appear anywhere in the frame.",
+      "garnish_notes": [
+        "The tortellini are floating free and spaced apart on the broth surface."
+      ],
+      "judge_ms": 12363,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "020_b2_s18_20261228-125414_g7o.png",
+      "sha256": "594ac8b752655a6db09fe05c14cfc204ead4230f98ee107c0680ca68bda533bf",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows more than three tortellini (about four to five are visible).",
+        "The pasta shapes are gathered pouches or wonton-style dumplings, not small meat-filled pasta rings with pinched folded seams."
+      ],
+      "fix": "Adjust the prompt to specify exactly three tortellini, shaped as small meat-filled pasta rings with pinched folded seams, floating in clear golden broth in a bowl.",
+      "garnish_notes": [],
+      "judge_ms": 10587,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "020_b2_s19_20261228-125416_7to.png",
+      "sha256": "6a8546f1a9946483096066153b380257d218e33c8373431f3825629e3809ddaa",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows many more than three tortellini (roughly a dozen or more) crowded in the bowl, but the brief specifies exactly three tortellini. The rings are clustered together rather than floating free and spaced apart."
+      ],
+      "fix": "Regenerate the image to show exactly three small meat-filled tortellini rings with pinched folded seams, floating freely and spaced apart in clear golden broth in a bowl, with no additional pasta visible.",
+      "garnish_notes": [
+        "The tortellini are not spaced apart as described; they are crowded in the bowl."
+      ],
+      "judge_ms": 15052,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "020_b2_s20_20261228-125418_v2z.png",
+      "sha256": "2070f4ef8354a7d87e3c193633e9a3894dcc5079883c95e1473fa994d28ddb8d",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows more than three tortellini (roughly six or seven are visible); the brief specifies exactly three.",
+        "The tortellini are clustered together and touching rather than floating free and spaced apart on the broth surface."
+      ],
+      "fix": "Regenerate the bowl so it contains exactly three tortellini with pinched folded seams in clear golden broth, arranged floating free and spaced apart on the surface. Ensure no extra pasta pieces are visible and keep the broth transparent enough to show the rings beneath the surface.",
+      "garnish_notes": [],
+      "judge_ms": 17961,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "020_b2_s21_20261228-125421_5ex.png",
+      "sha256": "e003124939365a312c83021fde02e6e2ea63259dba8210013464fc494cba0ec1",
+      "gen_s": 2.86,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows six pasta rings, not the three specified in the brief.",
+        "The pasta pieces are large, open rings/cups rather than small meat-filled tortellini with pinched folded seams."
+      ],
+      "fix": "Generate an image with exactly three small tortellini (meat-filled pasta rings with characteristic pinched folded seams) floating in clear golden broth in a bowl.",
+      "garnish_notes": [
+        "No garnish is visible on the dish."
+      ],
+      "judge_ms": 5631,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "020_b2_s22_20261228-125423_4cb.png",
+      "sha256": "449ff5a91d2a815be726ff755c1935cbd4cc228937ad1816db70485a7fd0173a",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows six tortellini instead of the three specified in the defining components."
+      ],
+      "fix": "Change the image prompt to show exactly three tortellini floating in the clear golden broth.",
+      "garnish_notes": [],
+      "judge_ms": 6416,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "020_b3_s23_20261228-130949_w0j.png",
+      "sha256": "6643d85f344f478ceb374474e16530437060c3fa4f81f6bfd016e9a983fd83ae",
+      "gen_s": 2.52,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows six tortellini instead of the three specified in the defining components."
+      ],
+      "fix": "Adjust the image prompt to depict exactly three tortellini in the clear golden broth, with pinched folded seams, floating in the bowl.",
+      "garnish_notes": [],
+      "judge_ms": 13658,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "020_b3_s24_20261228-130951_xus.png",
+      "sha256": "89484594951dd7155c1c984048dcde6328d7110047f58423be03d59a457f16e4",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows many more than three tortellini (roughly ten or more), but the defining component requires exactly three tortellini."
+      ],
+      "fix": "Regenerate the image with exactly three small meat-filled tortellini with pinched folded seams in clear golden broth served in a bowl. Keep the three rings floating free and spaced apart on the surface.",
+      "garnish_notes": [
+        "The tortellini are clustered together rather than floating free and spaced apart on the broth's surface."
+      ],
+      "judge_ms": 10416,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "020_b3_s25_20261228-130953_a8s.png",
+      "sha256": "607209fd8f051ae0b3984e50dad371b8de07ef044a157afc0661e84ca3c1a11c",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The bowl contains many tortellini rather than the specified three, and they are clustered together rather than floating free and spaced apart on the broth's surface.",
+        "The broth does not appear transparent enough to show rings beneath the surface, as the surface is crowded with pasta."
+      ],
+      "fix": "Regenerate the image to show exactly three tortellini in brodo, each with visible pinched folded seams, floating separately and spaced apart in clear golden broth served in a bowl. Ensure the broth is transparent enough to reveal any rings beneath the surface.",
+      "garnish_notes": [
+        "No garnish visible (acceptable per brief)."
+      ],
+      "judge_ms": 11736,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "020_b3_s26_20261228-130955_64l.png",
+      "sha256": "571699e47060377f9b2fbf21982cad6c6460999e0271f37a5e5dfd792552342d",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The bowl contains significantly more than three tortellini (approximately six or seven are visible); the defining component requires exactly three."
+      ],
+      "fix": "Adjust the image prompt to depict exactly three small meat-filled tortellini with pinched folded seams, floating free and spaced apart on the surface of clear golden broth in a bowl.",
+      "garnish_notes": [
+        "The tortellini are clustered together in the center rather than floating free and spaced apart on the broth's surface (a garnish component, so this alone does not force a RETRY)."
+      ],
+      "judge_ms": 10791,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "020_b3_s27_20261228-130957_o5f.png",
+      "sha256": "03ffc653a6120610aee6ce18ad79dd1eec6ec6179590662600bf0f7adf4d7ebd",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows more than three tortellini (at least four are visible), whereas the brief specifies exactly three.",
+        "One tortellini appears to be sitting in a small cup or ramekin inside the bowl rather than floating freely in the broth with the others."
+      ],
+      "fix": "Regenerate with exactly three tortellini, all floating freely and spaced apart in a single bowl of clear golden broth. Remove any inner cup or extra pasta rings, and ensure the broth is transparent enough to show the pasta beneath the surface.",
+      "garnish_notes": [],
+      "judge_ms": 11660,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "020_b3_s28_20261228-130959_im0.png",
+      "sha256": "24fed7ce220d04c118ddada3730c16938d5fd4b8f4cbfb979394f861988219a4",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows five tortellini, but the brief requires exactly three.",
+        "There appears to be a white powdery spill on the wooden table surface to the right of the bowl, which violates the 'must not show loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Adjust the image prompt to show exactly three tortellini floating in clear golden broth in a bowl, with no spilled ingredients, flour, or powder on the table surface around the bowl.",
+      "garnish_notes": [],
+      "judge_ms": 6080,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "020_b3_s29_20261228-131001_i9n.png",
+      "sha256": "e73c1220db7de11d3043fbe7cd216fcee2bb9e6b76cf711d255697346686d9fa",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows about seven pasta pieces instead of the required three tortellini.",
+        "The pasta pieces are large, bright yellow, flower-shaped dumplings rather than small meat-filled tortellini rings with pinched folded seams.",
+        "The pieces sit prominently on top of the broth instead of appearing as small rings in clear broth transparent enough to show them beneath the surface.",
+        "The broth does not appear clear and transparent enough to show the rings beneath its surface."
+      ],
+      "fix": "Regenerate with exactly three small tortellini (meat-filled pasta rings with pinched folded seams) floating spaced apart in clear golden broth in a bowl, with the broth transparent enough to show the rings beneath the surface, rather than large dumplings sitting on top.",
+      "garnish_notes": [
+        "No garnish is visible; this is acceptable because the brief does not require any garnish."
+      ],
+      "judge_ms": 8734,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "020_b3_s30_20261228-131003_1fb.png",
+      "sha256": "0bd052c530f8cadd8904b7616e089df5c064fc20c0c65f3249559f66b5d46ec4",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows many more than three tortellini (roughly 6\u20138 are visible), while the brief specifies exactly three.",
+        "The pasta pieces do not clearly show the characteristic pinched folded seams of tortellini; they look like smooth gathered pouches instead.",
+        "The broth appears oily and somewhat opaque rather than clear and transparent enough to show the rings beneath its surface."
+      ],
+      "fix": "Regenerate with exactly three small tortellini that have visible pinched folded seams, floating in clear, transparent golden broth in a bowl; remove the extra pasta pieces so only three remain.",
+      "garnish_notes": [
+        "The tortellini are floating free on the broth's surface and spaced apart, which matches the garnish component."
+      ],
+      "judge_ms": 7796,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "In brodo, o non sono tortellini!",
+    "en": "In broth, or they're not tortellini!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 54.9,
+      "usd_per_hour": 1.5,
+      "usd": 0.0229
+    }
+  ],
+  "gpu_total_usd": 0.0229,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/091",
+  "record": {
+    "id": "091",
+    "recipe": "seadas",
+    "region": "sardegna",
+    "course": "dolce",
+    "key_ingredients": "fried pastry; melted cheese inside; bitter honey drizzle",
+    "plating": "single golden fried round; thin honey drizzle lines across the top",
+    "hot": "hot",
+    "voice_line": "Miele amaro sopra, formaggio dolce dentro!",
+    "components": "D: a round seadas of fried pastry, plump with melted cheese inside; D: crisp golden crust, lightly blistered and puffed from the fry; G: thin glossy lines of bitter honey drizzled across the top; G: the single round served alone on the plate"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round seadas of fried pastry, plump with melted cheese inside; crisp golden crust, lightly blistered and puffed from the fry; thin glossy lines of bitter honey drizzled across the top; the single round served alone on the plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round seadas of fried pastry, plump with melted cheese inside",
+      "crisp golden crust, lightly blistered and puffed from the fry"
+    ],
+    "garnish": [
+      "thin glossy lines of bitter honey drizzled across the top",
+      "the single round served alone on the plate"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "seeds, scattered seeds on top, sardines, fish, doughnut, pancake, crepe, dark chocolate drizzle, coffee syrup",
+    "motion_prompt": "The camera slowly pulls back from the close-up of the golden fried round, thin honey lines catching the light as a soft curl of steam drifts upward off the hot pastry. A flat 2d nonna walks into frame from the side with light paper-cutout steps, her apron and shawl swaying in simple flat planes. She settles beside the plate and bows gently toward the dish \u2014 a small, living bend at the waist, one hand resting at her chest \u2014 then rises back with a soft nod and a warm tilt of the head. Steam keeps curling and the honey sheen shimmers all the way through; every movement stays light, flat and storybook-auteur, never a frozen pose.",
+    "caption_en": "Bitter honey on top, sweet cheese inside!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "091_b1_s7_20261228-123319_wt9.png",
+      "sha256": "8f3aca06b736ecdd14a40aa6721bdb9f48179511d75b6271ceca3678a2e8162e",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb sprigs/leaves are visible on top of the pastry. The brief does not list herbs as a component and states herbs are allowed only where the brief names them; herbs on the dish are a Must-not-show violation."
+      ],
+      "fix": "Remove all fresh herb garnish from the surface of the seadas. The image should show only the round fried pastry with melted cheese, optionally with thin honey drizzle (garnish), and nothing else on the dish.",
+      "garnish_notes": [
+        "Thin glossy honey drizzle is not clearly visible; may be absent or too faint. This is acceptable as a PASS with a garnish note, not a RETRY."
+      ],
+      "judge_ms": 7415,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "091_b1_s8_20261228-123321_7gw.png",
+      "sha256": "3cbb5631f0dca03158de203db001307b0f34c9a1270153b0c28a00fe4ddfdb7b",
+      "gen_s": 1.96,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No fix needed.",
+      "garnish_notes": [],
+      "judge_ms": 5860,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "091_b1_s9_20261228-123323_l93.png",
+      "sha256": "d66b6269f0ea0e01beb7ab28d7a369eef826714daa79557c4747a33ca7abc05f",
+      "gen_s": 2.16,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "091_b1_s10_20261228-123325_x9l.png",
+      "sha256": "44bbc86ab0cd811dedd9c23c6873f29ffeb3224072574a3b791ad5454468d0d7",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "091_b1_s11_20261228-123327_x4k.png",
+      "sha256": "9db446068c620e5eb40c1e0fb427bbdc4e1c32538ef847841765e7ef9c6a6256",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "091_b1_s12_20261228-123329_6zc.png",
+      "sha256": "ad4d6daa3548e71b2a607bd248c0ae87f24b63699a2c669b7f07e0967135fb46",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "091_b1_s13_20261228-123331_bdi.png",
+      "sha256": "8eea47cd07f1d23912ffdd4735ad702628857524a863adb81d0ad4afb57b0309",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "091_b1_s14_20261228-123333_4ud.png",
+      "sha256": "4020b4ba3455c026feea0f53831a08871aa3c623cecfdac1581c93e88f90bfd9",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Miele amaro sopra, formaggio dolce dentro!",
+    "en": "Bitter honey on top, sweet cheese inside!",
+    "duration_s": 3.92,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,920\nMiele amaro sopra, formaggio dolce dentro!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,920\nBitter honey on top, sweet cheese inside!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.5,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0139,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "091/media/091_b1_s8_20261228-123321_7gw.png"
+    },
+    "batches": 1
+  }
+}

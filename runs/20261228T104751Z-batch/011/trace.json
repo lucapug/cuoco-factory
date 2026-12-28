@@ -1,0 +1,186 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/011",
+  "record": {
+    "id": "011",
+    "recipe": "gnocchi alla sorrentina",
+    "region": "campania",
+    "course": "primo",
+    "key_ingredients": "potato gnocchi; red tomato sauce; melted fior di latte; basil",
+    "plating": "small baking dish; red sauce bubbling; melted white fior di latte over potato gnocchi",
+    "hot": "hot",
+    "voice_line": "Soffici, o non sono gnocchi!",
+    "components": "D: gnocchi alla sorrentina, small plump oval potato dumplings with softly rounded pale-golden forms; D: bright red tomato sauce coating the gnocchi, glossy and thick; D: melted white fior di latte in molten pools and stretchy strands draped over the top; G: fresh green basil leaves scattered on top; D: a small baking dish, glossy red sauce pooling at its edges"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: gnocchi alla sorrentina, small plump oval potato dumplings with softly rounded pale-golden forms; bright red tomato sauce coating the gnocchi, glossy and thick; melted white fior di latte in molten pools and stretchy strands draped over the top; fresh green basil leaves scattered on top; a small baking dish, glossy red sauce pooling at its edges. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "gnocchi alla sorrentina, small plump oval potato dumplings with softly rounded pale-golden forms",
+      "bright red tomato sauce coating the gnocchi, glossy and thick",
+      "melted white fior di latte in molten pools and stretchy strands draped over the top",
+      "a small baking dish, glossy red sauce pooling at its edges"
+    ],
+    "garnish": [
+      "fresh green basil leaves scattered on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "pizza, spaghetti, penne, meatballs, lemons, lemon slices, Sorrento coastline, boats, gelato, ice cream",
+    "motion_prompt": "Softly painted storybook scene in flat 2D cutout animation. Open on the close-up of the little baking dish: the red sauce blips and bubbles gently, thin steam curls upward, the melted fior di latte glistens and slowly settles, one basil leaf trembles. The camera pulls back in a single smooth move, widening until the whole dish sits in frame. Then a flat 2D nonna glides into frame from the side with small, light paper-cutout steps, sleeves and apron swaying, and stops beside the dish. She gives a small, warm, living bow \u2014 shoulders and head dipping softly down and back up, hands folding, one tiny extra nod \u2014 nothing deep or theatrical. Through the whole five seconds the sauce keeps bubbling, the steam keeps rising, and everything breathes, blinks and sways; no frame ever sits still. Flat layered moves, gentle hand-drawn wobble, no 3D depth or camera rotation. One simple path: pull back, she enters, she bows.",
+    "caption_en": "Soft, or they're not gnocchi!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "011_b1_s7_20261228-121108_evv.png",
+      "sha256": "4e4c4f87bf8335c669ff86d04e71315a7b5509743da6d998087308dc37298c87",
+      "gen_s": 1.99,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Fresh green basil leaves are present as a garnish scattered on top of the dish."
+      ],
+      "judge_ms": 12383,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "011_b1_s8_20261228-121110_cqp.png",
+      "sha256": "5f1b5ffb8c29d0c1c849d09156137571b96473868345550d390145c36286e8cf",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "011_b1_s9_20261228-121112_jn5.png",
+      "sha256": "293f8ec2816380e22171a981d725b5ecad6a0948af2e16b30e40f84cdc36bb89",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "011_b1_s10_20261228-121114_0ob.png",
+      "sha256": "421ba74b23d0062a6b6df310703fb7f2bd463d04cf7c652c3ec530a4a306f909",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "011_b1_s11_20261228-121116_wua.png",
+      "sha256": "f4bd928c4152bb7ca8c5e1805f02cb3d66afc03393a4bb1ceb7d8a690f281ec9",
+      "gen_s": 1.95,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "011_b1_s12_20261228-121118_29x.png",
+      "sha256": "ef2553cfa81228fdd9b78a8483ffe4bd87a7062cdef1258520fb26e397be1236",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "011_b1_s13_20261228-121120_din.png",
+      "sha256": "228ac37ba519096e418f24fdc47ad9f294c5ac41bb93373749621ba14e7be531",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "011_b1_s14_20261228-121122_7xn.png",
+      "sha256": "c499fbb3926fa913038747f3a09853f45f00eeb93fffedf457f72cfaf6fd1eb5",
+      "gen_s": 2.37,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Soffici, o non sono gnocchi!",
+    "en": "Soft, or they're not gnocchi!",
+    "duration_s": 2.0,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,000\nSoffici, o non sono gnocchi!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,000\nSoft, or they're not gnocchi!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "011/media/011_b1_s7_20261228-121108_evv.png"
+    },
+    "batches": 1
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/088",
+  "record": {
+    "id": "088",
+    "recipe": "carbonade valdostana",
+    "region": "valle d'aosta",
+    "course": "secondo",
+    "key_ingredients": "beef braised in red wine; onions",
+    "plating": "tender beef slices over a polenta bed; jammy onions on top",
+    "hot": "hot",
+    "voice_line": "Vino, cipolle e montagna!",
+    "components": "D: carbonade valdostana \u2014 slices of beef braised in red wine, deep mahogany-brown and tender; D: a pale-gold polenta bed beneath the beef; D: jammy onions on top, soft amber-gold and glossy; G: a glossy drizzle of red-brown braising liquid pooled around the beef and the polenta"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: carbonade valdostana \u2014 slices of beef braised in red wine, deep mahogany-brown and tender; a pale-gold polenta bed beneath the beef; jammy onions on top, soft amber-gold and glossy; a glossy drizzle of red-brown braising liquid pooled around the beef and the polenta. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "carbonade valdostana \u2014 slices of beef braised in red wine, deep mahogany-brown and tender",
+      "a pale-gold polenta bed beneath the beef",
+      "jammy onions on top, soft amber-gold and glossy"
+    ],
+    "garnish": [
+      "a glossy drizzle of red-brown braising liquid pooled around the beef and the polenta"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "carbonara, pasta, creamy egg sauce, melted fontina, cheese fondue, mashed potatoes, rice, whole pot roast, grill marks, charcoal",
+    "motion_prompt": "The camera pulls back slowly from a close-up on the tender braised beef slices and jammy onions resting on their pale polenta bed, a soft continuous drift that carries through the whole clip. Wisps of steam curl and sway above the hot dish. A flat 2d nonna steps into frame from the side with simple, springy paper-cutout strides, shawl and apron fluttering lightly at each step. She settles beside the dish, gathers herself, and dips into a light, living bow \u2014 a warm little nod with a bounce at the bottom, hands smoothing her apron \u2014 then rises again, still shifting her weight. Steam keeps curling, the onions keep glistening, everything stays flat and hand-drawn with cutout-animation energy: one simple path, always in motion, never a held pose, never theatrical.",
+    "caption_en": "Wine, onions and the mountains!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "088_b1_s7_20261228-123230_o9n.png",
+      "sha256": "3184c65a0df3b483d7ecd98e20c26c7c387cafb420dfcb73bffb322cc39f0a06",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "A small fresh green herb leaf is visible on top of the dish, but the brief does not mention any herbs; unmentioned fresh herbs on the dish violate the Must-not-show rule."
+      ],
+      "fix": "\"Remove the herb leaf from the image prompt. Keep only the sliced braised beef, pale-gold polenta bed, jammy onions, and pooled red-brown braising liquid, with no additional herbs or garnishes.\"",
+      "garnish_notes": [],
+      "judge_ms": 15866,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "088_b1_s8_20261228-123232_6ue.png",
+      "sha256": "be5a0ae4a9fa93731e5fafff5babf8ca82c24e050701d58d51446b914a4566e7",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        ">A fresh green herb leaf is visible on the dish (tucked under the beef on the left side). The brief prohibits fresh herb sprigs or leaves on the dish unless named in the components, and none are named here.> The beef appears as irregular chunks or cubes rather than the specified slices of braised beef."
+      ],
+      "fix": "Remove the unmentioned green herb leaf from the plate. Render the beef as distinct slices (deep mahogany-brown, tender) braised in red wine, resting on a pale-gold polenta bed with glossy jammy onions on top and red-brown braising liquid pooled around them.",
+      "garnish_notes": [
+        "The glossy red-brown braising liquid pooled around the beef and polenta is present as specified."
+      ],
+      "judge_ms": 13010,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "088_b1_s9_20261228-123234_l9s.png",
+      "sha256": "ed1567dd9523374d93dcc2c52e7d51bf7f089c5a8c47311c9499fc4b44177d4c",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The onions are bright purple raw rings rather than jammy, soft, amber-gold and glossy cooked onions",
+        "Fresh green herbs are sprinkled on the dish, but the brief does not name herbs as a component"
+      ],
+      "fix": "Regenerate with soft, jammy, amber-gold and glossy cooked onions on top of the beef instead of raw purple onion rings, and remove any fresh herb garnish not specified in the brief.",
+      "garnish_notes": [
+        "The glossy red-brown braising liquid is present and pooled around the beef and polenta."
+      ],
+      "judge_ms": 10432,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "088_b1_s10_20261228-123236_djx.png",
+      "sha256": "2a724c049c20411087fae452bc18d95be5429e3600201e0ba5a1e7ca6bd4acd0",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves are visible on the dish, but the brief does not mention herbs; fresh herbs not named in the brief are a must-not-show violation."
+      ],
+      "fix": "Remove the fresh herb leaves from the image prompt. Keep only the deep mahogany-brown braised beef slices, the pale-gold polenta bed beneath, the soft amber-gold glossy jammy onions on top, and the glossy red-brown braising liquid pooled around the beef and polenta.",
+      "garnish_notes": [],
+      "judge_ms": 11462,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "088_b1_s11_20261228-123238_ndk.png",
+      "sha256": "73a30224feb5b21a271f3b1ee2b266a1c8a73e4db2cf3aaefa9603190e5376cb",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Readable text or a watermark/logo is visible in the bottom-left corner of the image, which violates the 'Must not show' rule against readable text, letters, logos, or brand names."
+      ],
+      "fix": "Remove any readable text, watermark, logo, or brand name from the image, especially in the bottom-left corner.",
+      "garnish_notes": [],
+      "judge_ms": 7858,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "088_b1_s12_20261228-123240_xjr.png",
+      "sha256": "65d74d82dd44ee252c311ee19680be74bb64e674fedb66243b07fc875c79877e",
+      "gen_s": 1.98,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Glossy red-brown braising liquid is pooled around the beef and polenta on the plate."
+      ],
+      "judge_ms": 9816,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "088_b1_s13_20261228-123242_d1v.png",
+      "sha256": "132bad6e0ece94bb5d20535f60f445a4244411f1849ddb05edbc7b300df2c68b",
+      "gen_s": 2.27,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "088_b1_s14_20261228-123244_pd4.png",
+      "sha256": "9ae53ffe018cc55e650228302fd6c9d991025b555959d31999ce3c46d967f288",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Vino, cipolle e montagna!",
+    "en": "Wine, onions and the mountains!",
+    "duration_s": 2.4,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,400\nVino, cipolle e montagna!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,400\nWine, onions and the mountains!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0139,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 12,
+      "path": "088/media/088_b1_s12_20261228-123240_xjr.png"
+    },
+    "batches": 1
+  }
+}

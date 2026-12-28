@@ -1,0 +1,182 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/100",
+  "record": {
+    "id": "100",
+    "recipe": "calcioni molisani",
+    "region": "molise",
+    "course": "dolce",
+    "key_ingredients": "fried sweets; ricotta filling",
+    "plating": "small golden fried ravioli dusted with sugar; one cut showing white ricotta",
+    "hot": "cold",
+    "voice_line": "Fritti dolci, ricotta nascosta!",
+    "components": "D: calcioni molisani, small fried ravioli with crisp golden pastry; D: one piece cut open, smooth white ricotta filling showing at its center; G: a light dusting of white sugar over the golden tops"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: calcioni molisani, small fried ravioli with crisp golden pastry; one piece cut open, smooth white ricotta filling showing at its center; a light dusting of white sugar over the golden tops. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "calcioni molisani, small fried ravioli with crisp golden pastry",
+      "one piece cut open, smooth white ricotta filling showing at its center"
+    ],
+    "garnish": [
+      "a light dusting of white sugar over the golden tops"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "calzone, tomato sauce, marinara, savory filled pasta, stretchy cheese pull, custard filling, donuts",
+    "motion_prompt": "Soft storybook 2d animation in a flat paper-cutout world; five seconds, one continuous path, no cuts. Open close on the golden fried calcioni dusted with sugar, the cut one showing its white ricotta heart; a few grains of sugar drift down and settle, the ricotta glistening gently. The camera glides back in a smooth flat dolly-out, like sliding open a paper diorama. From the right edge the nonna enters as a flat cut-out figure, waddling in small steps, her whole silhouette bobbing lightly with each stride, apron edges fluttering. She stops beside the plate, lands with a tiny bounce, then gives a light, living bow: her flat torso tilts forward with easy hand-drawn timing, head dipping, hands smoothing the apron, then she rises halfway and keeps a soft swaying rhythm, still faintly in motion as the clip ends. Everything moves a little throughout \u2014 drifting sugar grains, fluttering apron, gentle background wash \u2014 never frozen, never theatrical. No steam: the sweets are served cold.",
+    "caption_en": "Sweet fried treats, ricotta hidden inside!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "100_b1_s7_20261228-123546_izj.png",
+      "sha256": "c4e92b341bec2d07df7bf5e7273b2137e10c69718ee766f4d0cdea1c0b028d65",
+      "gen_s": 2.13,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [],
+      "judge_ms": 16708,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "100_b1_s8_20261228-123548_amy.png",
+      "sha256": "4d49ac6d3f7629034ba67ce680ee0eba9e114ab35615d92eb522cdd68a76918d",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "100_b1_s9_20261228-123550_r8x.png",
+      "sha256": "7eee213cd2da8d3992da8243f5164881ea5c60893a2dfb81b252702019f8bcf3",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "100_b1_s10_20261228-123552_neq.png",
+      "sha256": "ce778275814109fceb06215b2bafbe46efc16329e234c838270a4161a633591e",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "100_b1_s11_20261228-123555_t50.png",
+      "sha256": "eb7108aa05290c224328eff39b0d45836dc05e3362a2db701b7fda2eb65e2e13",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "100_b1_s12_20261228-123557_oom.png",
+      "sha256": "4fe8ec9b6b77635b44100ee9d6dc2d852e2c796e5fdef362db5ab42d8eeceefe",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "100_b1_s13_20261228-123559_ush.png",
+      "sha256": "c6cbe58d42e548e438833619b9f9afd5490470792f73bc0d2e561979fc9b5cba",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "100_b1_s14_20261228-123601_h1z.png",
+      "sha256": "91560d43fb717f9ec6da74e7a40c25aa94875201a2c0580eee2b9a67aca9270a",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Fritti dolci, ricotta nascosta!",
+    "en": "Sweet fried treats, ricotta hidden inside!",
+    "duration_s": 2.25,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,250\nFritti dolci, ricotta nascosta!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,250\nSweet fried treats, ricotta hidden inside!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.6,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.014,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "100/media/100_b1_s7_20261228-123546_izj.png"
+    },
+    "batches": 1
+  }
+}

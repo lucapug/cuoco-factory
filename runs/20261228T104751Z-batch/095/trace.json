@@ -1,0 +1,188 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/095",
+  "record": {
+    "id": "095",
+    "recipe": "lagane e ceci",
+    "region": "basilicata",
+    "course": "primo",
+    "key_ingredients": "wide flat pasta ribbons; chickpeas; red chili",
+    "plating": "wide ribbons tangled with whole pale-yellow chickpeas; thick hearty texture",
+    "hot": "hot",
+    "voice_line": "Larghe come la fame, buone come la casa!",
+    "components": "D: lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; D: the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; D: whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons; G: a restrained touch of red chili pepper; G: several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges; the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle; whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons; a restrained touch of red chili pepper; several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "lagane, broad flat rather thick ribbons of hand-cut pasta, with slightly uneven, gently wavy edges",
+      "the ribbons broken into short irregular lengths, each piece flat and open, much wider than a noodle",
+      "whole pale-yellow chickpeas with skins intact, nestled among and against the flat pasta ribbons"
+    ],
+    "garnish": [
+      "a restrained touch of red chili pepper",
+      "several broad ribbons overlapping and folding naturally among the chickpeas, a few chickpeas resting on top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "layered lasagna, rag\u00f9, b\u00e9chamel, hummus, falafel, chili con carne, kidney beans, thin broth",
+    "motion_prompt": "The clip opens on the close-up of wide pasta ribbons tangled with whole pale-yellow chickpeas, thin steam curling up off the bowl. The camera pulls back in one smooth, flat dolly move, like sliding a painted backdrop, until the dish sits small in a warm storybook scene. As the frame widens, a flat 2d nonna in paper-cutout style steps in from the left, her hem and shawl swaying with a simple cutout flutter, her head tilting in a soft nod as she looks at the dish. She settles beside it, plants her flat feet, and gives a light, living bow \u2014 a small bend at the waist, shoulders dipping, head bobbing down and gently back up, one hand sweeping toward the bowl as if offering it. Through all five seconds the steam keeps rising, the shawl edge keeps fluttering, and at the lowest point of the bow she sways with a small breathing motion \u2014 never a frozen pose, nothing theatrical, just auteur paper-cutout warmth on one simple path.",
+    "caption_en": "Wide as hunger, good as home!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "095_b1_s7_20261228-123424_fz6.png",
+      "sha256": "4f821b546e508d7462a705bb75a157742fa76041afc0427665f3296afaa6b8d3",
+      "gen_s": 2.12,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Restrained touch of red chili pepper visible in center of dish",
+        "Broad ribbons overlapping and folding naturally among chickpeas",
+        "Several chickpeas resting on top of pasta ribbons"
+      ],
+      "judge_ms": 11398,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "095_b1_s8_20261228-123426_lb3.png",
+      "sha256": "5cc659768fcfb092a95266f5e6a3372111697d2e290f80a739158cda0592b137",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "095_b1_s9_20261228-123428_s8j.png",
+      "sha256": "5af65337f9a90f4a317e486e0c410db1843dfe5f90a41f6ce593151b8232bede",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "095_b1_s10_20261228-123430_5mo.png",
+      "sha256": "1f62a6a86f08502d3a133800ae4a6d004347c40a5bb938b66d837e001c8d268e",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "095_b1_s11_20261228-123432_web.png",
+      "sha256": "c506247cd785f4f472bc739b6b130eb5b9eeba30cec90d56d9b0a41f328cfcd3",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "095_b1_s12_20261228-123435_omd.png",
+      "sha256": "b1f112e8e1dbe37f9256570e6cbb88ff17eaa156c5f820d22a8e3ac5f8eb27e9",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "095_b1_s13_20261228-123437_tkt.png",
+      "sha256": "4e7acfb94bd92a44f8b6b2f388d291bd021aabf4d69ba40f6db78f5b47f11fdf",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "095_b1_s14_20261228-123439_cgq.png",
+      "sha256": "59a85fef65f1898542d6ac4d984fa6d1edaf609f6e4bde6323b0a3994fa0cae1",
+      "gen_s": 2.14,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Larghe come la fame, buone come la casa!",
+    "en": "Wide as hunger, good as home!",
+    "duration_s": 6.36,
+    "srt_it": "1\n00:00:00,000 --> 00:00:06,360\nLarghe come la fame, buone come la casa!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:06,360\nWide as hunger, good as home!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.6,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.014,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "095/media/095_b1_s7_20261228-123424_fz6.png"
+    },
+    "batches": 1
+  }
+}

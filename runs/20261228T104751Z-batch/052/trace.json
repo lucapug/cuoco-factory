@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/052",
+  "record": {
+    "id": "052",
+    "recipe": "granita con brioche",
+    "region": "sicilia",
+    "course": "dolce",
+    "key_ingredients": "icy lemon granita; golden brioche",
+    "plating": "frosty lemon granita heaped in a glass; golden brioche cap resting on top",
+    "hot": "cold",
+    "voice_line": "Colazione da re, con la brioche!",
+    "components": "D: granita con brioche, icy lemon granita heaped in a clear glass; D: a coarse, slushy granular texture, the ice glistening pale yellow; D: a golden domed brioche cap resting on top of the granita; G: a light white frost rime on the chilled glass"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: granita con brioche, icy lemon granita heaped in a clear glass; a coarse, slushy granular texture, the ice glistening pale yellow; a golden domed brioche cap resting on top of the granita; a light white frost rime on the chilled glass. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "granita con brioche, icy lemon granita heaped in a clear glass",
+      "a coarse, slushy granular texture, the ice glistening pale yellow",
+      "a golden domed brioche cap resting on top of the granita"
+    ],
+    "garnish": [
+      "a light white frost rime on the chilled glass"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "ice cream scoops, gelato, whipped cream, cherries, sprinkles, drinking straw, sesame seed bun, croissant",
+    "motion_prompt": "The camera pulls back slowly from the close-up of the frosty lemon granita, its icy crystals glittering softly in the light while the golden brioche cap sits warm on top. A flat 2d nonna glides into frame from the right with a light paper-cutout step, apron swaying, and stops beside the glass. She leans into a small, warm bow \u2014 a gentle nod with a slight shoulder sway \u2014 then settles into it, still breathing with tiny, lively motion. Flat 2d animation energy throughout: simple sideways moves, softly painted storybook scene, everything gently alive, nothing rigid, nothing theatrical. Five seconds, one simple path.",
+    "caption_en": "A breakfast fit for a king, with the brioche!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "052_b1_s7_20261228-122237_ucx.png",
+      "sha256": "181fd8f89cbe4eae66dd400acd14e008da417748d85304b38b01be95d9e6f811",
+      "gen_s": 1.98,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Light white frost rime is visible on the rim of the chilled glass."
+      ],
+      "judge_ms": 8186,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "052_b1_s8_20261228-122239_e4c.png",
+      "sha256": "a326b7224021b86e60e44a3e29a9be44aa766c760ea7d4b38f46463d122619f2",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "052_b1_s9_20261228-122241_kgc.png",
+      "sha256": "2e42d9e87bde47157bf829b850732a25aa14e161e2fd96ed6519eab447eb3a54",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "052_b1_s10_20261228-122243_6tv.png",
+      "sha256": "14ef03fabef1e32d31e4080e079e033751801958ef9d767433d9ab164ac5e624",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "052_b1_s11_20261228-122245_t8q.png",
+      "sha256": "30dc3a3d2fe0980639434bd97afd6b32a2e8479f51e017e59c7c0b643cbd55ae",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "052_b1_s12_20261228-122247_q7s.png",
+      "sha256": "8bc2ee7c671f7154382f9d1e52accd892ff0787b855e44d7ee567fe750fb6af0",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "052_b1_s13_20261228-122249_ja1.png",
+      "sha256": "7006784ab32f3ec5a68e8721be040c21437264296dfda43095a9a4c83e4c135a",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "052_b1_s14_20261228-122251_h2j.png",
+      "sha256": "0a154512a9d4c5194ec7d4e7fb71d94e92474c6726f0f943399b28ec610e57ae",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Colazione da re, con la brioche!",
+    "en": "A breakfast fit for a king, with the brioche!",
+    "duration_s": 1.9,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,900\nColazione da re, con la brioche!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,900\nA breakfast fit for a king, with the brioche!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.0121,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "052/media/052_b1_s7_20261228-122237_ucx.png"
+    },
+    "batches": 1
+  }
+}

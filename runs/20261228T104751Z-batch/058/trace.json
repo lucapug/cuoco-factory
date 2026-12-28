@@ -1,0 +1,184 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/058",
+  "record": {
+    "id": "058",
+    "recipe": "taralli",
+    "region": "puglia",
+    "course": "antipasto",
+    "key_ingredients": "ring-shaped crackers; golden",
+    "plating": "casual stack of golden rings on a rustic wooden board",
+    "hot": "cold",
+    "voice_line": "Piccoli cerchi che fanno compagnia!",
+    "components": "D: taralli, small ring-shaped crackers with a hard golden-baked crust, each a smooth closed ring around a hole; D: a casual stack of the golden rings piled on a rustic wooden board; G: a few rings resting on their sides at the foot of the stack"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: taralli, small ring-shaped crackers with a hard golden-baked crust, each a smooth closed ring around a hole; a casual stack of the golden rings piled on a rustic wooden board; a few rings resting on their sides at the foot of the stack. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "taralli, small ring-shaped crackers with a hard golden-baked crust, each a smooth closed ring around a hole",
+      "a casual stack of the golden rings piled on a rustic wooden board"
+    ],
+    "garnish": [
+      "a few rings resting on their sides at the foot of the stack"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "glazed donuts, donut sprinkles, bagels, onion rings, fried calamari rings, pretzels, soft bread rings",
+    "motion_prompt": "Five-second flat 2d cutout animation, a softly painted storybook scene. Open on a close-up of the golden taralli stacked on the rustic wooden board. In one simple path, the camera pulls back gently, letting the board settle into a wider painted tabletop view. As the frame widens, the paper-cutout nonna walks in lightly from the side, her flat shape swaying with easy loose steps, and stops beside the stack. She settles into a gentle, living bow \u2014 a soft dip of shoulders and head, hands folded \u2014 the little nod still breathing through the final frame. Keep everything moving: a subtle sway, a tiny bob, flat sliding moves, paper-cutout energy; no holds, nothing static, never a theatrical flourish.",
+    "caption_en": "Little rings that keep you company!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "058_b1_s7_20261228-122415_50y.png",
+      "sha256": "aa502b1ae99e383699fe8d6bbd8c83aeba551f9f669ffce2024d2cbdf6e8bb4d",
+      "gen_s": 1.99,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Garnish is present: several taralli rings are resting on their sides at the foot of the stack."
+      ],
+      "judge_ms": 8922,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "058_b1_s8_20261228-122417_rro.png",
+      "sha256": "a0ac7f8862aa052d674c991a795d893cbe97617a57a3d4c36399a68cb3b132d6",
+      "gen_s": 1.96,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "058_b1_s9_20261228-122419_3de.png",
+      "sha256": "f653b0bb7bf6795cce7056d0df4c81a965e3d05dbaaf9d014f33d25dd176266f",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "058_b1_s10_20261228-122421_5c2.png",
+      "sha256": "832e8e90fa513afdd4dae395a941cc5b0cf9226c6c541e17f625422d444a5f26",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "058_b1_s11_20261228-122423_95g.png",
+      "sha256": "c552169759738fa60ab67ef86d0e551e892871b1c24cf854f935041e3bee851c",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "058_b1_s12_20261228-122425_yu5.png",
+      "sha256": "385659026d9f86b7a8d11c31a61caf7efcaa7a4fb8b48c3b70829a7761f85b6c",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "058_b1_s13_20261228-122427_yh7.png",
+      "sha256": "837bae06d97f16626cc52493140ed4255d8315b4fb5da843bbdbbfb761e5ff47",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "058_b1_s14_20261228-122429_94v.png",
+      "sha256": "f0661098be872037d30ffb13d0c8d9aabd1cd61e9269fa3044aeca39ef73d179",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Piccoli cerchi che fanno compagnia!",
+    "en": "Little rings that keep you company!",
+    "duration_s": 1.85,
+    "srt_it": "1\n00:00:00,000 --> 00:00:01,850\nPiccoli cerchi che fanno compagnia!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:01,850\nLittle rings that keep you company!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "058/media/058_b1_s7_20261228-122415_50y.png"
+    },
+    "batches": 1
+  }
+}

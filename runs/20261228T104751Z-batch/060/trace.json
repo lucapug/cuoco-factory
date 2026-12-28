@@ -1,0 +1,194 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/060",
+  "record": {
+    "id": "060",
+    "recipe": "risi e bisi",
+    "region": "veneto",
+    "course": "primo",
+    "key_ingredients": "rice; fresh green peas; creamy",
+    "plating": "creamy rice mound; bright green peas scattered through and over the top",
+    "hot": "hot",
+    "voice_line": "Il verde della primavera in tavola!",
+    "components": "D: risi e bisi, a creamy rice mound with soft glossy grains; D: bright green peas scattered through the rice; G: bright green peas dotted over the top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: risi e bisi, a creamy rice mound with soft glossy grains; bright green peas scattered through the rice; bright green peas dotted over the top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "risi e bisi, a creamy rice mound with soft glossy grains",
+      "bright green peas scattered through the rice"
+    ],
+    "garnish": [
+      "bright green peas dotted over the top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "pea pods, pea vines and flowers, edamame, saffron yellow paella",
+    "motion_prompt": "Softly painted storybook scene in flat 2d, paper-cutout energy. Open tight on the creamy rice mound, bright green peas glistening through and over the top, thin steam curling up from the hot dish. The camera pulls back in one smooth, flat slide until the plate sits full in view on the table. The flat 2d nonna enters from the side with small cutout steps, shoulders bobbing gently, shawl swaying with each step. She stops beside the dish and bows \u2014 a light, living bow, her torso easing down in a warm little bounce, a soft sway as she settles into it, the bow still breathing softly as the clip closes. Steam keeps drifting and the peas keep their gentle glint the whole time; nothing ever holds still. Five seconds, one simple path: pull back, she steps in, she bows.",
+    "caption_en": "The green of spring on the table!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "060_b1_s7_20261228-122448_51h.png",
+      "sha256": "02ac4be18e462c25f4a78c05622b53029733b84a9dc8fc270f14c6ea8d99d58f",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The rice is not creamy or glossy; it appears as dry, separate white grains rather than a creamy mound.",
+        "The bright green peas are not scattered through the rice; they are mostly piled on top and around the base, not integrated or tossed through the rice grains as required."
+      ],
+      "fix": "Change the image prompt to specify creamy, glossy rice grains with bright green peas tossed through the mound so the peas are integrated throughout the rice, not just sitting on top or surrounding it.",
+      "garnish_notes": [
+        "Bright green peas are dotted over the top (garnish present)."
+      ],
+      "judge_ms": 8469,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "060_b1_s8_20261228-122450_6yq.png",
+      "sha256": "26c7c93d689436528e8428af884503c47daa3560c5738e44afb15bc84228ea78",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The peas are dotted only on top of the rice rather than scattered through the rice as required by the defining components.",
+        "The rice appears as separate, distinct grains rather than a creamy, glossy risotto-style mound typical of risi e bisi."
+      ],
+      "fix": "Adjust the image prompt to specify creamy risotto-style rice with a glossy, soft texture formed into a mound, and ensure bright green peas are mixed throughout the body of the rice (visible within the mound), not just sprinkled on top as a garnish.",
+      "garnish_notes": [
+        "Bright green peas are dotted over the top, satisfying the garnish component."
+      ],
+      "judge_ms": 10196,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "060_b1_s9_20261228-122452_p3h.png",
+      "sha256": "6dd7ba5397e369ae766e34abe44b803e166f8d1c0a810dfefadb8accc06f52c7",
+      "gen_s": 2.0,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "bright green peas are dotted over the top of the rice mound as garnish"
+      ],
+      "judge_ms": 7697,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "060_b1_s10_20261228-122454_voz.png",
+      "sha256": "69445c7c2cfb86a7c6bce28ccb244765c13e6855fba4df9ea3ee1f62d1f7012f",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "060_b1_s11_20261228-122456_9j9.png",
+      "sha256": "9365c17502fb9eb8f12a4328f9d994c2868a41bb69168a7096ef0520f73358f9",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "060_b1_s12_20261228-122458_1tk.png",
+      "sha256": "1a37655c989b7e53ae5fc4783f9f4422bfb1c480de1fa9224a7e2279efd6d334",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "060_b1_s13_20261228-122500_25u.png",
+      "sha256": "228e6d1c274c87ec3ff01d5e34840a65b54e79b4f96b35f4f5cf864948e8d82f",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "060_b1_s14_20261228-122502_zjf.png",
+      "sha256": "8373898572c9280b541f8c56f8399ffa613ea57da1b42d40844230cca736ed8b",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il verde della primavera in tavola!",
+    "en": "The green of spring on the table!",
+    "duration_s": 4.35,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,350\nIl verde della primavera in tavola!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,350\nThe green of spring on the table!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "060/media/060_b1_s9_20261228-122452_p3h.png"
+    },
+    "batches": 1
+  }
+}

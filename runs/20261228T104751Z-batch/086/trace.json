@@ -1,0 +1,206 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/086",
+  "record": {
+    "id": "086",
+    "recipe": "casunziei",
+    "region": "trentino",
+    "course": "primo",
+    "key_ingredients": "beetroot ravioli red; poppy seeds; butter",
+    "plating": "red half-moon ravioli arranged in a rosette; pale butter glaze pooling",
+    "hot": "hot",
+    "voice_line": "Rossi come i monti al tramonto!",
+    "components": "D: casunziei, plump half-moon ravioli of deep-red beetroot pasta; D: a tight rosette of red crescents centered on the plate; D: pale golden melted butter pooling around the rosette, a glossy sheen; G: a scattering of tiny slate-blue poppy seeds over the red crescents"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: casunziei, plump half-moon ravioli of deep-red beetroot pasta; a tight rosette of red crescents centered on the plate; pale golden melted butter pooling around the rosette, a glossy sheen; a scattering of tiny slate-blue poppy seeds over the red crescents. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "casunziei, plump half-moon ravioli of deep-red beetroot pasta",
+      "a tight rosette of red crescents centered on the plate",
+      "pale golden melted butter pooling around the rosette, a glossy sheen"
+    ],
+    "garnish": [
+      "a scattering of tiny slate-blue poppy seeds over the red crescents"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "tomato sauce, red sauce, poppy flowers, poppy field, beet leaves, borscht",
+    "motion_prompt": "Five-second paper-cutout animation. The camera pulls back slowly from a close-up of the rosette of glossy red half-moon ravioli, the pale butter glaze pooling and trembling faintly, thin steam rising in flat, wavering storybook curls while the poppy seeds hold steady on top. A flat 2d nonna enters from frame right along one simple path, her apron and shoulders bobbing with a light cutout rhythm as she walks. She stops beside the plate and bows toward the dish \u2014 a small, warm, living bow, folding gently at the waist with a soft sway of her apron, then easing back up with a gentle bounce. The whole clip keeps moving in a light, hand-cut rhythm; no pose ever freezes, nothing theatrical; the last frame settles with the nonna beside the steaming rosette.",
+    "caption_en": "Red like the mountains at sunset!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "086_b1_s7_20261228-123157_w2k.png",
+      "sha256": "77097fc48711c27d3f63998ea193897f2515bd404323ec32eb3f5995899ebb84",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The ravioli are pale yellow/golden, not deep-red beetroot pasta. The rosette consists of yellow crescents, not red crescents. The center has a heap of multicolored sprinkles rather than slate-blue poppy seeds scattered over the red crescents."
+      ],
+      "fix": "Change the image prompt so the half-moon ravioli are made from deep-red beetroot pasta, forming a tight rosette of red crescents centered on the plate, with pale golden melted butter pooling around the rosette and a glossy sheen, and tiny slate-blue poppy seeds scattered over the red crescents.",
+      "garnish_notes": [
+        "Slate-blue poppy seeds are not clearly visible scattered over the crescents; instead there is a central heap of colorful sprinkles/seeds."
+      ],
+      "judge_ms": 9916,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "086_b1_s8_20261228-123159_0nj.png",
+      "sha256": "2a34a0c37bd1e163226850bb6c29e875cf2222576f4283f233621c6e8104082a",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The ravioli are pale yellow/cream, not deep-red beetroot pasta as required by the brief.",
+        "There is no visible pool of pale golden melted butter around the rosette, and the plate lacks the described glossy sheen."
+      ],
+      "fix": "Regenerate the image so the casunziei are plump half-moon ravioli made from deep-red beetroot pasta, arranged in a tight rosette of red crescents centered on the plate. Add pale golden melted butter pooling around the rosette with a visible glossy sheen. Keep the garnish as a light scattering of tiny slate-blue poppy seeds (avoid a central mound or heap).",
+      "garnish_notes": [
+        "The visible toppings appear to be reddish specks rather than slate-blue poppy seeds, and there is a dense central pile rather than a light scattering; however, garnish absence or mismatch is not a RETRY trigger on its own."
+      ],
+      "judge_ms": 11991,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "086_b1_s9_20261228-123201_c66.png",
+      "sha256": "8a10300ab6bec8da97c557f86f03052704f0b883625da8e34d57dbfc6953950b",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The casunziei are pale yellow/tan pasta, not deep-red beetroot pasta as required.",
+        "There is no tight rosette of red crescents; the half-moons are the wrong color and the dark seeds are piled in the center rather than scattered over red crescents."
+      ],
+      "fix": "Regenerate the image so the half-moon ravioli are made from deep-red beetroot pasta, arranged in a tight centered rosette, with pale golden melted butter pooling around them and a glossy sheen. Scatter tiny slate-blue poppy seeds over the red crescents as garnish.",
+      "garnish_notes": [
+        "Dark poppy seeds are visible on the dish, but they appear as a central pile rather than a scattering over red crescents, and the pasta is not beetroot-red."
+      ],
+      "judge_ms": 12165,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "086_b1_s10_20261228-123203_joo.png",
+      "sha256": "ce4da74e6cd7daab0e6ee2896ef136086cc7bfc9c34526589cf2cc59b68c3937",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "The ravioli are pale yellow/plain pasta, not deep-red beetroot pasta as required by the brief.",
+        "The ravioli are not arranged as a tight rosette of red crescents; the crescents are pale yellow while red round items sit around them instead."
+      ],
+      "fix": "Regenerate with plump half-moon ravioli made of deep-red beetroot pasta, arranged in a tight rosette of red crescents centered on the plate, with pale golden melted butter pooling around the rosette and a glossy sheen.",
+      "garnish_notes": [
+        "Tiny dark poppy seeds are scattered over the dish (garnish present)."
+      ],
+      "judge_ms": 9251,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "086_b1_s11_20261228-123205_3am.png",
+      "sha256": "e4f174f12917b5aaecad826e5b127de4ef37d137b08efb1456a8f9d5648e63fe",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The ravioli are golden/yellow rather than deep-red beetroot pasta, which is a defining component.",
+        "No pale golden melted butter is pooling around the pasta; only a glossy sheen is visible.",
+        "The scattered seeds are multi-colored, not specifically tiny slate-blue poppy seeds over the red crescents."
+      ],
+      "fix": "Change the image prompt to specify plump half-moon ravioli made of deep-red beetroot pasta, arranged in a tight rosette on the plate, with pale golden melted butter pooling around them and a glossy sheen, and a scattering of tiny slate-blue poppy seeds over the red crescents.",
+      "garnish_notes": [],
+      "judge_ms": 5794,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "086_b1_s12_20261228-123207_ir1.png",
+      "sha256": "baf9d7642b7b87db3191f810ce140a8ca3b5132376d04add930106ab36237e8d",
+      "gen_s": 2.04,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [],
+      "judge_ms": 14547,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "086_b1_s13_20261228-123209_8g6.png",
+      "sha256": "e5c9a8279c66f18c19b38468115773f20303eecae1324b62054396fdd048eaee",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "086_b1_s14_20261228-123211_rsl.png",
+      "sha256": "8a66f6d056a52542ea06b2e2b36886b8ae578f58592e5fdee3c5b6b66a301725",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Rossi come i monti al tramonto!",
+    "en": "Red like the mountains at sunset!",
+    "duration_s": 2.92,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,920\nRossi come i monti al tramonto!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,920\nRed like the mountains at sunset!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0139,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 12,
+      "path": "086/media/086_b1_s12_20261228-123207_ir1.png"
+    },
+    "batches": 1
+  }
+}

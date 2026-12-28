@@ -1,0 +1,186 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/013",
+  "record": {
+    "id": "013",
+    "recipe": "polpette al sugo",
+    "region": "campania",
+    "course": "secondo",
+    "key_ingredients": "meatballs; golden fried; red tomato sauce",
+    "plating": "three round meatballs piled in a shallow pool of red tomato sauce",
+    "hot": "hot",
+    "voice_line": "Morbida dentro, dorata fuori!",
+    "components": "D: three round polpette piled together, each with a crisp golden-brown fried crust; D: a shallow pool of glossy red tomato sauce spreading beneath and around the pile; G: fresh basil leaves scattered over the red sauce"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: three round polpette piled together, each with a crisp golden-brown fried crust; a shallow pool of glossy red tomato sauce spreading beneath and around the pile; fresh basil leaves scattered over the red sauce. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "three round polpette piled together, each with a crisp golden-brown fried crust",
+      "a shallow pool of glossy red tomato sauce spreading beneath and around the pile"
+    ],
+    "garnish": [
+      "fresh basil leaves scattered over the red sauce"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "spaghetti, pasta, noodles, meatball sub, hamburger patties, clear broth",
+    "motion_prompt": "The camera slowly pulls back from the close-up of three golden meatballs resting in a shallow pool of red tomato sauce; thin steam rises and drifts off the hot sauce, its surface carrying a gentle ripple. As the frame widens, the flat 2d nonna steps softly into view beside the dish, her shawl and skirt swaying with light paper-cutout energy, then she leans into a small, warm, living bow toward the plate \u2014 head dipping, shoulders easing, never a held pose \u2014 in flat, layered 2d auteur animation. Five seconds, one simple path: pull back, she enters, she bows.",
+    "caption_en": "Soft inside, golden outside!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "013_b1_s7_20261228-121140_ezk.png",
+      "sha256": "d8eb940e31eac869a335d1f8b5c40ac753b72d74beaa7e0c81b042032a6b57f5",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows four polpette piled together instead of the required three."
+      ],
+      "fix": "Adjust the image prompt to generate exactly three round polpette piled together (for example, two on the bottom and one on top), each with a crisp golden-brown fried crust, resting in a shallow pool of glossy red tomato sauce.",
+      "garnish_notes": [],
+      "judge_ms": 13528,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "013_b1_s8_20261228-121142_v47.png",
+      "sha256": "16348ca751884cd65a79e6952c03a1f8ae7de1b6519183544d9be688103741ea",
+      "gen_s": 1.96,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Fresh basil leaves are scattered over the red sauce."
+      ],
+      "judge_ms": 4896,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "013_b1_s9_20261228-121144_plg.png",
+      "sha256": "82831834d4f3ea77da7ba51d392cedd0f6580175c2c4dfeb4655c4799decfed5",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "013_b1_s10_20261228-121146_740.png",
+      "sha256": "04c71c881d81f76e289395d1b3feaeb4246b6e6340f146cc073c85e1414adab4",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "013_b1_s11_20261228-121148_l3v.png",
+      "sha256": "65376fea46229d03d283fbf89e6d82133751bc8a3ef83ef1401aae57da3cd7aa",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "013_b1_s12_20261228-121150_5kh.png",
+      "sha256": "5a8e48af0497a8125bbeb3b75ff4aeb62ead5a5782e1f1681df5b172855b8b38",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "013_b1_s13_20261228-121153_6iu.png",
+      "sha256": "850e1551399bc712191d62b37b67cf75ea8774d0831297fd7c4e2d3c99af4040",
+      "gen_s": 2.13,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "013_b1_s14_20261228-121155_wmu.png",
+      "sha256": "1e4f27accc38cc467b3ebc5680085f8bbbd742b060773c8db453164d31629425",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Morbida dentro, dorata fuori!",
+    "en": "Soft inside, golden outside!",
+    "duration_s": 5.3,
+    "srt_it": "1\n00:00:00,000 --> 00:00:05,300\nMorbida dentro, dorata fuori!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:05,300\nSoft inside, golden outside!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "013/media/013_b1_s8_20261228-121142_v47.png"
+    },
+    "batches": 1
+  }
+}

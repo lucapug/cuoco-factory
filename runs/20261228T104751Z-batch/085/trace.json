@@ -1,0 +1,202 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/085",
+  "record": {
+    "id": "085",
+    "recipe": "strudel di mele",
+    "region": "trentino",
+    "course": "dolce",
+    "key_ingredients": "rolled apple pastry; cinnamon; raisins",
+    "plating": "diagonal slice; spiral layers visible; diced apple filling at the cut; sugar dust",
+    "hot": "cold",
+    "voice_line": "Sottile come un velo di neve!",
+    "components": "D: a diagonal slice of strudel di mele, thin pastry rolled into a tight spiral of golden-brown layers; D: diced apples, soft and pale golden, filling the coil of pastry at the cut; G: dark wrinkled raisins studded through the apple filling; G: warm brown cinnamon flecks dotted through the apples; G: a light dusting of white icing sugar over the slice"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a diagonal slice of strudel di mele, thin pastry rolled into a tight spiral of golden-brown layers; diced apples, soft and pale golden, filling the coil of pastry at the cut; dark wrinkled raisins studded through the apple filling; warm brown cinnamon flecks dotted through the apples; a light dusting of white icing sugar over the slice. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a diagonal slice of strudel di mele, thin pastry rolled into a tight spiral of golden-brown layers",
+      "diced apples, soft and pale golden, filling the coil of pastry at the cut"
+    ],
+    "garnish": [
+      "dark wrinkled raisins studded through the apple filling",
+      "warm brown cinnamon flecks dotted through the apples",
+      "a light dusting of white icing sugar over the slice"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "apple pie, lattice pie crust, croissant, white icing glaze, ice cream, rising steam",
+    "motion_prompt": "A five-second 2D paper-cutout animation on one simple path. The shot opens tight on the strudel slice \u2014 spiral layers crisp, diced apple and raisins showing at the cut, a fine sugar dust drifting and settling. The camera pulls back slowly and steadily along a single path as the frame widens. The flat illustrated nonna shuffles in from the side edge with light cutout steps, apron and sleeves swaying, her hair bun bouncing softly. She settles beside the plate and folds into a small gentle bow that keeps breathing to the last frame \u2014 head dipping, shoulders softening, apron fluttering, arms loose \u2014 movement never stopping, never a frozen pose, never a deep theatrical curtsy. The strudel stays true to its real pastry-and-apple material throughout; the softly painted background stays calm while the scene carries its light paper motion all the way through.",
+    "caption_en": "Thin as a veil of snow!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "085_b1_s7_20261228-123140_brd.png",
+      "sha256": "a981fd3166d1c0baf30338b88221835c51b42af2c7b51d364eba383ecebbae2d",
+      "gen_s": 2.17,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows a whole uncut strudel roll, not a diagonal slice. The defining component 'a diagonal slice of strudel di mele... filling the coil of pastry at the cut' is missing because there is no cut face displaying the spiral layers and apple filling."
+      ],
+      "fix": "Change the image prompt to depict a single diagonal slice of apple strudel with the cut face visible, showing the tight spiral of thin golden-brown pastry layers and diced soft pale golden apples filling the coil at the cut.",
+      "garnish_notes": [
+        "Dark wrinkled raisins are visible studded through the apple filling."
+      ],
+      "judge_ms": 8074,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "085_b1_s8_20261228-123142_jrh.png",
+      "sha256": "df5c4bb592715bc7027754d6193b3f65a1a2deb1c4818bfc68dfac5fef8da26e",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'thin pastry rolled into a tight spiral of golden-brown layers' is not shown; the pastry appears as stacked flat layers in a rectangular block rather than a coiled spiral.",
+        "The cut face does not show apples 'filling the coil of pastry at the cut'; the diced apples sit between flat pastry sheets inside a rectangular block.",
+        "The piece is not presented as a diagonal slice; it is a straight, rectangular block."
+      ],
+      "fix": "Change the image prompt to specify a diagonal cross-section slice of rolled apple strudel, revealing a tight spiral of thin golden-brown pastry layers with diced pale golden apples visible inside the coil at the cut face.",
+      "garnish_notes": [
+        "Dark wrinkled raisins studded through the apple filling are visible.",
+        "Warm brown cinnamon flecks dotted through the apples are visible.",
+        "A light dusting of white icing sugar over the slice is visible."
+      ],
+      "judge_ms": 15441,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "085_b1_s9_20261228-123144_spn.png",
+      "sha256": "f673736975b0870b6f3c094769286ef50f095bd7c5a1ea48cfcb24f538b38f59",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows a whole strudel roll rather than a diagonal slice with a visible cut face. The brief requires 'a diagonal slice of strudel di mele' with the cut showing the spiral of pastry layers and apple filling at the cut."
+      ],
+      "fix": "Change the image prompt to specify a diagonal slice of apple strudel, with the cut face clearly visible showing the tight spiral of thin golden-brown pastry layers and the diced apple filling inside the coil at the cut.",
+      "garnish_notes": [
+        "Cinnamon flecks are not visibly present in the apple filling. A light dusting of white icing sugar is present over the strudel."
+      ],
+      "judge_ms": 10909,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "085_b1_s10_20261228-123146_oax.png",
+      "sha256": "727a4ed27c380932d407f31f4571c8ca30266177f0dbb7ca5a390c2c67d60062",
+      "gen_s": 2.02,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "All garnish components are present: dark wrinkled raisins are studded through the apple filling, warm brown cinnamon flecks are dotted through the apples, and a light dusting of white icing sugar is over the slice."
+      ],
+      "judge_ms": 8252,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "085_b1_s11_20261228-123149_2sg.png",
+      "sha256": "8837256f5f994c5599607c7fe60db075240053fd4af5994168e2fe9681e1c04b",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "085_b1_s12_20261228-123151_7w8.png",
+      "sha256": "b173655164d5f0d59516248f27379435822374cd70219958ac37c8641b521495",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "085_b1_s13_20261228-123153_pl5.png",
+      "sha256": "91d2b9df27ad661f3bffc3c746824833cbaf3dbebfa4e506dd5f58e3187ebeb9",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "085_b1_s14_20261228-123155_bm9.png",
+      "sha256": "6d0a31a2f5752bb2224b6686b458c5ed0afef12bf32195ae209e2c7b46d06d17",
+      "gen_s": 2.12,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Sottile come un velo di neve!",
+    "en": "Thin as a veil of snow!",
+    "duration_s": 4.32,
+    "srt_it": "1\n00:00:00,000 --> 00:00:04,320\nSottile come un velo di neve!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:04,320\nThin as a veil of snow!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.5,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0139,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 10,
+      "path": "085/media/085_b1_s10_20261228-123146_oax.png"
+    },
+    "batches": 1
+  }
+}

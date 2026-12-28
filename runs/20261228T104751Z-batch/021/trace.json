@@ -1,0 +1,191 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/021",
+  "record": {
+    "id": "021",
+    "recipe": "lasagne verdi",
+    "region": "emilia",
+    "course": "primo",
+    "key_ingredients": "green pasta layers; white b\u00e9chamel; red-brown rag\u00f9; golden baked top",
+    "plating": "square portion cut out; green pasta layers alternating with white and red",
+    "hot": "hot",
+    "voice_line": "Sei strati di felicit\u00e0!",
+    "components": "D: lasagne verdi, a square-cut portion of flat green pasta sheets layered in a stack with clean straight sides; D: white b\u00e9chamel and red-brown rag\u00f9 in even alternating bands between the green layers; D: a golden baked top browned across the whole surface; G: drops of melted cheese dripping onto the plate"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: lasagne verdi, a square-cut portion of flat green pasta sheets layered in a stack with clean straight sides; white b\u00e9chamel and red-brown rag\u00f9 in even alternating bands between the green layers; a golden baked top browned across the whole surface; drops of melted cheese dripping onto the plate. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "lasagne verdi, a square-cut portion of flat green pasta sheets layered in a stack with clean straight sides",
+      "white b\u00e9chamel and red-brown rag\u00f9 in even alternating bands between the green layers",
+      "a golden baked top browned across the whole surface"
+    ],
+    "garnish": [
+      "drops of melted cheese dripping onto the plate"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "pesto sauce, basil leaves, zucchini slices, cannelloni rolls, macaroni and cheese",
+    "motion_prompt": "Softly painted storybook scene, flat 2d paper-cutout animation. The camera pulls back slowly from the close-up of the lasagne slice, settling on the plated square portion; thin steam curls up from the golden baked top, and the rag\u00f9-red and b\u00e9chamel layers glisten between the green pasta sheets, which keep their true glossy material. From the side, a flat 2d nonna shuffles into frame in small cutout steps, her apron swaying, hands smoothing the apron as she comes. She stops beside the dish and gives a light, living bow \u2014 a gentle dip of head and shoulders in two small nods, like greeting a guest \u2014 then rises a little, still softly swaying, one hand resting on the apron. One simple path, gentle continuous movement all the way through, nothing static, nothing theatrical.",
+    "caption_en": "Six layers of happiness!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "021_b1_s7_20261228-121355_6h9.png",
+      "sha256": "feddd3d6aad60a605f396f19f2cdb61ee33e29a3e8bffd120bd41263dd1d687a",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "White b\u00e9chamel bands are not clearly visible between the green pasta and red-brown rag\u00f9 layers; the alternating bands appear to be only green pasta and rag\u00f9.",
+        "The stack does not have clean straight sides; the edges look uneven and irregular.",
+        "Red-brown rag\u00f9 has spilled and pooled onto the white plate around the lasagna portion, which is more than a light dusting and reads as a spill outside the dish."
+      ],
+      "fix": "Adjust the image prompt to require a square-cut stack with clean straight sides, clearly visible alternating bands of green pasta sheets, white b\u00e9chamel, and red-brown rag\u00f9, and to keep all sauce contained within the dish on the plate without pooling around the base.",
+      "garnish_notes": [
+        "No drops of melted cheese are visible on the plate (garnish component absent \u2014 PASS for garnish, but not a RETRY reason)."
+      ],
+      "judge_ms": 7926,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "021_b1_s8_20261228-121357_t95.png",
+      "sha256": "2bf25f4c7457b147f64d91928015f21c52278fd65465efea843d3d36872a5728",
+      "gen_s": 2.28,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No fix needed.",
+      "garnish_notes": [
+        "Drops of melted cheese/b\u00e9chamel are visible dripping onto the plate, matching the garnish component."
+      ],
+      "judge_ms": 15684,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "021_b1_s9_20261228-121359_2n9.png",
+      "sha256": "591e90f139900f560172355022c803e5006c7e6a2e0639fd3ad2f623a458b53b",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "021_b1_s10_20261228-121401_gof.png",
+      "sha256": "3234318dfc8621441a4b8defd6ee2902b15a4d5f04e3f9e8f81aec81f8136658",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "021_b1_s11_20261228-121403_20t.png",
+      "sha256": "c144d13230997cc88f646342685252f1af1ae3b570f359459bb455d490b273c6",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "021_b1_s12_20261228-121405_1zc.png",
+      "sha256": "a281bdc3d9ab387fd552023238ff7e50c088f3e1873a2aeda24cf2026fecf558",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "021_b1_s13_20261228-121407_72p.png",
+      "sha256": "128e709bc4c8a0deac1bd042657ee7e07a532ebd377046df982cda5aa4510eab",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "021_b1_s14_20261228-121410_9u6.png",
+      "sha256": "32a3c42b637620307905d1c3b48503c40187b680c294fc8a2c329a16df046624",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Sei strati di felicit\u00e0!",
+    "en": "Six layers of happiness!",
+    "duration_s": 6.12,
+    "srt_it": "1\n00:00:00,000 --> 00:00:06,120\nSei strati di felicit\u00e0!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:06,120\nSix layers of happiness!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.5,
+      "usd_per_hour": 1.5,
+      "usd": 0.0069
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.012,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 8,
+      "path": "021/media/021_b1_s8_20261228-121357_t95.png"
+    },
+    "batches": 1
+  }
+}

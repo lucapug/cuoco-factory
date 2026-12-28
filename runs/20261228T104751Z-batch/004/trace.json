@@ -1,0 +1,353 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/004",
+  "record": {
+    "id": "004",
+    "recipe": "suppl\u00ec al telefono",
+    "region": "lazio",
+    "course": "antipasto",
+    "key_ingredients": "rice croquette; golden fried; melted mozzarella stretch; tomato rag\u00f9 heart",
+    "plating": "cut in half; long mozzarella thread linking the two halves; red rag\u00f9 heart visible",
+    "hot": "hot",
+    "voice_line": "Il filo della mozzarella non si spezza!",
+    "components": "D: a golden-fried suppl\u00ec, an ovoid rice croquette with a crisp crumbed crust; D: the croquette cut in half, the two cut halves side by side on the plate, cut faces up; D: melted white mozzarella stretching in one long thread between the two cut halves; D: a red tomato rag\u00f9 core \u2014 a slow-cooked tomato-and-meat sauce, glossy and chunky with visible tomato and meat pieces \u2014 at the center of each cut half; G: a few golden crumbs of breading scattered on the plate beside the halves"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a golden-fried suppl\u00ec, an ovoid rice croquette with a crisp crumbed crust; the croquette cut in half, the two cut halves side by side on the plate, cut faces up; melted white mozzarella stretching in one long thread between the two cut halves; a red tomato rag\u00f9 core \u2014 a slow-cooked tomato-and-meat sauce, glossy and chunky with visible tomato and meat pieces \u2014 at the center of each cut half; a few golden crumbs of breading scattered on the plate beside the halves. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a golden-fried suppl\u00ec, an ovoid rice croquette with a crisp crumbed crust",
+      "the croquette cut in half, the two cut halves side by side on the plate, cut faces up",
+      "melted white mozzarella stretching in one long thread between the two cut halves",
+      "a red tomato rag\u00f9 core \u2014 a slow-cooked tomato-and-meat sauce, glossy and chunky with visible tomato and meat pieces \u2014 at the center of each cut half"
+    ],
+    "garnish": [
+      "a few golden crumbs of breading scattered on the plate beside the halves"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "telephone, telephone handset, phone cord, telephone wires, sushi, seaweed, meatballs",
+    "motion_prompt": "Five-second 2D paper-cutout animation, a softly painted storybook scene, flat auteur moves, never a solid 3d world. Start on the close-up of the halved suppl\u00ec: the long mozzarella thread sways faintly between the two halves, a thin curl of steam rising from the red rag\u00f9 heart. The camera pulls back smoothly and steadily as a flat cutout nonna steps into frame beside the dish, her shawl and apron swaying with each small step. She leans in and gives a light, living bow \u2014 a gentle nod of the head, a soft dip of the shoulders, one hand smoothing her apron \u2014 her outline breathing with constant small motion through to the final frame. One simple path: pull back, she arrives, she bows. Nothing theatrical, no freeze, no static hold.",
+    "caption_en": "The mozzarella thread never breaks!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "004_b1_s7_20261228-120912_b8s.png",
+      "sha256": "4b53b5c0c330d4946421951a74491c5917a22e6d75d8f40a81d843f69e883492",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Melted mozzarella is not shown stretching in one long thread between the two cut halves; it appears as separate dollops on each half.",
+        "The chunky red tomato-and-meat rag\u00f9 core is not clearly visible at the center of the left cut half; it is obscured by the mozzarella or missing from that side."
+      ],
+      "fix": "Adjust the prompt so the mozzarella forms a clear, continuous thread bridging the two halves, and make sure both cut faces reveal the glossy, chunky tomato-and-meat rag\u00f9 at their centers rather than being covered by cheese.",
+      "garnish_notes": [
+        "Golden breading crumbs are scattered on the plate beside the halves, which matches the garnish requirement."
+      ],
+      "judge_ms": 16552,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "004_b1_s8_20261228-120914_zqd.png",
+      "sha256": "146f88e1829600a148fc3cccdbde19018c1f0e28e2ded980a85497630630f93f",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "The red tomato rag\u00f9 core is not clearly visible at the center of each cut half; the red sauce appears pooled on the plate rather than inside the rice croquette halves."
+      ],
+      "fix": "Adjust the image prompt so the slow-cooked, glossy, chunky tomato-and-meat rag\u00f9 is clearly visible at the center of each cut half, with visible tomato and meat pieces, while keeping the golden-fried ovoid croquettes side by side with cut faces up and the long stretching mozzarella thread between them.",
+      "garnish_notes": [
+        "Golden breading crumbs are scattered on the plate beside the halves."
+      ],
+      "judge_ms": 9965,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "004_b1_s9_20261228-120916_9w7.png",
+      "sha256": "4ba50383bc975c96a4a46c97f2c9b060f148a3d08e56a34d2a6b6d6aaf783db8",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The items shown are not rice croquettes with a crumbed crust; they appear to be sweet fried pastries dusted with powdered sugar, not a savory golden-fried suppl\u00ec.",
+        "Only one piece is cut open; the brief requires two cut halves side by side with cut faces up, but the right piece is whole.",
+        "There is no melted white mozzarella stretching in a thread between the two halves.",
+        "The red filling is not a visible tomato-and-meat rag\u00f9 with chunky tomato and meat pieces at the center of each half; it looks like a sweet jam/cream and is only present in the cut half.",
+        "Powdered sugar is dusted on the dish, which is not a component named in the brief."
+      ],
+      "fix": "Change the image prompt to show two halves of an ovoid, golden-fried rice croquette with a crisp breadcrumb crust, placed cut faces up side by side on a plate. Add a visible melted mozzarella thread stretching between the halves, and a glossy, chunky red tomato-and-meat rag\u00f9 core at the center of each cut half. Remove the powdered sugar and whole pastry appearance; add only a few scattered golden breadcrumbs on the plate beside the halves.",
+      "garnish_notes": [],
+      "judge_ms": 8956,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "004_b1_s10_20261228-120918_zqa.png",
+      "sha256": "4235f0ee6c9c8f38b550c2e87d0293e9d37ba5a1f92a00f6d1b09cf9066bd31b",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The red tomato rag\u00f9 core is not clearly visible at the center of the left cut half; it appears mainly in the right half and as a pool on the plate rather than centered within both halves."
+      ],
+      "fix": "Adjust the image prompt so the slow-cooked, chunky tomato-and-meat rag\u00f9 is clearly centered inside both cut halves, with the melted mozzarella forming a distinct long thread between them and the sauce contained within the croquettes rather than pooling heavily on the plate.",
+      "garnish_notes": [
+        "Golden crumbs of breading are scattered on the plate beside the halves."
+      ],
+      "judge_ms": 13737,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "004_b1_s11_20261228-120920_778.png",
+      "sha256": "e23d56c63cd76161923bb4dd913d76c3c26b55111c9e64157ccc88e3b492531e",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The two suppl\u00ec are shown as whole balls, not cut in half side by side with cut faces up. There is no visible cut face revealing the interior, no melted mozzarella stretching in a thread between two halves, and no tomato rag\u00f9 core at the center of each cut half (the red sauce is only pooled beneath the whole balls on the plate)."
+      ],
+      "fix": "Regenerate the image so the suppl\u00ec is cut in half, with the two cut halves resting side by side on the plate, cut faces up. Each half should reveal a glossy, chunky tomato-and-meat rag\u00f9 core at its center, and melted white mozzarella should stretch in one long thread connecting the two cut halves. Keep the golden-fried crumbed crust exterior.",
+      "garnish_notes": [
+        "No scattered golden breading crumbs are visible on the plate beside the halves (garnish component absent)."
+      ],
+      "judge_ms": 8283,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "004_b1_s12_20261228-120922_y8k.png",
+      "sha256": "7000f2bffb22fe8de96287a6897621932a51bf49967b5b0a8a17928c22a219df",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The two suppl\u00ec are shown whole as round balls, not cut in half with the two cut halves side by side and cut faces up",
+        "There is no stretched melted mozzarella thread between the halves because they are not cut open",
+        "No red tomato-and-meat rag\u00f9 core is visible at the center of each half",
+        "Breadcrumbs are spilled in a visible heap on the wooden table outside the plate, which violates the must-not-show rule for loose ingredients outside the dish"
+      ],
+      "fix": "Change the image prompt to show the suppl\u00ec cut in half lengthwise, with the two halves placed side by side on the plate cut faces up. Include one long stretched melted mozzarella thread connecting the two halves, and show a glossy, chunky tomato-and-meat rag\u00f9 core visible in the center of each cut half. Remove all loose crumbs or spills from the table surface outside the plate; if crumbs are included, keep them only as a few golden crumbs scattered on the plate rim beside the halves.",
+      "garnish_notes": [
+        "No garnish crumbs are visible on the plate beside the halves (only on the table outside, which is a violation)."
+      ],
+      "judge_ms": 7258,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "004_b1_s13_20261228-120924_8gc.png",
+      "sha256": "9c471662f96076eacb7b74fa6dc7fc5ab6c3cf0a8cb55b5105a74f0b85b2df3d",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "The croquette on the left is a whole round ball, not cut in half with its cut face up. The brief requires two cut halves side by side, both showing cut faces.",
+        "There is no melted white mozzarella stretching in a thread between the two halves.",
+        "The red tomato rag\u00f9 core is visible in only one half; since the left piece is whole, its core cannot be seen, so the requirement for a rag\u00f9 core in each cut half is not met.",
+        "There appear to be loose crumbs/powder spilled on the wooden table outside the plate, which may violate the 'nothing spilled outside the dish' rule if they are more than a light dusting right around the dish."
+      ],
+      "fix": "Change the image prompt to show the single suppl\u00ec cut cleanly into two halves, placed side by side on the plate with both cut faces facing up. Add a visible long thread of melted white mozzarella connecting the two halves. Ensure both cut faces reveal a glossy, chunky red tomato-and-meat rag\u00f9 core in the center. Keep breading crumbs only on the plate, not scattered on the table surface.",
+      "garnish_notes": [
+        "Some crumbs or powder are scattered on the plate and table; if intended as the breadcrumb garnish, they appear more white/powdery than golden and are partly outside the dish."
+      ],
+      "judge_ms": 13456,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "004_b1_s14_20261228-120926_ky3.png",
+      "sha256": "70a822ca25b20c632fddd9799fac80cee07252e30b9aa77513ebafb50da7d0a7",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "The croquettes are not clearly shown as cut in half with the cut faces facing up; the interior rice and the cut surfaces are not visible, only the golden exterior crust is shown.",
+        "The tomato rag\u00f9 is not at the center of each cut half; it is pooled as a sauce on the plate beneath and around the croquettes rather than visible as a core inside the rice croquettes."
+      ],
+      "fix": "Revise the image prompt to show one golden-fried rice croquette cut cleanly in half, with the two halves placed side by side on the plate and the cut faces upward so the rice interior and the tomato-and-meat rag\u00f9 core are visible at the center of each half; include a long thread of melted white mozzarella stretching between the two cut faces. Keep the golden breadcrumb crumbs as a light garnish on the plate beside the halves.",
+      "garnish_notes": [
+        "Some golden breadcrumb crumbs are visible on the plate rim and lightly on the table around the plate (light dusting, not a heap)."
+      ],
+      "judge_ms": 9926,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "004_b2_s15_20261228-125335_q90.png",
+      "sha256": "3d11477af0be2fecfe7285dae70a8bc95c36487d95a47c93e1a38b30650a2500",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "One suppl\u00ec is shown whole/intact rather than cut in half; the image has one whole croquette and one broken-open piece instead of two cut halves side by side with cut faces up.",
+        "There is no long melted mozzarella thread stretching between two cut halves\u2014the cheese is simply oozing from the broken piece.",
+        "The red tomato rag\u00f9 core is visible in only one piece, not at the center of each cut half as required."
+      ],
+      "fix": "Regenerate the image so the suppl\u00ec is cut cleanly in half and the two halves are placed side by side on the plate with cut faces up. Add a visible long stretched mozzarella thread connecting the two halves, and make sure the glossy, chunky red tomato-and-meat rag\u00f9 core is clearly visible at the center of both cut halves.",
+      "garnish_notes": [
+        "No golden breadcrumbs are visibly scattered on the plate beside the halves (garnish absent, which is a pass-with-note, not a retry reason)."
+      ],
+      "judge_ms": 12422,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "004_b2_s16_20261228-125337_g0f.png",
+      "sha256": "bb4c67ff5c82b2da02bdc307f1ddbea49589c5473b3dfddf3fc81f837922f47f",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The melted mozzarella is not stretching in one long thread between the two cut halves; it appears as a mass sitting on top of the right half only.",
+        "The red tomato rag\u00f9 core is not visible at the center of each cut half; it is visible in the left half but the right half is covered by cheese rather than showing the rag\u00f9 core.",
+        "The croquettes are not clearly presented as two cut halves lying side by side with cut faces up; they look like upright, opened croquettes rather than flat cut halves."
+      ],
+      "fix": "Regenerate with two golden ovoid rice croquettes cut cleanly in half and placed side by side on the plate with the cut faces upward. Add a single visible thread of melted white mozzarella bridging the two cut surfaces. Ensure a glossy, chunky red tomato-and-meat rag\u00f9 is visible in the center of each cut face.",
+      "garnish_notes": [],
+      "judge_ms": 12689,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "004_b2_s17_20261228-125339_xyt.png",
+      "sha256": "f9d6e6e42e1ab7665d97bdd9239cac1886bf19adb894fbe47ab1176cf950a708",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The two halves are not shown cleanly cut side by side with cut faces up; they appear as whole cracked croquettes rather than halved pieces with flat cut surfaces facing upward.",
+        "There is no clear long thread of melted mozzarella stretching between the two halves.",
+        "The red tomato rag\u00f9 does not appear as a distinct glossy, chunky core at the center of each cut half; it looks pooled on the plate instead of inside the rice.",
+        "Bread crumbs are scattered on the wooden table outside the plate, which is a visible spill outside the dish (not merely a light dusting around the rim)."
+      ],
+      "fix": "Regenerate the image showing two clean halves of the suppl\u00ec placed cut-side up side by side on the plate, with a visible long mozzarella thread connecting them, a glossy chunky tomato-and-meat rag\u00f9 core visible at the center of each half, and no crumbs or spills on the table surface outside the plate.",
+      "garnish_notes": [
+        "Some golden breading crumbs are visible on the plate beside the halves, matching the brief's garnish component."
+      ],
+      "judge_ms": 6097,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "004_b2_s18_20261228-125341_u5v.png",
+      "sha256": "631f25cffa10e5878ab20ccb90f885a97347e6cd2c8db0d6137eccb7ad677aef",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The suppl\u00ec are shown as whole round balls, not cut in half with the two cut halves side by side and cut faces up.",
+        "There is no melted white mozzarella stretching in a long thread between two cut halves.",
+        "There is no visible red tomato-and-meat rag\u00f9 core at the center of each cut half; the red sauce is pooled on the plate instead of inside the croquettes."
+      ],
+      "fix": "Regenerate the image so the golden-fried suppl\u00ec is sliced lengthwise into two halves, placed side by side on the plate with the cut faces upward. Show melted white mozzarella stretching in one long thread between the two halves, and reveal a glossy, chunky red tomato-and-meat rag\u00f9 core in the center of each cut half. Keep the crisp crumbed crust exterior and add a few golden breading crumbs on the plate beside the halves.",
+      "garnish_notes": [
+        "Some crumbs/breading are visible on the plate beside the croquettes, which matches the brief's garnish component."
+      ],
+      "judge_ms": 6821,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "004_b2_s19_20261228-125343_yq6.png",
+      "sha256": "cb6cd06f6b0831b6238cbff9d9c9772b9992409fc4c7974dc314d1effe402b60",
+      "gen_s": 2.12,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [],
+      "judge_ms": 8790,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "004_b2_s20_20261228-125345_pt4.png",
+      "sha256": "379da735e4ae14e87d4f3195f85b0a0de6e550cce272622ed206024cf10e96d3",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "004_b2_s21_20261228-125347_t7n.png",
+      "sha256": "3cf71661f57140a8734ce0fa8dbdf70875b4fcf9faafa81a9425c9bb8d5403c3",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "004_b2_s22_20261228-125349_vz7.png",
+      "sha256": "e733e20226e8e823e2c8709e9bc9fefc7f79c294f0909cc86940d25a70d5d467",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il filo della mozzarella non si spezza!",
+    "en": "The mozzarella thread never breaks!",
+    "duration_s": 3.3,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,300\nIl filo della mozzarella non si spezza!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,300\nThe mozzarella thread never breaks!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.8,
+      "usd_per_hour": 1.5,
+      "usd": 0.0137
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0188,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 19,
+      "path": "004/media/004_b2_s19_20261228-125343_yq6.png"
+    },
+    "batches": 2
+  }
+}

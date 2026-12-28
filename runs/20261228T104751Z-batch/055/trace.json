@@ -1,0 +1,330 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/055",
+  "record": {
+    "id": "055",
+    "recipe": "tiella barese",
+    "region": "puglia",
+    "course": "secondo",
+    "key_ingredients": "layered bake; rice; potatoes; mussels",
+    "plating": "wedge cut from the bake; layered rice and potatoes; mussel half-shells on top",
+    "hot": "hot",
+    "voice_line": "Riso, patate e cozze: tutta la famiglia!",
+    "components": "D: a wedge cut from the tiella barese, a layered bake of rice, potatoes and mussels; D: the cut side showing thin slices of pale-yellow potato between layers of white rice; D: glossy black mussel half-shells set into the top, their flesh showing; G: a thin golden crust of toasted breadcrumbs over the tiella's surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a wedge cut from the tiella barese, a layered bake of rice, potatoes and mussels; the cut side showing thin slices of pale-yellow potato between layers of white rice; glossy black mussel half-shells set into the top, their flesh showing; a thin golden crust of toasted breadcrumbs over the tiella's surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a wedge cut from the tiella barese, a layered bake of rice, potatoes and mussels",
+      "the cut side showing thin slices of pale-yellow potato between layers of white rice",
+      "glossy black mussel half-shells set into the top, their flesh showing"
+    ],
+    "garnish": [
+      "a thin golden crust of toasted breadcrumbs over the tiella's surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "paella, risotto, lasagna, pasta bake, mussel soup, clams, tomato sauce",
+    "motion_prompt": "Five-second first-to-last-frame clip in a softly painted storybook style, flat 2d auteur animation. Opens on the close-up of the wedge cut from the tiella barese: layered rice and potatoes in the bake, mussel half-shells on top, thin wisps of steam curling gently upward off the hot dish. The camera pulls back in one slow, steady move, widening to reveal the rustic tabletop. As it settles, a flat 2d paper-cutout nonna enters the frame from the side in a few small, soft steps \u2014 her flat shape slides and sways like cut paper, sleeves swinging lightly. She stops beside the dish and gives a light, living bow: a small warm dip of head and shoulders, hands folding softly at her waist, apron hem fluttering as she rises partway back up. Continuous gentle life throughout \u2014 steam drifting, subtle paper-cutout sway in her outline, faint ambient drift in the painted background \u2014 never a static pose, never theatrical, nothing solid or 3d; flat moves, cutout energy, one simple path.",
+    "caption_en": "Rice, potatoes and mussels: the whole family!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "055_b1_s7_20261228-122326_oqx.png",
+      "sha256": "3cd1eead550719a4b3dd760a803f169966524c62ff581e696871b966a3ddac26",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut portion is a rectangular block rather than a wedge cut from a round tiella. The cut side does not clearly show thin slices of pale-yellow potato between layers of white rice; the visible layers look uniform and the rice is not distinguishable. The topping appears as a white dusting rather than a golden toasted breadcrumb crust (garnish issue, note only)."
+      ],
+      "fix": "Change the image prompt to specify a wedge-shaped slice from a round baked tiella, with the cut side clearly showing distinct thin pale-yellow potato slices between layers of white rice, and glossy black mussel half-shells with visible flesh set into the top surface; include a thin golden crust of toasted breadcrumbs on top.",
+      "garnish_notes": [
+        "No clear golden toasted breadcrumb crust visible; top appears to have a white dusting instead."
+      ],
+      "judge_ms": 12716,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "055_b1_s8_20261228-122328_kzf.png",
+      "sha256": "5e902860ac9051e842c4a7fd357f229d3093da66e3d6b2d4b144a391faaf3375",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component of glossy black mussel half-shells set into the top with flesh showing is missing or plainly wrong: the black glossy elements appear as dark ruffled edges around the sides/bottom of the wedge, not as half-shells set into the top with visible flesh. The cut side does not clearly show thin slices of pale-yellow potato between distinct layers of white rice; it shows a more homogeneous mix of rice with yellow chunks rather than layered potato slices."
+      ],
+      "fix": "Change the image prompt to specify a wedge cut revealing clear horizontal layers with thin pale-yellow potato slices between layers of white rice, and glossy black mussel half-shells with visible flesh embedded into the top surface beneath or among the golden toasted breadcrumb crust. Keep the breadcrumb crust on top.",
+      "garnish_notes": [
+        "Golden toasted breadcrumb crust is present on the top surface."
+      ],
+      "judge_ms": 7896,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "055_b1_s9_20261228-122330_nz8.png",
+      "sha256": "959b09a12a998ea5ebc380d0e114b88d7ec6585a7aa8de1095ae1eab62c07b0d",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut side of the wedge does not show thin slices of pale-yellow potato between layers of white rice. The cross-section displays white rice grains over a solid white base, with no distinct potato layer visible. The defining component 'layered bake of rice, potatoes and mussels' with visible potato slices is missing."
+      ],
+      "fix": "Change the image prompt to explicitly require the cut wedge to reveal thin pale-yellow potato slices layered between white rice, with glossy black mussel half-shells (flesh showing) set into the top surface, plus a golden toasted breadcrumb crust.",
+      "garnish_notes": [],
+      "judge_ms": 7734,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "055_b1_s10_20261228-122332_eft.png",
+      "sha256": "ee268147c4c631e324c07af27c869ef9123f8499cb2183aafefc875cf65dde45",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut side does not clearly show thin slices of pale-yellow potato between layers of white rice; the visible layering does not match the brief.",
+        "The mussels appear as a cluster of whole black shells piled on top rather than individual glossy black half-shells with visible flesh set into the top surface."
+      ],
+      "fix": "Adjust the image prompt to show a cross-section with distinct thin pale-yellow potato slices interleaved with white rice layers, and place individual glossy black mussel half-shells with visible flesh embedded into the top surface rather than piled in a heap.",
+      "garnish_notes": [
+        "Thin golden crust of toasted breadcrumbs is present on the surface."
+      ],
+      "judge_ms": 8174,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "055_b1_s11_20261228-122334_k4i.png",
+      "sha256": "41a05baffb84901c149d9b9de0969fbcad2294bb85e4c3ea5c8a140799ee7950",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut side of the wedge does not show thin slices of pale-yellow potato between layers of white rice; the interior appears to be white rice only. Glossy black mussel half-shells set into the top with their flesh showing are missing entirely."
+      ],
+      "fix": "Change the image prompt to require a wedge cross-section showing distinct alternating layers of white rice and thin pale-yellow potato slices, with glossy black mussel half-shells nestled into the top layer showing their flesh, all topped with a golden toasted breadcrumb crust.",
+      "garnish_notes": [
+        "A golden crust of toasted breadcrumbs is present on the top surface."
+      ],
+      "judge_ms": 7119,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "055_b1_s12_20261228-122336_wme.png",
+      "sha256": "fc6804de148c89bee0d542f340ea0fc66b4925b1be58b20d2ca80ad663b4547c",
+      "gen_s": 2.14,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut side of the wedge does not clearly show thin slices of pale-yellow potato between layers of white rice; the interior appears to be mostly uniform white rice without distinct potato layering. The glossy black mussel half-shells are present on top, but the brief also requires their flesh to be showing, which is not clearly visible."
+      ],
+      "fix": "Adjust the image prompt to explicitly require a cross-section that clearly reveals alternating layers of white rice and thin pale-yellow potato slices, with glossy black mussel half-shells set into the top surface and their flesh visible.",
+      "garnish_notes": [
+        "A thin golden crust of toasted breadcrumbs is present over the top surface."
+      ],
+      "judge_ms": 9201,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "055_b1_s13_20261228-122338_b1v.png",
+      "sha256": "41f1b7f48773a12fe5885b75a7bf8202f85f5be076cb7a8d2f33e322bf4757b0",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut side does not clearly show thin slices of pale-yellow potato between layers of white rice; the yellow component appears as a bottom crust or crumbly base rather than interspersed potato slices within the rice layers.",
+        "The slice is a rectangular block rather than a wedge-shaped cut from the tiella."
+      ],
+      "fix": "Adjust the image prompt to depict a wedge-shaped slice with a visible cut side where thin pale-yellow potato slices are clearly layered between white rice layers, topped with glossy black mussel half-shells set into the surface.",
+      "garnish_notes": [
+        "No thin golden crust of toasted breadcrumbs is visible on the tiella's surface."
+      ],
+      "judge_ms": 14218,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "055_b1_s14_20261228-122340_nw8.png",
+      "sha256": "8f96deb195e27c1f55c37dc1b45eb32a207e8ad55eb76fc10e7ef640460e9f8c",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut side does not show thin slices of pale-yellow potato between layers of white rice as required. The visible layers are white rice at the bottom, mussels in the middle, and a thick white top layer, but no distinct rice-and-potato layering with potato slices between rice layers.",
+        "The mussels are set along the side edge rather than clearly nestled into the top surface of the dish."
+      ],
+      "fix": "Adjust the image prompt to show a wedge cut from tiella barese with a clear cross-section of thin pale-yellow potato slices layered between white rice, glossy black mussel half-shells set into the top surface with their flesh visible, and a golden toasted breadcrumb crust on top.",
+      "garnish_notes": [
+        "The thin golden crust of toasted breadcrumbs is present on the surface."
+      ],
+      "judge_ms": 10641,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "055_b2_s15_20261228-125623_lg6.png",
+      "sha256": "3aee974c6195bd2c6cf1e43d66a3f6133d6bb951b65e62e3f3dde2ff343132f0",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The cut side does not clearly show thin slices of pale-yellow potato between layers of white rice, as required by the defining components. Only white rice is visible in the cross-section; potato slices are missing or not discernible."
+      ],
+      "fix": "Adjust the image prompt so the cut face of the wedge shows distinct thin pale-yellow potato slices interleaved with white rice layers, while keeping the glossy black mussel half-shells on top and the golden breadcrumb crust.",
+      "garnish_notes": [],
+      "judge_ms": 8822,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "055_b2_s16_20261228-125625_8qr.png",
+      "sha256": "6f8d388dbbfd8018b658fb9f787522c945efdfb6ffab9fa371514c19d56cbbb3",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Mussel half-shells are scattered around the base/front of the wedge on the plate rather than set into the top with their flesh showing",
+        "The cut side does not clearly reveal thin slices of pale-yellow potato between layers of white rice; it appears to be mostly white rice",
+        "The cluster of mussels on the plate around the wedge is a visible heap/spill of an ingredient outside the dish itself"
+      ],
+      "fix": "Adjust the image prompt so the wedge shows distinct layers of white rice with visible thin pale-yellow potato slices between them in the cross-section; place glossy black mussel half-shells embedded in the top golden surface with flesh visible; remove loose mussels from the plate surface so nothing edible sits outside the wedge.",
+      "garnish_notes": [
+        "Thin golden crust of toasted breadcrumbs is present on the top surface."
+      ],
+      "judge_ms": 7058,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "055_b2_s17_20261228-125627_gb4.png",
+      "sha256": "b766e514c052a883297f7e18f14ed98b314aba9cb36d51e2f3f5dc36c13914b9",
+      "gen_s": 1.98,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "The golden crust of toasted breadcrumbs is present on the top surface of the tiella wedge."
+      ],
+      "judge_ms": 7428,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "055_b2_s18_20261228-125629_wb4.png",
+      "sha256": "7f3d68668d3e5dfd1425859867f4eb93a886d0eef364ee614223f9bf3f97ae4c",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "055_b2_s19_20261228-125631_wjs.png",
+      "sha256": "2080ad4fd7d6a09911bf187f58a427d4e80825f804e66192a9b884f801f66c2a",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "055_b2_s20_20261228-125633_ha2.png",
+      "sha256": "db911a731addce18d2df9337339181655458e870ccb5c8019943ddec9072cea3",
+      "gen_s": 2.01,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "055_b2_s21_20261228-125636_iak.png",
+      "sha256": "3729520071b3953c599feb9cab212d8e47502a1a06bae14da6f6aa12ac075ab2",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "055_b2_s22_20261228-125638_9ro.png",
+      "sha256": "ece68c80e6e3afce9e7b3568274cd18d039647599c1ba15499208f15fda3b93b",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Riso, patate e cozze: tutta la famiglia!",
+    "en": "Rice, potatoes and mussels: the whole family!",
+    "duration_s": 3.0,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,000\nRiso, patate e cozze: tutta la famiglia!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,000\nRice, potatoes and mussels: the whole family!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.7,
+      "usd_per_hour": 1.5,
+      "usd": 0.0136
+    },
+    {
+      "item": "voice Job mrbyep (one of 25 lines)",
+      "seconds": 8.8,
+      "usd_per_hour": 2.189,
+      "usd": 0.0053
+    }
+  ],
+  "gpu_total_usd": 0.019,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 17,
+      "path": "055/media/055_b2_s17_20261228-125627_gb4.png"
+    },
+    "batches": 2
+  }
+}

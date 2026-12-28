@@ -1,0 +1,471 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/010",
+  "record": {
+    "id": "010",
+    "recipe": "spaghetti alle vongole",
+    "region": "campania",
+    "course": "primo",
+    "key_ingredients": "clams in shells; white wine; parsley; glossy light broth; no tomato",
+    "plating": "wide shallow bowl; open clam shells standing in glossy broth; parsley scattered",
+    "hot": "hot",
+    "voice_line": "Le aperte restano, le chiuse vanno fuori!",
+    "components": "D: spaghetti alle vongole, long thin strands twirled in a wide shallow bowl; D: open clams with rough beige shells standing upright in the broth, the flesh in view; D: a glossy light white-wine broth pooled around the strands; G: chopped green parsley scattered over the top"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: spaghetti alle vongole, long thin strands twirled in a wide shallow bowl; open clams with rough beige shells standing upright in the broth, the flesh in view; a glossy light white-wine broth pooled around the strands; chopped green parsley scattered over the top. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "spaghetti alle vongole, long thin strands twirled in a wide shallow bowl",
+      "open clams with rough beige shells standing upright in the broth, the flesh in view",
+      "a glossy light white-wine broth pooled around the strands"
+    ],
+    "garnish": [
+      "chopped green parsley scattered over the top"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "tomato sauce, red sauce, mussels, shrimp, grated cheese, wine glasses",
+    "motion_prompt": "Five-second first-to-last-frame animation. The camera pulls back slowly from the close-up of the wide shallow bowl: the glossy light broth shimmers and ripples, thin steam curls up from the hot pasta, the open clam shells rock gently where they stand, and scattered parsley leaves flutter and settle. A flat 2d nonna steps into frame from the side with light paper-cutout hops, apron and sleeves swinging with each step, then folds into a small, lively bow \u2014 a soft dip forward and a little bounce back up, never frozen, ending in a gentle sway beside the dish. Flat storybook movement, auteur 2d animation energy, no 3d depth, one simple path from close-up to her bow.",
+    "caption_en": "The ones that open stay, the closed ones go out!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "010_b1_s7_20261228-121051_84c.png",
+      "sha256": "2ee4d69960ce5a535ecb87b24f6951074efe8b5fff454a58ca02cab6cbe42092",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Loose chopped green herbs spilled outside the dish on the wooden table surface (visible in the bottom-left and bottom-right areas). The brief states everything edible must be served in the dish, and a visible spill outside the dish is a Must-not-show violation."
+      ],
+      "fix": "Regenerate the image so that all garnish and ingredients remain contained within the bowl; remove any scattered herbs or other loose edible bits from the table surface outside the dish.",
+      "garnish_notes": [
+        "Chopped green parsley is present and scattered over the top of the dish."
+      ],
+      "judge_ms": 13775,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "010_b1_s8_20261228-121053_u3q.png",
+      "sha256": "808931b1bced81a353afab6e6d7bb870a9edcc8b5f1ce68c987e41ba69004b50",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: open clams with rough beige shells standing upright in the broth with flesh in view are not present. The image shows spaghetti in broth but no clams at all."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright among the twirled spaghetti strands, with the clam flesh visible, sitting in the glossy white-wine broth. Keep the wide shallow bowl and long thin strands.",
+      "garnish_notes": [
+        "Parsley is present as a compact central cluster rather than scattered over the top."
+      ],
+      "judge_ms": 7260,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "010_b1_s9_20261228-121055_rvj.png",
+      "sha256": "23d7c0e4aa1b3e30367ba1620abbc468749f9e7ef885543c6701ca619ca17048",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clams with rough beige shells standing upright in the broth, and no clam flesh is visible. Spaghetti alle vongole cannot be illustrated without the clams."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the glossy light broth, with the clam flesh visible, nestled among the twirled spaghetti strands.",
+      "garnish_notes": [
+        "Chopped green parsley is scattered over the top of the dish."
+      ],
+      "judge_ms": 6804,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "010_b1_s10_20261228-121057_5ze.png",
+      "sha256": "1cd8ef1b91b80ad456835b177485a6592dbdbe03bb71828c12ab1dc1fe3a6b21",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clams with rough beige shells standing upright in the broth are visible; the dish shows only pasta and broth.",
+        "Must not show violation: chopped green herbs are spilled on the wooden table surface outside the bowl; all edible ingredients must be contained within the dish."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the glossy white-wine broth among the twirled spaghetti strands, with the clam flesh visible. Remove the scattered green herbs from the wooden surface around the bowl so nothing edible sits outside the dish.",
+      "garnish_notes": [
+        "Chopped green parsley is scattered over the top of the pasta."
+      ],
+      "judge_ms": 5915,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "010_b1_s11_20261228-121059_g3y.png",
+      "sha256": "f3d4980284b1d2d412b8a708ca82b7d8a1f2fd9775eaa50f66b748633fed81ad",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: no open clams with rough beige shells standing upright in the broth with flesh visible.",
+        "Bowl appears deep rather than wide and shallow as specified.",
+        "Must not show violation: a heap of green herbs is spilled/heaped outside the dish on the table in the bottom right."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the broth so the flesh is visible; render the pasta in a wide shallow bowl instead of a deep one; remove the pile of green herbs from the table surface outside the dish, keeping garnish only scattered on top of the pasta.",
+      "garnish_notes": [
+        "Chopped green parsley is scattered on top of the pasta."
+      ],
+      "judge_ms": 6264,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "010_b1_s12_20261228-121101_xkc.png",
+      "sha256": "a98d58f078082f9898c420705110e9f5c3870f0451adae01bb9d925680bc6da9",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clams with rough beige shells standing upright in the broth with the flesh in view are present anywhere in the dish. The image shows plain pasta strands without vongole.",
+        "Must-not-show violation: loose green herb pieces are visible spilled on the wooden table surface outside the bowl (bottom left and around the base).",
+        "The bowl appears deep rather than the specified wide shallow bowl."
+      ],
+      "fix": "Regenerate the image so that open clams with rough beige shells stand upright in the glossy light white-wine broth among the twirled long thin spaghetti strands, all served in a wide shallow bowl. Remove all loose herbs and ingredients from the table surface outside the dish.",
+      "garnish_notes": [
+        "The green topping on the pasta appears to be whole leaves or larger sprigs rather than finely chopped green parsley scattered over the top; if retained, specify finely chopped parsley."
+      ],
+      "judge_ms": 8127,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "010_b1_s13_20261228-121103_sr6.png",
+      "sha256": "4de617283c6fd93c757e0aac88708bb3c4841455654e583653270be05ac558bb",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: open clams with rough beige shells standing upright in the broth with the flesh in view. The image shows spaghetti with parsley but no clams at all, so it does not depict spaghetti alle vongole."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the glossy white-wine broth among the twirled spaghetti strands, with the clam flesh visible.",
+      "garnish_notes": [
+        "chopped green parsley scattered over the top"
+      ],
+      "judge_ms": 6551,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "010_b1_s14_20261228-121106_3u8.png",
+      "sha256": "8ccf6d58fb4ff4201708a882006ee48666bbc06e509205ddd7e21b58b718d74f",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: no open clams with rough beige shells standing upright in the broth are visible, and no clam flesh is shown. The image depicts plain spaghetti in broth rather than spaghetti alle vongole."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the broth, with the clam flesh in view, integrated among the twirled spaghetti strands in the wide shallow bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is scattered over the top."
+      ],
+      "judge_ms": 8238,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "010_b2_s15_20261228-125351_1zd.png",
+      "sha256": "e7d99fe4e37dee8a61d53c7e2a23bd2dc7c1892a48da993ca51fb536ffef0a09",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clams with rough beige shells standing upright in the broth with the flesh in view; the image shows only spaghetti in broth with green garnish.",
+        "Possible must-not-show violation: chopped green herbs appear scattered on the wooden surface outside the bowl (a spill/heap outside the dish), rather than being contained as garnish on the dish itself."
+      ],
+      "fix": "Regenerate the image so the wide shallow bowl contains long thin spaghetti twirled in a glossy light broth, with open clams (rough beige shells, upright, flesh visible) nestled among the strands. Keep chopped green parsley only as a garnish scattered on top of the dish, and remove any loose herbs spilled onto the table outside the bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is present on top of the dish."
+      ],
+      "judge_ms": 11647,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "010_b2_s16_20261228-125353_qcj.png",
+      "sha256": "e1481ae679f3823cf621fad459852895656236cacbe2a249abd24b72f660ec11",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: open clams with rough beige shells standing upright in the broth, the flesh in view. No clams are visible anywhere in the dish."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the broth, with the clam flesh visible, nestled among the spaghetti strands.",
+      "garnish_notes": [
+        "Chopped green parsley is present scattered over the top."
+      ],
+      "judge_ms": 9125,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "010_b2_s17_20261228-125355_qiu.png",
+      "sha256": "7ed7b29a0340ee4b088af28b8c056f1275aa11a3d0cac6213b27faadb1cd8459",
+      "gen_s": 2.13,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clams with rough beige shells standing upright in the broth, and no clam flesh is visible. The image shows only spaghetti in broth with herbs.",
+        "Must-not-show violation: loose chopped green herbs are spilled in visible clumps on the wooden table outside the bowl (not just a light dusting around the rim)."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the broth so the flesh is visible, and remove the spilled herb pieces from the table outside the bowl so all edible elements remain inside the dish.",
+      "garnish_notes": [
+        "Chopped green parsley is scattered over the top of the pasta."
+      ],
+      "judge_ms": 6902,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "010_b2_s18_20261228-125357_9y0.png",
+      "sha256": "3e22e98b72dec13f9ff2b7fb100fac910967992653d4e7b603104c5bcf6e6a0c",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: open clams with rough beige shells standing upright in the broth with the flesh in view. The image shows spaghetti in broth but no vongole (clams) at all, which is the essential element of spaghetti alle vongole."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the glossy light white-wine broth, with visible clam flesh, twirled among the long thin spaghetti strands in the wide shallow bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is present and scattered over the top (prominently), so the garnish component is satisfied."
+      ],
+      "judge_ms": 9460,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "010_b2_s19_20261228-125400_tmt.png",
+      "sha256": "e6304c31703a938999d0d20ce86b360ef06012c4e6e1010aec37c2eb3a865209",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: open clams with rough beige shells standing upright in the broth, the flesh in view. The image shows pasta and broth with parsley, but no clams are present at all."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the broth among the twirled strands, with the clam flesh clearly visible.",
+      "garnish_notes": [
+        "chopped green parsley scattered over the top is present"
+      ],
+      "judge_ms": 4408,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "010_b2_s20_20261228-125402_6af.png",
+      "sha256": "653edbd3cc7821e22523b03e7b5f5f29a8f81468ebfd2696739b48ae49f27fec",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clams with rough beige shells are visible standing upright in the broth, and no clam flesh is in view. Spaghetti alle vongole requires clams as a core ingredient, and the image shows only pasta, broth, and parsley."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the glossy light white-wine broth, with the clam flesh visible, nestled among the long thin spaghetti strands in a wide shallow bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is scattered over the top."
+      ],
+      "judge_ms": 8890,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "010_b2_s21_20261228-125404_ixb.png",
+      "sha256": "b35c61d11d585dc633be3e2df3cee87b3d2f6b4e7fc2e900b3559f0c443703fe",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: open clams with rough beige shells standing upright in the broth, with the flesh in view. No clams or shells are visible anywhere in the dish."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the broth, nestled among the long thin spaghetti strands, with the clam flesh visible. Keep the glossy light white-wine broth pooled around the strands and the chopped green parsley scattered over the top. Remove any loose parsley sprigs from the table outside the bowl so all edible elements remain inside the dish.",
+      "garnish_notes": [
+        "Chopped green parsley is present on top of the pasta."
+      ],
+      "judge_ms": 9093,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "010_b2_s22_20261228-125406_mx0.png",
+      "sha256": "55fed9ad8a53ff4301c7aa3e9fd4026c4de5c24a2aea7f22250cef74ceecca41",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "No clams are visible in the dish. The defining component 'open clams with rough beige shells standing upright in the broth, the flesh in view' is completely missing.",
+        "There appear to be loose green herbs/spillage on the wooden surface outside the bowl to the right, which violates the 'must not show loose ingredients spilled outside the dish' rule."
+      ],
+      "fix": "Add open clams with rough beige shells standing upright in the broth, with clam flesh visible, integrated among the pasta strands. Remove any loose herbs or ingredients from the table/surface outside the bowl so everything edible is served inside the dish.",
+      "garnish_notes": [
+        "Chopped green parsley is present scattered over the top."
+      ],
+      "judge_ms": 4881,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "010_b3_s23_20261228-130932_6j4.png",
+      "sha256": "eca2507a10481be1ce43f505342444f241133404eb4451f5d6c94805f26e4c2c",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: no open clams with rough beige shells standing upright in the broth with flesh visible are present; the dish appears to be plain spaghetti.",
+        "Must-not-show violation: chopped green herbs are spilled on the wooden table outside the bowl (visible in the lower-left area), which is not allowed.",
+        "The bowl appears deep rather than a wide shallow bowl as specified."
+      ],
+      "fix": "Add visible open clams with rough beige shells standing upright in the broth so the flesh is in view, nestled among the long thin spaghetti strands. Ensure a glossy light white-wine broth pools around the strands. Use a wide shallow bowl instead of a deep one. Keep the chopped parsley only as a garnish scattered on top of the dish, and remove all loose herb pieces from the table surface outside the bowl.",
+      "garnish_notes": [
+        "Chopped green parsley is present on top of the dish (as a central pile rather than scattered), but additional chopped herbs are spilled on the table outside the bowl."
+      ],
+      "judge_ms": 11530,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "010_b3_s24_20261228-130934_63q.png",
+      "sha256": "a8b30998c8e9c7aa91c3c73767afe756a791769eae5fc66ce5278e642da8860a",
+      "gen_s": 2.1,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "chopped green parsley scattered over the top"
+      ],
+      "judge_ms": 9650,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "010_b3_s25_20261228-130936_fne.png",
+      "sha256": "b9e1270eb77b38e1c2027577b4d52a77c7b9ed9efd90f7aec84713bb2926ad0f",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "010_b3_s26_20261228-130938_tl2.png",
+      "sha256": "2853e4aa53e6a568c46c2e50d5385b80bde3c1accb3c12ccb126765701702fa3",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "010_b3_s27_20261228-130940_i4z.png",
+      "sha256": "b61ae305bce62fb0a359e453686f48fc0da60252a50103ec3cc37ae0b5798873",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "010_b3_s28_20261228-130942_jnn.png",
+      "sha256": "b67e79c50d182804ff2b3ec58c2ebe3b546577ace71d5b17a0d1cf341e6a7802",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "010_b3_s29_20261228-130944_1w9.png",
+      "sha256": "3639141aaf05785f942cbef71647c7cd96e54f97bbc306cfcba46adb6414506e",
+      "gen_s": 2.11,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "010_b3_s30_20261228-130946_vr4.png",
+      "sha256": "0dcacda475b2e9c2902a3a26b96afe6a34ed92400bb6a8ada4a9338b199909ad",
+      "gen_s": 2.16,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Le aperte restano, le chiuse vanno fuori!",
+    "en": "The ones that open stay, the closed ones go out!",
+    "duration_s": 2.55,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,550\nLe aperte restano, le chiuse vanno fuori!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,550\nThe ones that open stay, the closed ones go out!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 49.4,
+      "usd_per_hour": 1.5,
+      "usd": 0.0206
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0257,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 24,
+      "path": "010/media/010_b3_s24_20261228-130934_63q.png"
+    },
+    "batches": 3
+  }
+}

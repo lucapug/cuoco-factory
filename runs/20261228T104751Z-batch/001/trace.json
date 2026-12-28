@@ -1,0 +1,185 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/001",
+  "record": {
+    "id": "001",
+    "recipe": "carbonara",
+    "region": "lazio",
+    "course": "primo",
+    "key_ingredients": "guanciale; egg yolk; pecorino romano; black pepper; glossy creamy yellow sauce; no cream",
+    "plating": "twirled pasta mound; glossy yellow sheen; crisp guanciale crown on top",
+    "hot": "hot",
+    "voice_line": "Mai la panna nella carbonara. \u00c8 vietato!",
+    "components": "D: a twirled mound of carbonara pasta strands; D: a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand; D: a crown of crisp guanciale on top, rosy-red flecked with gold; G: a fine dusting of black pepper over the yellow surface"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a twirled mound of carbonara pasta strands; a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand; a crown of crisp guanciale on top, rosy-red flecked with gold; a fine dusting of black pepper over the yellow surface. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a twirled mound of carbonara pasta strands",
+      "a glossy creamy yellow egg-yolk and pecorino sauce sheening every strand",
+      "a crown of crisp guanciale on top, rosy-red flecked with gold"
+    ],
+    "garnish": [
+      "a fine dusting of black pepper over the yellow surface"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "cream sauce, white sauce, alfredo, green peas, mushrooms, parsley",
+    "motion_prompt": "Flat 2d cutout animation, storybook scene, five seconds, one simple path. From the opening close-up of the twirled pasta mound \u2014 glossy yellow sauce glinting, crisp guanciale crown on top \u2014 thin ribbons of steam rise and drift like cut paper, since the dish is served hot. The camera pulls back in a single smooth easing move to a wider tabletop view; the sheen keeps shimmering softly as the frame widens. The flat 2d nonna enters from frame left with a light, bouncy paper-cutout walk, tiny steps, swaying shoulders, never still. She stops beside the steaming plate, one small pause, then bows gently toward the dish \u2014 a soft dip of head and shoulders that settles and breathes, an easy rise, never a deep theatrical curtsy, never a frozen pose. One hand makes a tiny presenting gesture over the plate. Steam keeps drifting and her outline keeps a faint living sway to the very end, so the clip closes on her settled bow beside the hot pasta mound.",
+    "caption_en": "Never cream in carbonara. It's forbidden!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "001_b1_s7_20261228-120203_afw.png",
+      "sha256": "fad671ad29274fbfffb03187160433c37e92ac6a8e31bfc59d3efd4a760060c3",
+      "gen_s": 5.8,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "The specified fine dusting of black pepper over the yellow surface is not visible; the white topping and rim dusting appear to be grated cheese rather than black pepper."
+      ],
+      "judge_ms": 13394,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "001_b1_s8_20261228-120205_4gd.png",
+      "sha256": "240dc5921a0ae60f986696014561595b36f73630556759b5e70aaf18b5c90086",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "001_b1_s9_20261228-120207_api.png",
+      "sha256": "08a2f5467d74c58809b68f8ea26a75df0dbff1278db18a643ac0494196d7de57",
+      "gen_s": 2.1,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "001_b1_s10_20261228-120209_8ny.png",
+      "sha256": "d9680fd6b36b1c8be5d59d1cd622cbbdbfe783364be126f9ae340c12d4ccb429",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "001_b1_s11_20261228-120211_k46.png",
+      "sha256": "bfc05186856f75b6bc9917e106ad2dd045940456797e8042f1973691624f829d",
+      "gen_s": 2.02,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "001_b1_s12_20261228-120213_73n.png",
+      "sha256": "89daf1f9ca02d83cc0a061df882758632c0106b7036c3710db766ad11de43f74",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "001_b1_s13_20261228-120215_z68.png",
+      "sha256": "14737ff618db69692ad362abbdf8bc893fdf2965830477080a09f9f29fb9b1a8",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "001_b1_s14_20261228-120217_xfs.png",
+      "sha256": "825ff4a3453ccc55535414731be1693a4c25dc6082ce9f4940386ca130c99b9d",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Mai la panna nella carbonara. \u00c8 vietato!",
+    "en": "Never cream in carbonara. It's forbidden!",
+    "duration_s": 2.8,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,800\nMai la panna nella carbonara. \u00c8 vietato!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,800\nNever cream in carbonara. It's forbidden!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 20.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0084
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0136,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 7,
+      "path": "001/media/001_b1_s7_20261228-120203_afw.png"
+    },
+    "batches": 1
+  }
+}

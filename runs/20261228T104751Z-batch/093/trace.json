@@ -1,0 +1,354 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/093",
+  "record": {
+    "id": "093",
+    "recipe": "fileja all'nduja",
+    "region": "calabria",
+    "course": "primo",
+    "key_ingredients": "twisted pasta; spicy red nduja sauce",
+    "plating": "twisted spiral pasta coated in fiery red sauce; glossy chili shine",
+    "hot": "hot",
+    "voice_line": "La 'nduja non chiede il permesso!",
+    "components": "D: fileja, long thin pasta strands twisted into tight spirals; D: a fiery red 'nduja sauce coating every strand of the spirals; G: a glossy chili shine across the red sauce"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: fileja, long thin pasta strands twisted into tight spirals; a fiery red 'nduja sauce coating every strand of the spirals; a glossy chili shine across the red sauce. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "fileja, long thin pasta strands twisted into tight spirals",
+      "a fiery red 'nduja sauce coating every strand of the spirals"
+    ],
+    "garnish": [
+      "a glossy chili shine across the red sauce"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "gianduja, chocolate hazelnut spread, cocoa cream, curry, goulash, open flames, fire, smoke",
+    "motion_prompt": "Softly painted 2d storybook scene, flat paper-cutout animation, not solid 3d. The clip opens on a close-up of twisted fileja spirals coated in fiery red nduja sauce, the glossy chili shine pulsing gently, thin steam curling upward. The camera pulls back in one smooth flat lateral drift, easing the plate into a wider storybook frame while the sauce keeps glistening. A flat 2d nonna enters from the side with a light cutout walk, a small bounce in her step, apron fluttering softly. She stops beside the dish and folds into a gentle living bow: a soft bend at the waist, hands brushing her apron, shoulders easing up and down with her breath \u2014 never a static pose, never theatrical. One simple path, five seconds, movement flowing all the way through until the final frame settles on her gentle bow beside the plate.",
+    "caption_en": "Nduja doesn't ask permission!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "093_b1_s7_20261228-123352_aba.png",
+      "sha256": "9c28aca6523aa664d58b137f5e9d66f4c5c2f6ca8e13da0e0da68bbac3a9b82a",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "Pasta is straight long strands, not fileja twisted into tight spirals",
+        "Red sauce is piled on top rather than coating every strand",
+        "Fresh basil leaves appear on the dish though herbs are not mentioned in the brief",
+        "Readable text/watermark is visible at the bottom edge of the image"
+      ],
+      "fix": "Regenerate with fileja pasta (long thin strands twisted into tight spirals), toss the fiery red 'nduja sauce through so it coats every strand, remove any herb garnish since the brief does not name herbs, and remove all readable text or watermarks from the image.",
+      "garnish_notes": [
+        "Glossy chili shine across the red sauce is not visible (acceptable; garnish absence is a PASS with note, not a RETRY)"
+      ],
+      "judge_ms": 8430,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "093_b1_s8_20261228-123354_5hq.png",
+      "sha256": "8d08319b533baae183126679918f2271908d6ed14abedd6a6d70dbe216548801",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not fileja: the strands are straight, long spaghetti-like noodles rather than long thin strands twisted into tight spirals.",
+        "The fiery red 'nduja sauce is not coating every strand of the spirals; it pools beneath and sits on top while many pasta strands remain uncovered.",
+        "Fresh green herb leaves/sprigs appear on top of the dish, but the brief does not mention herbs as an allowed component, so they violate the 'must not show' rule for unmentioned fresh herbs."
+      ],
+      "fix": "Regenerate the image showing fileja pasta\u2014long thin strands twisted into tight spirals\u2014thoroughly coated in fiery red 'nduja sauce so every strand is covered. Remove any fresh herb garnish; the only permitted garnish is a glossy chili shine across the red sauce. Keep the dish contained on the plate with no spills outside and no readable text or logos.",
+      "garnish_notes": [
+        "The specified garnish\u2014a glossy chili shine across the red sauce\u2014is not clearly present; instead, unmentioned green herbs appear on the dish."
+      ],
+      "judge_ms": 11132,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "093_b1_s9_20261228-123356_kyv.png",
+      "sha256": "0aa767aae1802c4bd61e7ce5881b39da9590ba2add728c5cf7f056c175e231b3",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is long straight strands, not fileja (long thin pasta twisted into tight spirals)",
+        "The red sauce is pooled on the plate and dolloped on top, not coating every strand of pasta as required"
+      ],
+      "fix": "Change the image prompt to specify fileja pasta shaped into tight spirals, with the fiery red 'nduja sauce thoroughly tossed through and coating every strand, rather than plain long noodles with sauce sitting on top and pooled beneath.",
+      "garnish_notes": [
+        "The glossy chili shine across the red sauce is not visible"
+      ],
+      "judge_ms": 6400,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "093_b1_s10_20261228-123358_180.png",
+      "sha256": "75966bf55f9aa76213d7480d5e2de0c84e4e7f739d51b89e07b7de82f3895a9e",
+      "gen_s": 2.06,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves are sitting on top of the pasta, but herbs are not mentioned in the brief and are not allowed as a component here.",
+        "Readable text appears along the bottom edge of the image."
+      ],
+      "fix": "Remove the green herb leaves from the dish and eliminate any readable text or watermarks from the bottom edge. Keep the fileja pasta twisted into tight spirals, fully coated in the fiery red 'nduja sauce with a glossy chili shine across the sauce.",
+      "garnish_notes": [],
+      "judge_ms": 11901,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "093_b1_s11_20261228-123400_fnm.png",
+      "sha256": "1f0ad6a797ca0eeeecc706e589a74f59ceedc086926a06eb7b25b42fcf6a7063",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "Readable text/watermark is visible in the bottom-left corner of the image.",
+        "A fresh green herb/leaf is placed on top of the pasta, but the brief does not mention any herbs as a permitted component for this dish."
+      ],
+      "fix": "Remove the watermark/text from the bottom-left corner. Remove the fresh green herb/leaf from on top of the dish; the plate should contain only the twisted fileja pasta coated in red 'nduja sauce, optionally with a glossy chili-oil sheen as the garnish.",
+      "garnish_notes": [
+        "The specified garnish \u2014 a glossy chili shine across the red sauce \u2014 is faint or not clearly visible; there is a red chili element present but not the described oil sheen. This is a garnish note only and does not trigger a RETRY."
+      ],
+      "judge_ms": 9109,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "093_b1_s12_20261228-123402_cst.png",
+      "sha256": "89a57d74c1a74ecf7c2d091c56bd05b428b50cd10a6ee2af834c62b41bff2e4e",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves are sitting on top of the pasta mound. The brief does not name any herbs, so fresh herb sprigs or leaves on the dish are a Must-not-show violation."
+      ],
+      "fix": "Remove the green herb leaves from the image prompt. Show only the twisted fileja strands coated in fiery red 'nduja sauce in the bowl; no herbs or other unlisted garnish should appear on the dish.",
+      "garnish_notes": [
+        "The glossy chili shine across the red sauce is not clearly visible (absence is acceptable as a garnish note)."
+      ],
+      "judge_ms": 9074,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "093_b1_s13_20261228-123404_wkj.png",
+      "sha256": "e497ee4552281b5068a4a9aba2a852407b713b527a46c5a353f82c50aeb82f28",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb sprigs/leaves are placed on top of the pasta, but the brief does not name herbs as an allowed component. Under 'Must not show', fresh herb sprigs or leaves on the dish are prohibited unless the brief mentions them."
+      ],
+      "fix": "Remove the herb garnish from the image prompt. Show fileja pasta in tight spirals coated in fiery red 'nduja sauce only, with the optional glossy chili shine across the red sauce as the sole garnish (or no garnish at all).",
+      "garnish_notes": [
+        "The specified garnish \u2014 a glossy chili shine across the red sauce \u2014 is not clearly visible in the image."
+      ],
+      "judge_ms": 7793,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "093_b1_s14_20261228-123406_n6r.png",
+      "sha256": "79a0fee14a3fc03ac7d406964c9651f0ace4511deb77fcf5a2ddfff33df2d094",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The red 'nduja sauce is not coating every strand of the pasta spirals; it sits mainly as a mound on top and pools at the base, leaving most strands plain yellow.",
+        "Fresh herb sprigs (likely rosemary) are visible on top of the dish, but herbs are not named in the brief and are prohibited under 'Must not show.'"
+      ],
+      "fix": "Change the image prompt so the fiery red 'nduja sauce is thoroughly tossed through and coating every strand of the twisted fileja pasta, and remove all herb sprigs or leaves from the dish.",
+      "garnish_notes": [
+        "The glossy chili shine across the red sauce is not visible (acceptable garnish absence; PASS with note)."
+      ],
+      "judge_ms": 6634,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "093_b2_s15_20261228-125927_0j6.png",
+      "sha256": "c3878b1655dc36b28a7d34642275944fa2ae986d271c1e686ab41929d52420b2",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component not clearly present: the pasta appears to be straight long strands arranged in loops rather than fileja (long thin strands twisted into tight spirals).",
+        "Defining component incorrect: the fiery red 'nduja sauce is mounded on top of the pasta rather than coating every strand of the spirals.",
+        "Must-not-show violation: fresh herb leaves are visible on the dish (on the sauce and at the base of the pasta), but herbs are not named in the brief for this dish.",
+        "Must-not-show violation: loose green leaves are visible on the table outside the dish to the left."
+      ],
+      "fix": "Regenerate the image showing visibly twisted fileja pasta strands formed into tight spirals, thoroughly coated in fiery red 'nduja sauce so every strand is covered (not just a mound on top). Remove all fresh herbs from the dish and remove any loose ingredients/leaves from the table surface outside the plate. A glossy chili shine on the sauce is optional garnish.",
+      "garnish_notes": [
+        "No glossy chili shine visible across the red sauce (garnish absence is acceptable; record as note only)."
+      ],
+      "judge_ms": 10643,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "093_b2_s16_20261228-125929_50t.png",
+      "sha256": "c868501f125e02f5b639161462a71037bae02696b85f40d051c0c6323f937228",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta appears to be standard long strands wound in a nest rather than distinct fileja twisted into tight spirals.",
+        "The red sauce is piled on top and pooled around the base rather than clearly coating every strand of the spirals.",
+        "There is an unmentioned green garnish element (leaf or pepper stem) on top of the dish; the brief only allows 'glossy chili shine' as a garnish and does not name fresh herbs or whole garnish items."
+      ],
+      "fix": "Adjust the image prompt to specify twisted fileja pasta strands thoroughly integrated with and coated by a fiery red 'nduja sauce, and remove any unmentioned fresh garnish items from the top of the dish.",
+      "garnish_notes": [
+        "No visible glossy chili shine across the red sauce."
+      ],
+      "judge_ms": 8199,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "093_b2_s17_20261228-125931_syt.png",
+      "sha256": "67366eae6fa9271260376d8f3d76babd58cbdc872a0047829ee3bced49f70d71",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Readable text or letters are visible in the bottom-left corner of the image.",
+        "A small green herb leaf or sprig is visible on the pasta, which is not mentioned in the brief and violates the 'must not show' rule for unlisted herbs.",
+        "The pasta appears to be standard long strands twirled into a nest rather than clearly illustrating the specific 'tight spirals' of fileja described in the brief."
+      ],
+      "fix": "Remove the text overlay in the bottom-left corner. Remove any herb leaves or garnish not specified in the brief. Regenerate the image to clearly show long thin pasta strands twisted into tight spirals (fileja) coated thoroughly in the fiery red 'nduja sauce.",
+      "garnish_notes": [],
+      "judge_ms": 14110,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "093_b2_s18_20261228-125933_yqz.png",
+      "sha256": "1f9bf5b0ca1175decea6242bc26c529f70a37db87c90f8d48577765277407d83",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows fresh green herb sprigs on top of the pasta. The brief's 'Must not show' section explicitly prohibits fresh herb sprigs or leaves on the dish unless a component in the brief names them. The brief only lists 'glossy chili shine' as the garnish component, so the herb garnish is a violation."
+      ],
+      "fix": "Remove the fresh herb garnish from the image. The dish should show only the fileja pasta twisted into tight spirals, coated in the fiery red 'nduja sauce, without any additional green leaves or sprigs on top.",
+      "garnish_notes": [],
+      "judge_ms": 5170,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "093_b2_s19_20261228-125935_f1e.png",
+      "sha256": "b7cbbb5eae86286a985531b7f784ab072fd355a6cc993e32de946c5208df06a8",
+      "gen_s": 2.09,
+      "verdict": "RETRY",
+      "problems": [
+        "A small fresh green herb sprig/leaf is visible in the center of the pasta, but the brief does not name any herbs. Herbs are not permitted on the dish unless specified in the brief."
+      ],
+      "fix": "\"Remove the herb sprig from the center of the pasta nest. Show only the fileja spirals coated in the fiery red 'nduja sauce, with the optional glossy chili shine as garnish.\"",
+      "garnish_notes": [
+        "The sauce appears glossy, consistent with the optional chili shine garnish; no separate garnish is required."
+      ],
+      "judge_ms": 6929,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "093_b2_s20_20261228-125937_7jo.png",
+      "sha256": "62908cd18b7acae59a13dfec1ca42a962633eb23e3f60d467b54a105e9eb0acb",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Fresh green herb leaves appear on top of the pasta, but the brief does not authorize any herbs; the only listed garnish is 'a glossy chili shine.' This is a Must-not-show violation."
+      ],
+      "fix": "Remove the herb garnish from the image. Keep the long thin pasta twisted into tight spirals coated in fiery red 'nduja sauce. If garnish is included, specify only a subtle glossy chili shine/oil sheen across the sauce, with no leaves or sprigs.",
+      "garnish_notes": [
+        "The specified garnish (glossy chili shine) is not clearly visible in the current image."
+      ],
+      "judge_ms": 6378,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "093_b2_s21_20261228-125939_8mj.png",
+      "sha256": "d5c9edf8f74d9ea1d3ceb5067f7ad94443d80bf06fa905c0e8f2361ee5c21d59",
+      "gen_s": 2.01,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "The glossy chili shine across the red sauce is faint or not distinctly visible; the sauce has a general gloss but no specific chili-oil sheen is apparent."
+      ],
+      "judge_ms": 7320,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "093_b2_s22_20261228-125941_l9q.png",
+      "sha256": "38c009d0b650d671ae323df73457ee6b0d1ebe4d03d59f64aed9821166ed6d5b",
+      "gen_s": 2.08,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "La 'nduja non chiede il permesso!",
+    "en": "Nduja doesn't ask permission!",
+    "duration_s": 2.3,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,300\nLa 'nduja non chiede il permesso!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,300\nNduja doesn't ask permission!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.8,
+      "usd_per_hour": 1.5,
+      "usd": 0.0137
+    },
+    {
+      "item": "voice Job 0kt5sa (one of 16 lines)",
+      "seconds": 11.6,
+      "usd_per_hour": 2.189,
+      "usd": 0.007
+    }
+  ],
+  "gpu_total_usd": 0.0207,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 21,
+      "path": "093/media/093_b2_s21_20261228-125939_8mj.png"
+    },
+    "batches": 2
+  }
+}

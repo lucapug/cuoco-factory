@@ -1,0 +1,192 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/071",
+  "record": {
+    "id": "071",
+    "recipe": "frico",
+    "region": "friuli",
+    "course": "antipasto",
+    "key_ingredients": "crispy golden cheese wafer; or potato-cheese cake",
+    "plating": "large thin golden cheese wafer standing upright; crisp lace edges",
+    "hot": "hot",
+    "voice_line": "Formaggio e patate: oro croccante!",
+    "components": "D: frico, a large thin golden cheese wafer standing upright on the plate; D: crisp lacy frills edging the wafer's rim; G: the face of the sheet lightly blistered into small crisp bubbles"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: frico, a large thin golden cheese wafer standing upright on the plate; crisp lacy frills edging the wafer's rim; the face of the sheet lightly blistered into small crisp bubbles. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "frico, a large thin golden cheese wafer standing upright on the plate",
+      "crisp lacy frills edging the wafer's rim"
+    ],
+    "garnish": [
+      "the face of the sheet lightly blistered into small crisp bubbles"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "waffle, ice cream cone, dessert wafer cookies, pancake, omelette, cheese wedge, fondue pot, nachos",
+    "motion_prompt": "Soft 2D storybook animation, paper-cutout energy, flat stage moves, no 3d depth. Five seconds, one simple path. Start on the close-up of the thin golden cheese wafer standing upright: it trembles faintly like a crisp sail, its lace edges quiver, a thin wisp of steam curls up and drifts away. The camera slowly pulls back across the table. A flat 2d nonna enters from the side with small, light paper-cutout steps, stops beside the dish and settles into a gentle living bow \u2014 shoulders dipping softly, one hand smoothing her apron, a small bounce as she rises, weight shifting subtly so she never freezes into a pose. Movement flows continuously from first frame to last; nothing theatrical, just a warm, breathing scene.",
+    "caption_en": "Cheese and potatoes: crunchy gold!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "071_b1_s7_20261228-122748_xkd.png",
+      "sha256": "a1b2e72abe13539e1d6fcbb24dab62680de5cf30839535d06d4ed4af715972e8",
+      "gen_s": 1.95,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'crisp lacy frills edging the wafer's rim' is missing; the upright cheese wafer has smooth, straight edges rather than crisp lacy frills."
+      ],
+      "fix": "Regenerate the image so the upright golden cheese wafer stands on the plate with a rim of crisp lacy frills, keeping the wafer thin and golden and the face lightly blistered.",
+      "garnish_notes": [
+        "The face of the sheet is lightly blistered into small crisp bubbles."
+      ],
+      "judge_ms": 9248,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "071_b1_s8_20261228-122750_70h.png",
+      "sha256": "d55cfa08ed351fa0314d06d9ba8a4dd6872c2bfe44b402dbc247f0948b938928",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The frico wafer is lying flat on the wooden plate instead of standing upright as required by the brief."
+      ],
+      "fix": "Adjust the image prompt so the large thin golden cheese wafer stands upright/leaning on the plate rather than lying flat, while retaining its golden color, crisp lacy frilled rim, and lightly blistered bubbly face.",
+      "garnish_notes": [
+        "The face of the sheet appears lightly blistered into small crisp bubbles, which matches the brief's garnish component."
+      ],
+      "judge_ms": 5095,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "071_b1_s9_20261228-122752_6am.png",
+      "sha256": "0d284fd0c615dde0c35c5c64ddf0231e491af5eb0b6351c740071eadaf50d17a",
+      "gen_s": 2.0,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "The face of the wafer is lightly blistered with small crisp bubbles."
+      ],
+      "judge_ms": 5936,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "071_b1_s10_20261228-122754_3b0.png",
+      "sha256": "38d62270051e78af34b8b04187682626c43add6d831cdab604591c79429e4a42",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "071_b1_s11_20261228-122756_t65.png",
+      "sha256": "acab949b781c0ef84fb53d1ffdf181d274ba92aa3c097b6170c0a4775f56d60c",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "071_b1_s12_20261228-122758_qr1.png",
+      "sha256": "112c28d097ed406139bbf715deec48226fee7a1cdab3577e25b6355eec156bbb",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "071_b1_s13_20261228-122800_yvk.png",
+      "sha256": "3c7db91ef0d871801241533efba3107b960c20e703b61cc25afd1c38f906bc83",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "071_b1_s14_20261228-122802_5hm.png",
+      "sha256": "6ee6f29034bbb02fb89b40d1b2ab2209e514468da695d11b5fc76f4caba35d37",
+      "gen_s": 2.09,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Formaggio e patate: oro croccante!",
+    "en": "Cheese and potatoes: crunchy gold!",
+    "duration_s": 3.36,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,360\nFormaggio e patate: oro croccante!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,360\nCheese and potatoes: crunchy gold!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0118,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "071/media/071_b1_s9_20261228-122752_6am.png"
+    },
+    "batches": 1
+  }
+}

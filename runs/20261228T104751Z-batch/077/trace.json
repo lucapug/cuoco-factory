@@ -1,0 +1,344 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/077",
+  "record": {
+    "id": "077",
+    "recipe": "arrosticini",
+    "region": "abruzzo",
+    "course": "secondo",
+    "key_ingredients": "thin sheep skewers; charred",
+    "plating": "thin skewers laid in a row; charred dark edges; rustic wooden board",
+    "hot": "hot",
+    "voice_line": "Uno alla volta, senza fretta!",
+    "components": "D: arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat; D: charred dark edges seared black around each meat cube; D: thin skewers laid in a neat row on a rustic wooden board; G: fresh rosemary sprigs laid along the edge of the wooden board"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat; charred dark edges seared black around each meat cube; thin skewers laid in a neat row on a rustic wooden board; fresh rosemary sprigs laid along the edge of the wooden board. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "arrosticini, slim wooden skewers strung with tiny dense cubes of sheep meat",
+      "charred dark edges seared black around each meat cube",
+      "thin skewers laid in a neat row on a rustic wooden board"
+    ],
+    "garnish": [
+      "fresh rosemary sprigs laid along the edge of the wooden board"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "kebab, shish kebab, kofta skewers, satay, peanut sauce, thick skewers, large meat cubes, sausages on sticks, sheep animal, wool, burnt to ash",
+    "motion_prompt": "Softly painted storybook scene, flat 2d paper-cutout animation, five seconds, one simple path. Open on the close-up of the arrosticini: thin skewers laid in a neat row on the rustic wooden board, their charred dark edges sending up slow, flat ribbons of steam. The camera pulls back in one smooth, flat slide, like a paper layer easing away, widening the frame. The flat 2d nonna steps in from the side with small shuffling steps, shawl and apron edges rippling softly as she moves. She stops beside the board and leans toward the dish in a light, living bow \u2014 a gentle nod with a tiny bounce, one hand smoothing her apron \u2014 settling into the bow with her shoulders still swaying and the steam drifting. Everything breathes with subtle cut-paper motion throughout; nothing ever holds still.",
+    "caption_en": "One at a time, no rushing!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "077_b1_s7_20261228-122929_fda.png",
+      "sha256": "3b4b3b70b15cab6753937b302a7fa9203b810a43771f5fe86ca19f091eb4bd6f",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'slim wooden skewers strung with tiny dense cubes of sheep meat' is missing. The image shows loose meat cubes on the board, but no wooden skewers are visible. The requirement that thin skewers be laid in a neat row on the rustic wooden board is also not met."
+      ],
+      "fix": "Revise the image prompt to include slim wooden skewers threaded with tiny dense cubes of sheep meat, arranged in a neat row on the rustic wooden board, with charred dark edges seared around each cube.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present on the wooden board."
+      ],
+      "judge_ms": 4763,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "077_b1_s8_20261228-122931_nff.png",
+      "sha256": "65f09f3601a22574fb27ea2af584719d7a306fbef6c844a400c185751bc2a447",
+      "gen_s": 1.96,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: slim wooden skewers are not visible. The image shows dark charred meat cubes resting directly on the wooden board, but they are not strung on skewers as required by the brief."
+      ],
+      "fix": "Regenerate with slim wooden skewers clearly piercing through the tiny dense meat cubes, arranged in a neat row on the rustic wooden board. Keep the charred dark edges and the rosemary sprigs along the board edge.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present along the edge of the wooden board."
+      ],
+      "judge_ms": 8262,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "077_b1_s9_20261228-122933_hbp.png",
+      "sha256": "31717dec22efc77f833f0b4fbb9c5d52a3f3770be56f14406dacdadb0cb496fa",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "No visible slim wooden skewers: the brief requires arrosticini on thin wooden skewers strung with tiny dense cubes of sheep meat, laid in a neat row. In the image, the dark meat cubes appear loose on the rustic wooden board with no skewers visible."
+      ],
+      "fix": "Update the image prompt to explicitly show thin wooden skewers pierced through the dense meat cubes, arranged in a neat row on the rustic wooden board, with charred dark edges on each cube.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present along the edge of the wooden board."
+      ],
+      "judge_ms": 5051,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "077_b1_s10_20261228-122935_09z.png",
+      "sha256": "aeb539989c982b5e8ea8c1eb73289296fa6bfe6fd025ea79416fef8fd7e9a898",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Slim wooden skewers are not clearly visible; the meat cubes appear to be resting directly on the board rather than strung on skewers."
+      ],
+      "fix": "Regenerate with clearly visible slim wooden skewers piercing the tiny dense meat cubes, arranged in neat rows on the rustic wooden board. Place the fresh rosemary sprigs along the edge of the board rather than across the meat.",
+      "garnish_notes": [
+        "Rosemary is present but draped across the meat instead of laid along the edge of the wooden board as specified."
+      ],
+      "judge_ms": 14514,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "077_b1_s11_20261228-122937_yjw.png",
+      "sha256": "6e2542e44b6be48901580123b37f796aa8f4f179b4bfc2b6a9ac36fa8bb2be9f",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: no slim wooden skewers are visible. The meat cubes are shown loose on the board rather than strung on skewers, so the 'thin skewers laid in a neat row' requirement is not met."
+      ],
+      "fix": "Regenerate with arrosticini on thin wooden skewers, each skewer strung with tiny dense cubes of sheep meat with charred black edges, arranged in a neat row on a rustic wooden board.",
+      "garnish_notes": [
+        "Rosemary sprigs are visible in the image, but one sprig appears to lie on the table beside the board rather than only along the board edge. Garnish is not required for a PASS, so this does not trigger a RETRY."
+      ],
+      "judge_ms": 9044,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "077_b1_s12_20261228-122939_sua.png",
+      "sha256": "f1d1242fa8799c2596a8b66657d78eb6e990ce366c1144d1df6f14438ec7e725",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component 'slim wooden skewers strung with tiny dense cubes of sheep meat' is missing. The image shows dark cubed meat resting directly on the wooden board with no visible skewers threading the cubes. The requirement for 'thin skewers laid in a neat row' is therefore not met."
+      ],
+      "fix": "Regenerate the image so that the meat cubes are clearly strung on visible thin wooden skewers, with the skewers laid in neat parallel rows on the rustic wooden board. Keep the charred dark edges on the cubes and the rustic board.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present on the board, though they run across the center rather than strictly along the edge."
+      ],
+      "judge_ms": 7785,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "077_b1_s13_20261228-122941_b6d.png",
+      "sha256": "60a8971f4d3705747f044469487a1442c15ad94cc6bbab2b4ed20821a9bb00ef",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: slim wooden skewers are not visible. The dark meat cubes appear to be placed directly on the rustic wooden board rather than strung on thin wooden skewers laid in a neat row."
+      ],
+      "fix": "Add visible thin wooden skewers piercing the dark meat cubes, arranged in a neat row on the rustic wooden board, so the skewers are clearly part of the presentation.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present and laid along the wooden board, satisfying the garnish component."
+      ],
+      "judge_ms": 7169,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "077_b1_s14_20261228-122944_23p.png",
+      "sha256": "eec4e665456697e7d486fe673feb1589dac556168cec794e70c79aa0fc409b37",
+      "gen_s": 2.16,
+      "verdict": "RETRY",
+      "problems": [
+        "Defining component missing: slim wooden skewers are not visible. The image shows dark charred meat cubes on a wooden board, but no thin wooden skewers piercing the cubes or laid in a neat row as required by the brief."
+      ],
+      "fix": "Render the arrosticini as tiny dense cubes of sheep meat strung on clearly visible slim wooden skewers, with charred dark edges, laid in a neat row on the rustic wooden board. Ensure the skewers themselves are visible rather than hidden beneath the rosemary or absent.",
+      "garnish_notes": [
+        "Fresh rosemary sprig is present but laid across the meat rather than strictly along the edge of the board; this is a garnish presentation note, not a RETRY reason."
+      ],
+      "judge_ms": 10207,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "077_b2_s15_20261228-125804_hfh.png",
+      "sha256": "975603c837c59d5b1052bffcd4ba33d019c6394d19457a954424b13fb083b156",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component of slim wooden skewers is missing: the meat cubes are shown loose on the board instead of strung on thin wooden skewers laid in a neat row."
+      ],
+      "fix": "Add thin wooden skewers threaded with the tiny meat cubes, arranged side by side in a neat row on the rustic wooden board.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present on and around the wooden board."
+      ],
+      "judge_ms": 5472,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "077_b2_s16_20261228-125806_u5f.png",
+      "sha256": "19cb3465060bf6f9e3d6ef2448683cd43eb6201f598e7aaf886a5d3b0384c014",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The meat cubes are not strung on slim wooden skewers as required; they appear to sit loose on the board.",
+        "The pieces are not arranged in a neat row as specified in the brief."
+      ],
+      "fix": "Add thin wooden skewers pierced through the tiny dense meat cubes, and arrange the skewers in a neat row on the rustic wooden board while keeping the charred black edges on each cube.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present on the wooden board, satisfying the garnish component."
+      ],
+      "judge_ms": 7596,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "077_b2_s17_20261228-125808_295.png",
+      "sha256": "3de699f1471a0ed192d77498ef79a34e3a54e7b36e6179e70368a6c4ddf8f651",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The defining component requires slim wooden skewers strung with tiny dense cubes of sheep meat, but the image shows only loose meat cubes resting directly on the wooden board with no visible skewers. The arrosticini are not presented on skewers as specified."
+      ],
+      "fix": "Add thin wooden skewers running through each row of tiny meat cubes, with the skewers laid in a neat row on the rustic wooden board so the cubes appear strung on them.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present along the edge of the wooden board."
+      ],
+      "judge_ms": 7451,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "077_b2_s18_20261228-125810_dfj.png",
+      "sha256": "92ecd20e266167ae89e5fa07b17712b69a2f20e0f9b0e486e542bea6217c091d",
+      "gen_s": 2.02,
+      "verdict": "RETRY",
+      "problems": [
+        "Missing defining component: slim wooden skewers. The image shows charred dark cubes in a neat row, but the thin wooden skewers strung through the meat cubes are not clearly visible; the cubes appear to be sitting directly on the board rather than strung on skewers."
+      ],
+      "fix": "Regenerate the image so that the arrosticini cubes are clearly threaded onto thin, slim wooden skewers, with the skewers visible beneath and through the meat cubes, arranged in a neat row on the rustic wooden board.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present on the board."
+      ],
+      "judge_ms": 13615,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "077_b2_s19_20261228-125812_p0a.png",
+      "sha256": "814637603ca2a1d526675c0a2d080d25037ea90516e35972c0f0ac1da7061b17",
+      "gen_s": 2.13,
+      "verdict": "RETRY",
+      "problems": [
+        "The skewers are thin metal rods, not slim wooden skewers as required.",
+        "The meat pieces are large dark chunks, not tiny dense cubes of sheep meat.",
+        "The pieces are not clearly strung on skewers in neat rows as arrosticini should be."
+      ],
+      "fix": "Change the image prompt to specify thin wooden skewers holding tiny dense cubes of sheep meat arranged in neat rows on a rustic wooden board, with charred dark edges seared black around each cube.",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present along the edge of the wooden board, matching the brief."
+      ],
+      "judge_ms": 7299,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "077_b2_s20_20261228-125814_r8e.png",
+      "sha256": "29276ac8f70009e8448061c7322ba00295b7cf21027d5c88887dbe33938ab72b",
+      "gen_s": 2.07,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "",
+      "garnish_notes": [
+        "Fresh rosemary sprigs are present on the wooden board among and around the arrosticini skewers."
+      ],
+      "judge_ms": 14065,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "077_b2_s21_20261228-125816_eu1.png",
+      "sha256": "01c6f1a316abe268172d30bc61bc7842a2fd512faf99febdb321eca9a9a0ae0d",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "077_b2_s22_20261228-125818_iuo.png",
+      "sha256": "0cc63489fa09c140a52d37734ad6c37fc28776f7cd4d8acbe6336cd92e4e4170",
+      "gen_s": 2.07,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Uno alla volta, senza fretta!",
+    "en": "One at a time, no rushing!",
+    "duration_s": 2.2,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,200\nUno alla volta, senza fretta!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,200\nOne at a time, no rushing!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 32.8,
+      "usd_per_hour": 1.5,
+      "usd": 0.0137
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0187,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 20,
+      "path": "077/media/077_b2_s20_20261228-125814_r8e.png"
+    },
+    "batches": 2
+  }
+}

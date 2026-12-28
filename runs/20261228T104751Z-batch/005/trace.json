@@ -1,0 +1,193 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/005",
+  "record": {
+    "id": "005",
+    "recipe": "saltimbocca alla romana",
+    "region": "lazio",
+    "course": "secondo",
+    "key_ingredients": "veal slices; prosciutto; sage leaves; butter glaze",
+    "plating": "two overlapping veal slices; sage and prosciutto crowns; glossy pan glaze pooling",
+    "hot": "hot",
+    "voice_line": "La salvia comanda, il burro accarezza!",
+    "components": "D: saltimbocca alla romana, two thin pale veal slices overlapping on the plate; D: each slice crowned with a bright green sage leaf and a thin pink slice of prosciutto; D: a glossy golden butter glaze pooling around the slices; G: a few drops of golden-brown pan drippings pooled around the slices"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: saltimbocca alla romana, two thin pale veal slices overlapping on the plate; each slice crowned with a bright green sage leaf and a thin pink slice of prosciutto; a glossy golden butter glaze pooling around the slices; a few drops of golden-brown pan drippings pooled around the slices. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "saltimbocca alla romana, two thin pale veal slices overlapping on the plate",
+      "each slice crowned with a bright green sage leaf and a thin pink slice of prosciutto",
+      "a glossy golden butter glaze pooling around the slices"
+    ],
+    "garnish": [
+      "a few drops of golden-brown pan drippings pooled around the slices"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "chicken cutlets, breaded schnitzel, breadcrumbs, bacon, mint leaves, basil leaves, melted cheese, red wine sauce, lemon wedges, Colosseum, Roman ruins",
+    "motion_prompt": "Flat 2d auteur motion with paper-cutout energy. The camera pulls back gently from the close-up of the overlapping veal slices, the glossy butter glaze trembling softly in its pool, thin painted wisps of steam rising. A flat 2d nonna enters from the side in a few soft sliding steps, apron and sleeves swaying gently; she leans toward the dish, steam curling past her cheek, then settles beside it into a light, living bow \u2014 head and shoulders dipping softly, rising a little, dipping again, hands folded, as if savoring the scent. The glaze keeps shimmering and the steam keeps drifting throughout; one simple path, continuous gentle movement, nothing static, nothing theatrical.",
+    "caption_en": "The sage commands, the butter caresses!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "005_b1_s7_20261228-120928_5tz.png",
+      "sha256": "41582ea0a508ba6d332578e5f23b7352b7ee3a59434b4fec6d14ce423ba7221b",
+      "gen_s": 1.97,
+      "verdict": "RETRY",
+      "problems": [
+        "The prosciutto is rolled into a rosette/rose on top of the meat rather than appearing as thin flat slices crowning each veal slice. The sage leaves are scattered around and under the meat instead of crowning each veal slice as specified."
+      ],
+      "fix": "Regenerate the image showing two thin pale veal slices overlapping on the plate, with each slice individually topped (crowned) by one bright green sage leaf and one thin pink flat slice of prosciutto, with a glossy golden butter glaze pooling around the slices.",
+      "garnish_notes": [
+        "Golden-brown pan drippings are present as a noticeable pool around the meat rather than a few drops."
+      ],
+      "judge_ms": 12864,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "005_b1_s8_20261228-120930_pz6.png",
+      "sha256": "a9a0bc2c97d6e5ad915044e9d3ff013f7d26aaf9a9ea28d2decb9d0cd69065e4",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The image shows only one piece of meat rather than two thin pale veal slices overlapping on the plate.",
+        "There is a single large green leaf on top instead of each veal slice being crowned with a bright green sage leaf.",
+        "The meat does not appear as thin pale veal slices; it looks like one thicker cut."
+      ],
+      "fix": "Change the image prompt to show two thin, overlapping pale veal slices, each topped with a small bright green sage leaf and a thin pink slice of prosciutto, with a glossy golden butter glaze pooling around the slices on the plate.",
+      "garnish_notes": [],
+      "judge_ms": 7432,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "005_b1_s9_20261228-120932_js2.png",
+      "sha256": "4c4bf889310d0e3bdff63f2ca88114471ad164482f3362bcc44510563d67ad6d",
+      "gen_s": 2.04,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Golden-brown pan drippings are visible as the glossy golden pool around the slices."
+      ],
+      "judge_ms": 10825,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "005_b1_s10_20261228-120934_bhp.png",
+      "sha256": "d21126c7f581bf9da79a55ceaf322453cda871be989ab2c0039feeb27418964c",
+      "gen_s": 2.05,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "005_b1_s11_20261228-120936_he3.png",
+      "sha256": "c79c929c11ab31e5eda63ac29a5aeca45b5b242d7c0565c25c880b959d51d836",
+      "gen_s": 2.0,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "005_b1_s12_20261228-120938_jq7.png",
+      "sha256": "73affe3d79245e6a32e3fbb9c6358bc7082bf5908ff5b73a087fcac3da5774e9",
+      "gen_s": 1.99,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "005_b1_s13_20261228-120940_2t2.png",
+      "sha256": "d0c650f80320eda7645ea4d115346d433f1fd43c6d2c31bee5002db8a6ec2ed4",
+      "gen_s": 2.06,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "005_b1_s14_20261228-120942_64g.png",
+      "sha256": "141f3a544de8a5a0747e4f9d0463462f855a5de926912b189ca02231e0926597",
+      "gen_s": 2.16,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "La salvia comanda, il burro accarezza!",
+    "en": "The sage commands, the butter caresses!",
+    "duration_s": 2.6,
+    "srt_it": "1\n00:00:00,000 --> 00:00:02,600\nLa salvia comanda, il burro accarezza!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:02,600\nThe sage commands, the butter caresses!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.3,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job kn11qw (one of 25 lines)",
+      "seconds": 8.4,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0119,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "005/media/005_b1_s9_20261228-120932_js2.png"
+    },
+    "batches": 1
+  }
+}

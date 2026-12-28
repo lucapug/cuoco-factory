@@ -1,0 +1,197 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/081",
+  "record": {
+    "id": "081",
+    "recipe": "parrozzo",
+    "region": "abruzzo",
+    "course": "dolce",
+    "key_ingredients": "dome cake; golden outside; dark chocolate coating",
+    "plating": "round dome cake; dark chocolate coating; golden top band visible",
+    "hot": "cold",
+    "voice_line": "Il poeta lo volle, io lo faccio ancora!",
+    "components": "D: a round parrozzo, a smooth dome cake with a golden crust; D: a dark chocolate coating sheathing the dome in deep brown; D: a band of the golden cake visible at the top of the dome; G: a thin glossy flow of dark chocolate pooled at the base of the dome"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: a round parrozzo, a smooth dome cake with a golden crust; a dark chocolate coating sheathing the dome in deep brown; a band of the golden cake visible at the top of the dome; a thin glossy flow of dark chocolate pooled at the base of the dome. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "a round parrozzo, a smooth dome cake with a golden crust",
+      "a dark chocolate coating sheathing the dome in deep brown",
+      "a band of the golden cake visible at the top of the dome"
+    ],
+    "garnish": [
+      "a thin glossy flow of dark chocolate pooled at the base of the dome"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "cathedral dome, dome lid, gold leaf, metallic gold paint, gold ribbon, mirror glaze, glossy fondant, mousse dome",
+    "motion_prompt": "The camera pulls back slowly from the dark chocolate dome, its golden top band gleaming as the round cake settles on its plate; a flat, paper-cutout nonna steps in from the left with small lively steps, apron swaying softly, and beside the dish she bends into a gentle, springy bow, head and shoulders bobbing lightly so the whole storybook scene keeps moving.",
+    "caption_en": "The poet wanted it, and I still make it!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "081_b1_s7_20261228-123035_xuv.png",
+      "sha256": "f1227ce8f77421cef29e12a236143509fe54b7d5f8739393fbef452115394347",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The cake is ring-shaped with a central hole, not a smooth dome as required for parrozzo",
+        "The dark chocolate is dusted on top of a flat ring rather than sheathing a dome in deep brown",
+        "No band of golden cake is visible at the top of a dome because the shape is wrong"
+      ],
+      "fix": "Change the image prompt to specify a smooth dome-shaped round cake (not a ring/bundt), coated in deep brown dark chocolate sheathing the dome, with a band of golden cake visible at the top of the dome, plus a thin glossy flow of dark chocolate pooled at the base.",
+      "garnish_notes": [
+        "Thin glossy flow of dark chocolate at base is present"
+      ],
+      "judge_ms": 5469,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "081_b1_s8_20261228-123037_b1q.png",
+      "sha256": "c36364df1411df9815f9a942fcf1ce98f63c6864585d41290ec7f4f5c5b20ef7",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The illustrated cake is ring-shaped with a central hole, not a smooth round dome as required by the brief.",
+        "There is no band of golden cake visible at the top of a dome, because the item has no dome\u2014its top surface is covered in chocolate around a central opening.",
+        "The dark chocolate coating sheaths a ring rather than sheathing a dome."
+      ],
+      "fix": "Change the image prompt to depict a round, smooth dome-shaped parrozzo with a golden crust, sheathed in dark chocolate, with a visible band of golden cake at the top of the dome. Remove the central hole/ring shape.",
+      "garnish_notes": [
+        "Dark chocolate is pooled at the base on the plate."
+      ],
+      "judge_ms": 10526,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "081_b1_s9_20261228-123039_uzp.png",
+      "sha256": "104f64ddf0687ef97014e28089cde9fee1a4c7b41cd33efc07752162e89deb74",
+      "gen_s": 2.11,
+      "verdict": "PASS",
+      "problems": [],
+      "fix": "No changes needed.",
+      "garnish_notes": [
+        "Thin glossy flow of dark chocolate drips and pools at the base of the dome (garnish present). Powdered sugar is also dusted on top of the chocolate coating."
+      ],
+      "judge_ms": 10712,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "081_b1_s10_20261228-123041_vm7.png",
+      "sha256": "ebaf8857f2860dc8f940b3445c182e78dc12242e3f6c8d2b1c323ba58002769a",
+      "gen_s": 1.98,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "081_b1_s11_20261228-123043_v1f.png",
+      "sha256": "395158dd012f3717e6d62226cb13ae1fc92515e0158228c0f7b283783f6fef2f",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "081_b1_s12_20261228-123045_ifh.png",
+      "sha256": "7c435396888b3c66e2a318171758bbfc195de74fac413e5f55e03b2c05458f61",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "081_b1_s13_20261228-123047_vi6.png",
+      "sha256": "0974fe18740c45d83192bc168956b9528f7d1ce47298efa0a4ceec699fc3478e",
+      "gen_s": 2.04,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "081_b1_s14_20261228-123049_m2z.png",
+      "sha256": "d9b6626495cbdc40d5a02290e90888674d69f70b5739a258e0cd3b08660e3fa8",
+      "gen_s": 2.03,
+      "verdict": null,
+      "problems": null,
+      "fix": null,
+      "garnish_notes": null,
+      "judge_ms": null,
+      "cached": null
+    }
+  ],
+  "voice": "voice.wav",
+  "captions": {
+    "default": "en",
+    "it": "Il poeta lo volle, io lo faccio ancora!",
+    "en": "The poet wanted it, and I still make it!",
+    "duration_s": 3.65,
+    "srt_it": "1\n00:00:00,000 --> 00:00:03,650\nIl poeta lo volle, io lo faccio ancora!\n",
+    "srt_en": "1\n00:00:00,000 --> 00:00:03,650\nThe poet wanted it, and I still make it!\n"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 16.2,
+      "usd_per_hour": 1.5,
+      "usd": 0.0068
+    },
+    {
+      "item": "voice Job hf2xxk (one of 25 lines)",
+      "seconds": 8.3,
+      "usd_per_hour": 2.189,
+      "usd": 0.0051
+    }
+  ],
+  "gpu_total_usd": 0.0118,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "voiced",
+    "passed": {
+      "seed": 9,
+      "path": "081/media/081_b1_s9_20261228-123039_uzp.png"
+    },
+    "batches": 1
+  }
+}

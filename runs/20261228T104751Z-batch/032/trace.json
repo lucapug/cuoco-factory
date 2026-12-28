@@ -1,0 +1,509 @@
+{
+  "schema_version": 3,
+  "run_id": "20261228T104751Z-batch/032",
+  "record": {
+    "id": "032",
+    "recipe": "tajarin al rag\u00f9",
+    "region": "piemonte",
+    "course": "primo",
+    "key_ingredients": "thin golden egg noodles; meat rag\u00f9",
+    "plating": "tight twirled nest of thin golden strands; dark rag\u00f9 crown centered",
+    "hot": "hot",
+    "voice_line": "Quaranta tuorli, zero paura!",
+    "components": "D: tajarin, very thin golden egg-pasta noodles, their strands slender and uniformly yellow; D: the noodles twirled into a tight, compact round nest on the plate; D: a dark meat rag\u00f9 mounded as a bold crown centered on the nest; G: a light dusting of finely grated parmigiano over the rag\u00f9"
+  },
+  "canon": {
+    "dish_prompt": "photorealistic food photography for an Italian recipe series: every ingredient rendered with its true textures and materials in a real rustic Italian kitchen. The dish, component by component: tajarin, very thin golden egg-pasta noodles, their strands slender and uniformly yellow; the noodles twirled into a tight, compact round nest on the plate; a dark meat rag\u00f9 mounded as a bold crown centered on the nest; a light dusting of finely grated parmigiano over the rag\u00f9. on a rustic wooden table, a vintage Italian credenza and a few kitchen cabinets softly blurred in the background, warm morning light",
+    "defining": [
+      "tajarin, very thin golden egg-pasta noodles, their strands slender and uniformly yellow",
+      "the noodles twirled into a tight, compact round nest on the plate",
+      "a dark meat rag\u00f9 mounded as a bold crown centered on the nest"
+    ],
+    "garnish": [
+      "a light dusting of finely grated parmigiano over the rag\u00f9"
+    ]
+  },
+  "plan": {
+    "negative_prompt": "spaghetti, thick wide ribbons, bird's nest with twigs, straw nest, jeweled crown, metallic gold noodles",
+    "motion_prompt": "The camera slowly pulls back from the twirled golden nest of tajarin, the dark rag\u00f9 crown glistening while a thin wisp of steam curls upward and drifts. A flat 2d nonna enters from the side with light paper-cutout steps, apron edges fluttering; she settles beside the dish, dips into a small lively bow \u2014 shoulders sinking, head nodding with a gentle bounce \u2014 then rises again with a warm smile as the steam keeps moving. One simple path, five seconds; softly painted storybook scene, flat 2d auteur motion throughout, nothing static, never theatrical.",
+    "caption_en": "Forty yolks, no fear!"
+  },
+  "dishes": [
+    {
+      "batch": 1,
+      "seed": 7,
+      "path": "032_b1_s7_20261228-121659_wah.png",
+      "sha256": "36742fc6f267aa30a8dc48942f8d494e9df9359d0e13be77e87acf3a7409c250",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta consists of wide, flat ribbons rather than very thin, slender golden egg-pasta noodles (tajarin).",
+        "The noodles are spread out in a fanned arrangement rather than twirled into a tight, compact round nest on the plate."
+      ],
+      "fix": "Change the image prompt to specify very thin, slender, uniformly yellow egg-pasta strands (tajarin) formed into a tight, compact round nest, with the dark meat rag\u00f9 mounded as a bold crown centered on the nest.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano is visible over the rag\u00f9."
+      ],
+      "judge_ms": 6521,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 8,
+      "path": "032_b1_s8_20261228-121701_50w.png",
+      "sha256": "5a1da2fd66fa33212d8c86f9d4a658d63a065376d033d082ffd326cbbe4bbbad",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide, flat egg-ribbon noodles arranged in overlapping waves, not very thin, slender, uniformly golden noodles twirled into a tight, compact round nest.",
+        "Fresh herb leaves/sprigs are sitting on the rag\u00f9, but the brief does not mention herbs and explicitly forbids unmentioned fresh herbs on the dish."
+      ],
+      "fix": "Change the image prompt to show very thin, slender, uniformly yellow egg-pasta noodles formed into a tight, compact round nest on the plate, with the dark meat rag\u00f9 mounded as a bold crown centered on the nest. Remove all fresh herb leaves/springs; allow only a light dusting of finely grated parmigiano over the rag\u00f9.",
+      "garnish_notes": [
+        "Finely grated parmigiano appears to be dusted over the rag\u00f9 (garnish present), but unauthorized fresh herbs are also on the dish."
+      ],
+      "judge_ms": 8015,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 9,
+      "path": "032_b1_s9_20261228-121703_086.png",
+      "sha256": "4a277b726beb6193a03e3b0f72a0f4e279c056f1c91d8d7a729bd0899272c3ea",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "Pasta appears as wide flat ribbons rather than very thin slender golden egg-pasta strands",
+        "Noodles are spread flat on the plate instead of twirled into a tight compact round nest",
+        "Fresh herb sprigs/leaves are visible on the rag\u00f9, but the brief does not mention herbs as an allowed component"
+      ],
+      "fix": "Change the image prompt to show very thin, slender, uniformly yellow egg-pasta noodles (tajarin) twirled into a tight, compact round nest on the plate, with the dark meat rag\u00f9 mounded as a centered crown on top, and only a light dusting of grated parmigiano \u2014 no fresh herbs.",
+      "garnish_notes": [],
+      "judge_ms": 4983,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 10,
+      "path": "032_b1_s10_20261228-121705_a3m.png",
+      "sha256": "4418236ae0458a8b7ef957bbf9c5e0702597658fb6deb589c5a3d3eb0c03660d",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide, flat lasagna-like sheets rather than very thin, slender, uniformly yellow tajarin noodles.",
+        "The noodles are stacked in fanned layers instead of being twirled into a tight, compact round nest on the plate.",
+        "Fresh green herb sprigs/leaves appear on the dish, but the brief permits no herbs (only parmigiano dusting as garnish).",
+        "Readable text/letters are visible in the bottom-left corner of the image."
+      ],
+      "fix": "Regenerate the image showing very thin golden egg-pasta noodles (tajarin) formed into a tight, compact round nest, with a dark meat rag\u00f9 mounded as a bold crown centered on the nest. Include only a light dusting of finely grated parmigiano over the rag\u00f9. Remove all fresh herb sprigs/leaves and remove any readable text or watermark from the frame.",
+      "garnish_notes": [
+        "Light dusting of finely grated parmigiano is present over the rag\u00f9."
+      ],
+      "judge_ms": 8597,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 11,
+      "path": "032_b1_s11_20261228-121707_6jf.png",
+      "sha256": "1e2e63510461ad77e318e6b19c541c864ed0031a26ce438fda2a9482903afba6",
+      "gen_s": 2.0,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is broad, flat ribbon noodles (resembling pappardelle), not the very thin, slender, uniformly yellow tajarin strands required by the brief.",
+        "The noodles are not twirled into a tight, compact round nest on the plate; they appear as loose curls/ribbons over the sauce.",
+        "Because there is no nest, the dark meat rag\u00f9 is not mounded as a bold crown centered on a nest; instead the pasta rests on top of a flat mound of sauce."
+      ],
+      "fix": "Regenerate with very thin, slender, uniformly golden-yellow egg-pasta strands (tajarin) formed into a tight, compact round nest, with a dark meat rag\u00f9 mounded as a bold crown centered on the nest. Keep the light parmigiano dusting and avoid any text, logos, spilled ingredients outside the dish, or unmentioned fresh herbs.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano is visible over the rag\u00f9."
+      ],
+      "judge_ms": 9893,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 12,
+      "path": "032_b1_s12_20261228-121709_cqz.png",
+      "sha256": "4c8d81191fc8e21ed5e4ed93e2e91cb4ed2d7fc04c1fa36ea0303da5a9361236",
+      "gen_s": 2.1,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide, flat ribbon noodles rather than very thin, slender, uniformly yellow egg-pasta noodles (tajarin).",
+        "The noodles are not twirled into a tight, compact round nest; they are arranged as loose, wide ribbons fanned around the sauce.",
+        "There appear to be fresh green herb strands on top of the dish, but the brief only permits parmigiano as garnish and does not mention herbs."
+      ],
+      "fix": "Change the image prompt to specify very thin, slender, uniformly yellow egg-pasta noodles (tajarin) formed into a tight, compact round nest on the plate, with a dark meat rag\u00f9 mounded as a bold crown centered on the nest. Include only a light dusting of finely grated parmigiano over the rag\u00f9. Do not add herbs or any other unlisted garnish, and avoid loose ingredient spills outside the dish.",
+      "garnish_notes": [],
+      "judge_ms": 9426,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 13,
+      "path": "032_b1_s13_20261228-121711_thv.png",
+      "sha256": "1e8d3761dcf0457b0bf24a5fa4e0fc4f7f59dbc875f1fd50380030d3797a7325",
+      "gen_s": 2.16,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is shown as wide, flat ribbons rather than very thin, slender, uniformly yellow tajarin strands. The noodles are spread out across the plate instead of being twirled into a tight, compact round nest. Fresh green herbs are piled on top of the dish, but the brief does not mention herbs as an allowed component, and unmentioned fresh herbs are a must-not-show violation."
+      ],
+      "fix": "Change the image prompt to show very thin, slender golden egg-pasta strands (tajarin) formed into a tight, compact round nest on the plate, with a dark meat rag\u00f9 mounded as a bold crown centered on the nest. Remove all fresh green herbs. Keep only a light dusting of finely grated parmigiano over the rag\u00f9 if desired. Ensure no loose ingredient spills outside the dish on the table.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano is visible over the rag\u00f9, which matches the brief's garnish component."
+      ],
+      "judge_ms": 6505,
+      "cached": false
+    },
+    {
+      "batch": 1,
+      "seed": 14,
+      "path": "032_b1_s14_20261228-121713_4wq.png",
+      "sha256": "8e845897c4e247cea65692084380038e411b860d6837f26afef06adbd116c3eb",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta consists of wide, flat egg-noodle ribbons rather than very thin, slender tajarin strands; they are not uniformly slender.",
+        "The pasta is spread flat across the plate instead of being twirled into a tight, compact round nest.",
+        "Fresh green herbs are visible on the dish and around the pasta base, but herbs are not mentioned in the brief and must not show.",
+        "The cheese appears as a substantial chunk or wedge on top of the rag\u00f9 rather than a light dusting of finely grated parmigiano."
+      ],
+      "fix": "Regenerate the dish with very thin, slender, uniformly yellow egg-pasta noodles (tajarin) twirled into a tight, compact round nest on the plate. Mound the dark meat rag\u00f9 as a bold crown centered on the nest. Apply only a light dusting of finely grated parmigiano over the rag\u00f9. Remove all fresh herbs. Ensure no readable text, logos, or loose ingredient spills outside the dish.",
+      "garnish_notes": [
+        "The image shows a cheese chunk and fresh herbs instead of the specified light parmesan dusting; herbs are not permitted by the brief."
+      ],
+      "judge_ms": 8818,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 15,
+      "path": "032_b2_s15_20261228-125441_b87.png",
+      "sha256": "349771b9acdf6cb6c10c13aa39254425beedd4cd32f521f83138eeb1130b90b9",
+      "gen_s": 2.03,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta consists of wide, flat yellow ribbons rather than very thin, slender, uniformly golden egg-pasta noodles (tajarin).",
+        "The noodles are not twirled into a tight, compact round nest; they are spread out in loose, wide ribbons on the plate.",
+        "Fresh green herb sprigs/leaves are placed on top of the dish, but the brief does not include herbs and prohibits unmentioned fresh herbs on the dish."
+      ],
+      "fix": "Regenerate the dish using very thin, slender, uniformly golden-yellow egg-pasta strands twirled into a tight, compact round nest. Mound a dark meat rag\u00f9 as a bold crown centered on the nest. Remove the fresh herb sprigs; show only a light dusting of finely grated parmigiano over the rag\u00f9 if desired.",
+      "garnish_notes": [
+        "Grated parmigiano appears to be present on the rag\u00f9, but it is accompanied by unallowed fresh herb sprigs."
+      ],
+      "judge_ms": 12405,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 16,
+      "path": "032_b2_s16_20261228-125443_bkw.png",
+      "sha256": "c620f42a8f875944f215c2be3d33f12bf6a979fbb9750f075df3a8176641455b",
+      "gen_s": 1.98,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is shown as wide, flat yellow sheets/ribbons rather than very thin, slender, uniformly golden egg-pasta noodles twirled into a tight, compact round nest. A fresh green herb sprig (parsley) sits on the dish, but the brief does not mention herbs and unmentioned fresh herbs are a Must-not-show violation."
+      ],
+      "fix": "Regenerate with very thin golden egg-pasta noodles formed into a tight, compact round nest on the plate, topped with a dark meat rag\u00f9 mounded as a bold centered crown. Remove the parsley sprig and any other unmentioned garnish; keep only a light dusting of grated parmigiano if desired.",
+      "garnish_notes": [],
+      "judge_ms": 10111,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 17,
+      "path": "032_b2_s17_20261228-125446_j9l.png",
+      "sha256": "eb630dcb682cd266376e9a9a7080d9aa29519181be112e56ec55d3005993a6ba",
+      "gen_s": 2.12,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown consists of wide, flat ribbon noodles rather than very thin, slender golden egg-pasta strands (tajarin).",
+        "The pasta is fanned out across the plate instead of being twirled into a tight, compact round nest.",
+        "Fresh green herbs are visible on top of the dish, but the brief does not mention herbs as a permitted component."
+      ],
+      "fix": "Change the image prompt to specify very thin, slender, uniformly yellow egg-pasta noodles twirled into a tight, compact round nest on the plate, with a dark meat rag\u00f9 mounded as a bold crown centered on the nest. Remove any fresh herbs; keep only a light dusting of grated parmigiano over the rag\u00f9 if included.",
+      "garnish_notes": [
+        "Grated parmigiano appears present, but unmentioned fresh green herbs are also visible on the dish."
+      ],
+      "judge_ms": 6032,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 18,
+      "path": "032_b2_s18_20261228-125448_cgb.png",
+      "sha256": "5a63d2c179ebc42ff373995f3e0108bdb1f7c32e2ecd7013d921b1b644f16cbc",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide, flat ribbons rather than the very thin, slender, uniformly yellow egg-pasta strands specified for tajarin.",
+        "The noodles are not formed into a tight, compact round nest; they are spread loosely in the plate.",
+        "Fresh green herb leaves are visible on the dish, but the brief only permits a light dusting of parmigiano and explicitly forbids unmentioned herb sprigs or leaves."
+      ],
+      "fix": "Change the image prompt to specify very thin, slender, uniformly yellow egg-pasta strands (tajarin) arranged in a tight, compact round nest, with the dark meat rag\u00f9 mounded as a bold crown centered on the nest, and only a light dusting of finely grated parmigiano over the rag\u00f9. Remove all fresh herbs.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano over the rag\u00f9 is present and matches the brief."
+      ],
+      "judge_ms": 11057,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 19,
+      "path": "032_b2_s19_20261228-125450_mpl.png",
+      "sha256": "40ac8000661a52d13540110368993447cbc662e3494b53fd4193c4183db5795d",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta consists of wide, flat ribbons rather than very thin, slender, uniformly yellow egg-pasta noodles.",
+        "The noodles are arranged in a wide, shallow spread instead of a tight, compact round nest.",
+        "Fresh herb sprigs appear on the dish, but herbs are not named in the brief and are not permitted as a component."
+      ],
+      "fix": "Change the image prompt to specify very thin, slender, uniformly golden egg-pasta noodles twirled into a tight, compact round nest on the plate, with the dark meat rag\u00f9 mounded as a centered bold crown. Remove any fresh herb sprigs; keep only the light dusting of finely grated parmigiano over the rag\u00f9 as the garnish.",
+      "garnish_notes": [
+        "Light dusting of grated parmigiano is present over the rag\u00f9."
+      ],
+      "judge_ms": 11908,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 20,
+      "path": "032_b2_s20_20261228-125452_065.png",
+      "sha256": "bfc83dd6ee3daa36e264cef067838462cb19b76ef5182f52a8498cf85ebe822e",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is shown as wide, flat yellow sheets rather than very thin, slender, uniformly yellow tajarin noodles.",
+        "The noodles are not twirled into a tight, compact round nest; they are arranged as broad flat layers under the sauce.",
+        "Fresh green herb sprigs are placed on top of the dish, but the brief does not mention herbs as a permitted component for this recipe."
+      ],
+      "fix": "Regenerate with very thin, slender golden egg-pasta noodles formed into a tight, compact round nest, topped by a centered dark meat rag\u00f9 crown. Remove all fresh herb sprigs/leaves from the dish (only a light parmigiano dusting is permitted as garnish).",
+      "garnish_notes": [],
+      "judge_ms": 10905,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 21,
+      "path": "032_b2_s21_20261228-125454_1jk.png",
+      "sha256": "881e3c2684026402a10adc939b32dd662635c32bbbb7ccf27d200601055108ab",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is shown as wide, wavy ribbon noodles (like pappardelle) rather than very thin, slender, uniformly yellow tajarin strands. The noodles are spread out across the plate instead of being twirled into a tight, compact round nest."
+      ],
+      "fix": "Change the image prompt to specify very thin, slender, uniform golden egg-pasta noodles (tajarin) formed into a tight, compact round nest on the plate, with the dark meat rag\u00f9 mounded as a bold crown centered on the nest. Replace the wide wavy ribbon pasta with thin tajarin strands arranged in a compact nest.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano is visible over the rag\u00f9."
+      ],
+      "judge_ms": 7857,
+      "cached": false
+    },
+    {
+      "batch": 2,
+      "seed": 22,
+      "path": "032_b2_s22_20261228-125456_o72.png",
+      "sha256": "6f36d75df5d507731b497c5c5168931d48540f807457727d61fb3895477f7db3",
+      "gen_s": 2.08,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide, flat ribbon noodles rather than very thin, slender, uniformly yellow egg-pasta noodles (tajarin).",
+        "The noodles are spread in loose wide waves across the plate instead of being twirled into a tight, compact round nest.",
+        "Fresh green herb sprigs/leaves are on the dish, but herbs are not named in the brief and are a must-not-show violation."
+      ],
+      "fix": "Regenerate the image showing very thin, slender, uniformly yellow tajarin noodles twirled into a tight, compact round nest on the plate, with the dark meat rag\u00f9 mounded as a bold crown centered on the nest. Remove all fresh herb sprigs/leaves. A light dusting of finely grated parmigiano over the rag\u00f9 is optional.",
+      "garnish_notes": [
+        "The cheese topping appears as larger shards/flakes rather than a light dusting of finely grated parmigiano, but garnish issues do not trigger a RETRY."
+      ],
+      "judge_ms": 8833,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 23,
+      "path": "032_b3_s23_20261228-131022_8yv.png",
+      "sha256": "8da0e4a754b559fa51c0c7052f67ddb671b660ec7e664e59f73aedbde733d7be",
+      "gen_s": 1.99,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is wide, flat ribbon noodles rather than very thin, slender, uniformly golden tajarin strands.",
+        "The noodles are arranged in loose waves/fans instead of being twirled into a tight, compact round nest.",
+        "Fresh green herb sprigs are sitting on top of the rag\u00f9; the brief does not mention herbs and fresh herbs on the dish are a must-not-show violation."
+      ],
+      "fix": "Regenerate with very thin, slender, uniformly golden egg-pasta noodles twirled into a tight, compact round nest on the plate; mound the dark meat rag\u00f9 as a centered crown on the nest; remove all fresh herb garnish (a light parmigiano dusting is optional but not required).",
+      "garnish_notes": [
+        "No visible light dusting of finely grated parmigiano over the rag\u00f9 (absence is acceptable; record as garnish note only)."
+      ],
+      "judge_ms": 9067,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 24,
+      "path": "032_b3_s24_20261228-131024_u8n.png",
+      "sha256": "5ed031b8364c36578f7cd951c8b131511912d5fa76653b79c217f97519aaf868",
+      "gen_s": 2.04,
+      "verdict": "RETRY",
+      "problems": [
+        "Pasta is not tajarin: the image shows wide, flat ribbon pasta rather than very thin, slender, uniformly yellow egg-pasta noodles",
+        "Pasta is not arranged as a tight, compact round nest: it is spread as loose wide ribbons across the plate",
+        "Fresh herb sprigs are on the dish, but the brief does not mention herbs as an allowed component",
+        "White powder appears spilled on the table surface outside the plate, which is a must-not-show violation"
+      ],
+      "fix": "Regenerate with very thin slender golden egg noodles (tajarin) twirled into a tight compact round nest, dark meat rag\u00f9 mounded as a bold crown centered on the nest, only a light dusting of finely grated parmigiano (no herbs), and ensure no loose ingredients on the table or plate rim outside the dish.",
+      "garnish_notes": [
+        "Parmigiano dusting appears present but is accompanied by unrequested green herb sprigs"
+      ],
+      "judge_ms": 5371,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 25,
+      "path": "032_b3_s25_20261228-131026_t5e.png",
+      "sha256": "97e77e980c5684361157f345451b964921a7595b18c8806de6ff0c34bc6e9383",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta consists of wide, flat ribbons rather than very thin, slender, uniformly yellow tajarin strands.",
+        "The noodles are arranged in loose, open waves across the plate instead of being twirled into a tight, compact round nest."
+      ],
+      "fix": "Change the image prompt to specify very thin, slender, uniformly golden-yellow egg-pasta noodles (tajarin) formed into a tight, compact round nest on the plate, with the dark meat rag\u00f9 mounded as a bold crown centered on top of the nest.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano appears present over the rag\u00f9."
+      ],
+      "judge_ms": 10764,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 26,
+      "path": "032_b3_s26_20261228-131028_50z.png",
+      "sha256": "085d4f6bb551cb5ea4278a00021d9d1408134f6325d47523757261b1556d73f0",
+      "gen_s": 2.11,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is shown as wide, flat ribbons rather than very thin, slender, uniformly golden egg-pasta noodles (tajarin).",
+        "The noodles are spread loosely across the plate instead of being twirled into a tight, compact round nest."
+      ],
+      "fix": "Regenerate with very thin slender golden egg-pasta noodles formed into a tight compact round nest on the plate, topped with a dark meat rag\u00f9 mounded as a bold crown centered on the nest.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano is visible over the rag\u00f9."
+      ],
+      "judge_ms": 6387,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 27,
+      "path": "032_b3_s27_20261228-131030_o1z.png",
+      "sha256": "c069e93062808fc1e688434277e14a64ffbe5a1fb720b3e67f1f5841dd9d3412",
+      "gen_s": 2.01,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is not tajarin: the image shows broad, flat layered pasta sheets rather than very thin, slender golden egg-pasta noodles.",
+        "The noodles are not formed into a tight, compact round nest; they are spread out as overlapping sheets/fans across the plate.",
+        "The rag\u00f9 is mounded but not centered on a pasta nest as required by the brief."
+      ],
+      "fix": "Change the image prompt to depict very thin, slender, uniformly yellow tajarin egg-pasta noodles twirled into a tight, compact round nest on the plate, with a dark meat rag\u00f9 mounded as a bold crown centered on the nest. Keep the light parmigiano dusting over the rag\u00f9.",
+      "garnish_notes": [
+        "Light dusting of finely grated parmigiano is visible over the rag\u00f9 and lightly around the plate rim."
+      ],
+      "judge_ms": 7956,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 28,
+      "path": "032_b3_s28_20261228-131032_7yz.png",
+      "sha256": "322dddfd4a67e09f75edbc4ee50fa22a143fe28e338697814fc730a0cdfe44f7",
+      "gen_s": 2.05,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta shown is wide, flat ribbon noodles rather than very thin, slender, uniformly yellow tajarin strands.",
+        "The pasta is spread flat across the plate instead of being twirled into a tight, compact round nest.",
+        "Fresh basil leaves are on the dish, but the brief does not mention herbs and prohibits unlisted fresh herb sprigs/leaves on the dish.",
+        "There is a visible spill of white powder on the wooden table outside the dish (left side), which is a loose ingredient outside the dish."
+      ],
+      "fix": "Change the image prompt to show very thin, slender, uniformly golden-yellow egg-pasta noodles (tajarin) formed into a tight, compact round nest on the plate, with the dark meat rag\u00f9 mounded as a bold crown centered on the nest. Remove all fresh herbs/basil. Keep any parmigiano dusting strictly on the dish/rag\u00f9 only, with no spills or heaps on the table surface.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano appears over the rag\u00f9 (garnish present). Fresh basil is incorrectly included and must be removed."
+      ],
+      "judge_ms": 9197,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 29,
+      "path": "032_b3_s29_20261228-131034_8p4.png",
+      "sha256": "2d91dcf1e4c84a0de9fa330042b35bfb08aba2d094399301e459f67d14f305b4",
+      "gen_s": 2.35,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is shown as wide, flat ribbon noodles rather than very thin, slender, uniformly golden tajarin strands.",
+        "The noodles are spread as a flat bed under the sauce instead of being twirled into a tight, compact round nest on the plate.",
+        "Fresh green herb sprigs are placed on top of the dish, but the brief does not permit any herbs; only a light dusting of parmigiano is named as garnish."
+      ],
+      "fix": "Regenerate the image with very thin, slender, uniformly yellow egg-pasta noodles twirled into a tight, compact round nest, with the dark meat rag\u00f9 mounded as a bold crown centered on the nest. Remove the fresh herb sprigs entirely; show only a light dusting of finely grated parmigiano over the rag\u00f9.",
+      "garnish_notes": [
+        "A light dusting of finely grated parmigiano is visible over the rag\u00f9."
+      ],
+      "judge_ms": 15675,
+      "cached": false
+    },
+    {
+      "batch": 3,
+      "seed": 30,
+      "path": "032_b3_s30_20261228-131036_9le.png",
+      "sha256": "58e7bfe785f143d60595b0cb21be83cb7829311b51c3019ae6190c7071d9c972",
+      "gen_s": 2.07,
+      "verdict": "RETRY",
+      "problems": [
+        "The pasta is shown as wide, flat ribbons rather than very thin, slender, uniformly yellow egg-pasta strands.",
+        "The noodles are arranged in loose, open loops rather than a tight, compact round nest.",
+        "Fresh basil leaves appear on top of the rag\u00f9, but herbs are not permitted in the image unless named in the brief (must-not-show violation)."
+      ],
+      "fix": "Regenerate with very thin, slender, uniformly yellow tajarin egg-pasta strands formed into a tight, compact round nest; mound dark meat rag\u00f9 as a bold crown in the center; remove the fresh basil leaves; optionally add a light dusting of finely grated parmigiano over the rag\u00f9.",
+      "garnish_notes": [
+        "No parmigiano dusting is visible on the rag\u00f9. Fresh basil leaves are present instead, which violates the must-not-show rule for unlisted herbs."
+      ],
+      "judge_ms": 11763,
+      "cached": false
+    }
+  ],
+  "voice": null,
+  "captions": {
+    "default": "en",
+    "it": "Quaranta tuorli, zero paura!",
+    "en": "Forty yolks, no fear!"
+  },
+  "judge_model": "nvidia/Nemotron-3.5-Super-VL",
+  "agent_output": null,
+  "usage": {
+    "total_tokens": null,
+    "requests": null
+  },
+  "gpu_costs": [
+    {
+      "item": "dish renders (share of the batch's Endpoint sessions)",
+      "seconds": 49.5,
+      "usd_per_hour": 1.5,
+      "usd": 0.0206
+    }
+  ],
+  "gpu_total_usd": 0.0206,
+  "prices": {
+    "source": "live",
+    "usd_per_hour": 1.5,
+    "read_at": "2026-12-28T12:25:57.103499+00:00"
+  },
+  "gpu_events": [],
+  "dish_gpu_requested": "l40s",
+  "batch": {
+    "run_id": "20261228T104751Z-batch",
+    "stage": "exhausted",
+    "passed": null,
+    "batches": 3
+  }
+}
