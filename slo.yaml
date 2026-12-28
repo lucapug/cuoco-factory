@@ -1,0 +1,34 @@
+# Per-run SLO for the cuoco-factory capstone (course lesson 4.4 shape). A run
+# passes only when all three targets hold. Written BEFORE the run of 2026-12-28,
+# from the measured anchors: the two blind-labelled golden sets (30 + 27 cases,
+# runs/golden-set-30 and runs/golden-holdout-27), the December batch runs and
+# HW3. Each `why` says where the number comes from; a target without a reason
+# is a guess.
+success_rate:
+  min: 0.90
+  why: >
+    Accepted / records drawn. The judge agrees with the director's blind labels
+    on ~75% of single images, but a record is accepted when ANY of its up to 24
+    images (3 batches of 8) passes: in the December run 2 of 3 records closed
+    on their first batch. Below 9 in 10, recipe picking returns to manual work
+    and the factory is not autonomous. Aligned with batch_100.py
+    --min-acceptance 0.90: the run's own gate and the SLO are the same number.
+p95_time_per_asset_s:
+  max: 60
+  why: >
+    p95 of the service time per accepted asset — the tail, not the mean.
+    Anchors: render ~2 s per image, judge ~6 s (Nemotron, measured on the
+    hold-out), 8 judges in parallel and renders serial on one warm endpoint.
+    At 60 s per asset the 100-record dish stage closes in under 2 hours even
+    without full parallelism, and the 240-min deadline keeps room for the
+    voice wave.
+cost_per_accepted_asset_usd:
+  max: 0.05
+  why: >
+    (variable + fixed cost) / accepted assets. Fixed cost (~0.17 USD per warm
+    endpoint session, 2-4 sessions with a real interruption) is only amortized
+    by acceptances; HW3 paid 1.19 USD per accepted asset with 94% of the spend
+    fixed. At acceptance 0.90 on 100 records, 0.05 per accepted asset implies
+    ~4.5 USD total, inside the 5 USD budget the run itself enforces. A lower
+    acceptance makes the same spend cost more per card — this target and the
+    success rate guard each other.

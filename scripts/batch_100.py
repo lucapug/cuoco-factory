@@ -16,7 +16,7 @@ USD: a cold start, then about 2 s an option), one voice Job per group of
 lines (minutes of start-up, then seconds a line), and cents of planner and
 judge calls. The limits are chosen before the launch and written in the state:
 
-    --budget-usd 5.0  --deadline-min 240  --min-acceptance 0.8  --judge-concurrency 8
+    --budget-usd 5.0  --deadline-min 240  --min-acceptance 0.9  --judge-concurrency 8
 
 A limit stops the run by refusing new work; in-flight work finishes, and the
 reason lands in summary.json as `outcome`.
@@ -227,7 +227,7 @@ def dry_run(state: dict, rows: dict[str, dict]) -> None:
     print(f"DRY RUN: {len(rows)} records, nothing started, no cost.")
     print(f"limits: budget {limits_['budget_usd']} USD, deadline {limits_['deadline_min']} min, "
           f"at most {limits_['max_dish_batches']} batches of {limits_['options_per_batch']} options, "
-          f"min acceptance {limits_['min_acceptance']:.0%}, {limits_['judge_concurrency']} judges in parallel")
+          f"min acceptance {limits_["min_acceptance"]:.0%}, {limits_['judge_concurrency']} judges in parallel")
     print(f"negatives: {settings.DISH_NEGATIVE_PROMPT} + the planner's per-record confusions (written at run time)")
     print(f"judge: {settings.JUDGE_MODEL}")
     for rid, row in rows.items():
@@ -296,7 +296,7 @@ def main(argv=None) -> None:
                         help="override the pinned dish guidance scale (default: settings.DISH_GUIDANCE)")
     parser.add_argument("--style-prefix", default=None,
                         help="override the pinned dish style prefix (default: settings.STYLE_PREFIX)")
-    parser.add_argument("--min-acceptance", type=float, default=0.8,
+    parser.add_argument("--min-acceptance", type=float, default=0.9,
                         help="below this share of accepted records the outcome is acceptance_rate_below_minimum")
     parser.add_argument("--judge-concurrency", type=int, default=8)
     parser.add_argument("--no-upload", action="store_true", help="keep the evidence local")
