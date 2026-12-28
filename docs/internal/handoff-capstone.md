@@ -84,6 +84,18 @@ sopra); 3) `uv run python -u scripts/batch_100.py --live --mlflow
 `slo_check.py --run ... --check` + dashboard MLflow. PENDENTE prima del via:
 nessuno.
 
+**ANNOTAZIONE DEL DIRETTORE SUL VIVO (28 dic, run dei 100 in corso)**: «Sana è un
+modello insufficiente per questo tipo di immagini. Troppo complesse per lui. Ho
+visto tutti i semi delle prime 20 ricette. Qualità scadente della somiglianza
+degli ingredienti. Effetto plastica dappertutto. Grossa difficoltà a mescolare
+ingredienti diversi». Va nella decisione go/no-go come riga rossa (qualità sotto
+la barra del direttore, owner = il sistema di generazione) — NON è un cambio di
+modello a run in corsa: modello e rubrica sono pinnati prima del via, cambiare
+adesso invaliderebbe la misura (lezione 4.1). Il percorso per il modello giusto
+esiste già: alternative T2I verificate sul cookbook (Qwen-Image, FLUX.2 Klein,
+Z-Image Turbo — memoria capstone-t2i-alternatives), tutte a GPU a nolo → capstone 2
+track Research. La nota va anche nel README (limiti della serie) a run finita.
+
 ## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
 
 **Coda per domani, in ordine**:
