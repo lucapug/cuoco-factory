@@ -19,6 +19,12 @@
    frittata di scammaro). Comando: `uv run python scripts/golden_stills.py
    --records 002,021,045,050,014 --seeds 1004,1005,1006 --live` (~0,17 USD).
 
+**Canone 045 alleggerito (28 dic, su G25 del campione di misura)**: il direttore
+aveva FAILato l'arancina s1004 («il cuore di ragù marrone scuro sembra cioccolata;
+manca il riso inzuppato nel sugo») e ha approvato «vada per red-brown»: «dark
+red-brown» → «red-brown» nel canone (nota in sospeso: il «riso inzuppato nel sugo»
+del cuore non è nel canone — da riprendere se la run dell'arancina fallirà).
+
 **Correzione del canone 014 (28 dic, osservazione del direttore mentre etichettava)**:
 «spaghetti cake» spingeva Sana verso una torta coi bordi rialzati; la frittata di
 scammaro è un disco basso e piatto di pasta semicotta sigillata in padella, SENZA
