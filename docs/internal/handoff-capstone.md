@@ -29,7 +29,18 @@ a firm disc by the pan-frying». **Correzione di secondo grado dello stesso gior
 nella scammaro non c'è formaggio, la coesione è della pasta semicotta sigillata
 in padella. Allineate anche le colonne che il planner legge a run time
 (key_ingredients e plating, che dicevano ancora «pecorino binding» e «pasta cake»).
-Applicato, check e suite verdi.
+Applicato, check e suite verdi. **Terza passata, con la ricetta autentica** che il
+direttore ha portato (fonti: La Cucina Italiana, Agrodolce, Saveur, GialloZafferano):
+la scammaro è un piatto di MAGRO, senza uova e senza carne, con il condimento
+dolce-salato — olive di Gaeta, capperi, pinoli, uvetta, acciughe sciolte nell'olio,
+prezzemolo. Canone: il condimento è UN componente definente («studded with the lean
+condiment — black Gaeta olives, capers, raisins and pine nuts visible among the
+strands»); le acciughe fuori (sciolte nell'olio = non distinguibili in foto);
+**garnish OMESSI su richiesta del direttore** («i garnishments sono tutti e due
+sbagliati… ometterli»): prezzemolo e pepe non valgono un retry. key_ingredients
+allineati. Il canone della 014 è l'esempio-tipo della lezione: tre passate (pecorino
+inventato dal planner → disco senza condimento → piatto di magro autentico).
+Applicato, check e suite verdi (113).
 Le 3 still 014 del campione di misura restano col prompt VECCHIO e il form mostra
 il brief vecchio: è corretto, perché il giudizio ora legge il brief CONGELATO nel
 manifest (fix dello stesso giorno: `golden_set.py build` salva brief e
