@@ -147,6 +147,38 @@ fallimento del sistema — va nella decisione come riga da motivare.
 MLflow: esperimento `cuoco-factory`, UI http://127.0.0.1:5050; le tracce async si
 svuotano all'uscita. Bucket: sync del delta (state, summary, slo.md, wav).
 
+## 28 dic sera — I 10 CLIP SONO PRONTI E NEL BUCKET (il passo video è chiuso)
+
+**Campione deciso col direttore, con i suoi veti estetici in corsa**: 095 (già
+approvato) + 001 carbonara, 021 lasagne verdi, 064 tiramisù, 045 arancina (il
+direttore l'ha confermata a vista post-correzione: «ora il cuore ha riso dentro
+ed è meno luccicante»), 023 mortadella, 009 pizza margherita, 036 panna cotta,
+039 bistecca alla fiorentina, 072 goulasch friulano. SCARTATI dal vivo: 017
+sfogliatella, 013 polpette, 006 carciofi, 023 mortadella, 034 vitello tonnato,
+097 peperoni cruschi (le sue alternative scelte sulla «convinzione» del giudice
+= retry prima del PASS + note garnish, estratte dai tracce). 047 cannolo e 045
+avevano già i VETTI del golden set del direttore (G24, G25).
+
+**Produzione**: il pattern dei gruppi voce applicato ai clip — UN Job Wan
+(`video-pilot-group`, 8 item, load 8,9 min pagato una volta, ~76 s a
+campionamento, 19,2 min totali) + UN Job SDXL (`outpaint-margin-group`, 8 item,
+10,5 min) — + composizione locale per record. **Costo reale 1,05 USD** (timestamp
+di piattaforma; la stima era 7–9: il freddo per-record era la voce dominante).
+Falle trovate in corsa e chiuse: il grouped `latency.json` finiva nella cartella
+dell'ultimo item (recuperato a mano); la composizione parte solo con
+`--compose-only` dopo il crash, idempotente sui pilot già presenti. Voce: c'era
+già per tutte le 91; il «manca la voce» del carbonara era l'anteprima di VS Code
+che non decodifica l'AAC (nota nel README del rig).
+
+**Marking AI chiuso sui 10**: comment+description nel mp4 via ffmpeg locale
+(bundle di imageio, non nel worker); l'originale 095 in refs resta il controllo
+byte-match, la COPIA consegnata porta i metadati. Tutti e 10 su
+`s3://cuoco-factory-bucket/cuoco/runs/clip-batch/`. Strumento:
+`scripts/clip_batch.py` (titoli/caption EN approvati per record, vettore
+TITLES). RESTANO della capstone: la copertina del ricettario con la riga
+visibile di dichiarazione AI, il pacchetto per i valutatori, i test della suite
+sui gruppi (i payload raggruppati non hanno test unit), il push.
+
 ## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
 
 **Coda per domani, in ordine**:

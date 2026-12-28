@@ -154,7 +154,14 @@ push and pull request, on Python 3.12 and 3.14
   stale-endpoint restart (NOT_FOUND), and a mid-run credential expiry that
   once double-billed the voice wave — a failed wait now leaves the Job open
   for resume, never resubmits
-- [ ] The clip for the batch records
+- [x] The clip for the batch records (2026-12-28): **10 recipe clips** (095's
+  approved `final-095-v19` + 9 new), produced in the voice-group pattern — ONE
+  Wan Job piloted 8 records with a single weights load, ONE SDXL Job painted 8
+  margin canvases — **1.05 USD in all** (platform-timestamped); each final
+  carries the AI disclosure in its metadata, all ten live in object storage
+  (`cuoco/runs/clip-batch/`); the recipe is per-record offline
+  ([`scripts/clip_batch.py`](scripts/clip_batch.py), titles/captions approved
+  per record, the director's aesthetic vetoes applied to the sample)
 - [ ] Evaluation against the capstone criteria
 
 The full running state lives in
