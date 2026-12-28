@@ -14,10 +14,21 @@
 2. Campione di MISURA nuovo, etichettato alla cieca con la rubrica v2 davanti.
    DECISO dal direttore il 27 dic sera: 15 still nuove su 5 ricette diverse x 3 semi
    PIÙ un gruppo delle 42 mai etichettate dei batch 21–22 dic (041/053/095).
-   Comando pronto: `uv run python scripts/golden_stills.py --records 002,021,045,050,091
-   --seeds 1004,1005,1006 --live` (~0,17 USD; ricette proposte da ZCode: cacio e
-   pepe, lasagne verdi, arancina, parmigiana di melanzane, seadas — corsi diversi,
-   nessuna delle 10 già nel set di taratura). Costruire con `golden_set.py` in una
+   Ricette del 28 dic: 002, 021, 045, 050 e **014** (la seadas 091 è stata
+   sostituita su richiesta del direttore, che la conosce visivamente meno della
+   frittata di scammaro). Comando: `uv run python scripts/golden_stills.py
+   --records 002,021,045,050,014 --seeds 1004,1005,1006 --live` (~0,17 USD).
+
+**Correzione del canone 004 (28 dic, osservazione del direttore)**: i supplì del
+golden set fallivano SISTEMATICAMENTE (umano e entrambi i giudici concordi) perché
+il canone chiedeva letteralmente ciò che Sana disegna male: «two halves resting
+apart» + «a long thread stretching between the two halves» = due palline col filo,
+e «ragù heart» = il cuore di ketchup. Canone riscritto: le due metà tagliate fianco
+a fianco col taglio in su, il filo tra le due metà TAGLIATE, «ragù core — glossy and
+chunky with visible tomato and meat pieces» (in forma positiva: il canone vieta le
+negazioni, regola 1 della fabbrica; il negativo letterale «ketchup» è compito del
+planner a run time). Applicato in `data/recipes_100.csv`, `canon.py check` OK,
+suite verde (113).  Costruire con `golden_set.py` in una
    cartella separata (il set dei 30 resta la TARATURA e non si ri-misura); lo
    script va parametrizzato su cartella e casi (oggi ha fissi i 30).
 3. `judge --round v2` con GLM e Nemotron sui nuovi, `report`, e QUI la scelta
