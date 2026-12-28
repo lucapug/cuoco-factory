@@ -179,6 +179,19 @@ TITLES). RESTANO della capstone: la copertina del ricettario con la riga
 visibile di dichiarazione AI, il pacchetto per i valutatori, i test della suite
 sui gruppi (i payload raggruppati non hanno test unit), il push.
 
+**APPROVAZIONE DEI 10 CLIP (28 dic sera, il direttore li ha visti tutti)**:
+«complessivamente approvo», con due annotazioni che vanno in archivio:
+(1) **licenze poetiche di Wan I2V nello zoom-out** — «in molti video durante lo
+zoom out piovono dall'alto ingredienti, in alcuni casi va bene, in altri effetto
+comico»: è il condizionamento del modello che riempie la cornice allargata,
+comportamento NON deterministico del pilota (il pan è deterministico, il pilot no);
+da tenere per ogni futuro clip (candidato rimedio: prompt del pilot più vincolante
+o più option per record). (2) **045 arancina**: «la crosta fa veramente schifo,
+ma non fa niente» — approvata al primo colpo dal giudice: è il falso PASS
+sottile dichiarato quando abbiamo scelto Nemotron (G25 del hold-out l'aveva già
+messa sul canone). Compatibilmente con le annotazioni su Sana, il verdetto è
+approvato e il passo video è CHIUSO.
+
 ## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
 
 **Coda per domani, in ordine**:
