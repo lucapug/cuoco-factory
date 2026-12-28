@@ -19,6 +19,19 @@
    frittata di scammaro). Comando: `uv run python scripts/golden_stills.py
    --records 002,021,045,050,014 --seeds 1004,1005,1006 --live` (~0,17 USD).
 
+**Correzione del canone 014 (28 dic, osservazione del direttore mentre etichettava)**:
+«spaghetti cake» spingeva Sana verso una torta coi bordi rialzati; la frittata di
+scammaro è un disco basso e piatto di pasta semicotta sigillata in padella, SENZA
+uova. Canone riscritto: «a low flat disc of pan-fried spaghetti, about two fingers
+thick, crisp golden-brown crust on both flat faces; strands packed and bound
+together, sheened with melted pecorino». Applicato, check e suite verdi.
+Le 3 still 014 del campione di misura restano col prompt VECCHIO e il form mostra
+il brief vecchio: è corretto, perché il giudizio ora legge il brief CONGELATO nel
+manifest (fix dello stesso giorno: `golden_set.py build` salva brief e
+instructions per caso, `judge` li usa — etichette e verdetti restano comparabili
+anche se il canone cambia dopo il build). I casi 014 del campione saranno quasi
+sicuramente doppio-FAIL: non disturba l'accordo, misura la fedeltà alla rubrica.
+
 **Correzione del canone 004 (28 dic, osservazione del direttore)**: i supplì del
 golden set fallivano SISTEMATICAMENTE (umano e entrambi i giudici concordi) perché
 il canone chiedeva letteralmente ciò che Sana disegna male: «two halves resting
