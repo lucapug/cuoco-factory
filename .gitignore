@@ -42,3 +42,8 @@ casting/runs/**/*.png
 
 # The run's SLO check is evidence, like trace and summary
 !/runs/**/slo.md
+
+# The run's evidence documents are tracked, like trace and summary
+!/runs/**/readiness.md
+!/runs/**/capstone_brief.md
+!/runs/**/secrets_scan.json

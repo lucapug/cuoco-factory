@@ -135,7 +135,25 @@ push and pull request, on Python 3.12 and 3.14
   the production default 290 resting the bust on the bottom edge; the
   sprites are recipe-independent
   ([`casting/sprites/`](casting/sprites/README.md))
-- [ ] The whole record set, in a batch
+- [x] The whole record set, in a batch (2026-12-28): **91/100 recipe cards
+  complete — dish accepted, voice spoken — at 0.043 USD per accepted asset
+  (3.91 USD in all)**, one real interruption recovered with zero
+  regenerations; the SLO targets were written before the run and the check is
+  in the run's [`slo.md`](runs/20261228T104751Z-batch/slo.md); **decision: go
+  with conditions** — the p95 target was mis-specified (cumulative per record,
+  not per image), and the director's live annotation stands: Sana is at its
+  ceiling on composite dishes (plastic look, ingredient resemblance, the
+  everywhere-signature defect of its storybook strength) — to be reviewed
+  against the verified T2I alternatives
+  ([readiness](runs/20261228T104751Z-batch/readiness.md),
+  [brief](runs/20261228T104751Z-batch/capstone_brief.md)). The judge was
+  chosen on data: two blind-labelled golden sets (30 + 27), Nemotron agrees
+  with the director on ~75% of single images, GLM-5.3-Flash (the planner) on
+  48%; every model call traced live (726 spans in the MLflow experiment
+  `cuoco-factory`). Two live incidents, both now fixed: a multi-wave
+  stale-endpoint restart (NOT_FOUND), and a mid-run credential expiry that
+  once double-billed the voice wave — a failed wait now leaves the Job open
+  for resume, never resubmits
 - [ ] The clip for the batch records
 - [ ] Evaluation against the capstone criteria
 

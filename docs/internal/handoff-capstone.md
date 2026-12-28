@@ -77,6 +77,10 @@ misure di oggi la run costa ~4,5–5,5 USD in tutto, e il tetto `--budget-usd 5`
 resta TENERE (il direttore: il tetto che ferma la fuga È la dimostrazione).
 Costo a due modelli: il batch stima separatamente giudice (Nemotron 0,30/0,90) e
 planner (GLM 0,15/0,50) — le coppie miste tassavano il planner al 3x (`4b7c2bb`).
+**Token HF ruotato il 28 dic (direttore)**: il valore era comparso in chat
+stamattina (stampa JSON di job list per le ricevute: lo spec dei Job porta il
+token), il repo e i request file erano puliti; revocato e ricreato, `.env`
+aggiornato (il valore non passa da ZCode).
 **RUNBOOK del via**: 1) `nebius iam whoami`; 2) avvia il server MLflow (comando
 sopra); 3) `uv run python -u scripts/batch_100.py --live --mlflow
 --interrupt-after 9` (l'interruzione vera) → 4) rilancio stesso comando senza
