@@ -168,9 +168,23 @@ def live_ops(state: dict, run_dir: Path) -> Ops:
 
     async def wait_voices(job: dict) -> dict:
         """Until the Job is in a state it won't leave. A Job bills from its
-        creation to its end, whatever that end is."""
+        creation to its end, whatever that end is. The state probe is a CLI call
+        run from a process full of SDK threads, and it can die silently (empty
+        stderr, the fork of a threaded process) — transient, so it is retried
+        with a growing wait, never trusted as the Job's end."""
+        polls, delay = 0, 15
         while True:
-            current = await asyncio.to_thread(gpu_utils.job_state, job["job_id"])
+            try:
+                current = await asyncio.to_thread(gpu_utils.job_state, job["job_id"])
+                polls = 0
+            except Exception:
+                polls += 1
+                if polls >= 5:
+                    raise
+                print(f"voice state probe failed ({polls}/5), retrying in {delay} s", flush=True)
+                await asyncio.sleep(delay)
+                delay = min(delay * 2, 120)
+                continue
             if current in gpu_utils.FINAL or current == "DELETED":
                 break
             await asyncio.sleep(20)

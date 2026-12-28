@@ -564,8 +564,13 @@ class Batch:
             try:
                 result = await self.ops.wait_voices(job)
             except Exception as error:
+                # a wait that fails is NOT the end of the Job: it stays open in the
+                # state and a resume re-attaches to it, never resubmits it (a wait
+                # failure once marked these done and the resume paid the wave twice,
+                # 2026-12-28 run). The receipt was saved before the Job existed.
                 job["error"] = f"{type(error).__name__}: {error}"[:200]
                 log(self.state, "voice_wait_failed", group=job["group"], error=job["error"])
+                return
             if result is not None:
                 job["state"] = result.get("state")
                 if result.get("seconds") is not None:  # a Job bills from creation to end, whatever its state
