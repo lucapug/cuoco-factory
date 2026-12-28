@@ -23,8 +23,13 @@
 «spaghetti cake» spingeva Sana verso una torta coi bordi rialzati; la frittata di
 scammaro è un disco basso e piatto di pasta semicotta sigillata in padella, SENZA
 uova. Canone riscritto: «a low flat disc of pan-fried spaghetti, about two fingers
-thick, crisp golden-brown crust on both flat faces; strands packed and bound
-together, sheened with melted pecorino». Applicato, check e suite verdi.
+thick, crisp golden-brown crust on both flat faces; strands packed and set into
+a firm disc by the pan-frying». **Correzione di secondo grado dello stesso giorno
+(«niente pecorino!»)**: la prima stesura legava le stringhe al pecorino fuso;
+nella scammaro non c'è formaggio, la coesione è della pasta semicotta sigillata
+in padella. Allineate anche le colonne che il planner legge a run time
+(key_ingredients e plating, che dicevano ancora «pecorino binding» e «pasta cake»).
+Applicato, check e suite verdi.
 Le 3 still 014 del campione di misura restano col prompt VECCHIO e il form mostra
 il brief vecchio: è corretto, perché il giudizio ora legge il brief CONGELATO nel
 manifest (fix dello stesso giorno: `golden_set.py build` salva brief e
