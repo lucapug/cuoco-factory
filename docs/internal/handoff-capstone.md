@@ -104,6 +104,42 @@ esiste già: alternative T2I verificate sul cookbook (Qwen-Image, FLUX.2 Klein,
 Z-Image Turbo — memoria capstone-t2i-alternatives), tutte a GPU a nolo → capstone 2
 track Research. La nota va anche nel README (limiti della serie) a run finita.
 
+## STATO PER LA RIPRESA (29 dic — chiusura capstone 1 da chat fresca)
+
+**Tutto committato su `main`Locale, NON pushato** (l'ultimo: `7c76eae`): golden
+set 30+27 con rubrica v2, giudice scelto sui dati (Nemotron ~75%, GLM resta
+planner), run dei 100 chiusa e documentata (go-with-conditions), 10 clip
+approvati nel bucket. La chat di oggi 28 dic ha coperto parte 6 INTERA: giudice,
+golden set, SLO, run, incidenti, clip.
+
+**Coda di chiusura capstone 1 (in ordine)**:
+1. Push di `main` (richiesta esplicita) + `gh run list` verde (la regola dei
+   CI-verde dopo ogni push).
+2. Copertina del ricettario con la riga visibile di dichiarazione AI — chiude
+   la riga 5 di readiness (owner ZCode, date 2027-01-11).
+3. Test unit dei payload raggruppati (`items` in wan_i2v_pilot / outpaint_margin).
+4. `slo.yaml`: ridefinire il target p95 sul wall-clock (condizione 1 della
+   decisione, entro 2027-01-08) PRIMA di qualunque altra run.
+5. Pacchetto valutatori: capstone_brief.md già pronto; sistemare il README
+   «Document how to call the model APIs» (criterio rubrica) se serve.
+6. Sottomissione piattaforma (attempt 0 = 11 gen 2027, 23:00 UTC).
+
+**Capstone 2 (track Research, il direttore valuta la sottomissione entro la
+prima scadenza)**: base = [[capstone2-local-tier-idea]]; i materiali di questa
+run sono la base empirica (Sana ceiling documentato, alternative T2I verificate,
+costi misurati cold-vs-warm, grouping pattern). La scelta del tema va fatta da
+chat dedicata.
+
+**Incidenti da sapere alla ripresa** (tutti chiusi, nel dettaglio qui sotto):
+credenziali Nebius scadute 4 volte (fix: whoami come primo comando — regola
+dell'utente); bug endpoint multi-onda fixato; voce risottomessa e recuperata
+(1 USD); token HF ruotato; MLflow server locale su 5050 (se non gira: comando
+nell'handoff del 28 dic).
+
+**/tmp controllata (regola tmp-scratch)**: i log delle run di oggi spostati in
+`runs/20261228T104751Z-batch/logs/` e `runs/clip-batch/logs/`; il resto è
+rigenerabile.
+
 ## 28 dic — LA RUN DEI 100 È CHIUSA: `queue_completed`, 91/100 accettate E vocate
 
 **Run**: `runs/20261228T104751Z-batch`. Catena: onda piani (100) → endpoint →
