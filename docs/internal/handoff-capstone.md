@@ -55,9 +55,15 @@ il parallelismo già nel rig = onda giudici a 8 semafori con ride_out_overloads
 (il giudizio difficile non blocca gli altri), render seriale su un endpoint caldo
 (doppio endpoint = fisso raddoppiato per ~15 min: non conviene), voce a gruppi;
 il costo 0,05 È la divisione spesa_totale÷accettate (il budget 5 USD è il tetto,
-lo SLO è il costo unitario). PENDENTE prima del via: portare `slo.py --check`
-sui nostri tracce (nel corso legge trace_metrics.json di 4.3) e decidere il
-tracciamento MLflow (autolog o loader alla trace_run.py).
+lo SLO è il costo unitario). FATTO: `scripts/slo_check.py` (port del `slo.py` del corso sui tracce capstone,
+`b2303a3`): legge `slo.yaml` e lo `state.json` della run ATTRAVERSO
+`pipeline.batch.summary()` — la stessa fonte di batch_100.py, così check e run non
+possono discostarsi — e scrive tabella + blocco go/no-go nel `slo.md` della run
+(le parti scritte fuori dal blocco generato si conservano ai re-run). Un numero
+mancante = fallito. Provato sulla run del 22 dic: accettazione ✓ 1.0, p95 ✗ 148 s
+e costo ✗ 0,187 (una run di 1 record col giudice freddo GLM: fallimenti attesi,
+giusta risposta 1). PENDENTE prima del via: portare `slo.py --check`
+e decidere il tracciamento MLflow (autolog o loader alla trace_run.py).
 
 ## 27 dic sera — PAUSA (chat riprende il 28 dic con «i nuovi casi da giudicare»)
 
