@@ -24,6 +24,13 @@ RED = (170, 42, 42)
 AI_LINE = "Every dish, voice and motion in this book is AI-generated."
 
 
+def main(argv=None) -> None:
+    argv = sys.argv[1:] if argv is None else argv
+    target = Path(argv[0]) if argv else ROOT / "runs" / "cover" / "cover.png"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    print(build(target))
+
+
 def build(out: Path) -> Path:
     cover = Image.new("RGB", (W, H), PAPER)
     d = ImageDraw.Draw(cover)
@@ -57,6 +64,4 @@ def build(out: Path) -> Path:
 
 
 if __name__ == "__main__":
-    target = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "runs" / "cover" / "cover.png"
-    target.parent.mkdir(parents=True, exist_ok=True)
-    print(build(target))
+    main()
