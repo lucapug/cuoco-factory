@@ -140,6 +140,14 @@ nell'handoff del 28 dic).
 `runs/20261228T104751Z-batch/logs/` e `runs/clip-batch/logs/`; il resto è
 rigenerabile.
 
+## 29 dic — SOTTOMESSO (attempt 0, quasi due settimane prima della scadenza)
+
+Il direttore ha sottomesso il progetto. Il repo è pubblico e NON deve più
+cambiare per questa sottomissione (maintenance futuro = commit chiaramente
+separati). Restano: il secondo blog post (in refs, ora con il link al repo
+funzionante — pubblicare a distanza dal post golden set, con il clip 095 come
+media) e la capstone 2 da chat fresca (repo nuovo, solo il generatore cambia).
+
 ## 29 dic — REPO PUBBLICO E LIBRO ONLINE: tutto pronto per la sottomissione
 
 **Fatto in questo passaggio finale**: repo reso PUBBLICO (`gh repo edit
