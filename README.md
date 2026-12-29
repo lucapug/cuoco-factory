@@ -16,11 +16,25 @@ This is the capstone project for
 across a batch better than per-record generation — and we measure whether a
 frontier-model anchor beats an open-model anchor downstream.
 
-**Track: Standard** (attempt 0, submit by 7 Jan 2027, 23:59 UTC). Reviewers:
-the run instructions are in [Quickstart](#quickstart), the evidence in
-`runs/` (per-record traces committed with their assets) and in `docs/`, and
-the criteria we score against in
-[`docs/project-rubric.md`](docs/project-rubric.md).
+**Track: Standard** (attempt 0, submit by 11 Jan 2027, 23:00 UTC — deadlines
+moved to Mondays upstream). Reviewers: the run instructions are in
+[Quickstart](#quickstart), the evidence in `runs/` (per-record traces
+committed with their assets) and in `docs/`, and the criteria we score
+against in [`docs/project-rubric.md`](docs/project-rubric.md).
+
+## Contents
+
+1. [What the factory does today](#what-the-factory-does-today) — the problem
+   and the system
+   * [The pipeline, one record through it](#the-pipeline-one-record-through-it)
+2. [Main steps of the making of](#main-steps-of-the-making-of) — the six
+   choices, with the images
+3. [Repository layout](#repository-layout)
+4. [Quickstart](#quickstart)
+5. [Tests](#tests)
+6. [Status](#status)
+7. [The capstone on the rubric's criteria](#the-capstone-on-the-rubrics-criteria)
+8. [License](#license)
 
 ## What the factory does today
 
