@@ -61,7 +61,7 @@ every run resumes where it died. This README is the reviewer's map; the
   <img src="runs/cover/cover.png" width="380" alt="The recipe-book cover">
 </p>
 
-### The pipeline, one record through it
+## The pipeline, one record through it
 
 ```mermaid
 flowchart TD
