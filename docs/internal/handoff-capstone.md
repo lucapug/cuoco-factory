@@ -142,9 +142,12 @@ rigenerabile.
 
 ## TRANSFER PER LA CAPSTONE 2 (29 dic — la base della chat fresca, repo NUOVO)
 
-La domanda è già del direttore: **solo il generatore cambia** (fotorealismo),
-tutto il resto invariato. Il disegno dell'esperimento, nel formato della rubrica
-Research (docs/project-rubric.md, «Research evaluation criteria»):
+**29 dic, affinamento del direttore: DUE esplorazioni distinte, da sequenziare.**
+
+**Esperimento A — cambio di generatore.** La domanda è già del direttore: **solo
+il generatore cambia** (fotorealismo), tutto il resto invariato. Il disegno
+dell'esperimento, nel formato della rubrica Research (docs/project-rubric.md,
+«Research evaluation criteria»):
 
 - **Domanda + ipotesi (da affinare in chat)**: un generatore più forte per il
   fotorealismo aumenta l'accettazione del giudice e la qualità percepita dal
@@ -181,6 +184,31 @@ Research (docs/project-rubric.md, «Research evaluation criteria»):
   i Job se servono, il foglio prezzi/quote in memoria (course-nebius-ops).
 - **Risultato atteso come decisione scritta**: go/no-go per adottare il nuovo
   generatore nella serie, con i numeri accanto.
+
+**Esperimento B — setup ibrido locale/cloud.** La domanda: quali compiti della
+pipeline possono stare sulla 3090 (24 GB) in tempi ragionevoli — «qualche ora e
+non giorni» — riservando al cloud SOLO i modelli troppo pesanti anche
+quantizzati? Il criterio di confine è empirico, non dogmatico: per ogni modello
+misurare tempo/cost per compito in locale (quantizzato dove serve) e in cloud,
+poi dichiarare la TABella di collocamento. Prima stima da verificare con una
+sonda (i numeri del capstone 1 come riferimento cloud):
+- **Sana dish (1600M)**: ~2 s per immagine su H100 → locale fattibile (il
+  modello è piccolo, ci sta abbondante in 24 GB): 1104 render ≈ ore, non giorni;
+- **Chatterbox voce**: modello piccolo, locale quasi certo;
+- **SDXL-inpainting margini**: ~7 GB, locale probabile;
+- **Wan I2V (A14B MoE)**: quantizzato ~da 15 a 20 GB — borderline su 24 GB; un
+  clip da 81 frame su 3090 ≈ da decine di minuti a un'ora → il caso di confine
+  che l'esperimento deve decidere;
+- **Il giudice VLM (Nemotron)**: è il sospetto principale — 625 giudizi nella
+  run; anche quantizzato, minuti a giudizio su 3090 = GIORNI → probabile
+  candidato invariato al cloud (e l'insight: il modello «pesante» della
+  pipeline non è chi genera immagini, è chi le LEGGE).
+La chain A→B: il vincitore dell'esperimento A diventa il generatore collocato
+dall'esperimento B; le due tabelle (quale modello, dove gira) sono i risultati
+consegnabili. Rubrica: hypothesis (il confine locale/cloud è prevedibile dai
+GByte e dal tempo per compito), baseline (i tempi cloud del capstone 1),
+esecuzione (sonde per compito), misure (tempo, costo, qualità invariata),
+Nebius (la parte cloud), sharing.
 
 ## 29 dic — SHARING COMPLETO: il secondo post è pubblicato (criterio a pieni punti)
 
