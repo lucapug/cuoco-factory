@@ -140,6 +140,48 @@ nell'handoff del 28 dic).
 `runs/20261228T104751Z-batch/logs/` e `runs/clip-batch/logs/`; il resto è
 rigenerabile.
 
+## TRANSFER PER LA CAPSTONE 2 (29 dic — la base della chat fresca, repo NUOVO)
+
+La domanda è già del direttore: **solo il generatore cambia** (fotorealismo),
+tutto il resto invariato. Il disegno dell'esperimento, nel formato della rubrica
+Research (docs/project-rubric.md, «Research evaluation criteria»):
+
+- **Domanda + ipotesi (da affinare in chat)**: un generatore più forte per il
+  fotorealismo aumenta l'accettazione del giudice e la qualità percepita dal
+  direttore? La decisione pratica che il risultato informa: quale generatore
+  adottare per la serie (e il capstone-2 tema «local vs cloud» resta un secondo
+  esperimento, non mescolare).
+- **Baseline (già fatta e congelata in questo repo)**: Sana 1600M 1024px,
+  revisione ac0da2ff, pin 4.5/20, semi 7–14 in batch da 8, negativi
+  globali+planner, 1104 render su 100 record → accettazione **0,91**, esauriti
+  9/100, costo **0,043 USD per accettato** (tot 3,91), wall p95 2628 s,
+  giudice Nemotron ~75% d'accordo col direttore. Evidenza:
+  `runs/20261228T104751Z-batch/` + `docs/plan.md` §The golden set.
+- **Trattamento**: STESSO canone (components column), STESSO prompt-builder,
+  STESSO giudice (Nemotron, rubrica v2 pinnata), STESSI semi e batch, STESSI
+  limiti; cambia SOLO il motore di generazione. Candidate verificate sul
+  cookbook 26 dic (memoria capstone-t2i-alternatives): **Z-Image Turbo**,
+  Qwen-Image, Qwen-Image-Edit, FLUX.2 Klein — tutte a GPU a nolo (template da
+  deployare, NESSUNA a chiamata in Token Factory). La scelta del primo
+  candidato è la prima decisione della chat fresca.
+- **Misure per track**: qualità = accordo giudice-umano sul golden set
+  (le stesse 27 immagini-ricetta ri-renderizzate dal nuovo generatore,
+  etichette del direttore alla cieca) + occhio del direttore; costo = USD per
+  accettato a parità di record (il nuovo generatore avrà tempo/price propri:
+  benchmark freddo/caldo come nel capstone 1); latenza = gen_s e wall.
+- **Fattori da tenere identici e scritti prima**: seed, batch, steps/guidance
+  (se il modello li supporta; altrimenti dichiarare la deviazione), negativi,
+  judge model e rubrica, il numero di record del campione (proposta: i 27 del
+  hold-out + i 10 dei clip = 37, o il 100 intero se il prezzo lo consente).
+- **Pezzo tecnico principale**: l'Endpoint del candidato deve esporre LO STESSO
+  contratto di `ImageGenerator` (prompt, seed, size, steps, guidance,
+  negative_prompt → PNG). Il resto della pipeline non sa nulla del generatore.
+- **Operativo**: repo nuovo (MIT), venv, `.env` con NEBIUS_API_KEY (+HF_TOKEN
+  ruotato), regola `nebius iam whoami` come primo comando, pattern gruppi per
+  i Job se servono, il foglio prezzi/quote in memoria (course-nebius-ops).
+- **Risultato atteso come decisione scritta**: go/no-go per adottare il nuovo
+  generatore nella serie, con i numeri accanto.
+
 ## 29 dic — SHARING COMPLETO: il secondo post è pubblicato (criterio a pieni punti)
 
 Il direttore ha pubblicato il post finale su LinkedIn con il link al blog
