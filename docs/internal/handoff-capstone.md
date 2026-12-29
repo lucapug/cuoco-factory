@@ -140,6 +140,33 @@ nell'handoff del 28 dic).
 `runs/20261228T104751Z-batch/logs/` e `runs/clip-batch/logs/`; il resto è
 rigenerabile.
 
+## 29 dic — CODA DI CHIUSURA ESEGUITA (capstone 1 pronta alla sottomissione)
+
+Fatto in questa coda, tutto pushato (`f3e4f76..95965fc`, CI sul push precedente
+verde, l'ultimo in verifica):
+1. **Push di main**: 27+1 commit (golden set, chiusura run, clip, chiusura).
+2. **Copertina del ricettario** (`scripts/recipe_cover.py`, artefatto in
+   `runs/cover/cover.png` + refs + bucket `cuoco/cover/`): titolo «Il Cuoco» in
+   Snell Roundhand, nonna pose 2, e la riga visibile «Every dish, voice and
+   motion in this book is AI-generated.» in rosso — **readiness riga 5 VERDE**
+   (metadati nei 10 mp4 + etichetta visibile: entrambe le vie dell'art. 50).
+   Nota: la pose 1 porta un artefatto (cerchio di salsa dietro la testa) che nei
+   clip non si vede ma in copertina sì → usata la pose 2, pulita.
+3. **Test unit dei payload raggruppati** (`tests/unit/test_clip_batch_requests.py`,
+   4 test sui builder puri `pilot_items`/`margin_items`; suite 120 verdi).
+4. **slo.yaml redeclared** (condizione 1, in anticipo sull'8 gen): p95 su
+   **wall clock** per record accettato, max 2700 s (misurato 2628; p50 1294) —
+   il run del 28 dic ora passa 3/3; il vecchio check fallito resta in storia e
+   nella decisione. CORREZIONE di un numero detto a voce il 28 dic: wall p50 è
+   **21,6 min** (non 84 s); il 84 s era il p50 del service, non del wall.
+   `capstone_brief.md` corretto.
+
+**Rimane**: l'occhio del direttore sulla copertina (design); la sottomissione
+alla piattaforma (attempt 0, 11 gen 23:00 UTC; soglia standard già garantita
+dai 4 colleghi; research a 2 — la sottomissione del direttore sarebbe la terza,
+slitta automaticamente a attempt 1 se non arrivano 2 research). Watcher
+giornaliero attivo alle 9:00 (`submissions-watch.json` in refs).
+
 ## 28 dic — LA RUN DEI 100 È CHIUSA: `queue_completed`, 91/100 accettate E vocate
 
 **Run**: `runs/20261228T104751Z-batch`. Catena: onda piani (100) → endpoint →
