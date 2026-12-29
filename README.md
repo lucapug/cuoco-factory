@@ -58,7 +58,10 @@ every run resumes where it died. This README is the reviewer's map; the
 [plan](docs/plan.md) has the whole factory, decision by decision.
 
 <p align="center">
-  <img src="runs/cover/cover.png" width="380" alt="The recipe-book cover">
+  <a href="https://lucapug.github.io/cuoco-factory/" title="Open the flipbook: 91 recipe cards, 10 playable clips">
+    <img src="runs/cover/cover.png" width="380" alt="The recipe-book cover — click to open the flipbook">
+  </a><br>
+  <sub>Click the cover to browse the flipbook — 91 recipe cards, 10 playable clips</sub>
 </p>
 
 ## The pipeline, one record through it
