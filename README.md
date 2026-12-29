@@ -43,6 +43,10 @@ against a two-level brief. Every model call is traced, every cost is booked,
 every run resumes where it died. This README is the reviewer's map; the
 [plan](docs/plan.md) has the whole factory, decision by decision.
 
+<p align="center">
+  <img src="runs/cover/cover.png" width="380" alt="The recipe-book cover">
+</p>
+
 ```mermaid
 flowchart TD
     REC["Recipe record: one row of data/recipes_100.csv"] --> CANON["Component canon: the dish as its parts, reviewed once by the director"]
@@ -109,7 +113,7 @@ the illustration frame onto the food itself (glossy-plastic dishes,
 2026-12-21). The director's call: photorealistic food in a rustic kitchen, no
 painted scene. The four-candidate comparison that closed it:
 
-![The style pivot: baseline, storybook, painterly, photoreal](casting/runs/20261220T125836Z-style/casting-sheet-style-pivot.jpg)
+![The style pivot on 053: baseline, storybook, painterly, photoreal](casting/runs/20261220T125836Z-style/casting-sheet-style-pivot.jpg)
 
 **4. The judge, measured against the director's eye.** The two-level brief
 (defining components → RETRY; garnish gaps → a note) came first; then the
@@ -126,19 +130,18 @@ recovered at zero regenerations, plus two live incidents fixed in flight (a
 multi-wave stale-endpoint restart, and a mid-run credential expiry that once
 double-billed the voice wave — the fix now leaves a failed Job open for
 resume, never resubmits it). The two-pose grandmother rig, built for the
-pilot:
+pilot (on the dark ground the poses share, as they share the same height and
+baseline — the pan-residue ring that the first cutout dragged behind the head
+was finally segmented away):
 
-| Pose 1: pointing | Pose 2: arms open |
-|---|---|
-| ![Pose 1](casting/sprites/pose1-clean2.png) | ![Pose 2](casting/sprites/pose2-colorfix.png) |
+![The two poses, same height and baseline](casting/sprites/sprite-pair.png)
 
 **6. Ten clips, approved.** The 095 recipe's composition rig (zoom-out pilot,
 deterministic pan, sprite layer, voice mux) applied to a director-curated
 sample: one Wan Job piloted 8 records with a single weights load — 1.05 USD
 in all — and every clip carries the AI disclosure in its metadata. The
-series' cover, with the visible AI line, closes the set:
-
-![The recipe-book cover](runs/cover/cover.png)
+series' cover, with the visible AI line, closes the set (it is at the top of
+this README).
 
 ---
 
