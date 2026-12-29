@@ -65,6 +65,18 @@ def accepted_assets(state: dict, run_dir: Path, rid: str):
     return dish, voice
 
 
+def pilot_items(rids: list[str], remote: str) -> list[dict]:
+    """The grouped Wan request, record by record: the 095 pin, per-record paths.
+    Pure: the caller does the uploads (and the state comes from the run, tested
+    upstream)."""
+    return [{"name": rid, "image": f"/data/{remote}/first_frame_{rid}.png",
+             "prompt": PILOT_PROMPT, "negative_prompt": settings.DISH_NEGATIVE_PROMPT,
+             "out": f"/data/{remote}/pilot_{rid}.mp4", "seed": 7,
+             "width": 832, "height": 480, "num_frames": 81, "fps": 16,
+             "steps": 20, "guidance_scale": 1.0, "guidance_scale_2": 1.0}
+            for rid in rids]
+
+
 async def grouped_pilots(rids: list[str], state: dict, source: Path) -> None:
     """One Wan Job, one model load, one pilot per record."""
     local = CLIPS_DIR / "group-pilots"
@@ -74,11 +86,7 @@ async def grouped_pilots(rids: list[str], state: dict, source: Path) -> None:
     for rid in rids:
         dish, _ = accepted_assets(state, source, rid)
         gpu_tools.s3("cp", str(dish), f"s3://{settings.BUCKET}/{remote}/first_frame_{rid}.png")
-        items.append({"name": rid, "image": f"/data/{remote}/first_frame_{rid}.png",
-                      "prompt": PILOT_PROMPT, "negative_prompt": settings.DISH_NEGATIVE_PROMPT,
-                      "out": f"/data/{remote}/pilot_{rid}.mp4", "seed": 7,
-                      "width": 832, "height": 480, "num_frames": 81, "fps": 16,
-                      "steps": 20, "guidance_scale": 1.0, "guidance_scale_2": 1.0})
+    items = pilot_items(rids, remote)
     request_path = local / "request.json"
     request_path.write_text(json.dumps({"items": items}))
     script = gpu_tools.job_input(ROOT / "jobs" / "wan_i2v_pilot.py", "the grouped pilot script")
@@ -106,6 +114,18 @@ async def grouped_pilots(rids: list[str], state: dict, source: Path) -> None:
     print(f"grouped pilots done in {(time.monotonic() - started) / 60:.1f} min", flush=True)
 
 
+def margin_items(rids: list[str], remote: str) -> list[dict]:
+    """The grouped SDXL request: one canvas per record, native 1024×512, the
+    095 margin width. Pure."""
+    return [{"name": rid, "frames_dir": f"/data/{remote}/frames-{rid}",
+             "out_dir": f"/data/{remote}/{rid}", "first_frame": PAN_FIRST,
+             "last_frame": PAN_LAST, "canvas_w": 1024, "canvas_h": 512,
+             "margin": MARGIN_W, "prompt": MARGIN_PROMPT,
+             "negative_prompt": settings.DISH_NEGATIVE_PROMPT,
+             "seed": 7, "steps": 25, "guidance": 5.5, "fps": 16}
+            for rid in rids]
+
+
 async def grouped_margins(rids: list[str]) -> None:
     """One SDXL Job, one load, one margin canvas per record."""
     import imageio.v3 as iio
@@ -113,7 +133,6 @@ async def grouped_margins(rids: list[str]) -> None:
     local = CLIPS_DIR / "group-margins"
     local.mkdir(parents=True, exist_ok=True)
     remote = "cuoco/runs/clip-batch/group-margins"
-    items = []
     for rid in rids:
         frames_dir = local / f"frames-{rid}"
         frames_dir.mkdir(parents=True, exist_ok=True)
@@ -122,12 +141,7 @@ async def grouped_margins(rids: list[str]) -> None:
             iio.imwrite(frames_dir / f"f{i:04d}.png", frames[i])
             gpu_tools.s3("cp", str(frames_dir / f"f{i:04d}.png"),
                          f"s3://{settings.BUCKET}/{remote}/frames-{rid}/f{i:04d}.png")
-        items.append({"name": rid, "frames_dir": f"/data/{remote}/frames-{rid}",
-                      "out_dir": f"/data/{remote}/{rid}", "first_frame": PAN_FIRST,
-                      "last_frame": PAN_LAST, "canvas_w": 1024, "canvas_h": 512,
-                      "margin": MARGIN_W, "prompt": MARGIN_PROMPT,
-                      "negative_prompt": settings.DISH_NEGATIVE_PROMPT,
-                      "seed": 7, "steps": 25, "guidance": 5.5, "fps": 16})
+    items = margin_items(rids, remote)
     request_path = local / "request.json"
     request_path.write_text(json.dumps({"items": items}))
     script = gpu_tools.job_input(ROOT / "jobs" / "outpaint_margin.py", "the grouped margin script")

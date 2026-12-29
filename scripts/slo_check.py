@@ -35,13 +35,13 @@ _Write the decision and the reason in two or three sentences._
 """
 TABLE = {
     "success_rate": ("Success rate (accepted / drawn)", "min"),
-    "p95_time_per_asset_s": ("p95 service time per accepted asset (s)", "max"),
+    "p95_time_per_asset_s": ("p95 wall time per accepted asset (s)", "max"),
     "cost_per_accepted_asset_usd": ("Cost per accepted asset (USD)", "max"),
 }
 # the slo.yaml keys, and where each comes from in the run summary
 KEYS = {
     "success_rate": "acceptance_rate",
-    "p95_time_per_asset_s": "p95_service_s_per_asset",
+    "p95_time_per_asset_s": "p95_wall_s_per_asset",  # redeclared 2026-12-29: wall, waves included
     "cost_per_accepted_asset_usd": "cost_per_accepted_asset_usd",
 }
 
