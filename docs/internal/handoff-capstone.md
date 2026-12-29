@@ -140,6 +140,25 @@ nell'handoff del 28 dic).
 `runs/20261228T104751Z-batch/logs/` e `runs/clip-batch/logs/`; il resto è
 rigenerabile.
 
+## 29 dic — REPO PUBBLICO E LIBRO ONLINE: tutto pronto per la sottomissione
+
+**Fatto in questo passaggio finale**: repo reso PUBBLICO (`gh repo edit
+--visibility public`); libro pubblicato su **gh-pages** (branch orfano con
+index.html + assets, via worktree — la main non tocca 18 MB di media); Pages
+attivo dal branch gh-pages (era già "enabled" a default, reindirizzato con
+PUT). Verificato live: `https://lucapug.github.io/cuoco-factory/` → index 200,
+cover 200, clip 200. La copertina nel README è cliccabile e il link è VIVO.
+
+**Sequenza per il direttore, ora libera**: ultimo controllo (repo, libro, README)
+→ sottomissione attempt 0 (11 gen 23:00 UTC; standard già sopra soglia) →
+blog post pubblicato con il link su LinkedIn (criterio Sharing 2; il post è in
+`cuoco-factory-refs/capstone-parte6/blog-post.md`) → capstone 2 da chat fresca
+(repo nuovo, solo il generatore cambia; baseline già misurata in questo repo).
+
+Nota: il libro su gh-pages va RI-PUBBLICATO se rigenerato (`scripts/flipbook.py`
+→ worktree come sopra; il comando è in scripts/README.md). Il branch gh-pages
+non passa dalla CI.
+
 ## 29 dic — PUNTO SULLA CAPSTONE 1: pronto da sottomissione. Il libro è fatto e visto TUTTO
 
 **Il flipbook è approvato nel meccanismo** («ora funziona e mi piace il
