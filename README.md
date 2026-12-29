@@ -43,6 +43,8 @@ against a two-level brief. Every model call is traced, every cost is booked,
 every run resumes where it died. This README is the reviewer's map; the
 [plan](docs/plan.md) has the whole factory, decision by decision.
 
+### The pipeline, one record through it
+
 <p align="center">
   <img src="runs/cover/cover.png" width="380" alt="The recipe-book cover">
 </p>
