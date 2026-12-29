@@ -2,16 +2,15 @@
 
 Offline and deterministic: no services, no CDN. The cover click plays a CSS
 page-turn and opens the ToC; each recipe entry links to its card; the ten
-records with an approved clip carry a "(videoclip)" link that opens the card
-and plays the clip in the browser (the click is the gesture, so audio works).
-Dish images are recompressed to ~900 px JPEG (the PNG originals stay the
-production evidence in the run); clips are copied as-is with their AI
-metadata.
+records with an approved clip carry a "(videoclip)" link that opens the clip's
+own theatre page (dark, screen-filling, autoplay with sound — the click is the
+gesture) and the card links there too. Dish images are recompressed to
+~900 px JPEG (the PNG originals stay the production evidence in the run).
 
     uv run python scripts/flipbook.py                 # build into runs/flipbook/
-    uv run python scripts/flipbook.py --out /tmp/book # or elsewhere
-Publish: runs/flipbook/ is a static site (a gh-pages branch or any bucket
-hosting) — index.html + assets/ are all it needs.
+    uv run python scripts/flipbook.py --out /tmp/book
+Publish: runs/flipbook/ is a static site (gh-pages or any static hosting) —
+index.html + assets/ are all it needs.
 """
 
 import argparse
@@ -90,6 +89,7 @@ body{margin:0;background:#2a2724;color:var(--ink);font-family:Georgia,serif;
   transform-origin:left center;transition:transform .9s cubic-bezier(.4,.02,.2,1),opacity .9s}
 .page.turn{transform:rotateY(-104deg);opacity:.15;pointer-events:none}
 .hidden{display:none}
+.gone{display:none}
 h1{font-size:64px;margin:8px 0 4px;text-align:center;font-weight:normal}
 h2{font-size:30px;margin:0 0 12px}
 .center{text-align:center}
@@ -104,16 +104,15 @@ h2{font-size:30px;margin:0 0 12px}
 .card .dish{width:100%;border-radius:4px}
 .card .meta{font-size:14px;color:#6b6257;margin:2px 0 10px}
 .card blockquote{font-size:20px;font-style:italic;margin:10px 0;color:#4a443c}
-.card video{width:100%;border-radius:4px;background:#000;margin-top:10px}
 .back{position:absolute;top:16px;right:22px;font-family:Helvetica,sans-serif;
   font-size:14px;color:var(--red);cursor:pointer;text-decoration:none}
-.ai{color:var(--red);font-size:14px;text-align:center;margin-top:26px}
-.gone{display:none}
 .theatre{background:#141210;color:var(--paper)}
 .theatre h2{font-size:26px}
 .theatre .meta{color:#a89a8c}
 .theatre blockquote{color:#d8cfc2}
 .theatre .back{color:#e4a}
+.ai{color:var(--red);font-size:14px;text-align:center;margin-top:26px}
+.theatre .ai{color:#e4a}
 </style>
 </head>
 <body>
@@ -127,8 +126,8 @@ h2{font-size:30px;margin:0 0 12px}
     <h2>Contents</h2>
     <p class="small">A hundred regional Italian recipes — each card: the dish,
     the canon it was judged against, and the cook's spoken line.
-    <span style="color:var(--red)">(videoclip)</span> entries play the record's
-    animated clip.</p>
+    <span style="color:var(--red)">(videoclip)</span> entries open the record's
+    own screening page and play the clip.</p>
     <div id="toclist"></div>
     <p class="ai">Every dish, voice and motion in this book is AI-generated.</p>
   </div>
@@ -140,15 +139,24 @@ h2{font-size:30px;margin:0 0 12px}
     <img class="dish" id="c-dish" alt="The judged dish">
     <blockquote id="c-voice"></blockquote>
     <p class="small" id="c-canon"></p>
-    <video id="c-clip" class="gone" controls></video>
+    <p id="c-watch" class="gone"><a class="tocclip" onclick="watch(false)">&#9654; watch the animated clip</a></p>
+  </div>
+
+  <div class="page theatre hidden" id="video">
+    <a class="back" onclick="show('toc')">&larr; contents</a>
+    <a class="back" style="right:110px" onclick="card(current)">&larr; the recipe card</a>
+    <h2 id="v-name" style="text-align:center"></h2>
+    <p class="meta" id="v-meta" style="text-align:center"></p>
+    <video id="v-clip" controls style="width:100%;border-radius:6px;background:#000"></video>
+    <blockquote id="v-voice" style="text-align:center"></blockquote>
+    <p class="ai">AI-generated media — dish, voice and motion are synthetic.</p>
   </div>
 </div>
 
 <script>
 const BOOK=__DATA__;
 const byId=Object.fromEntries(BOOK.map(r=>[r.id,r]));
-const courses={};
-for(const r of BOOK){(courses[r.course]??=[]).push(r);}
+let current=null;
 
 function show(id){
   for(const p of document.querySelectorAll('.page')) p.classList.add('hidden');
@@ -161,7 +169,6 @@ function turnTo(id){
   cover.classList.add('turn');
   setTimeout(()=>{show(id);cover.classList.remove('turn');},950);
 }
-let current=null;
 function card(id){
   current=id;
   const r=byId[id];
@@ -186,6 +193,8 @@ function watch(autoplay,id){
   show('video');
   if(autoplay){v.currentTime=0;v.play();} else {v.pause();}
 }
+const courses={};
+for(const r of BOOK){(courses[r.course]??=[]).push(r);}
 function toc(){
   let html='';
   for(const c of ["antipasto","primo","contorno","secondo","lievitato","dolce"]){
