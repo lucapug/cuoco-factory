@@ -26,15 +26,15 @@ against in [`docs/project-rubric.md`](docs/project-rubric.md).
 
 1. [What the factory does today](#what-the-factory-does-today) — the problem
    and the system
-   * [The pipeline, one record through it](#the-pipeline-one-record-through-it)
-2. [Main steps of the making of](#main-steps-of-the-making-of) — the six
+2. [The pipeline, one record through it](#the-pipeline-one-record-through-it)
+3. [Main steps of the making of](#main-steps-of-the-making-of) — the six
    choices, with the images
-3. [Repository layout](#repository-layout)
-4. [Quickstart](#quickstart)
-5. [Tests](#tests)
-6. [Status](#status)
-7. [The capstone on the rubric's criteria](#the-capstone-on-the-rubrics-criteria)
-8. [License](#license)
+4. [Repository layout](#repository-layout)
+5. [Quickstart](#quickstart)
+6. [Tests](#tests)
+7. [Status](#status)
+8. [The capstone on the rubric's criteria](#the-capstone-on-the-rubrics-criteria)
+9. [License](#license)
 
 ## What the factory does today
 
@@ -57,11 +57,11 @@ against a two-level brief. Every model call is traced, every cost is booked,
 every run resumes where it died. This README is the reviewer's map; the
 [plan](docs/plan.md) has the whole factory, decision by decision.
 
-### The pipeline, one record through it
-
 <p align="center">
   <img src="runs/cover/cover.png" width="380" alt="The recipe-book cover">
 </p>
+
+### The pipeline, one record through it
 
 ```mermaid
 flowchart TD
