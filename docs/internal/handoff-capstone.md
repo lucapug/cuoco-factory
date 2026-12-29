@@ -140,6 +140,34 @@ nell'handoff del 28 dic).
 `runs/20261228T104751Z-batch/logs/` e `runs/clip-batch/logs/`; il resto è
 rigenerabile.
 
+## 29 dic — PUNTO SULLA CAPSTONE 1: pronto da sottomissione. Il libro è fatto e visto TUTTO
+
+**Il flipbook è approvato nel meccanismo** («ora funziona e mi piace il
+meccanismo») e il direttore l'ha sfogliato TUTTO per la prima volta (91 schede):
+verdetto di coerenza con tutto il resto — «parecchie sono imbarazzanti». È il
+terzo dato indipendente del ceiling di Sana (annotazioni 27-28 dic, hold-out,
+clip), e chiude la capstone 1 con l'occhio che ha visto l'intero corpus.
+
+**Il passo seguente è già deciso dal direttore**: capstone 2 in un **repo
+nuovo** (questo è pronto da sottomissione), esperimento = **sostituire il solo
+generatore** con un modello più bravo per il fotorealismo, «lasciando tutto il
+resto invariato» — esattamente il disegno della track Research (baseline vs
+trattamento: stessa run, stesso canone, stesso giudice Nemotron, stessi semi;
+cambia UNA cosa). Candidate verificate sul cookbook: Z-Image Turbo, Qwen-Image,
+FLUX.2 Klein (memoria capstone-t2i-alternatives); la domanda di misura:
+accettazione, costo per accettato, e l'occhio del direttore sul golden set.
+
+**Stato di consegna capstone 1** (tutto pushato su main, CI verde):
+- repo pubblico prima della sottomissione (attempt 0: 11 gen 23:00 UTC;
+  standard con soglia già garantita dai 4 colleghi);
+- blog post pronto in `cuoco-factory-refs/capstone-parte6/blog-post.md`
+  (criterio Sharing livello 2 — pubblicare DOPO il repo pubblico, con link su
+  LinkedIn a distanza dal post golden set);
+- flipbook: pubblicabile su gh-pages (generatore `scripts/flipbook.py`);
+- watcher sottomissioni attivo alle 9:00 (`submissions-watch.json` in refs);
+- il vecchio sprite pose1-clean2 resta di produzione (byte-match del rig):
+  `pose1-clean3` è la variante pulita per il solo README/pair.
+
 ## 29 dic — CODA DI CHIUSURA ESEGUITA (capstone 1 pronta alla sottomissione)
 
 Fatto in questa coda, tutto pushato (`f3e4f76..95965fc`, CI sul push precedente
