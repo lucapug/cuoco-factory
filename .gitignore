@@ -47,3 +47,11 @@ casting/runs/**/*.png
 !/runs/**/readiness.md
 !/runs/**/capstone_brief.md
 !/runs/**/secrets_scan.json
+
+# Style-pivot contact sheet: like the other casting sheets, evidence only
+!/casting/runs/*-style/casting-sheet-style-pivot.jpg
+!/runs/cover/
+
+# The recipe-book cover is evidence too (readiness row 5, the visible label)
+!/runs/cover/
+!/runs/cover/*

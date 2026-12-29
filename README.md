@@ -24,10 +24,24 @@ the criteria we score against in
 
 ## What the factory does today
 
-One recipe record goes in — 041, *torta della nonna* — and comes out with its
-dish illustration, its spoken line and the captions, after a judge accepted
-the dish. This is the pipeline's first vertical slice; the
-[plan](docs/plan.md) has the whole factory.
+**The problem.** A regional Italian recipe book needs more than text: each of
+its 100 recipes wants a dish illustration true to the recipe's own canon, a
+spoken line that sounds like the cook, and (for ten of them) an animated clip.
+Producing that by hand is weeks of work; producing it by generation alone is
+unacceptable, because a generative model will happily serve a "torta della
+nonna" without pine nuts, a plate with letters written in an alien alphabet,
+or a plastic-looking sauce. The real problem of this capstone is therefore not
+*generating* media — it is **closing the loop**: a machine judge that rejects
+the wrong dishes and accepts the right ones, measured against a human eye,
+and a factory cheap enough to pay for the rejections.
+
+**The system.** One recipe record goes in (one row of
+[`data/recipes_100.csv`](data/recipes_100.csv) — dish, region, course,
+ingredients, the spoken line) and comes out with its dish illustration, its
+spoken line and the captions, once a pinned vision judge has accepted the dish
+against a two-level brief. Every model call is traced, every cost is booked,
+every run resumes where it died. This README is the reviewer's map; the
+[plan](docs/plan.md) has the whole factory, decision by decision.
 
 ```mermaid
 flowchart TD
@@ -62,6 +76,71 @@ substitution — in `runs/<run_id>/trace.json` and in the bucket. The first
 complete record's trace is committed:
 [`runs/20261211T155006Z/trace.json`](runs/20261211T155006Z/trace.json)
 (eight options, PASS at seed 9, 0.39 USD of GPU time).
+
+---
+
+## Main steps of the making of
+
+The six steps the capstone went through, each with the choice that shaped the
+rest. The full record lives in
+[`docs/internal/handoff-capstone.md`](docs/internal/handoff-capstone.md).
+
+**1. Casting the chef (stage 0).** The series' face was chosen before any
+recipe ran: ten prompts, two A/B legs — Sana on a Nebius Endpoint, and
+`gpt-image-2.6-sunburst` via the OpenAI images API. The open leg's nonna is
+the production anchor; the grandmother enters every clip as a composited
+sprite, so her identity cannot drift with generation.
+
+| Open leg (the winner) | Frontier leg |
+|---|---|
+| ![The nonna, open leg](casting/anchor/anchor-open.png) | ![The nonna, frontier leg](casting/anchor/anchor-frontier.png) |
+
+Method and decision record: [`casting/README.md`](casting/README.md),
+[`casting/anchor/SELECTION.md`](casting/anchor/SELECTION.md).
+
+**2. The canon, 100/100.** Each dish is not a prompt: it is a reviewed
+component canon (defining parts vs garnish), drafted by the planner in English
+and corrected once by the director. The canon is the whole visual contract —
+it assembles both the dish prompt and the judge's brief, so prompt and
+judgment can never drift apart.
+
+**3. The style pivot: storybook → photoreal.** Live runs showed Sana painting
+the illustration frame onto the food itself (glossy-plastic dishes,
+2026-12-21). The director's call: photorealistic food in a rustic kitchen, no
+painted scene. The four-candidate comparison that closed it:
+
+![The style pivot: baseline, storybook, painterly, photoreal](casting/runs/20261220T125836Z-style/casting-sheet-style-pivot.jpg)
+
+**4. The judge, measured against the director's eye.** The two-level brief
+(defining components → RETRY; garnish gaps → a note) came first; then the
+judge was *measured*, not trusted: two blind-labelled golden sets (30 tuning
++ 27 hold-out cases) showed the sitting judge agreeing with the director on
+48% of the hold-out and the challenger on 74% — Nemotron took the job
+(declared ~75%), and the rubric was rewritten around the disagreements (a
+light dusting is not a "scattered" violation). The blind labelling form is in
+the repo: [`runs/golden-set-30/index.html`](runs/golden-set-30/index.html).
+
+**5. The run of 100 — and the interruptions.** 91/100 recipe cards complete
+(dish + voice) at 0.043 USD per accepted asset, with a REAL mid-wave stop
+recovered at zero regenerations, plus two live incidents fixed in flight (a
+multi-wave stale-endpoint restart, and a mid-run credential expiry that once
+double-billed the voice wave — the fix now leaves a failed Job open for
+resume, never resubmits it). The two-pose grandmother rig, built for the
+pilot:
+
+| Pose 1: pointing | Pose 2: arms open |
+|---|---|
+| ![Pose 1](casting/sprites/pose1-clean2.png) | ![Pose 2](casting/sprites/pose2-colorfix.png) |
+
+**6. Ten clips, approved.** The 095 recipe's composition rig (zoom-out pilot,
+deterministic pan, sprite layer, voice mux) applied to a director-curated
+sample: one Wan Job piloted 8 records with a single weights load — 1.05 USD
+in all — and every clip carries the AI disclosure in its metadata. The
+series' cover, with the visible AI line, closes the set:
+
+![The recipe-book cover](runs/cover/cover.png)
+
+---
 
 ## Repository layout
 
@@ -194,22 +273,9 @@ the `why` of each number); the check is in the run's
 [`slo.md`](runs/20261228T104751Z-batch/slo.md) together with the director's
 go-with-conditions decision and its three owned conditions.
 
-## Casting (stage 0)
-
-The chef was cast before any recipe ran: ten candidate prompts, the same for
-both legs of the A/B — Sana on a Nebius Endpoint, and `gpt-image-2.6-sunburst`
-via the OpenAI images API. The winner of the open leg is the production
-anchor.
-
-| Production anchor (open leg) | Frontier leg |
-|---|---|
-| ![The nonna, open leg](casting/anchor/anchor-open.png) | ![The nonna, frontier leg](casting/anchor/anchor-frontier.png) |
-
-Method and decision record: [`casting/README.md`](casting/README.md),
-[`casting/anchor/SELECTION.md`](casting/anchor/SELECTION.md).
-
 ## License
 
 MIT — see [LICENSE](LICENSE). The repository is private during development and
-goes public before the capstone submission (attempt 0: 7 Jan 2027, 23:59 UTC),
+goes public before the capstone submission (attempt 0: 11 Jan 2027, 23:00 UTC
+— deadlines moved to Mondays upstream),
 per the course [reproducibility rubric](docs/project-rubric.md).
