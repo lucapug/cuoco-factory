@@ -167,6 +167,33 @@ push and pull request, on Python 3.12 and 3.14
 The full running state lives in
 [`docs/internal/handoff-capstone.md`](docs/internal/handoff-capstone.md).
 
+## The capstone on the rubric's criteria
+
+A synthetic answer to each of the 11 Standard criteria, with the evidence file
+to open for depth. The run is
+[`runs/20261228T104751Z-batch/`](runs/20261228T104751Z-batch/) (mirrored in the
+bucket at `cuoco/runs/20261228T104751Z-batch/`); the one-page version for
+reviewers is [`capstone_brief.md`](runs/20261228T104751Z-batch/capstone_brief.md).
+
+| Criterion (0–2) | Our answer | Open this |
+|---|---|---|
+| Problem description | A production pipeline for a regional Italian recipe-book series: 100 records in, complete media cards out — dish, voice, clip — at a measured cost, with the judge calibrated against the director's own eye | [`docs/plan.md`](docs/plan.md), [README intro](#what-the-factory-does-today) |
+| End-to-end system | **91/100 complete records** (dish accepted + voice spoken) through plan → render → judge → voice on Nebius Serverless AI; 9 exhausted records stay recorded, never silent | [`summary.json`](runs/20261228T104751Z-batch/summary.json), [`capstone_brief.md`](runs/20261228T104751Z-batch/capstone_brief.md) |
+| Agent | A pydantic-ai agent whose tools plan (LLM), render (Sana Endpoint), judge (VLM) and speak (grouped Jobs); the batch driver persists a state file per run — job IDs, receipts, resumable waves | [`pipeline/README.md`](pipeline/README.md), one [`trace.json`](runs/20261228T104751Z-batch/001/trace.json) per record |
+| Image generation | Sana 1600M at the pinned pin: **1104 images generated for the run and stored in object storage** | [`summary.json`](runs/20261228T104751Z-batch/summary.json) → `rendered_illustrations` |
+| Audio generation | Chatterbox (voice cloned from the committed synthetic reference): **91 voice lines spoken in 8 grouped Jobs and stored** | [`summary.json`](runs/20261228T104751Z-batch/summary.json) → `voice_jobs` |
+| Video generation | Wan2.2 I2V: **10 clips generated for the run and stored** (`cuoco/runs/clip-batch/`), composed offline by the byte-match-controlled rig | [`scripts/clip_batch.py`](scripts/clip_batch.py), [`docs/plan.md`](docs/plan.md) §The clip |
+| Cost | **0.043 USD per accepted asset** (total 3.91: GPU 2.40 incl. voice 1.00, models 1.51), inside the 5-USD budget the run enforces itself | [`slo.md`](runs/20261228T104751Z-batch/slo.md), `summary.json` → `cost_per_accepted_asset_usd` |
+| Reliability | A REAL mid-wave stop plus 3 resumes: `regenerated_count = 0`, fingerprints unchanged — nothing rendered before was paid for twice | [`readiness.md`](runs/20261228T104751Z-batch/readiness.md) row 1, `summary.json` → `regenerated_count` |
+| Observability | Every model call traced live (726 spans in the MLflow experiment `cuoco-factory`) + one trace.json per record + the SLO dashboard table | [`slo.md`](runs/20261228T104751Z-batch/slo.md), readiness row 3 |
+| Reproducibility | Public MIT repo: pinned model revision, seeds, steps/guidance, the CSV records and the run instructions (`Quickstart` above) including API and storage configuration | [Quickstart](#quickstart), [`docs/licences.md`](docs/licences.md) |
+| Sharing | A published post on the golden-set story (LinkedIn); the detailed blog post is the remaining gap | `capstone-parte6/` in `cuoco-factory-refs/` |
+
+The SLO targets were written **before** the run ([`slo.yaml`](slo.yaml), with
+the `why` of each number); the check is in the run's
+[`slo.md`](runs/20261228T104751Z-batch/slo.md) together with the director's
+go-with-conditions decision and its three owned conditions.
+
 ## Casting (stage 0)
 
 The chef was cast before any recipe ran: ten candidate prompts, the same for
