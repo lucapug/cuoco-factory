@@ -140,6 +140,16 @@ nell'handoff del 28 dic).
 `runs/20261228T104751Z-batch/logs/` e `runs/clip-batch/logs/`; il resto è
 rigenerabile.
 
+## 29 dic — SHARING COMPLETO: il secondo post è pubblicato (criterio a pieni punti)
+
+Il direttore ha pubblicato il post finale su LinkedIn con il link al blog
+(«Learning in Public», pagina gist) e una versione abbreviata sul canale Slack
+del corso — così anche i colleghi non-reviewer possono curiosare il libro.
+**Il criterio Sharing è a pieni punti**: post social + blog post dettagliato
+linkato. Nota di metodo: i revisori valutano il COMMIT sottomesso, quindi le
+modifiche successive al repo (es. aggiungere il link del gist al README) non
+cambierebbero il punteggio — inutile scongelare il repo per questo.
+
 ## 29 dic — SOTTOMESSO (attempt 0, quasi due settimane prima della scadenza)
 
 Il direttore ha sottomesso il progetto. Il repo è pubblico e NON deve più
