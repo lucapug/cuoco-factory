@@ -29,12 +29,14 @@ against in [`docs/project-rubric.md`](docs/project-rubric.md).
 2. [The pipeline, one record through it](#the-pipeline-one-record-through-it)
 3. [Main steps of the making of](#main-steps-of-the-making-of) — the six
    choices, with the images
-4. [Repository layout](#repository-layout)
-5. [Quickstart](#quickstart)
-6. [Tests](#tests)
-7. [Status](#status)
-8. [The capstone on the rubric's criteria](#the-capstone-on-the-rubrics-criteria)
-9. [License](#license)
+4. [Anatomy of the clip](#anatomy-of-the-clip) — the clip is composed, not
+   generated end-to-end
+5. [Repository layout](#repository-layout)
+6. [Quickstart](#quickstart)
+7. [Tests](#tests)
+8. [Status](#status)
+9. [The capstone on the rubric's criteria](#the-capstone-on-the-rubrics-criteria)
+10. [License](#license)
 
 ## What the factory does today
 
@@ -161,6 +163,38 @@ sample: one Wan Job piloted 8 records with a single weights load — 1.05 USD
 in all — and every clip carries the AI disclosure in its metadata. The
 series' cover, with the visible AI line, closes the set (it is at the top of
 this README).
+---
+
+## Anatomy of the clip
+
+The 5-second clip is **composed, not generated end-to-end**: no model ever
+receives "ingredients → finished dish in a kitchen" as one prompt. Each layer
+has its own tool, and only two of them are generative.
+
+| Layer | What makes it | Generative? |
+|---|---|---|
+| Dish frame | the recipe's judged dish still — the Sana option that passed the brief | yes (Sana, 8 seeds, judged) |
+| Zoom-out, 0–2 s | Wan2.2-I2V-A14B on a spot H100 Job: the judged still is the first frame; the model only moves the camera | yes (I2V) |
+| Wide-frame margin | SDXL-inpainting Job outpaints the side band the zoom reveals, on the native 1024×512 canvas | yes (inpainting) |
+| Pan, 2–5 s | a fixed-speed slide over the outpainted canvas, computed in code | **no — deterministic** |
+| The grandmother | a 2D sprite cut from the cast character sheet, two poses, composited over the scene | **no — cutout + overlay** |
+| Voice + captions | Chatterbox clone (young off-screen voice-over), EN caption burn-in, IT SRT sidecar | yes (TTS) |
+| Title + encode | recipe title overlay (Snell Roundhand + EN translation), single ffmpeg encode | no |
+
+**Why layers instead of one prompt-to-video:** the dish has to be *judgeable*
+before it moves, the character has to stay the same across 100 recipes, and
+the camera must not improvise. That last one is not a preference — the
+generated alternative was piloted and rejected frame by frame (the dish
+deformed, drifted to the table centre, and sprouted a hand nobody drew);
+the pilot is archived as knowledge, ~1.71 USD of tuition.
+
+Everything except the zoom and the margin band is deterministic:
+[`scripts/video_compose.py`](scripts/video_compose.py) rebuilds the final clip
+to the byte (the suite asserts the byte-match), [`scripts/sprite_cutouts.py`](scripts/sprite_cutouts.py)
+prepares the poses, [`jobs/outpaint_margin.py`](jobs/outpaint_margin.py)
+outpaints the band, and [`scripts/clip_batch.py`](scripts/clip_batch.py)
+drives the batch — one Wan Job and one SDXL Job served 8 records with a
+single weights load, 1.05 USD for the 10 clips.
 
 ---
 
